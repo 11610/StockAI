@@ -397,6 +397,7 @@ def wait_for_product(agent_type: str, analysis_date: str, timeout: int = 2700, h
                 except Exception:
                     pass
                 _safe_print(f"  ✅ 产物就绪且校验通过: {product_file.name}")
+                _inject_downstream_contract(agent_type, analysis_date)
                 return product_file
             except Exception:
                 pass
@@ -420,7 +421,7 @@ def wait_for_product(agent_type: str, analysis_date: str, timeout: int = 2700, h
 # 产物标准化读写
 # =============================================================================
 
-def write_product(agent_type: str, analysis_date: str, data: Dict[str, Any]) -> Path:
+def write_product(agent_type: str, analysis_date: str, data: Dict[str, Any], downstream_contract: Optional[Dict[str, Any]] = None) -> Path:
     agent_name_map = {
         "macro": "macro_analyst",
         "sector": "sector_scout",
@@ -434,7 +435,7 @@ def write_product(agent_type: str, analysis_date: str, data: Dict[str, Any]) -> 
         "review": "reviewer",
     }
     product_file = PRODUCTS_DIR / f"{agent_type}_{analysis_date}.json"
-    payload = {
+    payload: Dict[str, Any] = {
         "analysis_date": analysis_date,
         "agent": agent_name_map.get(agent_type, agent_type),
         "stage": stage_map.get(agent_type, agent_type),
@@ -442,8 +443,33 @@ def write_product(agent_type: str, analysis_date: str, data: Dict[str, Any]) -> 
         "data_gaps": [],
         **data,
     }
+    if downstream_contract:
+        payload["downstream_contract"] = downstream_contract
     _atomic_write(product_file, json.dumps(payload, ensure_ascii=False, indent=2, default=str))
     return product_file
+
+
+def _inject_downstream_contract(agent_type: str, analysis_date: str) -> None:
+    """从 agent_input 读取 downstream_contract 注入产物（如产物中缺失）。"""
+    input_file = INPUTS_DIR / f"agent_input_{agent_type}_{analysis_date}.json"
+    product_file = PRODUCTS_DIR / f"{agent_type}_{analysis_date}.json"
+    if not input_file.exists() or not product_file.exists():
+        return
+    try:
+        input_data = json.loads(input_file.read_text(encoding="utf-8"))
+        contract = input_data.get("downstream_contract")
+        if not contract:
+            return
+        product_data = json.loads(product_file.read_text(encoding="utf-8"))
+        if "downstream_contract" not in product_data:
+            product_data["downstream_contract"] = contract
+            _atomic_write(
+                product_file,
+                json.dumps(product_data, ensure_ascii=False, indent=2, default=str),
+            )
+            _safe_print(f"  📝 已注入 downstream_contract 到产物: {product_file.name}")
+    except Exception:
+        pass
 
 
 def load_product(agent_type: str, analysis_date: str) -> Optional[Dict[str, Any]]:
@@ -455,6 +481,47 @@ def load_product(agent_type: str, analysis_date: str) -> Optional[Dict[str, Any]
     except Exception as exc:
         _safe_print(f"  ⚠️ 产物解析失败 {product_file.name}: {exc}")
         return None
+
+
+_FEEDBACK_ADJUSTMENTS_PATH = Path("backtest/results/daily_feedback/feedback_adjustments.json")
+
+
+def _load_feedback_adjustments() -> Dict[str, Any]:
+    """读取累积的回测修正建议。文件不存在时返回空字典。"""
+    if not _FEEDBACK_ADJUSTMENTS_PATH.exists():
+        return {}
+    try:
+        return json.loads(_FEEDBACK_ADJUSTMENTS_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _get_agent_relevant_adjustments(agent_type: str, all_adjustments: Dict[str, Any]) -> Dict[str, Any]:
+    """从累积修正建议中筛选与当前Agent相关的内容。"""
+    relevant: Dict[str, Any] = {}
+    adjustments = all_adjustments.get("adjustments", {})
+    if not adjustments:
+        return relevant
+
+    # 映射：agent_type -> 相关的adjustment key前缀或模块名
+    agent_keywords = {
+        "macro": ["bias", "emotion", "position", "macro"],
+        "sector": ["sector", "launch_day", "momentum", "volume"],
+        "stock": ["stock_picker", "stop_loss", "momentum_filter", "track"],
+        "review": ["review", "stage1", "stage2", "risk"],
+        "backtest": ["backtest", "hit_rate", "sample"],
+    }
+    keywords = agent_keywords.get(agent_type, [agent_type])
+
+    for key, value in adjustments.items():
+        if key == "notes":
+            relevant["notes"] = value
+            continue
+        for kw in keywords:
+            if kw.lower() in key.lower():
+                relevant[key] = value
+                break
+    return relevant
 
 
 # =============================================================================
@@ -655,6 +722,13 @@ def run_agent(agent_type: str, analysis_date: str, context: Dict[str, Any]) -> N
 
     if not yaml_file.exists():
         raise FileNotFoundError(f"Agent YAML 不存在: {yaml_file}")
+
+    # 注入回测修正建议（闭环反馈）
+    feedback_adj = _load_feedback_adjustments()
+    agent_adj = _get_agent_relevant_adjustments(agent_type, feedback_adj)
+    if agent_adj:
+        context["backtest_adjustments"] = agent_adj
+        _safe_print(f"  🔄 已注入 {len(agent_adj)} 条回测修正建议")
 
     # 写入上下文文件
     input_file = _write_agent_input(agent_type, analysis_date, context)

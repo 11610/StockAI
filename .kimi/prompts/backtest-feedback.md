@@ -37,6 +37,7 @@
 | `scripts.verify` | 字符串 | 验收阶段必须运行的验证命令 |
 | `scripts.save_verified` | 字符串 | 保存核实数据的命令 |
 | `output_file` | 字符串 | 产物写入路径 |
+| `backtest_adjustments` | 对象 | 历史回测累积的修正建议（如有），请参考并优化分析 |
 | `snapshot_dir` | 字符串 | 回测专用：历史快照目录路径 |
 
 **读取顺序**：先读 `required_reads` 清单 → 再读上游产物（提取 `contract` 字段）→ 最后执行分析。
