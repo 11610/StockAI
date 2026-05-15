@@ -1,0 +1,37 @@
+{
+  "analysis_date": "2026-05-15",
+  "agent": "backtest_feedback",
+  "stage": "backtest",
+  "data_gaps": [],
+  "status": "completed",
+  "samples_used": 15,
+  "hit_rate": 0.65,
+  "key_adjustments": [
+    {
+      "target": "sector_scout.launch_day_threshold",
+      "current_value": 5,
+      "suggested_value": 4,
+      "reason": "测试",
+      "expected_improvement": "提升8%",
+      "confidence": "medium"
+    }
+  ],
+  "module_scores": {
+    "macro_analyst": {
+      "qualified": true,
+      "match_rate": 0.72
+    },
+    "sector_scout": {
+      "qualified": false,
+      "match_rate": 0.42
+    },
+    "stock_picker": {
+      "qualified": true,
+      "match_rate": 0.58
+    },
+    "stock_reviewer": {
+      "qualified": true,
+      "match_rate": 0.81
+    }
+  }
+}

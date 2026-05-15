@@ -711,13 +711,34 @@ def run_agent(agent_type: str, analysis_date: str, context: Dict[str, Any]) -> N
 
 
 # =============================================================================
-# 上游产物前置检查
+# 上游产物前置检查 + 产物契约验证
 # =============================================================================
 
-def require_upstream_product(agent_type: str, analysis_date: str) -> Dict[str, Any]:
-    """进入某 stage 前强制检查上游产物是否存在且内容非空。
+def _get_nested_field(data: Dict[str, Any], field_path: str) -> Any:
+    """按点号路径从嵌套字典取值，如 'output.rating'。不存在时返回 None。"""
+    parts = field_path.split(".")
+    value: Any = data
+    for part in parts:
+        if isinstance(value, dict) and part in value:
+            value = value[part]
+        else:
+            return None
+    return value
 
-    返回产物 dict，上游缺失时抛出 RuntimeError 阻断执行。
+
+def _validate_contract(product: Dict[str, Any], contract_fields: List[str]) -> List[str]:
+    """验证产物是否包含契约要求的所有字段。返回错误列表（空表示通过）。"""
+    errors: List[str] = []
+    for field_path in contract_fields:
+        if _get_nested_field(product, field_path) is None:
+            errors.append(f"缺少契约字段: {field_path}")
+    return errors
+
+
+def require_upstream_product(agent_type: str, analysis_date: str, contracts: Optional[Dict[str, List[str]]] = None) -> Dict[str, Any]:
+    """进入某 stage 前强制检查上游产物是否存在、内容非空、且满足契约字段要求。
+
+    返回产物 dict，上游缺失或契约不满足时抛出 RuntimeError 阻断执行。
     """
     upstream_map = {
         "sector": ["macro"],
@@ -745,6 +766,13 @@ def require_upstream_product(agent_type: str, analysis_date: str) -> Dict[str, A
         if content_key and not data.get(content_key):
             missing.append(f"{upstream}_{analysis_date}.json (内容为空)")
             continue
+        # 产物契约字段检查
+        if contracts and upstream in contracts:
+            contract_errors = _validate_contract(data, contracts[upstream])
+            if contract_errors:
+                for err in contract_errors:
+                    missing.append(f"{upstream}_{analysis_date}.json ({err})")
+                continue
         results[upstream] = data
     if missing:
         raise RuntimeError(
@@ -827,7 +855,7 @@ def run_sector_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: H
 
     # 前置检查：上游宏观产物必须存在且内容非空
     try:
-        upstream = require_upstream_product("sector", analysis_date)
+        upstream = require_upstream_product("sector", analysis_date, contracts={"macro": ["output.rating", "output.position_coefficient"]})
         macro_product = upstream["macro"]
         macro_rating = macro_product.get("output", {}).get("rating", "中性")
         _safe_print(f"  📋 宏观输入: {macro_rating} (仓位系数 {macro_product.get('output', {}).get('position_coefficient', 0.5)})")
@@ -893,7 +921,7 @@ def run_stock_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: He
 
     # 前置检查：上游宏观+板块产物必须存在且内容非空
     try:
-        upstream = require_upstream_product("stock", analysis_date)
+        upstream = require_upstream_product("stock", analysis_date, contracts={"macro": ["output.rating"], "sector": ["sectors"]})
         macro_product = upstream["macro"]
         sector_product = upstream["sector"]
         macro_rating = macro_product.get("output", {}).get("rating", "中性")
@@ -982,7 +1010,7 @@ def run_review_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: H
 
     # 前置检查：上游个股产物必须存在且内容非空
     try:
-        upstream = require_upstream_product("review", analysis_date)
+        upstream = require_upstream_product("review", analysis_date, contracts={"stock": ["stocks"]})
         stock_product = upstream["stock"]
         stocks = stock_product.get("stocks", [])
         if not stocks:
