@@ -1,0 +1,35 @@
+[     478ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1155ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1175ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000300&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778766620369_39i8sou51au @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1502ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1506ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000300, view_more_url: http://guba.eastmoney.com/list,zssh000300.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000300,f.html, view_more_ba_name: 沪深300} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1507ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1510ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1511ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1512ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1512ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1513ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1514ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1515ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1515ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1516ms] [LOG] post_title:发现一个主动基金的秘密~2026年5月11日 市 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1516ms] [LOG] post_title:科技成长基金赚翻了，要不要退出？先问自己三个问题 reply:15 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1516ms] [LOG] post_title:股票分红不是左手倒右手 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1516ms] [LOG] post_title:美国来访，国内股市全面暴跌。欧美股市全面拉升。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1516ms] [LOG] post_title:落袋为安，现金为王，一周内管住手 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1516ms] [LOG] post_title:持底仓者，不必担心，但仓位不宜过重，轻仓为好激进 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1516ms] [LOG] post_title:分享一个业绩炸裂的板块！！！ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:港股会有“最后一跌”吗？别慌！大拐点或在7-8月 reply:14 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:凡是趋势，皆为抱团！A股“抓主线”的终极奥义 reply:19 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:2026年4月30日，大A调整！早上基金没交易， reply:19 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:这下都老实了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:买入600500中化国际 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:快砸一砸，我受不了了呀，不疼不痒的，好难受，啊 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:没出息的货 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:科技股巨震，核心方向仍在新高！！！ reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:估值低就能买？投资中最危险的三个字：“该涨了” reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:刚涨点又砸，是以为自己涨上天了吧？创新高了吧？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:本人看上的601188龙江交通A，长期大底构成， reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1517ms] [LOG] post_title:配合股指期货交割日下杀，真是 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1518ms] [LOG] post_title:想赚狗堆钱，想都别想，等狗堆出的差不多了，再来比 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

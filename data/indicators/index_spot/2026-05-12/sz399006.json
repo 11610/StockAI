@@ -1,0 +1,15 @@
+{
+  "data": {
+    "close": 3951.14,
+    "change_pct": -2.16,
+    "name": "创业板指"
+  },
+  "meta": {
+    "source": "browser_verified",
+    "is_realtime": false,
+    "fetched_at": "2026-05-14T21:59:04.172451",
+    "run_id": "macro_analyst_215904_b7b6",
+    "task_name": "macro_analyst",
+    "data_hash": "a3c016fab8ae3846"
+  }
+}

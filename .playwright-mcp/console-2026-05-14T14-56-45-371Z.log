@@ -1,0 +1,36 @@
+[      89ms] [INFO] sse connect error: //45.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f107,f57,f43,f59,f169,f170,f152,f46,f60,f44,f45,f47,f48,f19,f532,f39,f161,f49,f171,f50,f86,f600,f601,f154,f84,f85,f168,f108,f116,f167,f164,f92,f71,f117,f292,f113,f114,f115,f119,f120,f121,f122,f296&mpi=1000&invt=2&fltt=1&secid=1.000001&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/zs2.js:0
+[     316ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     402ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     402ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     409ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssz399006&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778770605780_3c07yr6vk1q @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     517ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     517ms] [LOG] tempData {data: Array(20), stockbar_code: zssz399006, view_more_url: http://guba.eastmoney.com/list,zssz399006.html, view_more_url_f: http://guba.eastmoney.com/list,zssz399006,f.html, view_more_ba_name: 创业板指} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     517ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     518ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     519ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     519ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     519ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     519ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     519ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     519ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:会谈正酣，主力依旧任性，咬定青山不放松，看清谁是 reply:82 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:5月14日周四晚上闲聊：恨铁不成钢，明天将何去何 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:指数在趋势线之上，多空比也没到1.5之上的卖点， reply:10 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:5.14：高开低走的中阴线，A股还要继续调整？ reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:白跌了！A股不对劲！咱们怎么办？ reply:25 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:和别人比我们真的是一坨 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:明天就阳线反包了，恭喜今天上车的朋友 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:A股：主力不装了，资金大幅出逃，明天大盘，会再度 reply:42 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:近三个月涨幅57.45%，近期科技的表现已经很强 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:放下和拿起，资本市场的一生修行。 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:《2026.5.14旨数之术：能攻善守》---逻 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:一季报批露结束：A股2026一季报全景透视 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:潜在的百倍大牛股：人形机器人方向：随着技术的进步 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:A股总市值突破120万亿元的感想 reply:54 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:A股大阴跳水，次日规律早已定型 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:沪指失守4200点！有人看见恐慌，有人看见机会， reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:抓住2026年这一次难得的机遇吧 reply:20 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:明天反包，至少上5000点 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     520ms] [LOG] post_title:刚进去就大亏T＋1害的 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     521ms] [LOG] post_title:费城半导体又起飞了，明天半导体材料板块涨停 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

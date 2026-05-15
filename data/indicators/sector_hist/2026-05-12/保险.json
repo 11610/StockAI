@@ -1,0 +1,17 @@
+{
+  "data": {
+    "today_pct": 2.12,
+    "turnover": 1.65,
+    "vol_ratio": 1.58,
+    "up_ratio": 0.71,
+    "net_flow": 4.8
+  },
+  "meta": {
+    "source": "ai_inference",
+    "is_realtime": false,
+    "fetched_at": "2026-05-14T22:04:17.669765",
+    "run_id": "sector_scout_220417_2253",
+    "task_name": "sector_scout",
+    "data_hash": "525d0e31dfd2cb60"
+  }
+}

@@ -1,0 +1,36 @@
+[     296ms] [INFO] sse connect error: //74.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f107,f57,f43,f59,f169,f170,f152,f46,f60,f44,f45,f47,f48,f19,f532,f39,f161,f49,f171,f50,f86,f600,f601,f154,f84,f85,f168,f108,f116,f167,f164,f92,f71,f117,f292,f113,f114,f115,f119,f120,f121,f122,f296&mpi=1000&invt=2&fltt=1&secid=1.000001&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/zs2.js:0
+[     515ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     963ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     965ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1022ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000300&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778574887238_g028q9juzkk @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1113ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1116ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000300, view_more_url: http://guba.eastmoney.com/list,zssh000300.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000300,f.html, view_more_ba_name: 沪深300} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1117ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1119ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1120ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1120ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1120ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1121ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1121ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1122ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1123ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1123ms] [LOG] post_title:特朗普来华，券商设115%平仓线，中金岭南跌停， reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1123ms] [LOG] post_title:凡是趋势，皆为抱团！A股“抓主线”的终极奥义 reply:15 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1123ms] [LOG] post_title:科技成长基金赚翻了，要不要退出？先问自己三个问题 reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1123ms] [LOG] post_title:2026年4月30日，大A调整！早上基金没交易， reply:14 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:正常情况下，今天的势头能持续至少2个交易日，短线 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:港股会有“最后一跌”吗？别慌！大拐点或在7-8月 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:还是不行哦 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:2026.5.12日 震荡磨盘 结构性分化 A股 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:科技龙头继续新高，大盘震荡如何应对？ reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:【砖家：全民炒股表象下的狂潮与隐忧】因AI（人工 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:$沪深300(SH000300)$ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:大盘指数今天要小阴小阳收盘，科技一定要小阳或略比 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:还在奋力抱团的光模块 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:我已站岗好，倒要看看能涨多高 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:不装了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:发现一个主动基金的秘密~2026年5月11日 市 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:地产，白酒，医药，光伏四大龙 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:震有科技（688418.SH）：卫星互联网核心网 reply:14 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:重磅消息，特朗普本周三访华，高盛把沪深300目标 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1124ms] [LOG] post_title:本波牛市专涨高价股，股价最低50元起步，小散只有 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

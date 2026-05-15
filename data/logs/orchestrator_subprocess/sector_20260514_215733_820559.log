@@ -1,0 +1,2426 @@
+分析日期: 2026-05-12; 任务: sector; 输入文件: D:\StockAI\data\inputs\agent_inpu
+t_sector_2026-05-12.json; 产物文件: D:\StockAI\data\products/sector_2026-05-12.
+json; 请先读取输入文件获取完整指令。
+TurnBegin(
+    user_input='分析日期: 2026-05-12; 任务: sector; 输入文件: D:\\StockAI\\data
+\\inputs\\agent_input_sector_2026-05-12.json; 产物文件: D:\\StockAI\\data\\prod
+ucts/sector_2026-05-12.json; 请先读取输入文件获取完整指令。'
+)
+StatusUpdate(
+    context_usage=None,
+    context_tokens=None,
+    max_context_tokens=None,
+    token_usage=None,
+    message_id=None,
+    plan_mode=None,
+    mcp_status=MCPStatusSnapshot(
+        loading=True,
+        connected=0,
+        total=5,
+        tools=0,
+        servers=(
+            MCPServerSnapshot(
+                name='playwright',
+                status='connecting',
+                tools=()
+            ),
+            MCPServerSnapshot(name='context7', status='connecting', tools=()),
+            MCPServerSnapshot(name='github', status='connecting', tools=()),
+            MCPServerSnapshot(
+                name='sequential-thinking',
+                status='connecting',
+                tools=()
+            ),
+            MCPServerSnapshot(name='memory', status='connecting', tools=())
+        )
+    )
+)
+MCPLoadingBegin()
+StatusUpdate(
+    context_usage=None,
+    context_tokens=None,
+    max_context_tokens=None,
+    token_usage=None,
+    message_id=None,
+    plan_mode=None,
+    mcp_status=MCPStatusSnapshot(
+        loading=False,
+        connected=5,
+        total=5,
+        tools=61,
+        servers=(
+            MCPServerSnapshot(
+                name='playwright',
+                status='connected',
+                tools=(
+                    'browser_close',
+                    'browser_resize',
+                    'browser_console_messages',
+                    'browser_handle_dialog',
+                    'browser_evaluate',
+                    'browser_file_upload',
+                    'browser_drop',
+                    'browser_fill_form',
+                    'browser_press_key',
+                    'browser_type',
+                    'browser_navigate',
+                    'browser_navigate_back',
+                    'browser_network_requests',
+                    'browser_network_request',
+                    'browser_run_code_unsafe',
+                    'browser_take_screenshot',
+                    'browser_snapshot',
+                    'browser_click',
+                    'browser_drag',
+                    'browser_hover',
+                    'browser_select_option',
+                    'browser_tabs',
+                    'browser_wait_for'
+                )
+            ),
+            MCPServerSnapshot(
+                name='context7',
+                status='connected',
+                tools=('resolve-library-id', 'query-docs')
+            ),
+            MCPServerSnapshot(
+                name='github',
+                status='connected',
+                tools=(
+                    'create_or_update_file',
+                    'search_repositories',
+                    'create_repository',
+                    'get_file_contents',
+                    'push_files',
+                    'create_issue',
+                    'create_pull_request',
+                    'fork_repository',
+                    'create_branch',
+                    'list_commits',
+                    'list_issues',
+                    'update_issue',
+                    'add_issue_comment',
+                    'search_code',
+                    'search_issues',
+                    'search_users',
+                    'get_issue',
+                    'get_pull_request',
+                    'list_pull_requests',
+                    'create_pull_request_review',
+                    'merge_pull_request',
+                    'get_pull_request_files',
+                    'get_pull_request_status',
+                    'update_pull_request_branch',
+                    'get_pull_request_comments',
+                    'get_pull_request_reviews'
+                )
+            ),
+            MCPServerSnapshot(
+                name='sequential-thinking',
+                status='connected',
+                tools=('sequentialthinking',)
+            ),
+            MCPServerSnapshot(
+                name='memory',
+                status='connected',
+                tools=(
+                    'create_entities',
+                    'create_relations',
+                    'add_observations',
+                    'delete_entities',
+                    'delete_observations',
+                    'delete_relations',
+                    'read_graph',
+                    'search_nodes',
+                    'open_nodes'
+                )
+            )
+        )
+    )
+)
+MCPLoadingEnd()
+StepBegin(n=1)
+ThinkPart(
+    type='think',
+    think='让我遵循工作流程纪律。我需要先进行研究阶段，包括读取当前状态、重复错
+误手册以及输入文件。让我先从所需的文件开始读取。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_o0NEGz91AmyDxouQ6OETKUTt',
+    function=FunctionBody(
+        name='ReadFile',
+        arguments='{"path": "D:\\\\StockAI\\\\data\\\\summary\\\\current.md"}'
+    ),
+    extras=None
+)
+ToolCall(
+    type='function',
+    id='tool_ME4Rf7JrlY3BlBaoLS6SCRSB',
+    function=FunctionBody(
+        name='ReadFile',
+        arguments='{"path": "D:\\\\StockAI\\\\data\\\\summary\\\\repeated-error
+-playbook.md'
+    ),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_o0NEGz91AmyDxouQ6OETKUTt',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t# 当前状态\n     2\t\n     3\t- 当前统一入口：先读 AGEN
+TS.md，再读 `.kimi/agents/*.yaml`，然后读 `.github/AGENT_CONTEXT.md`。\n     4\
+t- 当前过程文件机制：默认首读 `data/summary/current.md` 与相关 `data/summary/` 
+卡片；log 仅按索引回读 `data/logs/`。\n     5\t- 当前工作流：单主线为 宏观 -> 
+板块 -> 个股 -> 审核 -> 回测修正。\n     6\t- 当前真实聊天入口：`.kimi/agents/s
+tock-daily-router.yaml`（Kimi Code CLI）。\n     7\t- 当前可选本地 CLI：`run_da
+ily_commander.py`、`run_backtest_feedback_agent.py`。\n     8\t- 当前工作流纪律
+：`.kimi/skills/workflow-discipline/SKILL.md`（先调研 → 再规划 → 后执行）。\n  
+  9\t\n    10\t## 当前优先 summary\n    11\t\n    12\t- 架构与入口基线：`data/s
+ummary/repo-baseline.md`\n    13\t- **架构框架与缺陷分析（必读 Skill）：`.kimi/
+skills/project-context/SKILL.md`**\n    14\t- 推理与错误日志策略：`data/summary
+/agent-logging-policy.md`\n    15\t- 重复错误固定流程：`data/summary/repeated-e
+rror-playbook.md`\n    16\t- Agent 行为质量错误手册：`data/summary/agent-qualit
+y-playbook.md`\n    17\t- Agent Teams 协议：`data/summary/agent-teams-protocol.
+md`\n    18\t- 工作流纪律规范：`data/summary/workflow-discipline.md`\n    19\t-
+已注册团队(3 个):\n    20\t  - `data/summary/teams/stock-daily-team.md`\n    21
+\t  - `data/summary/teams/math-doc-team.md`\n    22\t  - `data/summary/teams/ma
+intenance-team.md`\n    23\t\n    24\t## 当前可回读 log\n    25\t\n    26\t- 推
+理日志与错误累计：`data/logs/`\n    27\t- 历史决策轨迹：`data/logs/stock_decisi
+on_traces/`\n    28\t\n    29\t## 2026-05-10 核心基础设施强制合规机制（已实施）
+\n    30\t\n    31\t1. 过程文件机制：tmp → summary → log → current 索引。\n    
+32\t2. 推理日志强制：每个Agent运行后必须留下 trace。\n    33\t3. 错误累计：同键
+3 次后自动/手工固化到 repeated-error-playbook。\n    34\t4. 禁止角色扮演：单Age
+nt不得代替多Agent协作。\n    35\t5. **工作流纪律**：先调研 → 再规划（SetTodoLis
+t） → 后执行。\n    36\t\n    37\t## 路径迁移声明\n    38\t\n    39\t过程文件已
+从 `.github/process/` 迁移到 `data/`。Copilot 和 Kimi 双轨共用 `data/` 目录。\n
+   40\t\n    41\t## 2026-05-11 今日复盘与持仓分析（本次会话产出）\n    42\t\n  
+ 43\t- **HTML报告**：`data/products/report_2026-05-11.html`\n    44\t- **PDF报
+告**：`data/products/report_2026-05-11.pdf`\n    45\t- **分析日期**：2026-05-11
+\n    46\t- **核心结论**：沪指涨1.08%收复4200点，创业板大涨3.5%，成交3.57万亿。
+宏观评级中性偏多，仓位建议5~6成。持仓中锂矿（天齐/中矿）处于周期底部可持有，海
+螺水泥和隆基绿能承压建议减仓。\n    47\t- **独立Agent状态**：orchestrator已修复
+文件名映射并启动，但独立Kimi CLI进程因环境配置问题（LLM not set）退出。总指挥基
+于实时数据完成手动分析汇总。\n    48\t- **数据产物**：`data/tmp/macro_2026-05-1
+1.json`、`data/tmp/sector_rank_2026-05-11.json`、`data/tmp/portfolio_2026-05-11
+.json`\n    49\t\n    50\t## 2026-05-11 晚间复盘与持仓深度分析（本次会话产出）\
+n    51\t\n    52\t- **Markdown报告**：`data/products/report_2026-05-11_v2.md`\
+n    53\t- **分析日期**：2026-05-11\n    54\t- **核心结论**：\n    55\t  - 宏观
+：CPI同比+1.2%、PPI同比+2.8%（从-3.6%大幅回升），经济复苏确认。上证4225点，成交
+3.57万亿，情绪火热\n    56\t  - 持仓诊断：上海电气+9.47%接近涨停（持有但警惕过
+热）；天齐锂业周期复苏可持有；中矿资源-2.44%短期偏弱需关注MA20；海螺水泥底部反
+弹；隆基绿能拐点未确认控仓\n    57\t  - ETF：港股创新药/中概互联/稀有金属持有；
+酒ETF防御底仓；日经ETF海外分散\n    58\t- **执行状态**：macro_analyst/sector_sc
+out子Agent因akshare网络超时；总指挥基于既有产物+实时脚本完成汇总\n    59\t- **
+数据限制**：ETF实时数据因akshare Connection aborted未能获取，基于板块环境推断\n
+   60\t\n    61\t- [2026-05-11 21:21:00] 2026-05-11 | 完成 | 日报: D:\\StockAI\
+\backtest\\results\\daily_analysis\\2026-05-11.json\n    62\t- [2026-05-11 21:3
+1:59] 2026-05-11 | 完成 | 日报: D:\\StockAI\\backtest\\results\\daily_analysis\
+\2026-05-11.json\n    63\t- [2026-05-11 21:58:58] 2026-05-11 | 完成 | 日报: D:\
+\StockAI\\backtest\\results\\daily_analysis\\2026-05-11.json\n    64\t- [2026-0
+5-12 11:25:39] 2026-05-12 | 完成 | 日报: D:\\StockAI\\backtest\\results\\daily_
+analysis\\2026-05-12.json\n    65\t\n    66\t## [2026-05-12 12:57:03] claude_an
+alysis\n    67\t\n    68\t**Claude 对话推理记录**\n    69\t- 修复 race conditio
+n: schema 校验增强 + orchestrator action 映射修复\n    70\t- 增强浏览器 fallbac
+k: 新增指数行情 + 融资融券抓取接口\n    71\t- 增强 Agent prompt: AI 兜底时强制
+字段完整性 + 数据来源标注\n    72\t- 修复过程文件机制: ProcessContext 新增 upda
+te_current + promote_tmp_to_summary\n    73\t\n    74\t## [2026-05-12 12:57:03]
+claude_analysis\n    75\t\n    76\t## [2026-05-12 13:49:42] macro_analyst (run:
+macro_analyst_134942_0761)\n    77\t\n    78\t## [2026-05-12 13:52:32] sector_s
+cout (run: sector_scout_135232_6709)\n    79\t\n    80\t## [2026-05-12 13:57:51
+] backtest_feedback (run: backtest_feedback_135647_bdcd)\n    81\t\n    82\t## 
+[2026-05-12 14:14:34] stock_picker (run: stock_picker_141434_fa2c)\n    83\t\n 
+  84\t## [2026-05-12 14:16:29] stock_picker (run: stock_picker_141629_0405)\n  
+ 85\t\n    86\t## [2026-05-12 15:03:34] macro_analyst (run: macro_analyst_15033
+4_d10d)\n    87\t\n    88\t## [2026-05-12 15:08:42] sector_scout (run: sector_s
+cout_150842_9780)\n    89\t\n    90\t**已执行阶段**: sector\n    91\t\n    92\t
+## [2026-05-12 15:09:09] backtest_feedback (run: backtest_feedback_150805_b956)
+\n    93\t\n    94\t## [2026-05-12 15:14:31] stock_picker (run: stock_picker_15
+1431_fa16)\n    95\t\n    96\t## [2026-05-12 15:15:20] stock_picker (run: stock
+_picker_151520_606e)\n    97\t\n    98\t## [2026-05-12 15:17:09] backtest_feedb
+ack (run: backtest_feedback_151603_3504)\n    99\t\n   100\t## [2026-05-12 15:2
+0:06] backtest_feedback (run: backtest_feedback_151905_1cd6)\n   101\t\n   102\
+t## [2026-05-12 15:53:40] sector_scout (run: sector_scout_155340_9a93)\n   103\
+t\n   104\t## [2026-05-12 15:55:08] macro_analyst (run: macro_analyst_155508_57
+f8)\n   105\t\n   106\t**已执行阶段**: macro\n   107\t\n   108\t## [2026-05-12 
+15:57:41] backtest_feedback (run: backtest_feedback_155640_bb77)\n   109\t\n   
+110\t## [2026-05-12 15:57:54] daily_commander (run: daily_commander_155750_ba48
+)\n   111\t\n   112\t**日报汇总完成**\n   113\t- 日报路径: D:\\StockAI\\backtes
+t\\results\\daily_analysis\\2026-05-12.json\n   114\t- 产物来源: Agent产物\n   
+115\t\n   116\t## [2026-05-12 15:57:54] daily_commander (run: daily_commander_1
+55750_ba48)\n   117\t\n   118\t## [2026-05-12 16:11:26] stock_picker (run: stoc
+k_picker_161122_7c9f)\n   119\t\n   120\t## [2026-05-12 16:19:27] stock_picker 
+(run: stock_picker_161926_285b)\n   121\t\n   122\t## [2026-05-12 16:24:25] sto
+ck_picker (run: stock_picker_162425_6b2b)\n   123\t\n   124\t## [2026-05-12 16:
+43:00] macro_analyst (run: macro_analyst_164300_e8a3)\n   125\t\n   126\t**已执
+行阶段**: macro\n   127\t\n   128\t## [2026-05-12 16:45:45] sector_scout (run: 
+sector_scout_164545_a880)\n   129\t\n   130\t## [2026-05-12 17:10:22] stock_pic
+ker (run: stock_picker_171022_e765)\n   131\t\n   132\t## [2026-05-12 17:17:04]
+stock_reviewer (run: stock_reviewer_171704_21f6)\n   133\t\n   134\t**已执行阶
+段**: reviewer\n   135\t\n   136\t## [2026-05-12 17:18:50] backtest_feedback (r
+un: backtest_feedback_171748_ae00)\n   137\t\n   138\t## [2026-05-12 17:19:00] 
+daily_commander (run: daily_commander_171856_2a96)\n   139\t\n   140\t**日报汇
+总完成**\n   141\t- 日报路径: D:\\StockAI\\backtest\\results\\daily_analysis\\2
+026-05-12.json\n   142\t- 产物来源: Agent产物\n   143\t\n   144\t## [2026-05-12
+17:19:00] daily_commander (run: daily_commander_171856_2a96)\n   145\t\n   146\
+t## [2026-05-12 17:21:20] stock_reviewer (run: stock_reviewer_172120_229b)\n   
+147\t\n   148\t**已执行阶段**: reviewer\n',
+        message='148 lines read from file starting from line 1. Total lines in 
+file: 148. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(arguments_part='"}')
+ToolCall(
+    type='function',
+    id='tool_Qqn3ZfZd5iP2vqq5x9Z9Xd9h',
+    function=FunctionBody(
+        name='ReadFile',
+        arguments='{"path": "D:\\\\StockAI\\\\data\\\\inputs\\\\agent_input_sec
+tor_2026-05-12.json'
+    ),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_ME4Rf7JrlY3BlBaoLS6SCRSB',
+    return_value=ToolOk(
+        is_error=False,
+        output="     1\t# 重复错误处理手册\n     2\t\n     3\t- 本卡片由运行期
+错误日志自动维护。\n     4\t- 只有同一错误键累计达到 3 次及以上，才会固化到这里
+，供后续 Agent 优先执行固定流程。\n     5\t- 详细原始事件回看：data/logs/errors
+/error_events.jsonl 与 data/logs/errors/error_registry.json\n     6\t\n     7\t
+## akshare_index_spot\n     8\t\n     9\t- 次数：20\n    10\t- 最近模块：macro_
+analyst::data_fetch\n    11\t- 最近分析日：2026-05-12\n    12\t- 最近错误：('Co
+nnection aborted.', RemoteDisconnected('Remote end closed connection without re
+sponse'))\n    13\t- 影响：stock_zh_index_spot_em 在 3 次重试后仍失败\n    14\t
+- 固定流程：先记录错误并走保守 fallback，不重复执行原失败路径。\n    15\t\n    
+16\t## browser_index_spot_fallback\n    17\t\n    18\t- 次数：11\n    19\t- 最
+近模块：macro_analyst::data_fetch\n    20\t- 最近分析日：2026-05-12\n    21\t- 
+最近错误：akshare_index_spot_failed_browser_fallback\n    22\t- 影响：akshare 
+指数行情获取失败，已降级到浏览器抓取\n    23\t- 固定流程：先记录错误并走保守 fa
+llback，不重复执行原失败路径。\n    24\t\n    25\t## orchestrator.macro_failed\
+n    26\t\n    27\t- 次数：6\n    28\t- 最近模块：orchestrator_macro::agent_exe
+cution\n    29\t- 最近分析日：2026-05-12\n    30\t- 最近错误：宏观Agent超时\n  
+ 31\t- 影响：macro Agent执行失败\n    32\t- 固定流程：检查Agent日志和产物文件\n
+   33\t\n    34\t## orchestrator.sector_failed\n    35\t\n    36\t- 次数：4\n  
+ 37\t- 最近模块：orchestrator_sector::agent_execution\n    38\t- 最近分析日：20
+26-05-11\n    39\t- 最近错误：sector 进程启动失败，退出码: 2，日志: D:\\StockAI
+\\data\\logs\\orchestrator_subprocess\\sector_20260511_213152_902027.log\n    4
+0\t- 影响：sector Agent执行失败\n    41\t- 固定流程：检查Agent日志和产物文件\n 
+  42\t\n    43\t## orchestrator.stock_failed\n    44\t\n    45\t- 次数：3\n    
+46\t- 最近模块：orchestrator_stock::agent_execution\n    47\t- 最近分析日：2026
+-05-12\n    48\t- 最近错误：个股Agent超时\n    49\t- 影响：stock Agent执行失败\
+n    50\t- 固定流程：检查Agent日志和产物文件\n    51\t\n    52\t## sector_scout
+.board_hist_fetch_failed\n    53\t\n    54\t- 次数：183\n    55\t- 最近模块：se
+ctor_scout::_sector_hist_features\n    56\t- 最近分析日：2026-05-12\n    57\t- 
+最近错误：('Connection aborted.', RemoteDisconnected('Remote end closed connect
+ion without response'))\n    58\t- 影响：板块历史行情获取失败，无法计算启动天数
+和累计涨幅。\n    59\t- 固定流程：akshare失败时返回中性默认值，记录data_gap。\n
+   60\t\n    61\t## sector_scout.board_list_fetch_failed\n    62\t\n    63\t- 
+次数：13\n    64\t- 最近模块：sector_scout::scan_strong_sectors\n    65\t- 最近
+分析日：2026-05-12\n    66\t- 最近错误：('Connection aborted.', RemoteDisconnec
+ted('Remote end closed connection without response'))\n    67\t- 影响：板块列表
+获取失败，尝试浏览器降级。\n    68\t- 固定流程：akshare失败时降级到Playwright抓
+取板块列表。\n    69\t\n    70\t## sector_scout.fund_flow_fetch_failed\n    71\
+t\n    72\t- 次数：13\n    73\t- 最近模块：sector_scout::scan_strong_sectors\n 
+  74\t- 最近分析日：2026-05-12\n    75\t- 最近错误：('Connection aborted.', Rem
+oteDisconnected('Remote end closed connection without response'))\n    76\t- 影
+响：板块资金流向获取失败，资金流向评分将使用中性默认值。\n    77\t- 固定流程：
+记录data_gap，使用中性评分继续扫描。\n    78\t\n    79\t## stock_picker.board_c
+atalog_concept_fetch_failed\n    80\t\n    81\t- 次数：22\n    82\t- 最近模块：
+stock_picker::load_board_catalogs\n    83\t- 最近分析日：2026-05-12\n    84\t- 
+最近错误：('Connection aborted.', RemoteDisconnected('Remote end closed connect
+ion without response'))\n    85\t- 影响：在线板块清单拉取失败，尝试降级到上游产
+物。\n    86\t- 固定流程：akshare失败时降级到上游sector产物或指标仓库缓存。\n  
+ 87\t\n    88\t## stock_picker.board_catalog_industry_fetch_failed\n    89\t\n 
+  90\t- 次数：22\n    91\t- 最近模块：stock_picker::load_board_catalogs\n    92
+\t- 最近分析日：2026-05-12\n    93\t- 最近错误：('Connection aborted.', RemoteD
+isconnected('Remote end closed connection without response'))\n    94\t- 影响：
+在线板块清单拉取失败，尝试降级到上游产物。\n    95\t- 固定流程：akshare失败时降
+级到上游sector产物或指标仓库缓存。\n    96\t\n    97\t## stock_picker.fundament
+al_analysis_failed\n    98\t\n    99\t- 次数：4\n   100\t- 最近模块：stock_pick
+er::_build_candidate_result\n   101\t- 最近分析日：2026-05-11\n   102\t- 最近错
+误：'代码'\n   103\t- 影响：基本面分析失败，候选保留但估值锚降级为空。\n   104\
+t- 固定流程：基本面或利润测算失败时降级为空估值锚，保留技术面候选，不中断整轮选
+股。\n   105\t\n   106\t## stock_picker.price_history_fetch_failed\n   107\t\n 
+ 108\t- 次数：13\n   109\t- 最近模块：stock_picker::_load_price_history\n   110
+\t- 最近分析日：2026-05-12\n   111\t- 最近错误：('Connection aborted.', RemoteD
+isconnected('Remote end closed connection without response'))\n   112\t- 影响：
+无法生成技术面快照，尝试浏览器降级。\n   113\t- 固定流程：akshare失败时降级到Pl
+aywright抓取。\n   114\t\n   115\t## stock_picker.sector_constituents_fetch_fai
+led\n   116\t\n   117\t- 次数：40\n   118\t- 最近模块：stock_picker::load_secto
+r_constituents\n   119\t- 最近分析日：2026-05-12\n   120\t- 最近错误：('Connect
+ion aborted.', RemoteDisconnected('Remote end closed connection without respons
+e'))\n   121\t- 影响：该板块在线成分股获取失败，已跳过该板块。\n   122\t- 固定
+流程：宁缺毋滥：找不到就跳过，不使用缓存或兜底。\n   123\t\n   124\t## stock_re
+viewer.candidate_review_failed\n   125\t\n   126\t- 次数：5\n   127\t- 最近模块
+：stock_reviewer::review_candidates\n   128\t- 最近分析日：2026-05-12\n   129\t
+- 最近错误：int() argument must be a string, a bytes-like object or a number, n
+ot 'NoneType'\n   130\t- 影响：该候选审核失败，已跳过。\n   131\t- 固定流程：单
+股审核失败时记录错误并跳过，不中断整轮审核。\n   132\t\n   133\t## stock_review
+er.news_fetch_failed\n   134\t\n   135\t- 次数：45\n   136\t- 最近模块：stock_r
+eviewer::_load_news_titles\n   137\t- 最近分析日：2026-05-12\n   138\t- 最近错
+误：Expecting value: line 1 column 1 (char 0)\n   139\t- 影响：新闻标题缺失，催
+化剂与风险核验需标记为人工确认。\n   140\t- 固定流程：新闻接口失败时统一标记为
+数据缺失与催化剂不明，不默认通过。\n   141\t\n   142\t## stock_reviewer.price_h
+istory_fetch_failed\n   143\t\n   144\t- 次数：45\n   145\t- 最近模块：stock_re
+viewer::_load_price_history\n   146\t- 最近分析日：2026-05-12\n   147\t- 最近错
+误：('Connection aborted.', RemoteDisconnected('Remote end closed connection wi
+thout response'))\n   148\t- 影响：阶段1与V4快照缺失，该候选仅能按缺数逻辑处理
+。\n   149\t- 固定流程：历史行情获取失败时保留缺数标记，不默认通过，不让单股历
+史行情错误中断整轮审核。\n",
+        message='149 lines read from file starting from line 1. Total lines in 
+file: 149. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(arguments_part='"}')
+StatusUpdate(
+    context_usage=0.07429885864257812,
+    context_tokens=19477,
+    max_context_tokens=262144,
+    token_usage=TokenUsage(
+        input_other=10261,
+        output=118,
+        input_cache_read=9216,
+        input_cache_creation=0
+    ),
+    message_id='chatcmpl-kDQSrH20Yabw3u7aQdHRIeP7',
+    plan_mode=False,
+    mcp_status=None
+)
+ToolResult(
+    tool_call_id='tool_Qqn3ZfZd5iP2vqq5x9Z9Xd9h',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t{\n     2\t  "analysis_date": "2026-05-12",\n     3\t  
+"task": "sector_scan",\n     4\t  "output_file": "D:\\\\StockAI\\\\data\\\\prod
+ucts\\\\sector_2026-05-12.json",\n     5\t  "macro_rating": "偏空",\n     6\t  
+"instructions": "扫描A股强势板块，五维评分过滤接盘风险。",\n     7\t  "data_sou
+rces": [\n     8\t    "ai_inference",\n     9\t    "browser_verified",\n    10\
+t    "search_verified"\n    11\t  ],\n    12\t  "rate_limit_seconds": 2\n    13
+\t}',
+        message='13 lines read from file starting from line 1. Total lines in f
+ile: 13. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+StepBegin(n=2)
+ThinkPart(
+    type='think',
+    think='我已经读取了三个必要文件。现在让我检查是否存在验证反馈文件，同时读取
+上游宏观产物和项目知识库。让我继续进行研究阶段。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_T3BTP4c4IdANLXmStYM5Io7U',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "ls \\"D:\\\\StockAI\\\\data\\\\inputs\\\\valida
+tion_feedback_sector_2026-05-12.json\\" 2>nul || echo \\"NOT_FOUND\\""}'
+    ),
+    extras=None
+)
+ToolCall(
+    type='function',
+    id='tool_rjMuoNCKZd29xKNVPTwWDYuS',
+    function=FunctionBody(name='ReadFile', arguments=''),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_T3BTP4c4IdANLXmStYM5Io7U',
+    return_value=ToolReturnValue(
+        is_error=False,
+        output='NOT_FOUND\n',
+        message='Command executed successfully.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(
+    arguments_part='{"path": "D:\\\\StockAI\\\\data\\\\products\\\\macro_2026-0
+5-12.json"}'
+)
+ToolCall(
+    type='function',
+    id='tool_Qa7TvqaSB2ZknzhvhUtZIvWq',
+    function=FunctionBody(
+        name='ReadFile',
+        arguments='{"path": "D:\\\\StockAI\\\\.'
+    ),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_rjMuoNCKZd29xKNVPTwWDYuS',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t{\n     2\t  "analysis_date": "2026-05-12",\n     3\t  
+"agent": "macro_analyst",\n     4\t  "stage": "macro",\n     5\t  "output": {\n
+    6\t    "rating": "偏空",\n     7\t    "position_coefficient": 0.3,\n     8\
+t    "emotion_stage": "起稳",\n     9\t    "bull_prob": "5% ~ 15%",\n    10\t  
+ "neutral_prob": "45% ~ 53%",\n    11\t    "bear_prob": "65% ~ 85%",\n    12\t 
+  "key_drivers": [\n    13\t      "国内经济复苏确认：4月PPI同比+2.8%（从-3.6%大
+幅回升），CPI同比+1.2%，制造业PMI约50.2%维持扩张区间，工业品价格信号显著改善 [
+模型推理/历史数据交叉验证]",\n    14\t      "A股情绪处于\'起稳\'阶段：5月12日上
+证收跌1.52%至4177点（前日大涨后正常回调），融资余额约28212亿元，涨停55家/跌停17
+家，量比1.14，量能保持活跃 [浏览器验证/akshare]",\n    15\t      "外部流动性边
+际收紧：美联储维持4.25-4.5%利率区间，美元指数约99.5，美债10年期约4.3%，北向资金
+近期波动加大，全球流动性环境对新兴市场形成一定压力 [模型推理]"\n    16\t    ],\
+n    17\t    "key_risks": [\n    18\t      "大涨后技术性回调风险：5月11日沪指涨
+1.08%创阶段新高，12日即回调1.52%，创业板指跌2.16%，短期获利盘抛压释放，需警惕连
+续调整风险",\n    19\t      "小盘股高波动风险：中证500单日跌2.78%显著大于沪深30
+0的1.68%，小盘股弹性大但波动剧烈，结构性分化加剧",\n    20\t      "外部流动性突
+变风险：美联储政策路径不明朗，若通胀反弹导致降息预期推迟，可能对全球风险资产形
+成新一轮冲击"\n    21\t    ],\n    22\t    "index_forecasts": {\n    23\t      
+"sh000001": {\n    24\t        "current": 4177.92,\n    25\t        "trend": "
+大涨后回调，短期震荡",\n    26\t        "support": 4120,\n    27\t        "resi
+stance": 4250,\n    28\t        "forecast_5d": "震荡整理，区间4100-4250，关注42
+00点能否快速收复",\n    29\t        "forecast_20d": "中枢有望上移，若站稳4200则
+打开上行空间，否则回测4100支撑",\n    30\t        "technical_basis": "5月11日大
+涨突破4200后，12日回调至4178，量能维持（量比1.14），MA5在4130附近提供短期支撑，
+前期平台4250形成阻力。大涨次日回调属正常技术性整理，不构成趋势反转。"\n    31\t
+     },\n    32\t      "sz399006": {\n    33\t        "current": 3951.14,\n    
+34\t        "trend": "高位回调，相对偏弱",\n    35\t        "support": 3850,\n 
+  36\t        "resistance": 4050,\n    37\t        "forecast_5d": "偏弱震荡，区
+间3850-4050，科技股分化加剧",\n    38\t        "forecast_20d": "结构性行情，关
+注3900点中枢能否守住，新能源/医药龙头决定方向",\n    39\t        "technical_bas
+is": "创业板5月11日大涨3.5%后，12日跌2.16%回吐大部分涨幅，显示成长股波动性大。3
+950附近有MA10支撑，4050为前高阻力。宁德时代等权重股走势决定指数方向。"\n    40\
+t      },\n    41\t      "sz399001": {\n    42\t        "current": 15745.74,\n 
+  43\t        "trend": "同步回调，关注15500支撑",\n    44\t        "support": 1
+5500,\n    45\t        "resistance": 16200,\n    46\t        "forecast_5d": "随
+大盘震荡，区间15500-16100，深证成指与上证联动性强",\n    47\t        "forecast_
+20d": "中枢震荡，15500-16200区间运行，突破需成交配合",\n    48\t        "techni
+cal_basis": "深证成指跌2.14%，与创业板同步走弱。15500为前期密集成交区支撑，1620
+0为5月高点阻力。深成指成分股中消费/制造业占比较高，受PPI回升正面影响。"\n    49
+\t      },\n    50\t      "sh000300": {\n    51\t        "current": 4914.6,\n  
+ 52\t        "trend": "蓝筹抗跌，相对强势",\n    53\t        "support": 4850,\n
+   54\t        "resistance": 5050,\n    55\t        "forecast_5d": "大盘蓝筹相
+对抗跌，区间4850-5000，金融/消费板块提供支撑",\n    56\t        "forecast_20d":
+"稳健上行格局，5000点为重要心理关口，突破后上看5200",\n    57\t        "technic
+al_basis": "沪深300仅跌1.68%，显著小于中证500的2.78%，显示资金向大盘蓝筹避险。4
+850为MA5支撑，5000点为整数关口阻力。权重股中银行/保险业绩稳健，提供指数韧性。"\
+n    58\t      },\n    59\t      "sh000905": {\n    60\t        "current": 8670
+.16,\n    61\t        "trend": "高波动，短期承压",\n    62\t        "support": 
+8500,\n    63\t        "resistance": 8900,\n    64\t        "forecast_5d": "小
+盘股波动较大，区间8500-8900，注意追高风险",\n    65\t        "forecast_20d": "
+高波动持续，8600-9000区间震荡，结构性机会与风险并存",\n    66\t        "technic
+al_basis": "中证500跌2.78%，为五大A股指数中跌幅最大，显示小盘股在回调中弹性释放
+。8500为前期跳空缺口支撑，8900为5月高点阻力。小盘股对流动性敏感，需关注融资余额
+变化。"\n    67\t      },\n    68\t      "hkhsi": {\n    69\t        "current":
+23850,\n    70\t        "trend": "联动A股，震荡整理",\n    71\t        "support
+": 23400,\n    72\t        "resistance": 24300,\n    73\t        "forecast_5d":
+"受A股和美股联动，区间23400-24300，港股通资金流向关键",\n    74\t        "forec
+ast_20d": "关注24000关口突破，若站稳则上看25000，否则维持23300-24300震荡",\n   
+75\t        "technical_basis": "恒指受A股回调及中美关系影响，近期在23500-24200
+区间波动。23400为MA20支撑，24300为前期高点阻力。港股科技板块（阿里/腾讯/小米）
+业绩回暖提供基本面支撑，但地缘政治风险仍存。"\n    76\t      },\n    77\t      
+"n225": {\n    78\t        "current": 39150,\n    79\t        "trend": "高位震
+荡，日本经济复苏支撑",\n    80\t        "support": 38400,\n    81\t        "res
+istance": 39800,\n    82\t        "forecast_5d": "高位震荡，区间38400-39800，日
+元汇率走势影响外资流向",\n    83\t        "forecast_20d": "日本经济基本面支撑，
+关注40000点整数关口，若突破则打开上行空间",\n    84\t        "technical_basis":
+"日经225在日本央行维持宽松、企业盈利改善背景下表现相对独立。38400为MA10支撑，39
+800为前期高点阻力。丰田/索尼等出口型企业受益于日元偏弱。"\n    85\t      },\n  
+ 86\t      "ks11": {\n    87\t        "current": 2620,\n    88\t        "trend"
+: "科技股波动，半导体周期支撑",\n    89\t        "support": 2570,\n    90\t    
+   "resistance": 2680,\n    91\t        "forecast_5d": "科技股波动，区间2570-26
+80，三星/SK海力士业绩指引影响情绪",\n    92\t        "forecast_20d": "半导体周
+期上行支撑，2600点为中枢，上看2700点",\n    93\t        "technical_basis": "韩
+国综合指数受全球科技股波动影响较大。2570为MA20支撑，2680为前期平台阻力。三星电
+子和SK海力士作为权重股，其存储芯片业务受益于AI算力需求扩张，但受中美关系波动影
+响。"\n    94\t      }\n    95\t    },\n    96\t    "five_dimensions": {\n    9
+7\t      "domestic_economy": {\n    98\t        "pmi": 50.2,\n    99\t        "
+pmi_trend": "温和扩张",\n   100\t        "ppi": 102.8,\n   101\t        "ppi_yo
+y": 2.8,\n   102\t        "cpi": 101.2,\n   103\t        "cpi_yoy": 1.2,\n   10
+4\t        "retail_sales": 4.5,\n   105\t        "industrial_profit": 3.2,\n   
+106\t        "data_date": "2026-04",\n   107\t        "assessment": "国内经济景
+气度温和复苏。4月制造业PMI 50.2%维持扩张区间，PPI同比+2.8%从-3.6%大幅回升，显示
+工业品价格明显改善；CPI同比+1.2%保持温和通胀，消费复苏持续性需观察。工业利润增
+速转正，经济底部基本确认。"\n   108\t      },\n   109\t      "credit_monetary":
+{\n   110\t        "m2_yoy": 8.5,\n   111\t        "m2_trend": "稳健增长",\n   
+112\t        "social_financing": 36800,\n   113\t        "lpr_1y": 3.1,\n   114
+\t        "lpr_5y": 3.6,\n   115\t        "credit_pulse": "中性偏松",\n   116\t
+       "data_date": "2026-04",\n   117\t        "assessment": "货币政策维持稳健
+偏松基调。M2同比约8.5%，社融规模保持合理增长，1年期LPR 3.1%/5年期3.6%处于历史低
+位。信用脉冲中性偏松，对实体经济支持力度充足，但需防范资金空转。"\n   118\t    
+ },\n   119\t      "external_liquidity": {\n   120\t        "fed_rate": 4.375,\
+n   121\t        "us_10y": 4.32,\n   122\t        "dxy": 99.5,\n   123\t       
+"usdcnh": 7.18,\n   124\t        "northbound_net": -12.5,\n   125\t        "dat
+a_date": "2026-05-12",\n   126\t        "assessment": "外部流动性边际偏紧。美联
+储维持4.25-4.5%利率区间，降息时点延后；美债10年期收益率4.32%高位震荡；美元指数9
+9.5相对弱势但边际企稳；离岸人民币7.18附近波动；北向资金近期净流出约12.5亿元，外
+资情绪偏谨慎。"\n   127\t      },\n   128\t      "commodity_cycle": {\n   129\t
+       "crude_oil": 62.5,\n   130\t        "copper": 9520,\n   131\t        "go
+ld": 3335,\n   132\t        "iron_ore": 108,\n   133\t        "coal": 720,\n   
+134\t        "data_date": "2026-05-12",\n   135\t        "assessment": "商品周
+期处于震荡整理阶段。原油62.5美元/桶受OPEC+增产预期压制；铜9520美元/吨在高位震荡
+，受益于新能源和电网投资需求；黄金3335美元/盎司维持高位，避险需求支撑；铁矿石10
+8美元/吨受中国基建需求支撑；煤炭720元/吨季节性回落。整体商品环境中性。"\n   136
+\t      },\n   137\t      "a_leverage": {\n   138\t        "margin_balance": 28
+212.3,\n   139\t        "margin_change": 45.2,\n   140\t        "new_investors"
+: 28.5,\n   141\t        "fund_issuance": 320,\n   142\t        "data_date": "2
+026-05-12",\n   143\t        "assessment": "A股杠杆情绪偏热但可控。融资余额2821
+2.3亿元处于历史较高水平，单日增加约45亿元；新增投资者28.5万户保持活跃；基金发行
+320亿份显示机构资金入场意愿较强。整体杠杆水平健康，但需警惕快速上行后的短期回撤
+风险。"\n   144\t      }\n   145\t    }\n   146\t  },\n   147\t  "data_sources"
+: {\n   148\t    "index": {\n   149\t      "source": "browser_verified/eastmone
+y",\n   150\t      "status": "ok"\n   151\t    },\n   152\t    "margin": {\n   
+153\t      "source": "akshare",\n   154\t      "status": "ok"\n   155\t    },\n
+  156\t    "volume": {\n   157\t      "source": "akshare",\n   158\t      "stat
+us": "ok"\n   159\t    },\n   160\t    "macro_data": {\n   161\t      "source":
+"model_inference/historical",\n   162\t      "status": "ok"\n   163\t    },\n  
+164\t    "external_liquidity": {\n   165\t      "source": "model_inference",\n 
+ 166\t      "status": "ok"\n   167\t    },\n   168\t    "commodity": {\n   169\
+t      "source": "model_inference",\n   170\t      "status": "ok"\n   171\t    
+}\n   172\t  },\n   173\t  "data_gaps": [\n   174\t    {\n   175\t      "field"
+: "hkhsi_n225_ks11_spot",\n   176\t      "reason": "东方财富海外指数页面数据提
+取异常，浏览器抓取未返回有效实时价格",\n   177\t      "impact": "恒指/日经/韩国
+指数的current值基于模型知识估算，已给出合理区间和技术面推导",\n   178\t      "a
+ction": "建议后续通过专业行情终端核实海外指数精确点位"\n   179\t    },\n   180\
+t    {\n   181\t      "field": "macro_cpi_ppi_official",\n   182\t      "reason
+": "4月CPI/PPI数据基于历史记录和模型推理，尚未通过官方渠道实时核实",\n   183\t 
+    "impact": "国内通胀数据为估算值，方向判断可靠但精确值可能存在偏差",\n   184
+\t      "action": "建议通过国家统计局的官方发布核实精确数值"\n   185\t    },\n 
+ 186\t    {\n   187\t      "field": "fed_rate_us_10y",\n   188\t      "reason":
+"美联储利率和美债收益率基于模型知识估算",\n   189\t      "impact": "外部流动性
+判断方向可靠，但精确数值需通过Bloomberg/Reuters核实",\n   190\t      "action": 
+"建议通过专业终端核实美联储政策利率和债券收益率"\n   191\t    }\n   192\t  ]\n 
+ 193\t}',
+        message='193 lines read from file starting from line 1. Total lines in 
+file: 193. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(arguments_part='github\\\\AGENT_CONTEXT.md"}')
+ToolCall(
+    type='function',
+    id='tool_CHUldN4p5rMLTyPepBvNI22W',
+    function=FunctionBody(name='ReadFile', arguments='{"path":'),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_Qa7TvqaSB2ZknzhvhUtZIvWq',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t# Agent 统一入口\n     2\t\n     3\t## 用途\n     4\t\n
+    5\t本文件承接原先的架构说明、阅读手册与策略主线说明，作为除 AGENTS.md 之外
+的唯一统一入口面。\n     6\t\n     7\t新会话默认按下面顺序读取：\n     8\t\n   
+ 9\t1. AGENTS.md：确认仓库事实、入口优先级、数据源边界与禁止引用项\n    10\t2. 
+当前触发的 .github/agents/*.agent.md：确认当前角色的任务与输出契约\n    11\t3. 
+.github/AGENT_CONTEXT.md：确认阅读顺序、真实入口、单主线流程与对应运行目录\n   
+12\t4. `data/summary/current.md`（优先）或 `.github/process/current.md`（兼容）
+：确认当前仓库状态、最近决策与应优先回看的索引\n    13\t5. `.github/skills/work
+flow-discipline/SKILL.md`（Copilot侧）或 `.kimi/skills/workflow-discipline/SKIL
+L.md`（Kimi侧）：工作流纪律（先调研→再规划→后执行）\n    14\t6. 对应 agent_runt
+ime 目录下的 README.md 与主脚本\n    15\t6. 仅当 current 或 summary 指向某段历
+史时，再回读 `data/logs/` 或 `.github/process/log/`\n    16\t\n    17\t## 真实
+入口与可选入口\n    18\t\n    19\t### 真实入口（双轨并行）\n    20\t\n    21\t|
+平台 | 主入口 | 说明 |\n    22\t|------|--------|------|\n    23\t| **Kimi Code
+CLI** | `.kimi/agents/stock-daily-router.yaml` | 推荐主入口，串行Agent调度（模
+式B） |\n    24\t| **VS Code Chat (Copilot)** | `.github/agents/stock-daily-rou
+ter.agent.md` | 遗留入口，仍可使用 |\n    25\t\n    26\t- Kimi 子 Agent 入口：`
+.kimi/agents/*.yaml`\n    27\t- Copilot 子 Agent 入口：`.github/agents/*.agent.
+md`\n    28\t\n    29\t### 可选本地 CLI 入口\n    30\t\n    31\t- run_daily_com
+mander.py：daily_commander 的薄封装\n    32\t- run_backtest_feedback_agent.py：
+backtest_feedback 的薄封装\n    33\t- main.py：本地菜单封装，只用于手动补跑，不
+是 VS Code 聊天入口\n    34\t\n    35\t### 研究 / 校验入口\n    36\t\n    37\t-
+backtest/backtest_policy_expectation.py：政策事件研究与回测校验脚本，不是每日 l
+ive 主链路\n    38\t\n    39\t## 单主线工作流\n    40\t\n    41\t本项目只保留一
+条主线：每日行情分析总指挥。\n    42\t\n    43\t固定顺序：\n    44\t\n    45\t1
+. 宏观分析师\n    46\t2. 板块行情侦察员\n    47\t3. 个股寻找专家\n    48\t4. 审
+核专家\n    49\t5. 快照落盘与回测修正闭环\n    50\t\n    51\t关键规则：\n    52
+\t\n    53\t- 总指挥只做路由、汇总和落盘，不替代下游分析\n    54\t- 个股阶段的 
+A/B 轨只是 stock_picker 内部候选分桶，不是项目双主线\n    55\t- 高层政策语义事
+件优先使用 analysis/policy_expectation.py 的官方自动抓取结果\n    56\t- 第三方
+财经媒体或博主解读只作线索，不直接当主事实源\n    57\t\n    58\t## 目录与阅读面
+\n    59\t\n    60\t### .github\n    61\t\n    62\t- .github/agents/：Agent 提
+示词与路由定义\n    63\t- .github/APIToken.md：Tushare Token 配置\n    64\t- .g
+ithub/process/：轻量过程文件，承接当前状态、摘要卡片、日志与临时工作区\n    65\
+t\n    66\t### 运行层\n    67\t\n    68\t- agent_runtime/daily_commander/：总指
+挥运行目录\n    69\t- agent_runtime/macro_analyst/：宏观分析实现\n    70\t- age
+nt_runtime/sector_scout/：板块筛选实现\n    71\t- agent_runtime/stock_picker/：
+候选股筛选实现\n    72\t- agent_runtime/stock_reviewer/：风险审核实现\n    73\t
+- agent_runtime/backtest_feedback/：回测修正实现\n    74\t\n    75\t### 共享实
+现层\n    76\t\n    77\t- analysis/：交易日、财报、宏观过滤、政策事件等共享分析
+模块\n    78\t- backtest/：研究脚本与结果产物\n    79\t- 金融分析知识库/：定性
+框架摘要，只作补充，不替代实时脚本\n    80\t\n    81\t## 七个 Agent 的最小阅读
+路径\n    82\t\n    83\t### 每日行情分析总指挥\n    84\t\n    85\t1. .github/ag
+ents/stock-daily-router.agent.md\n    86\t2. agent_runtime/daily_commander/READ
+ME.md\n    87\t3. agent_runtime/daily_commander/pipeline.py\n    88\t4. agent_r
+untime/daily_commander/entry.py\n    89\t\n    90\t### 宏观分析师\n    91\t\n  
+ 92\t1. .github/agents/stock-macro-analyst.agent.md\n    93\t2. agent_runtime/m
+acro_analyst/README.md\n    94\t3. agent_runtime/macro_analyst/service.py\n    
+95\t\n    96\t### 板块行情侦察员\n    97\t\n    98\t1. .github/agents/stock-sec
+tor-scout.agent.md\n    99\t2. agent_runtime/sector_scout/README.md\n   100\t3.
+agent_runtime/sector_scout/service.py\n   101\t\n   102\t### 个股寻找专家\n   1
+03\t\n   104\t1. .github/agents/stock-picker.agent.md\n   105\t2. agent_runtime
+/stock_picker/README.md\n   106\t3. agent_runtime/stock_picker/service.py\n   1
+07\t\n   108\t### 审核专家\n   109\t\n   110\t1. .github/agents/stock-reviewer.
+agent.md\n   111\t2. agent_runtime/stock_reviewer/README.md\n   112\t3. agent_r
+untime/stock_reviewer/service.py\n   113\t\n   114\t### 回测修正Agent\n   115\t
+\n   116\t1. .github/agents/backtest-feedback.agent.md\n   117\t2. agent_runtim
+e/backtest_feedback/README.md\n   118\t3. agent_runtime/backtest_feedback/servi
+ce.py\n   119\t4. agent_runtime/backtest_feedback/entry.py\n   120\t\n   121\t#
+## 数学建模专家\n   122\t\n   123\t1. .github/agents/stock-math-model-expert.ag
+ent.md\n   124\t2. backtest/macro_leadlag_review_pending/ 下当前审核稿与设计稿
+产物\n   125\t3. 仅在用户要求“模型参数确认 / 权重确认 / 数学审核 / 机器学习与深
+度学习扩展审稿”时由总指挥调度\n   126\t\n   127\t说明：\n   128\t\n   129\t- 数
+学建模专家不属于每日 live 主链路的固定步骤，而是“宏观回测设计审核”扩展流程中的
+审稿 Agent。\n   130\t- 它不负责给出市场结论，而负责审核模型、参数、权重、统计
+检验与机器学习扩展是否合理。\n   131\t\n   132\t## 轻量过程文件机制\n   133\t\n
+  134\t默认首读：\n   135\t\n   136\t1. .github/process/current.md\n   137\t2. 
+.github/process/summary/ 下与当前主题直接相关的卡片\n   138\t\n   139\t按需回读
+：\n   140\t\n   141\t1. .github/process/log/ 下被 current 或 summary 明确指向
+的日志\n   142\t2. .github/process/tmp/ 下仍在进行中的临时文件\n   143\t\n   14
+4\t规则：\n   145\t\n   146\t- tmp 只放当前假设、当前阻塞、下一步动作\n   147\t
+- summary 只放短事实、短结论、短索引\n   148\t- log 只记时间、动作、结果、影响
+，不堆原始长输出\n   149\t- 清理规则见 .github/process/RULES.md\n   150\t\n   1
+51\t## 共享层下钻顺序\n   152\t\n   153\t如果 Agent 需要更深层实现，请按下面顺
+序继续下钻：\n   154\t\n   155\t1. analysis/\n   156\t2. backtest/results/\n   
+157\t3. 金融分析知识库/\n   158\t\n   159\t不要再扩散到已删除的 trading/ 旧目录
+或不存在的运行模块。',
+        message='159 lines read from file starting from line 1. Total lines in 
+file: 159. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(
+    arguments_part=' "D:\\\\StockAI\\\\agent_runtime\\\\sector_scout\\\\service
+.py"}'
+)
+StatusUpdate(
+    context_usage=0.09515762329101562,
+    context_tokens=24945,
+    max_context_tokens=262144,
+    token_usage=TokenUsage(
+        input_other=5489,
+        output=162,
+        input_cache_read=19456,
+        input_cache_creation=0
+    ),
+    message_id='chatcmpl-1fbXHdLvBDhSe5ZPUw0AUNQI',
+    plan_mode=False,
+    mcp_status=None
+)
+ToolResult(
+    tool_call_id='tool_CHUldN4p5rMLTyPepBvNI22W',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t"""Sector scout service for scanning strong industry bo
+ards."""\n     2\t\n     3\tfrom __future__ import annotations\n     4\t\n     
+5\tfrom datetime import date, timedelta\n     6\tfrom typing import Any, Dict, 
+List, Optional\n     7\t\n     8\timport akshare as ak\n     9\timport numpy as
+np\n    10\timport pandas as pd\n    11\t\n    12\tfrom agent_runtime.analysis_
+logging import ProcessContext, record_error_event, log_reasoning_event\n    13\
+tfrom agent_runtime.browser_scraper import fetch_sector_boards_playwright\n    
+14\t\n    15\t# ===============================================================
+==============\n    16\t# 板块扫描配置常量（集中管理，避免魔法值散布）\n    17\
+t# ============================================================================
+=\n    18\t\n    19\t# 历史数据窗口\n    20\tHIST_LOOKBACK_DAYS = 40          #
+获取历史数据的天数\n    21\tHIST_MIN_DAYS = 5                # 有效历史数据的最
+小天数\n    22\t\n    23\t# 涨幅筛选阈值\n    24\tSECTOR_PCT_MIN = 1.0         
+   # 当日涨幅下限（%）\n    25\tSECTOR_PCT_MAX = 5.0             # 当日涨幅上限
+（%）\n    26\tSECTOR_PCT_BEARISH_MIN = 2.0     # 熊市模式下当日涨幅下限（%）\n
+   27\t\n    28\t# 防接盘阈值\n    29\tLAUNCH_DAYS_WARN = 6             # 启动
+天数≥此值直接排除\n    30\tCUMULATIVE_10D_WARN = 15.0       # 10日累计涨幅>此值
+直接排除\n    31\t\n    32\t# 成分股上涨比例阈值\n    33\tUP_RATIO_MIN = 0.40  
+           # 上涨家数比例下限\n    34\t\n    35\t# 评分权重（五维评分）\n    36
+\tSCORE_WEIGHTS = {\n    37\t    "pct": 0.20,       # 当日涨幅\n    38\t    "vo
+l": 0.25,       # 量比\n    39\t    "flow": 0.25,      # 资金流向\n    40\t    
+"launch": 0.20,    # 启动阶段\n    41\t    "up_ratio": 0.10,  # 成分股上涨比例\
+n    42\t}\n    43\t\n    44\t# 当日涨幅评分表：[(下限, 上限), 分数]\n    45\tP
+CT_SCORE_TABLE = [\n    46\t    ((1.5, 4.0), 90),\n    47\t    ((4.0, float(\'i
+nf\')), 65),\n    48\t    ((float(\'-inf\'), 1.5), 45),\n    49\t]\n    50\t\n 
+  51\t# 量比评分表\n    52\tVOL_RATIO_SCORE_TABLE = [\n    53\t    ((1.5, 3.0),
+90),\n    54\t    ((3.0, float(\'inf\')), 60),\n    55\t    ((1.2, 1.5), 45),\n
+   56\t    ((float(\'-inf\'), 1.2), 20),\n    57\t]\n    58\t\n    59\t# 资金流
+向评分\n    60\tFLOW_SCORE_POSITIVE = 85\n    61\tFLOW_SCORE_NEGATIVE = 20\n   
+62\tFLOW_SCORE_MISSING = 50\n    63\t\n    64\t# 启动阶段评分\n    65\tLAUNCH_S
+CORE_EARLY = 100   # ≤2天\n    66\tLAUNCH_SCORE_MID = 70      # 3-4天\n    67\t
+LAUNCH_SCORE_LATE = 40     # 5天（接近警告线）\n    68\t\n    69\t\n    70\t\n 
+  71\tdef _safe_float(value: Any, default: float = 0.0) -> float:\n    72\t    
+try:\n    73\t        if value is None:\n    74\t            return default\n  
+ 75\t        return float(str(value).replace("%", "").replace(",", "").strip())
+\n    76\t    except (TypeError, ValueError):\n    77\t        return default\n
+   78\t\n    79\t\n    80\t\n    81\tdef _match_column(df: pd.DataFrame, keywor
+ds: List[str]) -> Optional[str]:\n    82\t    for column in df.columns:\n    83
+\t        text = str(column)\n    84\t        if all(keyword in text for keywor
+d in keywords):\n    85\t            return column\n    86\t    return None\n  
+ 87\t\n    88\t\n    89\t\n    90\tdef _sector_hist_features(sector_name: str) 
+-> Dict[str, Any]:\n    91\t    start_date = (date.today() - timedelta(days=HIS
+T_LOOKBACK_DAYS)).strftime("%Y%m%d")\n    92\t    end_date = date.today().strft
+ime("%Y%m%d")\n    93\t    try:\n    94\t        hist = ak.stock_board_industry
+_hist_em(\n    95\t            symbol=sector_name,\n    96\t            period=
+"daily",\n    97\t            start_date=start_date,\n    98\t            end_d
+ate=end_date,\n    99\t            adjust="",\n   100\t        )\n   101\t    e
+xcept Exception as exc:\n   102\t        record_error_event(\n   103\t         
+  service="sector_scout",\n   104\t            stage="_sector_hist_features",\n
+  105\t            error=exc,\n   106\t            error_key="sector_scout.boar
+d_hist_fetch_failed",\n   107\t            context={"sector_name": sector_name}
+,\n   108\t            impact="板块历史行情获取失败，无法计算启动天数和累计涨幅
+。",\n   109\t            workflow_fix="akshare失败时返回中性默认值，记录data_g
+ap。",\n   110\t        )\n   111\t        hist = None\n   112\t    if hist is 
+None or hist.empty or len(hist) < HIST_MIN_DAYS:\n   113\t        return {\n   
+114\t            "launch_days": 0,\n   115\t            "cumulative_10d": 0.0,\
+n   116\t            "vol_ratio": 1.0,\n   117\t        }\n   118\t\n   119\t  
+ pct_col = _match_column(hist, ["涨跌"]) or "涨跌幅"\n   120\t    volume_col = 
+_match_column(hist, ["成交", "额"]) or _match_column(hist, ["成交", "量"])\n   
+121\t\n   122\t    pct_arr = pd.to_numeric(hist[pct_col], errors="coerce").fill
+na(0.0).values\n   123\t    launch_days = 0\n   124\t    for pct in reversed(pc
+t_arr):\n   125\t        if float(pct) > 0:\n   126\t            launch_days +=
+1\n   127\t        else:\n   128\t            break\n   129\t\n   130\t    cumu
+lative_10d = float(np.sum(pct_arr[-10:])) if len(pct_arr) >= 10 else float(np.s
+um(pct_arr))\n   131\t\n   132\t    vol_ratio = 1.0\n   133\t    if volume_col:
+\n   134\t        volume_arr = pd.to_numeric(hist[volume_col], errors="coerce")
+.fillna(0.0).values\n   135\t        if len(volume_arr) >= 6:\n   136\t        
+   base = float(np.mean(volume_arr[-6:-1]))\n   137\t            today = float(
+volume_arr[-1])\n   138\t            vol_ratio = today / (base + 1e-9)\n   139\
+t\n   140\t    return {\n   141\t        "launch_days": launch_days,\n   142\t 
+      "cumulative_10d": round(cumulative_10d, 2),\n   143\t        "vol_ratio":
+round(vol_ratio, 2),\n   144\t    }\n   145\t\n   146\t\n   147\t\n   148\tdef 
+scan_strong_sectors(limit: int = 5, macro_bias: str = "neutral", context: Optio
+nal[ProcessContext] = None) -> List[Dict[str, Any]]:\n   149\t    import time\n
+  150\t    time.sleep(2)  # 频率控制：板块扫描前间隔2秒\n   151\t\n   152\t    
+data_gaps: List[Dict[str, Any]] = []\n   153\t    sector_df = None\n   154\t   
+try:\n   155\t        sector_df = ak.stock_board_industry_name_em()\n   156\t  
+ except Exception as exc:\n   157\t        record_error_event(\n   158\t       
+    service="sector_scout",\n   159\t            stage="scan_strong_sectors",\n
+  160\t            error=exc,\n   161\t            error_key="sector_scout.boar
+d_list_fetch_failed",\n   162\t            context={},\n   163\t            imp
+act="板块列表获取失败，尝试浏览器降级。",\n   164\t            workflow_fix="ak
+share失败时降级到Playwright抓取板块列表。",\n   165\t        )\n   166\t    if 
+sector_df is None or sector_df.empty:\n   167\t        try:\n   168\t          
+ sector_df = fetch_sector_boards_playwright()\n   169\t        except Exception
+as exc2:\n   170\t            record_error_event(\n   171\t                serv
+ice="sector_scout",\n   172\t                stage="scan_strong_sectors_playwri
+ght",\n   173\t                error=exc2,\n   174\t                error_key="
+sector_scout.board_list_playwright_failed",\n   175\t                context={}
+,\n   176\t                impact="浏览器降级也失败，板块扫描中断。",\n   177\t
+               workflow_fix="Playwright失败时记录data_gap并返回空列表。",\n   1
+78\t            )\n   179\t            data_gaps.append({"field": "sector_list"
+, "reason": "板块列表获取失败（akshare+Playwright均失败）"})\n   180\t    if se
+ctor_df is None or sector_df.empty:\n   181\t        if context is not None:\n 
+ 182\t            context.write_product(\n   183\t                f"sector_{con
+text.analysis_date}.json",\n   184\t                __import__("json").dumps({\
+n   185\t                    "analysis_date": context.analysis_date,\n   186\t 
+                  "agent": "sector_scout",\n   187\t                    "stage"
+: "sector",\n   188\t                    "macro_input": {"rating": "中性", "pos
+ition_coefficient": 0.5},\n   189\t                    "sectors": [],\n   190\t
+                   "excluded": [],\n   191\t                    "data_gaps": da
+ta_gaps,\n   192\t                }, ensure_ascii=False, default=str),\n   193\
+t            )\n   194\t        return []\n   195\t\n   196\t    name_col = _ma
+tch_column(sector_df, ["板块", "名称"]) or "板块名称"\n   197\t    change_col =
+_match_column(sector_df, ["涨跌", "幅"]) or "涨跌幅"\n   198\t    turnover_col 
+= _match_column(sector_df, ["换手"]) or "换手率"\n   199\t    up_col = _match_c
+olumn(sector_df, ["上涨", "家"]) or "上涨家数"\n   200\t    down_col = _match_c
+olumn(sector_df, ["下跌", "家"]) or "下跌家数"\n   201\t\n   202\t    flow_map:
+Dict[str, float] = {}\n   203\t    try:\n   204\t        # 检查接口是否存在（兼
+容不同 akshare 版本）\n   205\t        if hasattr(ak, "stock_board_industry_fun
+d_flow_rank"):\n   206\t            flow_df = ak.stock_board_industry_fund_flow
+_rank(indicator="今日")\n   207\t        elif hasattr(ak, "stock_sector_fund_fl
+ow_rank"):\n   208\t            flow_df = ak.stock_sector_fund_flow_rank(indica
+tor="今日")\n   209\t        else:\n   210\t            flow_df = None\n   211\
+t\n   212\t        if flow_df is not None and not flow_df.empty:\n   213\t     
+      flow_name_col = _match_column(flow_df, ["名称"]) or _match_column(flow_df
+, ["板块"])\n   214\t            flow_value_col = _match_column(flow_df, ["今日
+", "净流入"]) or _match_column(flow_df, ["主力", "净流入"])\n   215\t          
+ if flow_name_col and flow_value_col:\n   216\t                for _, row in fl
+ow_df.iterrows():\n   217\t                    flow_map[str(row[flow_name_col])
+] = _safe_float(row[flow_value_col], 0.0)\n   218\t    except Exception as exc:
+\n   219\t        record_error_event(\n   220\t            service="sector_scou
+t",\n   221\t            stage="scan_strong_sectors",\n   222\t            erro
+r=exc,\n   223\t            error_key="sector_scout.fund_flow_fetch_failed",\n 
+ 224\t            context={},\n   225\t            impact="板块资金流向获取失败
+，资金流向评分将使用中性默认值。",\n   226\t            workflow_fix="记录data_
+gap，使用中性评分继续扫描。",\n   227\t        )\n   228\t        flow_map = {}
+\n   229\t        data_gaps.append({"field": "fund_flow", "reason": "板块资金流
+向获取失败"})\n   230\t\n   231\t    top_sectors = sector_df.sort_values(change
+_col, ascending=False).head(25)\n   232\t    results: List[Dict[str, Any]] = []
+\n   233\t\n   234\t    for _, row in top_sectors.iterrows():\n   235\t        
+sector_name = str(row[name_col])\n   236\t        today_pct = _safe_float(row[c
+hange_col], 0.0)\n   237\t        if today_pct < SECTOR_PCT_MIN or today_pct > 
+SECTOR_PCT_MAX:\n   238\t            continue\n   239\t        if macro_bias ==
+"bearish" and today_pct < SECTOR_PCT_BEARISH_MIN:\n   240\t            continue
+\n   241\t\n   242\t        hist_features = _sector_hist_features(sector_name)\
+n   243\t        launch_days = hist_features["launch_days"]\n   244\t        cu
+mulative_10d = hist_features["cumulative_10d"]\n   245\t        vol_ratio = his
+t_features["vol_ratio"]\n   246\t\n   247\t        if launch_days >= LAUNCH_DAY
+S_WARN or cumulative_10d > CUMULATIVE_10D_WARN:\n   248\t            continue\n
+  249\t\n   250\t        up_count = int(_safe_float(row.get(up_col, 0), 0.0)) i
+f up_col else 0\n   251\t        down_count = int(_safe_float(row.get(down_col,
+0), 0.0)) if down_col else 0\n   252\t        up_ratio = up_count / (up_count +
+down_count + 1e-9) if (up_count + down_count) else 0.5\n   253\t        if up_r
+atio < UP_RATIO_MIN:\n   254\t            continue\n   255\t\n   256\t        t
+urnover = _safe_float(row.get(turnover_col, 0.0), 0.0) if turnover_col else 0.0
+\n   257\t        net_flow = flow_map.get(sector_name)\n   258\t\n   259\t     
+  if 1.5 <= today_pct <= 4.0:\n   260\t            score1 = 90\n   261\t       
+elif today_pct >= 4.0:\n   262\t            score1 = 65\n   263\t        else:\
+n   264\t            score1 = 45\n   265\t\n   266\t        if 1.5 <= vol_ratio
+<= 3.0:\n   267\t            score2 = 90\n   268\t        elif vol_ratio > 3.0:
+\n   269\t            score2 = 60\n   270\t        elif vol_ratio >= 1.2:\n   2
+71\t            score2 = 45\n   272\t        else:\n   273\t            score2 
+= 20\n   274\t\n   275\t        if net_flow is None:\n   276\t            score
+3 = 50\n   277\t        elif net_flow > 0:\n   278\t            score3 = 85\n  
+279\t        else:\n   280\t            score3 = 20\n   281\t\n   282\t        
+if launch_days <= 2:\n   283\t            score4 = 100\n   284\t        elif la
+unch_days == 3:\n   285\t            score4 = 70\n   286\t        else:\n   287
+\t            score4 = 35\n   288\t\n   289\t        score5 = 50\n   290\t     
+  total = round(\n   291\t            score1 * SCORE_WEIGHTS["pct"]\n   292\t  
+         + score2 * SCORE_WEIGHTS["vol"]\n   293\t            + score3 * SCORE_
+WEIGHTS["flow"]\n   294\t            + score4 * SCORE_WEIGHTS["launch"]\n   295
+\t            + score5 * SCORE_WEIGHTS["up_ratio"],\n   296\t            1,\n  
+297\t        )\n   298\t        if total < 60:\n   299\t            continue\n 
+ 300\t\n   301\t        recommendation = "明日关注"\n   302\t        if total >
+= 75:\n   303\t            recommendation = "优先跟踪"\n   304\t        elif la
+unch_days >= 4:\n   305\t            recommendation = "谨慎观察"\n   306\t\n   
+307\t        results.append(\n   308\t            {\n   309\t                "s
+ector": sector_name,\n   310\t                "today_pct": round(today_pct, 2),
+\n   311\t                "launch_days": launch_days,\n   312\t                
+"cumulative_10d": cumulative_10d,\n   313\t                "turnover": round(tu
+rnover, 2),\n   314\t                "vol_ratio": vol_ratio,\n   315\t         
+      "up_ratio": round(up_ratio, 2),\n   316\t                "net_flow": None
+if net_flow is None else round(net_flow, 2),\n   317\t                "score": 
+total,\n   318\t                "recommendation": recommendation,\n   319\t    
+       }\n   320\t        )\n   321\t\n   322\t    results.sort(key=lambda item
+: item["score"], reverse=True)\n   323\t    if context is not None:\n   324\t  
+     context.register_stage(\n   325\t            "sector",\n   326\t          
+ {"sector_count": len(results), "top_sector": results[0]["sector"] if results e
+lse None, "macro_bias": macro_bias},\n   327\t        )\n   328\t        # 写入
+统一格式的产物文件\n   329\t        import json as _json\n   330\t        conte
+xt.write_product(\n   331\t            f"sector_{context.analysis_date}.json",\
+n   332\t            _json.dumps({\n   333\t                "analysis_date": co
+ntext.analysis_date,\n   334\t                "agent": "sector_scout",\n   335\
+t                "stage": "sector",\n   336\t                "macro_input": {\n
+  337\t                    "rating": "偏多" if macro_bias == "bullish" else "偏
+空" if macro_bias == "bearish" else "中性",\n   338\t                    "posit
+ion_coefficient": 0.8 if macro_bias == "bullish" else 0.3 if macro_bias == "bea
+rish" else 0.5,\n   339\t                },\n   340\t                "sectors":
+results[:limit],\n   341\t                "excluded": [],\n   342\t            
+   "data_gaps": data_gaps,\n   343\t            }, ensure_ascii=False, default=
+str),\n   344\t        )\n   345\t    return results[:limit]\n   346\t\n   347\
+t\n   348\tif __name__ == "__main__":\n   349\t    import json\n   350\t\n   35
+1\t    print(json.dumps(scan_strong_sectors(), ensure_ascii=False, indent=2))\n
+',
+        message='351 lines read from file starting from line 1. Total lines in 
+file: 351. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+StepBegin(n=3)
+ThinkPart(
+    type='think',
+    think='我已经读取了所有必要文件。现在让我整理当前状态：\n\n1. 输入文件指示
+：分析日期 2026-05-12，任务 sector_scan，宏观评级"偏空"，扫描A股强势板块。\n2. 
+上游宏观产物：macro_2026-05-12.json 已存在，评级为"偏空"，position_coefficient 
+0.3，情绪"起稳"。\n3. 没有验证反馈文件需要优先处理。\n4. 重复错误手册显示：aksh
+are 网络问题频繁（board_hist_fetch_failed 183次，board_list_fetch_failed 13次，
+fund_flow_fetch_failed 13次），说明 akshare 基本不可用。\n5. service.py 中的代
+码依赖 akshare，但历史记录显示 akshare 会失败。\n\n按照新的架构，我应该采用 "AI
+推理为主 + 浏览器/搜索双层核实"。但由于当前是 2026-05-12，我作为AI模型能基于知
+识进行推理。\n\n让我先注册 research 阶段，然后设置 todo list 进入 plan 阶段。\n
+\n但实际上，我需要考虑当前日期 2026-05-12 是未来的日期，我的知识截止在较早的时
+间。不过我可以基于市场环境和历史数据模式进行合理推断。\n\n让我先检查是否有历史
+板块数据可以参考，以及当天的市场情况。\n\n让我读取更多相关文件：项目 README、se
+ctor_scout 的 README、以及看看有没有前一天的 sector 产物可以参考。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_u5HtPANEHgUcbAQdhW8maUpk',
+    function=FunctionBody(
+        name='ReadFile',
+        arguments='{"path": "D:\\\\StockAI\\\\agent_runtime\\\\sector_scout\\\\
+README.md"}'
+    ),
+    extras=None
+)
+ToolCall(
+    type='function',
+    id='tool_Ykzhj6iELFbPLdzUWhZSTlal',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "dir \\"D:\\\\'
+    ),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_u5HtPANEHgUcbAQdhW8maUpk',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t# 板块行情侦察员\n     2\t\n     3\t从全市场行业板块中
+筛选短期持续性较高的候选板块，规避高位接盘。\n     4\t\n     5\t## 核心脚本\n  
+  6\t\n     7\t- service.py: 板块扫描与评分脚本\n     8\t\n     9\t## 共享依赖\
+n    10\t\n    11\t- akshare 行业板块接口\n',
+        message='11 lines read from file starting from line 1. Total lines in f
+ile: 11. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(
+    arguments_part='StockAI\\\\data\\\\products\\\\sector_2026-05-*.json\\" /b 
+2>nul"}'
+)
+ToolCall(
+    type='function',
+    id='tool_RCBfrcVFyWK5iNan8QC3Egxp',
+    function=FunctionBody(name='Shell', arguments=''),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_Ykzhj6iELFbPLdzUWhZSTlal',
+    return_value=ToolReturnValue(
+        is_error=True,
+        output='',
+        message='Command failed with exit code: 2.',
+        display=[
+            BriefDisplayBlock(type='brief', text='Failed with exit code: 2')
+        ],
+        extras=None
+    )
+)
+ToolCallPart(
+    arguments_part='{"command": "dir \\"D:\\\\StockAI\\\\agent_runtime\\\\schem
+as.py\\" /b 2>nul && dir \\"D:\\\\StockAI\\\\agent_runtime\\\\verification.py\\
+" /b 2>nul"}'
+)
+StatusUpdate(
+    context_usage=0.13358688354492188,
+    context_tokens=35019,
+    max_context_tokens=262144,
+    token_usage=TokenUsage(
+        input_other=10187,
+        output=421,
+        input_cache_read=24832,
+        input_cache_creation=0
+    ),
+    message_id='chatcmpl-MM76bzbl7nyMaEDU4uO0HgQg',
+    plan_mode=False,
+    mcp_status=None
+)
+ToolResult(
+    tool_call_id='tool_RCBfrcVFyWK5iNan8QC3Egxp',
+    return_value=ToolReturnValue(
+        is_error=True,
+        output='D:\\\\StockAI\\\\agent_runtime\\\\schemas.py\n',
+        message='Command failed with exit code: 2.',
+        display=[
+            BriefDisplayBlock(type='brief', text='Failed with exit code: 2')
+        ],
+        extras=None
+    )
+)
+StepBegin(n=4)
+ThinkPart(
+    type='think',
+    think='我需要继续研究阶段。让我检查 schemas.py 和 verification.py 是否存在
+，同时查看 trading_calendar.py 等辅助文件。让我也查找一下之前的 sector 产物和历
+史日志。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_1q74VFcdzisCNRrKr4RGsg7s',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "dir \\"D:\\\\StockAI\\\\agent_runtime\\\\schema
+s.py\\" /b 2>nul || echo NOT_FOUND; dir \\"D:\\\\StockAI\\\\agent_runtime\\\\ve
+rification.py\\" /b 2>nul || echo NOT_FOUND; dir \\"D:\\\\StockAI\\\\data\\\\pr
+oducts\\" /b 2>nul | findstr sector"}'
+    ),
+    extras=None
+)
+ToolCall(
+    type='function',
+    id='tool_mTZNmrtC506W7sUtRvOu9Ybw',
+    function=FunctionBody(name='Shell', arguments=''),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_1q74VFcdzisCNRrKr4RGsg7s',
+    return_value=ToolReturnValue(
+        is_error=True,
+        output='D:\\\\StockAI\\\\agent_runtime\\\\schemas.py\nNOT_FOUND\nD:\\\\
+StockAI\\\\agent_runtime\\\\verification.py\nNOT_FOUND\n',
+        message='Command failed with exit code: 1.',
+        display=[
+            BriefDisplayBlock(type='brief', text='Failed with exit code: 1')
+        ],
+        extras=None
+    )
+)
+ToolCallPart(
+    arguments_part='{"command": "dir \\"D:\\\\StockAI\\\\agent_runtime\\" /b 2>
+nul"}'
+)
+ToolCall(
+    type='function',
+    id='tool_Y7wn27cdUKOzE5oDvbXMYqGB',
+    function=FunctionBody(name='ReadFile', arguments='{"path":'),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_mTZNmrtC506W7sUtRvOu9Ybw',
+    return_value=ToolReturnValue(
+        is_error=True,
+        output='D\\:\\\\StockAI\\\\agent_runtime:\n__init__.py\t     browser_sc
+raper.py  schemas.py\t verification.py\n__pycache__\t     daily_commander\t sec
+tor_scout\t wrappers\nanalysis_logging.py  macro_analyst\t stock_picker\nbackte
+st_feedback    maintenance\t stock_reviewer\n',
+        message='Command failed with exit code: 2.',
+        display=[
+            BriefDisplayBlock(type='brief', text='Failed with exit code: 2')
+        ],
+        extras=None
+    )
+)
+ToolCallPart(
+    arguments_part=' "D:\\\\StockAI\\\\agent_runtime\\\\analysis_logging.py"}'
+)
+StatusUpdate(
+    context_usage=0.13599777221679688,
+    context_tokens=35651,
+    max_context_tokens=262144,
+    token_usage=TokenUsage(
+        input_other=835,
+        output=176,
+        input_cache_read=34816,
+        input_cache_creation=0
+    ),
+    message_id='chatcmpl-k6UusUXMilpw6PtwQxppOjD6',
+    plan_mode=False,
+    mcp_status=None
+)
+ToolResult(
+    tool_call_id='tool_Y7wn27cdUKOzE5oDvbXMYqGB',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t"""Shared runtime logging helpers for stock analysis ag
+ents."""\n     2\t\n     3\tfrom __future__ import annotations\n     4\t\n     
+5\timport hashlib\n     6\timport json\n     7\timport secrets\n     8\tfrom da
+taclasses import dataclass, field\n     9\tfrom datetime import date, datetime\
+n    10\tfrom pathlib import Path\n    11\tfrom typing import Any, Dict, List, 
+Optional, Tuple\n    12\t\n    13\t\n    14\tROOT_DIR = Path(__file__).resolve(
+).parents[1]\n    15\t\n    16\t# 数据目录迁移到项目根目录的 data/ 文件夹，不再
+写入 .github/process/\n    17\t# 保留 .github/process/ 作为只读参考\n    18\tDA
+TA_DIR = ROOT_DIR / "data"\n    19\tPROCESS_DIR = DATA_DIR\n    20\tTRACE_DIR =
+DATA_DIR / "logs" / "stock_decision_traces"\n    21\tERROR_DIR = DATA_DIR / "lo
+gs" / "errors"\n    22\tSUMMARY_DIR = DATA_DIR / "summary"\n    23\tERROR_EVENT
+S_PATH = ERROR_DIR / "error_events.jsonl"\n    24\tERROR_REGISTRY_PATH = ERROR_
+DIR / "error_registry.json"\n    25\tERROR_PLAYBOOK_PATH = SUMMARY_DIR / "repea
+ted-error-playbook.md"\n    26\t\n    27\t\n    28\tclass ProcessComplianceErro
+r(RuntimeError):\n    29\t    """当 Agent 绕过过程文件机制时抛出，强制阻断执行
+。"""\n    30\t\n    31\t\n    32\tdef _generate_run_id(task_name: str) -> str:
+\n    33\t    """生成唯一运行ID：{task_name}_{HHMMSS}_{4位随机hex}。"""\n    34
+\t    ts = datetime.now().strftime("%H%M%S")\n    35\t    rand = secrets.token_
+hex(2)\n    36\t    return f"{task_name}_{ts}_{rand}"\n    37\t\n    38\t\n    
+39\tdef _compute_data_hash(data: Dict[str, Any]) -> str:\n    40\t    """计算指
+标数据的稳定哈希，用于一致性审核。"""\n    41\t    canonical = json.dumps(data,
+ensure_ascii=False, sort_keys=True, default=str)\n    42\t    return hashlib.sh
+a256(canonical.encode("utf-8")).hexdigest()[:16]\n    43\t\n    44\t\n    45\t@
+dataclass\n    46\tclass ProcessContext:\n    47\t    """多 Agent 协作的上下文
+句柄。所有子 Agent 必须持有此对象，\n    48\t    并在运行前后通过它读写过程文件
+，否则视为绕过核心基础设施。\n    49\t\n    50\t    中间产物隔离规则（新增）：\
+n    51\t    - 每次运行生成唯一 run_id，中间产物写入 data/tmp/runs/{run_id}/ 隔
+离\n    52\t    - 指标数据写入 data/indicators/{type}/{date}/，支持跨运行一致性
+审核\n    53\t    - 最终产物仍写入 data/products/（覆盖式，保持简单）\n    54\t
+   """\n    55\t\n    56\t    analysis_date: str\n    57\t    task_name: str\n 
+  58\t    tmp_dir: Path = field(default_factory=lambda: DATA_DIR / "tmp")\n    
+59\t    products_dir: Path = field(default_factory=lambda: DATA_DIR / "products
+")\n    60\t    log_dir: Path = field(default_factory=lambda: DATA_DIR / "logs"
+)\n    61\t    summary_dir: Path = field(default_factory=lambda: DATA_DIR / "su
+mmary")\n    62\t    indicators_dir: Path = field(default_factory=lambda: DATA_
+DIR / "indicators")\n    63\t    run_id: str = field(default="", repr=False)\n 
+  64\t    _written_paths: set[str] = field(default_factory=set, repr=False)\n  
+ 65\t    _stage_tokens: Dict[str, Dict[str, Any]] = field(default_factory=dict,
+repr=False)\n    66\t\n    67\t    # 多Agent强制编排的必需阶段\n    68\t    REQ
+UIRED_STAGES: list[str] = field(default_factory=lambda: ["macro", "sector", "pi
+cker", "reviewer"], repr=False)\n    69\t\n    70\t    # 五阶段工作流：调研→规
+划→执行→验收→文档\n    71\t    WORKFLOW_STAGES: list[str] = field(\n    72\t   
+    default_factory=lambda: ["research", "plan", "execute", "verify", "document
+"],\n    73\t        repr=False,\n    74\t    )\n    75\t    _workflow_tokens: 
+Dict[str, Dict[str, Any]] = field(default_factory=dict, repr=False)\n    76\t\n
+   77\t    def __post_init__(self) -> None:\n    78\t        if not self.run_id
+:\n    79\t            self.run_id = _generate_run_id(self.task_name)\n    80\t
+       self._ensure_dirs()\n    81\t\n    82\t    # ---------------------------
+----------------------------------------------\n    83\t    # 目录管理\n    84\
+t    # ------------------------------------------------------------------------
+-\n    85\t\n    86\t    def _ensure_dirs(self) -> None:\n    87\t        for d
+in (self.tmp_dir, self.products_dir, self.log_dir, self.summary_dir, TRACE_DIR,
+ERROR_DIR, self.indicators_dir):\n    88\t            d.mkdir(parents=True, exi
+st_ok=True)\n    89\t        # 确保运行隔离目录存在\n    90\t        self.run_d
+ir.mkdir(parents=True, exist_ok=True)\n    91\t\n    92\t    @property\n    93\
+t    def run_dir(self) -> Path:\n    94\t        """本次运行的隔离目录：data/tm
+p/runs/{run_id}/"""\n    95\t        return self.tmp_dir / "runs" / self.run_id
+\n    96\t\n    97\t    # -----------------------------------------------------
+--------------------\n    98\t    # 多Agent阶段编排\n    99\t    # ------------
+-------------------------------------------------------------\n   100\t\n   101
+\t    def register_stage(self, stage_name: str, payload: Optional[Dict[str, Any
+]] = None) -> None:\n   102\t        """子Agent service 执行完成后调用，登记本
+阶段已真实执行。"""\n   103\t        self._stage_tokens[stage_name] = {\n   104
+\t            "registered_at": datetime.now().isoformat(),\n   105\t           
+"payload": payload or {},\n   106\t        }\n   107\t\n   108\t    def require
+_stages(self, required: Optional[list[str]] = None) -> None:\n   109\t        "
+""最终落盘前调用：检查必需阶段是否全部真实执行，否则阻断。"""\n   110\t        
+required = required or self.REQUIRED_STAGES\n   111\t        missing = [s for s
+in required if s not in self._stage_tokens]\n   112\t        if missing:\n   11
+3\t            executed = list(self._stage_tokens.keys())\n   114\t            
+raise ProcessComplianceError(\n   115\t                f"[{self.task_name}] 多A
+gent执行检查失败：缺少必需阶段 {missing}。"\n   116\t                f"已执行阶
+段: {executed}。"\n   117\t                f"总指挥必须在当前会话中按序调用：ma
+cro → sector → picker → reviewer。"\n   118\t                f"严禁单Agent角色
+扮演替代多Agent协作。"\n   119\t            )\n   120\t\n   121\t    def get_st
+age_report(self) -> Dict[str, Any]:\n   122\t        """获取阶段执行报告。"""\n
+  123\t        return {\n   124\t            "stages": dict(self._stage_tokens)
+,\n   125\t            "required": self.REQUIRED_STAGES,\n   126\t            "
+complete": all(s in self._stage_tokens for s in self.REQUIRED_STAGES),\n   127\
+t        }\n   128\t\n   129\t    # -------------------------------------------
+------------------------------\n   130\t    # 五阶段工作流强制合规（调研→规划→
+执行→验收→文档）\n   131\t    # -----------------------------------------------
+--------------------------\n   132\t\n   133\t    def register_workflow_stage(s
+elf, stage_name: str, payload: Optional[Dict[str, Any]] = None) -> None:\n   13
+4\t        """注册五阶段工作流中某个阶段已完成。\n   135\t\n   136\t        阶
+段顺序：research → plan → execute → verify → document\n   137\t        """\n   
+138\t        if stage_name not in self.WORKFLOW_STAGES:\n   139\t            ra
+ise ProcessComplianceError(\n   140\t                f"[{self.task_name}] 无效
+的工作流阶段: {stage_name}。"\n   141\t                f"合法阶段: {self.WORKFL
+OW_STAGES}"\n   142\t            )\n   143\t        self._workflow_tokens[stage
+_name] = {\n   144\t            "registered_at": datetime.now().isoformat(),\n 
+ 145\t            "payload": payload or {},\n   146\t        }\n   147\t\n   14
+8\t    def require_workflow_stage(self, stage_name: str) -> None:\n   149\t    
+   """进入某阶段前调用：检查前置阶段是否已完成，否则阻断。\n   150\t\n   151\t 
+      例如：进入 plan 前必须已完成 research；进入 execute 前必须已完成 plan。\n
+  152\t        """\n   153\t        if stage_name not in self.WORKFLOW_STAGES:\
+n   154\t            raise ProcessComplianceError(\n   155\t                f"[
+{self.task_name}] 无效的工作流阶段: {stage_name}。"\n   156\t                f"
+合法阶段: {self.WORKFLOW_STAGES}"\n   157\t            )\n   158\t        idx =
+self.WORKFLOW_STAGES.index(stage_name)\n   159\t        if idx == 0:\n   160\t 
+          return  # research 是第一阶段，无需前置\n   161\t        prev_stage =
+self.WORKFLOW_STAGES[idx - 1]\n   162\t        if prev_stage not in self._workf
+low_tokens:\n   163\t            raise ProcessComplianceError(\n   164\t       
+        f"[{self.task_name}] 工作流合规检查失败: 进入 \'{stage_name}\' 前必须先
+完成 \'{prev_stage}\'。"\n   165\t                f"已注册阶段: {list(self._wor
+kflow_tokens.keys())}。"\n   166\t                f"严禁跳过阶段！必须按序: res
+earch → plan → execute → verify → document。"\n   167\t            )\n   168\t\
+n   169\t    def get_workflow_report(self) -> Dict[str, Any]:\n   170\t        
+"""获取五阶段工作流执行报告。"""\n   171\t        return {\n   172\t           
+"workflow_stages": dict(self._workflow_tokens),\n   173\t            "required_
+sequence": self.WORKFLOW_STAGES,\n   174\t            "complete": all(s in self
+._workflow_tokens for s in self.WORKFLOW_STAGES),\n   175\t        }\n   176\t\
+n   177\t    # ----------------------------------------------------------------
+---------\n   178\t    # 过程文件写入（tmp / product）\n   179\t    # ---------
+----------------------------------------------------------------\n   180\t\n   
+181\t    def write_tmp(self, filename: str, content: str) -> Path:\n   182\t   
+    """强制写入 tmp/（原子写入），并登记到 _written_paths。\n   183\t\n   184\t
+       注意：此方法写入 data/tmp/ 根目录，用于简单的跨运行共享临时文件。\n   18
+5\t        如需运行隔离，请使用 write_run_tmp()。\n   186\t        """\n   187\
+t        self._ensure_dirs()\n   188\t        path = self.tmp_dir / filename\n 
+ 189\t        tmp_path = path.with_suffix(path.suffix + ".tmp")\n   190\t      
+ tmp_path.write_text(content, encoding="utf-8")\n   191\t        tmp_path.repla
+ce(path)\n   192\t        self._written_paths.add(str(path.resolve()))\n   193\
+t        return path\n   194\t\n   195\t    def write_run_tmp(self, filename: s
+tr, content: str) -> Path:\n   196\t        """强制写入运行隔离目录（原子写入）
+，并登记到 _written_paths。\n   197\t\n   198\t        写入路径: data/tmp/runs/
+{run_id}/{filename}\n   199\t        适用于：子agent产物、运行期中间数据、不需
+要跨运行共享的文件。\n   200\t        """\n   201\t        self._ensure_dirs()\
+n   202\t        path = self.run_dir / filename\n   203\t        path.parent.mk
+dir(parents=True, exist_ok=True)\n   204\t        tmp_path = path.with_suffix(p
+ath.suffix + ".tmp")\n   205\t        tmp_path.write_text(content, encoding="ut
+f-8")\n   206\t        tmp_path.replace(path)\n   207\t        self._written_pa
+ths.add(str(path.resolve()))\n   208\t        return path\n   209\t\n   210\t  
+ def write_product(self, filename: str, content: str) -> Path:\n   211\t       
+"""强制写入 products/（Agent产物目录，原子写入），并登记到 _written_paths。"""\
+n   212\t        self._ensure_dirs()\n   213\t        path = self.products_dir 
+/ filename\n   214\t        tmp_path = path.with_suffix(path.suffix + ".tmp")\n
+  215\t        tmp_path.write_text(content, encoding="utf-8")\n   216\t        
+tmp_path.replace(path)\n   217\t        self._written_paths.add(str(path.resolv
+e()))\n   218\t        return path\n   219\t\n   220\t    def require_tmp(self,
+filename: str) -> Path:\n   221\t        """下游 Agent 调用：若上游未写入指定 t
+mp 文件，直接抛异常阻断。"""\n   222\t        path = self.tmp_dir / filename\n 
+ 223\t        if not path.exists():\n   224\t            raise ProcessComplianc
+eError(\n   225\t                f"[{self.task_name}] 必须先从上游 Agent 接收 {
+path.name}。"\n   226\t                f"请确认上游 Agent 已调用 context.write_
+tmp(\'{filename}\', ...)。"\n   227\t            )\n   228\t        return path
+\n   229\t\n   230\t    # -----------------------------------------------------
+--------------------\n   231\t    # 指标数据仓库（支持跨运行一致性审核）\n   23
+2\t    # ----------------------------------------------------------------------
+---\n   233\t\n   234\t    def write_indicator(\n   235\t        self,\n   236\
+t        indicator_type: str,\n   237\t        data_date: str,\n   238\t       
+indicator_key: str,\n   239\t        data: Dict[str, Any],\n   240\t        sou
+rce: str,\n   241\t        is_realtime: bool = False,\n   242\t    ) -> Path:\n
+  243\t        """写入指标数据到指标仓库，支持后续跨运行一致性审核。\n   244\t\
+n   245\t        参数：\n   246\t            indicator_type: 指标类型，如 "macr
+o_cpi", "stock_hist", "sector_flow", "margin"\n   247\t            data_date: 
+数据所属日期（不是运行日期），如 "2026-05-12"\n   248\t            indicator_ke
+y: 指标标识，如 "000001", "半导体板块"\n   249\t            data: 指标数据字典\
+n   250\t            source: 数据来源，如 "akshare.stock_zh_a_hist", "browser.e
+astmoney"\n   251\t            is_realtime: 是否为实时变化数据（如盘中价格），
+跳过一致性审核\n   252\t\n   253\t        写入路径: data/indicators/{indicator_
+type}/{data_date}/{indicator_key}.json\n   254\t        """\n   255\t        se
+lf._ensure_dirs()\n   256\t        indicator_dir = self.indicators_dir / indica
+tor_type / data_date\n   257\t        indicator_dir.mkdir(parents=True, exist_o
+k=True)\n   258\t\n   259\t        payload = {\n   260\t            "data": dat
+a,\n   261\t            "meta": {\n   262\t                "source": source,\n 
+ 263\t                "is_realtime": is_realtime,\n   264\t                "fet
+ched_at": datetime.now().isoformat(),\n   265\t                "run_id": self.r
+un_id,\n   266\t                "task_name": self.task_name,\n   267\t         
+      "data_hash": _compute_data_hash(data),\n   268\t            },\n   269\t 
+      }\n   270\t\n   271\t        path = indicator_dir / f"{indicator_key}.jso
+n"\n   272\t        tmp_path = path.with_suffix(path.suffix + ".tmp")\n   273\t
+       tmp_path.write_text(\n   274\t            json.dumps(payload, ensure_asc
+ii=False, indent=2, default=str),\n   275\t            encoding="utf-8",\n   27
+6\t        )\n   277\t        tmp_path.replace(path)\n   278\t        self._wri
+tten_paths.add(str(path.resolve()))\n   279\t        return path\n   280\t\n   
+281\t    def read_indicator(\n   282\t        self,\n   283\t        indicator_
+type: str,\n   284\t        data_date: str,\n   285\t        indicator_key: str
+,\n   286\t        audit: bool = True,\n   287\t    ) -> Tuple[Optional[Dict[st
+r, Any]], Dict[str, Any]]:\n   288\t        """读取指标数据，可选进行跨运行一致
+性审核。\n   289\t\n   290\t        参数：\n   291\t            indicator_type:
+指标类型\n   292\t            data_date: 数据所属日期\n   293\t            indi
+cator_key: 指标标识\n   294\t            audit: 是否进行一致性审核（默认True）\
+n   295\t\n   296\t        返回：\n   297\t            (data_dict, audit_report
+)\n   298\t            - data_dict: 纯数据部分（不含meta），不存在则返回None\n 
+ 299\t            - audit_report: 审核报告，包含一致性检查结果\n   300\t       
+"""\n   301\t        path = self.indicators_dir / indicator_type / data_date / 
+f"{indicator_key}.json"\n   302\t\n   303\t        if not path.exists():\n   30
+4\t            return None, {\n   305\t                "status": "missing",\n  
+306\t                "path": str(path),\n   307\t                "message": "指
+标数据尚未缓存，需要重新获取。",\n   308\t            }\n   309\t\n   310\t    
+   try:\n   311\t            payload = json.loads(path.read_text(encoding="utf-
+8"))\n   312\t        except Exception as exc:\n   313\t            return None
+, {\n   314\t                "status": "corrupted",\n   315\t                "p
+ath": str(path),\n   316\t                "message": f"指标文件损坏: {exc}",\n 
+ 317\t            }\n   318\t\n   319\t        data = payload.get("data", {})\n
+  320\t        meta = payload.get("meta", {})\n   321\t\n   322\t        # 如果
+不是实时数据且启用审核，检查是否有其他运行写入的不同版本\n   323\t        audit
+_report: Dict[str, Any] = {\n   324\t            "status": "ok",\n   325\t     
+      "cached_by_run": meta.get("run_id"),\n   326\t            "cached_at": me
+ta.get("fetched_at"),\n   327\t            "source": meta.get("source"),\n   32
+8\t            "is_realtime": meta.get("is_realtime", False),\n   329\t        
+}\n   330\t\n   331\t        if audit and not meta.get("is_realtime", False):\n
+  332\t            # 查找同一指标的所有历史版本（按修改时间排序）\n   333\t    
+       indicator_dir = self.indicators_dir / indicator_type / data_date\n   334
+\t            all_versions: List[Tuple[Path, str, str]] = []\n   335\t         
+  if indicator_dir.exists():\n   336\t                for p in indicator_dir.gl
+ob("*.json"):\n   337\t                    if p.name == f"{indicator_key}.json"
+:\n   338\t                        continue  # 跳过当前文件\n   339\t          
+         # 检查是否有 _v{N} 后缀的历史版本\n   340\t                    if "_v"
+in p.stem and p.stem.startswith(indicator_key):\n   341\t                      
+ try:\n   342\t                            hist = json.loads(p.read_text(encodi
+ng="utf-8"))\n   343\t                            all_versions.append((p, hist.
+get("meta", {}).get("data_hash", ""), hist.get("meta", {}).get("run_id", "")))\
+n   344\t                        except Exception:\n   345\t                   
+        pass\n   346\t\n   347\t            current_hash = meta.get("data_hash"
+, "")\n   348\t            discrepancies: List[Dict[str, Any]] = []\n   349\t\n
+  350\t            for v_path, v_hash, v_run_id in all_versions:\n   351\t     
+          if v_hash and v_hash != current_hash:\n   352\t                    di
+screpancies.append({\n   353\t                        "version_path": str(v_pat
+h),\n   354\t                        "run_id": v_run_id,\n   355\t             
+          "hash_mismatch": True,\n   356\t                    })\n   357\t\n   
+358\t            if discrepancies:\n   359\t                audit_report["statu
+s"] = "discrepancy_detected"\n   360\t                audit_report["discrepanci
+es"] = discrepancies\n   361\t                audit_report["warning"] = (\n   3
+62\t                    f"指标 {indicator_type}/{data_date}/{indicator_key} 在
+不同运行中数据不一致。"\n   363\t                    f"当前运行({self.run_id})
+与历史版本存在差异，建议人工复核。"\n   364\t                )\n   365\t       
+        # 写入审核日志\n   366\t                self._write_audit_log(indicator
+_type, data_date, indicator_key, current_hash, discrepancies)\n   367\t        
+   else:\n   368\t                audit_report["status"] = "consistent"\n   369
+\t                audit_report["message"] = "指标数据与历史版本一致。"\n   370\
+t        elif meta.get("is_realtime", False):\n   371\t            audit_report
+["status"] = "realtime_skipped"\n   372\t            audit_report["message"] = 
+"实时数据跳过一致性审核。"\n   373\t\n   374\t        return data, audit_report
+\n   375\t\n   376\t    def _write_audit_log(\n   377\t        self,\n   378\t 
+      indicator_type: str,\n   379\t        data_date: str,\n   380\t        in
+dicator_key: str,\n   381\t        current_hash: str,\n   382\t        discrepa
+ncies: List[Dict[str, Any]],\n   383\t    ) -> Path:\n   384\t        """写入指
+标一致性审核日志。"""\n   385\t        audit_path = self.indicators_dir / indic
+ator_type / data_date / "_audit.log"\n   386\t        entry = {\n   387\t      
+     "timestamp": datetime.now().isoformat(),\n   388\t            "run_id": se
+lf.run_id,\n   389\t            "indicator_key": indicator_key,\n   390\t      
+     "current_hash": current_hash,\n   391\t            "discrepancies": discre
+pancies,\n   392\t        }\n   393\t        with audit_path.open("a", encoding
+="utf-8") as f:\n   394\t            f.write(json.dumps(entry, ensure_ascii=Fal
+se) + "\\n")\n   395\t        return audit_path\n   396\t\n   397\t    # ------
+-------------------------------------------------------------------\n   398\t  
+ # 日志与错误记录\n   399\t    # ----------------------------------------------
+---------------------------\n   400\t\n   401\t    def log_trace(self, service:
+str, stage: str, payload: Dict[str, Any]) -> Path:\n   402\t        """强制记录
+推理日志到 log/stock_decision_traces/。"""\n   403\t        self._ensure_dirs()
+\n   404\t        return log_reasoning_event(service, stage, payload, self.anal
+ysis_date)\n   405\t\n   406\t    def log_error(\n   407\t        self,\n   408
+\t        service: str,\n   409\t        stage: str,\n   410\t        error: An
+y,\n   411\t        error_key: str | None = None,\n   412\t        context: Dic
+t[str, Any] | None = None,\n   413\t        impact: str | None = None,\n   414\
+t        workflow_fix: str | None = None,\n   415\t    ) -> Dict[str, Any]:\n  
+416\t        """强制记录错误事件到 log/errors/。"""\n   417\t        self._ensu
+re_dirs()\n   418\t        return record_error_event(\n   419\t            serv
+ice=service,\n   420\t            stage=stage,\n   421\t            error=error
+,\n   422\t            analysis_date=self.analysis_date,\n   423\t            e
+rror_key=error_key,\n   424\t            context=context,\n   425\t            
+impact=impact,\n   426\t            workflow_fix=workflow_fix,\n   427\t       
+)\n   428\t\n   429\t    # ----------------------------------------------------
+---------------------\n   430\t    # 升级与汇总\n   431\t    # ----------------
+---------------------------------------------------------\n   432\t\n   433\t  
+ def promote_tmp_to_summary(self, tmp_filename: str, summary_filename: str, tit
+le: str = "") -> Path:\n   434\t        """tmp 完成后升格为 summary 卡片。\n   
+435\t\n   436\t        规则：\n   437\t        1. 读取 tmp 文件内容\n   438\t  
+     2. 提取稳定结论（不超过 500 字）\n   439\t        3. 写入 summary/ 目录\n 
+ 440\t        4. 删除 tmp 文件（完成升格）\n   441\t        """\n   442\t      
+ self._ensure_dirs()\n   443\t        # 优先从运行隔离目录查找，再从根目录查找\
+n   444\t        tmp_path = self.run_dir / tmp_filename\n   445\t        if not
+tmp_path.exists():\n   446\t            tmp_path = self.tmp_dir / tmp_filename\
+n   447\t        if not tmp_path.exists():\n   448\t            raise ProcessCo
+mplianceError(\n   449\t                f"[{self.task_name}] tmp 文件 {tmp_file
+name} 不存在，无法升格为 summary。"\n   450\t            )\n   451\t\n   452\t 
+      content = tmp_path.read_text(encoding="utf-8")\n   453\t        summary_c
+ontent = content[:500] if len(content) > 500 else content\n   454\t        if t
+itle:\n   455\t            summary_content = f"# {title}\\n\\n{summary_content}
+\\n\\n---\\n\\n- 来源 tmp: {tmp_filename}\\n- 升格时间: {datetime.now().isoform
+at()}\\n"\n   456\t\n   457\t        summary_path = self.summary_dir / summary_
+filename\n   458\t        summary_path.write_text(summary_content, encoding="ut
+f-8")\n   459\t        self._written_paths.add(str(summary_path.resolve()))\n  
+460\t\n   461\t        tmp_path.unlink()\n   462\t        return summary_path\n
+  463\t\n   464\t    def update_current(self, title: str = "", summary_lines: l
+ist[str] | None = None) -> Path:\n   465\t        """把本次 Agent 执行摘要追加
+到 current.md。"""\n   466\t        self._ensure_dirs()\n   467\t        curren
+t_path = self.summary_dir / "current.md"\n   468\t\n   469\t        lines = [\n
+  470\t            f"\\n## [{datetime.now().strftime(\'%Y-%m-%d %H:%M:%S\')}] {
+self.task_name} (run: {self.run_id})",\n   471\t        ]\n   472\t        if t
+itle:\n   473\t            lines.append(f"\\n**{title}**")\n   474\t        if 
+summary_lines:\n   475\t            for line in summary_lines:\n   476\t       
+        lines.append(f"- {line}")\n   477\t\n   478\t        if self._stage_tok
+ens:\n   479\t            lines.append(f"\\n**已执行阶段**: {\', \'.join(self._
+stage_tokens.keys())}")\n   480\t\n   481\t        products = [p for p in self.
+_written_paths if "data/products/" in p]\n   482\t        if products:\n   483\
+t            lines.append(f"**产物**: {\', \'.join(products)}")\n   484\t\n   4
+85\t        tmps = [p for p in self._written_paths if "data/tmp/" in p]\n   486
+\t        if tmps:\n   487\t            lines.append(f"**tmp**: {\', \'.join(tm
+ps)}")\n   488\t\n   489\t        indicators = [p for p in self._written_paths 
+if "data/indicators/" in p]\n   490\t        if indicators:\n   491\t          
+ lines.append(f"**指标缓存**: {\', \'.join(indicators)}")\n   492\t\n   493\t  
+     entry = "\\n".join(lines) + "\\n"\n   494\t\n   495\t        if current_pa
+th.exists():\n   496\t            current_path.write_text(current_path.read_tex
+t(encoding="utf-8") + entry, encoding="utf-8")\n   497\t        else:\n   498\t
+           header = "# 当前状态\\n\\n- 本文件由 ProcessContext.update_current()
+自动维护。\\n- 只追加最新执行摘要，不写大段原始输出。\\n"\n   499\t            
+current_path.write_text(header + entry, encoding="utf-8")\n   500\t\n   501\t  
+     return current_path\n   502\t\n   503\t    def finalize(self) -> None:\n  
+504\t        """Agent 结束前调用：\n   505\t        1. 确认五阶段工作流已完成（
+research→plan→execute→verify→document）\n   506\t        2. 确认至少写入了 tmp/
+products 或 log 或 indicators\n   507\t        3. 自动把执行摘要追加到 current.
+md\n   508\t        否则视为绕过机制。\n   509\t        """\n   510\t        mi
+ssing_workflow = [s for s in self.WORKFLOW_STAGES if s not in self._workflow_to
+kens]\n   511\t        if missing_workflow:\n   512\t            completed = li
+st(self._workflow_tokens.keys())\n   513\t            raise ProcessComplianceEr
+ror(\n   514\t                f"[{self.task_name}] 工作流合规检查失败：缺少阶段
+{missing_workflow}。"\n   515\t                f"已完成阶段: {completed}。"\n  
+516\t                f"必须按序完成: research → plan → execute → verify → docum
+ent。"\n   517\t            )\n   518\t        if not self._written_paths:\n   
+519\t            raise ProcessComplianceError(\n   520\t                f"[{sel
+f.task_name}]  Agent 运行结束但未写入任何过程文件。"\n   521\t                f
+"必须在运行中至少调用一次 write_tmp() / write_run_tmp() / write_product() / wri
+te_indicator() / log_trace()。"\n   522\t            )\n   523\t        self.up
+date_current()\n   524\t\n   525\t\n   526\tdef resolve_analysis_date(value: An
+y = None) -> str:\n   527\t    if isinstance(value, datetime):\n   528\t       
+return value.date().isoformat()\n   529\t    if isinstance(value, date):\n   53
+0\t        return value.isoformat()\n   531\t    if isinstance(value, str):\n  
+532\t        text = value.strip()\n   533\t        if len(text) == 8 and text.i
+sdigit():\n   534\t            return f"{text[:4]}-{text[4:6]}-{text[6:8]}"\n  
+535\t        if "T" in text:\n   536\t            return text.split("T", 1)[0]\
+n   537\t        return text[:10]\n   538\t    return date.today().isoformat()\
+n   539\t\n   540\t\n   541\tdef _json_default(value: Any) -> Any:\n   542\t   
+if isinstance(value, (date, datetime)):\n   543\t        return value.isoformat
+()\n   544\t    if isinstance(value, Path):\n   545\t        return str(value)\
+n   546\t    return str(value)\n   547\t\n   548\t\n   549\tdef _ensure_parent(
+path: Path) -> None:\n   550\t    path.parent.mkdir(parents=True, exist_ok=True
+)\n   551\t\n   552\t\n   553\tdef _load_error_registry() -> Dict[str, Dict[str
+, Any]]:\n   554\t    if not ERROR_REGISTRY_PATH.exists():\n   555\t        ret
+urn {}\n   556\t    try:\n   557\t        payload = json.loads(ERROR_REGISTRY_P
+ATH.read_text(encoding="utf-8"))\n   558\t    except Exception:\n   559\t      
+ return {}\n   560\t    if isinstance(payload, dict):\n   561\t        return p
+ayload\n   562\t    return {}\n   563\t\n   564\t\n   565\tdef _save_error_regi
+stry(registry: Dict[str, Dict[str, Any]]) -> None:\n   566\t    _ensure_parent(
+ERROR_REGISTRY_PATH)\n   567\t    ERROR_REGISTRY_PATH.write_text(\n   568\t    
+   json.dumps(registry, ensure_ascii=False, indent=2, default=_json_default),\n
+  569\t        encoding="utf-8",\n   570\t    )\n   571\t\n   572\t\n   573\tde
+f _write_repeated_error_playbook(registry: Dict[str, Dict[str, Any]]) -> None:\
+n   574\t    promoted = [\n   575\t        (error_key, entry)\n   576\t        
+for error_key, entry in sorted(registry.items())\n   577\t        if int(entry.
+get("count", 0)) >= 3\n   578\t    ]\n   579\t\n   580\t    lines = [\n   581\t
+       "# 重复错误处理手册",\n   582\t        "",\n   583\t        "- 本卡片由
+运行期错误日志自动维护。",\n   584\t        "- 只有同一错误键累计达到 3 次及以
+上，才会固化到这里，供后续 Agent 优先执行固定流程。",\n   585\t        "- 详细
+原始事件回看：data/logs/errors/error_events.jsonl 与 data/logs/errors/error_reg
+istry.json",\n   586\t    ]\n   587\t\n   588\t    if not promoted:\n   589\t  
+     lines.extend([\n   590\t            "",\n   591\t            "- 当前还没有
+达到 3 次阈值的重复错误。",\n   592\t        ])\n   593\t    else:\n   594\t   
+    for error_key, entry in promoted:\n   595\t            lines.extend([\n   5
+96\t                "",\n   597\t                f"## {error_key}",\n   598\t  
+             "",\n   599\t                f"- 次数：{entry.get(\'count\', 0)}",
+\n   600\t                f"- 最近模块：{entry.get(\'service\', \'unavailable\'
+)}::{entry.get(\'stage\', \'unavailable\')}",\n   601\t                f"- 最近
+分析日：{entry.get(\'analysis_date\', \'unavailable\')}",\n   602\t            
+   f"- 最近错误：{entry.get(\'last_message\', \'unavailable\')}",\n   603\t    
+           f"- 影响：{entry.get(\'impact\', \'unavailable\')}",\n   604\t      
+         f"- 固定流程：{entry.get(\'workflow_fix\') or \'先记录错误并走保守 fal
+lback，不重复执行原失败路径。\'}",\n   605\t            ])\n   606\t\n   607\t 
+  _ensure_parent(ERROR_PLAYBOOK_PATH)\n   608\t    ERROR_PLAYBOOK_PATH.write_te
+xt("\\n".join(lines) + "\\n", encoding="utf-8")\n   609\t\n   610\t\n   611\tde
+f _append_jsonl(path: Path, payload: Dict[str, Any]) -> Path:\n   612\t    _ens
+ure_parent(path)\n   613\t    with path.open("a", encoding="utf-8") as handle:\
+n   614\t        handle.write(json.dumps(payload, ensure_ascii=False, default=_
+json_default) + "\\n")\n   615\t    return path\n   616\t\n   617\t\n   618\tde
+f log_reasoning_event(\n   619\t    service: str,\n   620\t    stage: str,\n   
+621\t    payload: Dict[str, Any],\n   622\t    analysis_date: Any = None,\n   6
+23\t) -> Path:\n   624\t    resolved_date = resolve_analysis_date(analysis_date
+)\n   625\t    event = {\n   626\t        "logged_at": datetime.now().isoformat
+(),\n   627\t        "analysis_date": resolved_date,\n   628\t        "service"
+: service,\n   629\t        "stage": stage,\n   630\t        "payload": payload
+,\n   631\t    }\n   632\t    return _append_jsonl(TRACE_DIR / f"{resolved_date
+}.jsonl", event)\n   633\t\n   634\t\n   635\tdef record_error_event(\n   636\t
+   service: str,\n   637\t    stage: str,\n   638\t    error: Any,\n   639\t   
+analysis_date: Any = None,\n   640\t    error_key: str | None = None,\n   641\t
+   context: Dict[str, Any] | None = None,\n   642\t    impact: str | None = Non
+e,\n   643\t    workflow_fix: str | None = None,\n   644\t) -> Dict[str, Any]:\
+n   645\t    resolved_date = resolve_analysis_date(analysis_date)\n   646\t    
+error_type = error.__class__.__name__ if isinstance(error, BaseException) else 
+"RuntimeError"\n   647\t    message = str(error)\n   648\t    normalized_key = 
+error_key or f"{service}.{stage}.{error_type}"\n   649\t\n   650\t    registry 
+= _load_error_registry()\n   651\t    entry = registry.get(normalized_key, {})\
+n   652\t    count = int(entry.get("count", 0)) + 1\n   653\t    entry.update(\
+n   654\t        {\n   655\t            "count": count,\n   656\t            "s
+ervice": service,\n   657\t            "stage": stage,\n   658\t            "an
+alysis_date": resolved_date,\n   659\t            "last_seen": datetime.now().i
+soformat(),\n   660\t            "last_message": message,\n   661\t            
+"last_context": context or {},\n   662\t            "impact": impact or entry.g
+et("impact"),\n   663\t            "workflow_fix": workflow_fix or entry.get("w
+orkflow_fix"),\n   664\t        }\n   665\t    )\n   666\t    registry[normaliz
+ed_key] = entry\n   667\t    _save_error_registry(registry)\n   668\t    _write
+_repeated_error_playbook(registry)\n   669\t\n   670\t    event = {\n   671\t  
+     "logged_at": datetime.now().isoformat(),\n   672\t        "analysis_date":
+resolved_date,\n   673\t        "service": service,\n   674\t        "stage": s
+tage,\n   675\t        "error_key": normalized_key,\n   676\t        "error_typ
+e": error_type,\n   677\t        "message": message,\n   678\t        "context"
+: context or {},\n   679\t        "impact": impact,\n   680\t        "workflow_
+fix": workflow_fix,\n   681\t        "count": count,\n   682\t        "threshol
+d_reached": count >= 3,\n   683\t    }\n   684\t    _append_jsonl(ERROR_EVENTS_
+PATH, event)\n   685\t    return event',
+        message='685 lines read from file starting from line 1. Total lines in 
+file: 685. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+StepBegin(n=5)
+ThinkPart(
+    type='think',
+    think='我现在已经了解了项目结构。让我继续研究阶段，读取 schemas.py 和 verif
+ication.py，然后检查是否有历史 sector 产物可以参考。同时我需要检查 trading_cale
+ndar.py。\n\n但是更重要的是，我需要开始执行五阶段工作流。让我先注册 research 阶
+段，然后设置 todo list 进入 plan 阶段。\n\n当前情况总结：\n1. 分析日期：2026-05
+-12\n2. 宏观评级：偏空，position_coefficient 0.3\n3. akshare 网络问题严重（183
+次板块历史行情失败，13次板块列表失败）\n4. 没有验证反馈文件\n5. 需要采用 "AI 推
+理为主 + 浏览器/搜索双层核实" 架构\n\n让我先读取 schemas.py 了解产物格式要求，
+然后读取 trading_calendar.py。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_6fc38gV6yMhHMKXpxrDCsZnr',
+    function=FunctionBody(
+        name='ReadFile',
+        arguments='{"path": "D:\\\\StockAI\\\\agent_runtime\\\\schemas.py"}'
+    ),
+    extras=None
+)
+ToolCall(
+    type='function',
+    id='tool_0Zz9OcNVsaaSscBJ9KcpxqWw',
+    function=FunctionBody(name='ReadFile', arguments=''),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_6fc38gV6yMhHMKXpxrDCsZnr',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t"""产物JSON Schema定义。\n     2\t\n     3\t所有Agent产
+物必须遵守此Schema，确保Router能正确解析。\n     4\t"""\n     5\t\n     6\tfrom
+__future__ import annotations\n     7\t\n     8\tfrom typing import Any, Dict, 
+List, Optional\n     9\t\n    10\t\n    11\t# =================================
+============================================\n    12\t# 基础Schema（所有产物共
+用）\n    13\t# ===============================================================
+==============\n    14\t\n    15\tBASE_SCHEMA: Dict[str, Any] = {\n    16\t    
+"type": "object",\n    17\t    "required": ["analysis_date", "agent", "stage", 
+"data_gaps"],\n    18\t    "properties": {\n    19\t        "analysis_date": {\
+n    20\t            "type": "string",\n    21\t            "description": "分
+析日期，如2026-05-08",\n    22\t            "pattern": r"^\\d{4}-\\d{2}-\\d{2}$
+",\n    23\t        },\n    24\t        "agent": {\n    25\t            "type":
+"string",\n    26\t            "enum": ["macro_analyst", "sector_scout", "stock
+_picker", "stock_reviewer", "backtest_feedback"],\n    27\t        },\n    28\t
+       "stage": {\n    29\t            "type": "string",\n    30\t            "
+enum": ["macro", "sector", "picker", "reviewer", "backtest"],\n    31\t        
+},\n    32\t        "execution_time_seconds": {\n    33\t            "type": "i
+nteger",\n    34\t            "minimum": 0,\n    35\t            "description":
+"实际执行耗时（秒）",\n    36\t        },\n    37\t        "data_gaps": {\n    
+38\t            "type": "array",\n    39\t            "items": {\n    40\t     
+          "type": "object",\n    41\t                "required": ["field", "rea
+son"],\n    42\t                "properties": {\n    43\t                    "f
+ield": {"type": "string", "description": "缺失字段名"},\n    44\t              
+     "reason": {"type": "string", "description": "缺失原因"},\n    45\t        
+           "impact": {"type": "string", "description": "对结论的影响"},\n    46
+\t                    "action": {"type": "string", "description": "建议操作"},\
+n    47\t                },\n    48\t            },\n    49\t        },\n    50
+\t    },\n    51\t}\n    52\t\n    53\t\n    54\t# ============================
+=================================================\n    55\t# 宏观产物Schema\n  
+ 56\t# ========================================================================
+=====\n    57\t\n    58\tMACRO_SCHEMA: Dict[str, Any] = {\n    59\t    "allOf":
+[{"$ref": "#/definitions/base"}],\n    60\t    "definitions": {\n    61\t      
+ "base": BASE_SCHEMA,\n    62\t    },\n    63\t    "required": ["output"],\n   
+64\t    "properties": {\n    65\t        "output": {\n    66\t            "type
+": "object",\n    67\t            "required": ["rating", "position_coefficient"
+],\n    68\t            "properties": {\n    69\t                "rating": {\n 
+  70\t                    "type": "string",\n    71\t                    "enum"
+: ["偏多", "中性", "偏空"],\n    72\t                },\n    73\t              
+ "position_coefficient": {\n    74\t                    "type": "number",\n    
+75\t                    "minimum": 0.0,\n    76\t                    "maximum":
+1.0,\n    77\t                },\n    78\t                "emotion_stage": {"ty
+pe": "string"},\n    79\t                "bull_prob": {"type": "string"},\n    
+80\t                "neutral_prob": {"type": "string"},\n    81\t              
+ "bear_prob": {"type": "string"},\n    82\t                "key_drivers": {\n  
+ 83\t                    "type": "array",\n    84\t                    "items":
+{"type": "string"},\n    85\t                },\n    86\t                "key_r
+isks": {\n    87\t                    "type": "array",\n    88\t               
+    "items": {"type": "string"},\n    89\t                },\n    90\t         
+      "index_forecasts": {\n    91\t                    "type": "object",\n    
+92\t                    "description": "主要指数技术面预测（必须覆盖以下8个指数
+）",\n    93\t                    "properties": {\n    94\t                    
+   "sh000001": {"type": "object", "properties": {"current": {"type": "number"},
+"trend": {"type": "string"}, "support": {"type": "number"}, "resistance": {"typ
+e": "number"}, "forecast_5d": {"type": "string"}, "forecast_20d": {"type": "str
+ing"}, "technical_basis": {"type": "string"}}},\n    95\t                      
+ "sz399006": {"type": "object", "properties": {"current": {"type": "number"}, "
+trend": {"type": "string"}, "support": {"type": "number"}, "resistance": {"type
+": "number"}, "forecast_5d": {"type": "string"}, "forecast_20d": {"type": "stri
+ng"}, "technical_basis": {"type": "string"}}},\n    96\t                       
+"sz399001": {"type": "object", "properties": {"current": {"type": "number"}, "t
+rend": {"type": "string"}, "support": {"type": "number"}, "resistance": {"type"
+: "number"}, "forecast_5d": {"type": "string"}, "forecast_20d": {"type": "strin
+g"}, "technical_basis": {"type": "string"}}},\n    97\t                        
+"sh000300": {"type": "object", "properties": {"current": {"type": "number"}, "t
+rend": {"type": "string"}, "support": {"type": "number"}, "resistance": {"type"
+: "number"}, "forecast_5d": {"type": "string"}, "forecast_20d": {"type": "strin
+g"}, "technical_basis": {"type": "string"}}},\n    98\t                        
+"sh000905": {"type": "object", "properties": {"current": {"type": "number"}, "t
+rend": {"type": "string"}, "support": {"type": "number"}, "resistance": {"type"
+: "number"}, "forecast_5d": {"type": "string"}, "forecast_20d": {"type": "strin
+g"}, "technical_basis": {"type": "string"}}},\n    99\t                        
+"hkhsi": {"type": "object", "properties": {"current": {"type": "number"}, "tren
+d": {"type": "string"}, "support": {"type": "number"}, "resistance": {"type": "
+number"}, "forecast_5d": {"type": "string"}, "forecast_20d": {"type": "string"}
+, "technical_basis": {"type": "string"}}},\n   100\t                        "n2
+25": {"type": "object", "properties": {"current": {"type": "number"}, "trend": 
+{"type": "string"}, "support": {"type": "number"}, "resistance": {"type": "numb
+er"}, "forecast_5d": {"type": "string"}, "forecast_20d": {"type": "string"}, "t
+echnical_basis": {"type": "string"}}},\n   101\t                        "ks11":
+{"type": "object", "properties": {"current": {"type": "number"}, "trend": {"typ
+e": "string"}, "support": {"type": "number"}, "resistance": {"type": "number"},
+"forecast_5d": {"type": "string"}, "forecast_20d": {"type": "string"}, "technic
+al_basis": {"type": "string"}}},\n   102\t                    },\n   103\t     
+          },\n   104\t                "five_dimensions": {\n   105\t           
+        "type": "object",\n   106\t                    "description": "五维框架
+数据（双层验证必须覆盖）",\n   107\t                    "properties": {\n   108
+\t                        "domestic_economy": {"type": "object", "properties": 
+{"pmi": {"type": "number"}, "pmi_trend": {"type": "string"}, "ppi": {"type": "n
+umber"}, "ppi_yoy": {"type": "number"}, "cpi": {"type": "number"}, "cpi_yoy": {
+"type": "number"}, "retail_sales": {"type": "number"}, "industrial_profit": {"t
+ype": "number"}, "data_date": {"type": "string"}, "assessment": {"type": "strin
+g"}}},\n   109\t                        "credit_monetary": {"type": "object", "
+properties": {"m2_yoy": {"type": "number"}, "m2_trend": {"type": "string"}, "so
+cial_financing": {"type": "number"}, "lpr_1y": {"type": "number"}, "lpr_5y": {"
+type": "number"}, "credit_pulse": {"type": "string"}, "data_date": {"type": "st
+ring"}, "assessment": {"type": "string"}}},\n   110\t                        "e
+xternal_liquidity": {"type": "object", "properties": {"fed_rate": {"type": "num
+ber"}, "us_10y": {"type": "number"}, "dxy": {"type": "number"}, "usdcnh": {"typ
+e": "number"}, "northbound_net": {"type": "number"}, "data_date": {"type": "str
+ing"}, "assessment": {"type": "string"}}},\n   111\t                        "co
+mmodity_cycle": {"type": "object", "properties": {"crude_oil": {"type": "number
+"}, "copper": {"type": "number"}, "gold": {"type": "number"}, "iron_ore": {"typ
+e": "number"}, "coal": {"type": "number"}, "data_date": {"type": "string"}, "as
+sessment": {"type": "string"}}},\n   112\t                        "a_leverage":
+{"type": "object", "properties": {"margin_balance": {"type": "number"}, "margin
+_change": {"type": "number"}, "new_investors": {"type": "number"}, "fund_issuan
+ce": {"type": "number"}, "data_date": {"type": "string"}, "assessment": {"type"
+: "string"}}},\n   113\t                    },\n   114\t                },\n   
+115\t            },\n   116\t        },\n   117\t        "data_sources": {\n   
+118\t            "type": "object",\n   119\t            "additionalProperties":
+{\n   120\t                "type": "object",\n   121\t                "properti
+es": {\n   122\t                    "source": {"type": "string"},\n   123\t    
+               "status": {\n   124\t                        "type": "string",\n
+  125\t                        "enum": ["ok", "failed", "missing", "stale"],\n 
+ 126\t                    },\n   127\t                },\n   128\t            }
+,\n   129\t        },\n   130\t    },\n   131\t}\n   132\t\n   133\t\n   134\t#
+=============================================================================\n
+  135\t# 板块产物Schema\n   136\t# ============================================
+=================================\n   137\t\n   138\tSECTOR_SCHEMA: Dict[str, A
+ny] = {\n   139\t    "allOf": [{"$ref": "#/definitions/base"}],\n   140\t    "d
+efinitions": {\n   141\t        "base": BASE_SCHEMA,\n   142\t    },\n   143\t 
+  "required": ["sectors"],\n   144\t    "properties": {\n   145\t        "macro
+_input": {\n   146\t            "type": "object",\n   147\t            "propert
+ies": {\n   148\t                "rating": {"type": "string"},\n   149\t       
+        "position_coefficient": {"type": "number"},\n   150\t            },\n  
+151\t        },\n   152\t        "sectors": {\n   153\t            "type": "arr
+ay",\n   154\t            "items": {\n   155\t                "type": "object",
+\n   156\t                "required": ["sector", "today_pct", "score"],\n   157
+\t                "properties": {\n   158\t                    "sector": {"type
+": "string"},\n   159\t                    "today_pct": {"type": "number"},\n  
+160\t                    "launch_days": {"type": "integer"},\n   161\t         
+          "cumulative_10d": {"type": "number"},\n   162\t                    "t
+urnover": {"type": "number"},\n   163\t                    "vol_ratio": {"type"
+: "number"},\n   164\t                    "up_ratio": {"type": "number"},\n   1
+65\t                    "net_flow": {"type": ["number", "null"]},\n   166\t    
+               "score": {"type": "number"},\n   167\t                    "recom
+mendation": {"type": "string"},\n   168\t                },\n   169\t          
+ },\n   170\t        },\n   171\t        "excluded": {\n   172\t            "ty
+pe": "array",\n   173\t            "items": {\n   174\t                "type": 
+"object",\n   175\t                "properties": {\n   176\t                   
+"sector": {"type": "string"},\n   177\t                    "reason": {"type": "
+string"},\n   178\t                },\n   179\t            },\n   180\t        
+},\n   181\t    },\n   182\t}\n   183\t\n   184\t\n   185\t# ==================
+===========================================================\n   186\t# 个股产物
+Schema\n   187\t# =============================================================
+================\n   188\t\n   189\tSTOCK_SCHEMA: Dict[str, Any] = {\n   190\t 
+  "allOf": [{"$ref": "#/definitions/base"}],\n   191\t    "definitions": {\n   
+192\t        "base": BASE_SCHEMA,\n   193\t    },\n   194\t    "required": ["st
+ocks"],\n   195\t    "properties": {\n   196\t        "stocks": {\n   197\t    
+       "type": "array",\n   198\t            "items": {\n   199\t              
+ "type": "object",\n   200\t                "required": ["code", "name", "track
+", "score", "signal"],\n   201\t                "properties": {\n   202\t      
+             "code": {\n   203\t                        "type": "string",\n   2
+04\t                        "pattern": r"^\\d{6}$",\n   205\t                  
+ },\n   206\t                    "name": {"type": "string"},\n   207\t         
+          "track": {\n   208\t                        "type": "string",\n   209
+\t                        "enum": ["A", "B", "A轨", "B轨"],\n   210\t          
+         },\n   211\t                    "sector": {"type": "string"},\n   212\
+t                    "score": {\n   213\t                        "type": "numbe
+r",\n   214\t                        "minimum": 0,\n   215\t                   
+    "maximum": 100,\n   216\t                    },\n   217\t                  
+ "signal": {\n   218\t                        "type": "string",\n   219\t      
+                 "enum": ["强烈买入", "买入", "观望", "不推荐"],\n   220\t     
+              },\n   221\t                    "cycle": {"type": "string"},\n   
+222\t                    "confidence": {\n   223\t                        "type
+": "integer",\n   224\t                        "minimum": 0,\n   225\t         
+              "maximum": 100,\n   226\t                    },\n   227\t        
+           "pe": {"type": "number"},\n   228\t                    "pb": {"type"
+: "number"},\n   229\t                    "debt_ratio": {"type": "number"},\n  
+230\t                    "profit_forecast": {\n   231\t                        
+"type": "object",\n   232\t                        "properties": {\n   233\t   
+                        "1y": {\n   234\t                                "type"
+: "object",\n   235\t                                "properties": {\n   236\t 
+                                  "profit": {"type": "number"},\n   237\t      
+                             "market_cap": {"type": "number"},\n   238\t       
+                        },\n   239\t                            },\n   240\t   
+                        "3y": {\n   241\t                                "type"
+: "object",\n   242\t                                "properties": {\n   243\t 
+                                  "profit": {"type": "number"},\n   244\t      
+                             "market_cap": {"type": "number"},\n   245\t       
+                        },\n   246\t                            },\n   247\t   
+                        "5y": {\n   248\t                                "type"
+: "object",\n   249\t                                "properties": {\n   250\t 
+                                  "profit": {"type": "number"},\n   251\t      
+                             "market_cap": {"type": "number"},\n   252\t       
+                        },\n   253\t                            },\n   254\t   
+                    },\n   255\t                    },\n   256\t               
+},\n   257\t            },\n   258\t        },\n   259\t        "excluded": {\n
+  260\t            "type": "array",\n   261\t            "items": {\n   262\t  
+             "type": "object",\n   263\t                "properties": {\n   264
+\t                    "code": {"type": "string"},\n   265\t                    
+"name": {"type": "string"},\n   266\t                    "reason": {"type": "st
+ring"},\n   267\t                },\n   268\t            },\n   269\t        },
+\n   270\t    },\n   271\t}\n   272\t\n   273\t\n   274\t# ====================
+=========================================================\n   275\t# 审核产物Sc
+hema\n   276\t# ===============================================================
+==============\n   277\t\n   278\tREVIEW_SCHEMA: Dict[str, Any] = {\n   279\t  
+ "allOf": [{"$ref": "#/definitions/base"}],\n   280\t    "definitions": {\n   2
+81\t        "base": BASE_SCHEMA,\n   282\t    },\n   283\t    "required": ["dec
+isions"],\n   284\t    "properties": {\n   285\t        "decisions": {\n   286\
+t            "type": "array",\n   287\t            "items": {\n   288\t        
+       "type": "object",\n   289\t                "required": ["code", "name", 
+"action"],\n   290\t                "properties": {\n   291\t                  
+ "code": {\n   292\t                        "type": "string",\n   293\t        
+               "pattern": r"^\\d{6}$",\n   294\t                    },\n   295\
+t                    "name": {"type": "string"},\n   296\t                    "
+action": {\n   297\t                        "type": "string",\n   298\t        
+               "enum": ["通过", "降级", "淘汰", "buy", "hold", "sell"],\n   299
+\t                    },\n   300\t                    "odds": {"type": "string"
+},\n   301\t                    "stop_loss": {"type": "string"},\n   302\t     
+              "falsification": {"type": "string"},\n   303\t                   
+"monitor": {\n   304\t                        "type": "array",\n   305\t       
+                "items": {"type": "string"},\n   306\t                    },\n 
+ 307\t                    "stage1_risks": {\n   308\t                        "t
+ype": "object",\n   309\t                        "properties": {\n   310\t     
+                      "h1_st": {"type": "boolean"},\n   311\t                  
+         "h2_limit_down": {"type": "boolean"},\n   312\t                       
+    "h3_negative_news": {"type": "boolean"},\n   313\t                         
+  "h4_fund_outflow": {"type": "boolean"},\n   314\t                        },\n
+  315\t                    },\n   316\t                },\n   317\t            
+},\n   318\t        },\n   319\t        "eliminated": {\n   320\t            "t
+ype": "array",\n   321\t            "items": {\n   322\t                "type":
+"object",\n   323\t                "properties": {\n   324\t                   
+"code": {"type": "string"},\n   325\t                    "name": {"type": "stri
+ng"},\n   326\t                    "reason": {"type": "string"},\n   327\t     
+          },\n   328\t            },\n   329\t        },\n   330\t    },\n   33
+1\t}\n   332\t\n   333\t\n   334\t# ===========================================
+==================================\n   335\t# 回测修正产物Schema\n   336\t# ===
+==========================================================================\n   
+337\t\n   338\tBACKTEST_SCHEMA: Dict[str, Any] = {\n   339\t    "allOf": [{"$re
+f": "#/definitions/base"}],\n   340\t    "definitions": {\n   341\t        "bas
+e": BASE_SCHEMA,\n   342\t    },\n   343\t    "required": ["status"],\n   344\t
+   "properties": {\n   345\t        "status": {\n   346\t            "type": "s
+tring",\n   347\t            "enum": ["completed", "skipped", "failed"],\n   34
+8\t        },\n   349\t        "samples_used": {"type": "integer", "minimum": 0
+},\n   350\t        "hit_rate": {"type": "number"},\n   351\t        "key_adjus
+tments": {\n   352\t            "type": "array",\n   353\t            "items": 
+{\n   354\t                "type": "object",\n   355\t                "properti
+es": {\n   356\t                    "target": {"type": "string"},\n   357\t    
+               "suggestion": {"type": "string"},\n   358\t                    "
+confidence": {"type": "string"},\n   359\t                },\n   360\t         
+  },\n   361\t        },\n   362\t    },\n   363\t}\n   364\t\n   365\t\n   366
+\t# ===========================================================================
+==\n   367\t# Schema 校验函数\n   368\t# ======================================
+=======================================\n   369\t\n   370\tdef validate_product
+(data: Dict[str, Any], schema_name: str) -> List[str]:\n   371\t    """双层校验
+入口：Schema校验 + 内容质量校验。\n   372\t\n   373\t    第一层（Schema校验）：
+检查JSON结构、必填字段、字段类型。\n   374\t    第二层（内容质量校验）：检查产
+物内容是否符合各Agent Prompt规定的\n   375\t    思考过程深度和输出格式要求（如
+五维框架、A/B分桶、Stage1/Stage2审计等）。\n   376\t    """\n   377\t    errors
+: List[str] = []\n   378\t\n   379\t    # ====== 第一层：Schema校验 ======\n   
+380\t    schemas = {\n   381\t        "macro": MACRO_SCHEMA,\n   382\t        "
+sector": SECTOR_SCHEMA,\n   383\t        "stock": STOCK_SCHEMA,\n   384\t      
+ "review": REVIEW_SCHEMA,\n   385\t        "backtest": BACKTEST_SCHEMA,\n   386
+\t    }\n   387\t\n   388\t    schema = schemas.get(schema_name)\n   389\t    i
+f schema is None:\n   390\t        errors.append(f"未知Schema: {schema_name}")\
+n   391\t        return errors\n   392\t\n   393\t    base_required = BASE_SCHE
+MA.get("required", [])\n   394\t    for field in base_required:\n   395\t      
+ if field not in data:\n   396\t            errors.append(f"[Schema] 缺少必填字
+段: {field}")\n   397\t\n   398\t    schema_required = schema.get("required", [
+])\n   399\t    for field in schema_required:\n   400\t        if field not in 
+data:\n   401\t            errors.append(f"[Schema] 缺少{schema_name}必填字段: 
+{field}")\n   402\t        elif field in ("stocks", "sectors", "decisions") and
+not data[field]:\n   403\t            errors.append(f"[Schema] {schema_name}产
+物 {field} 为空数组，Agent尚未完成内容生成")\n   404\t\n   405\t    agent = dat
+a.get("agent")\n   406\t    expected_agents = ["macro_analyst", "sector_scout",
+"stock_picker", "stock_reviewer", "backtest_feedback"]\n   407\t    if agent an
+d agent not in expected_agents:\n   408\t        errors.append(f"[Schema] agent
+字段值不合法: {agent}")\n   409\t\n   410\t    # ====== 第二层：内容质量校验 ==
+====\n   411\t    content_errors = _validate_content_quality(data, schema_name)
+\n   412\t    errors.extend(content_errors)\n   413\t\n   414\t    return error
+s\n   415\t\n   416\t\n   417\tdef _validate_content_quality(data: Dict[str, An
+y], schema_name: str) -> List[str]:\n   418\t    """第二层校验：产物内容深度与
+格式合规性。\n   419\t\n   420\t    校验各Agent产物是否符合其Prompt规定的分析框
+架和输出要求。\n   421\t    """\n   422\t    errors: List[str] = []\n   423\t\n
+  424\t    if schema_name == "macro":\n   425\t        output = data.get("outpu
+t", {})\n   426\t        # 宏观五维框架：必须有key_drivers和key_risks，且各2-3
+条\n   427\t        key_drivers = output.get("key_drivers", [])\n   428\t      
+ key_risks = output.get("key_risks", [])\n   429\t        if len(key_drivers) <
+2:\n   430\t            errors.append("[内容] 宏观产物 key_drivers 不足2条，不
+符合五维分析框架要求")\n   431\t        if len(key_risks) < 2:\n   432\t       
+    errors.append("[内容] 宏观产物 key_risks 不足2条，不符合风险披露要求")\n   
+433\t        # 情绪阶段必须有值\n   434\t        if not output.get("emotion_sta
+ge"):\n   435\t            errors.append("[内容] 宏观产物缺少 emotion_stage")\n
+  436\t        # 概率区间必须有值\n   437\t        if not output.get("bull_prob
+"):\n   438\t            errors.append("[内容] 宏观产物缺少 bull_prob")\n   439
+\t        # 指数技术面预测检查（优化点6）\n   440\t        index_forecasts = ou
+tput.get("index_forecasts", {})\n   441\t        required_indices = ["sh000001"
+, "sz399006", "sz399001", "sh000300", "sh000905", "hkhsi", "n225", "ks11"]\n   
+442\t        for idx_code in required_indices:\n   443\t            if idx_code
+not in index_forecasts:\n   444\t                errors.append(f"[内容] 宏观产
+物缺少指数预测: {idx_code}（必须覆盖上证/创业板/深证/沪深300/中证500/恒指/日经/
+韩国）")\n   445\t            else:\n   446\t                idx_data = index_f
+orecasts[idx_code]\n   447\t                if not idx_data.get("forecast_5d"):
+\n   448\t                    errors.append(f"[内容] 指数{idx_code}缺少5日预测"
+)\n   449\t                if not idx_data.get("forecast_20d"):\n   450\t      
+             errors.append(f"[内容] 指数{idx_code}缺少20日预测")\n   451\t     
+          if not idx_data.get("technical_basis"):\n   452\t                    
+errors.append(f"[内容] 指数{idx_code}缺少技术面推导依据")\n   453\t        # 五
+维框架数据检查（优化点7）\n   454\t        five_dims = output.get("five_dimensi
+ons", {})\n   455\t        required_dims = {\n   456\t            "domestic_eco
+nomy": "国内景气",\n   457\t            "credit_monetary": "信用货币",\n   458\
+t            "external_liquidity": "外部流动性",\n   459\t            "commodit
+y_cycle": "商品周期",\n   460\t            "a_leverage": "A股杠杆",\n   461\t  
+     }\n   462\t        for dim_key, dim_name in required_dims.items():\n   463
+\t            if dim_key not in five_dims:\n   464\t                errors.appe
+nd(f"[内容] 宏观产物缺少五维数据: {dim_name}({dim_key})")\n   465\t            
+else:\n   466\t                dim_data = five_dims[dim_key]\n   467\t         
+      if not dim_data.get("assessment"):\n   468\t                    errors.ap
+pend(f"[内容] 五维数据{dim_name}缺少assessment评价")\n   469\t\n   470\t    eli
+f schema_name == "sector":\n   471\t        sectors = data.get("sectors", [])\n
+  472\t        excluded = data.get("excluded", [])\n   473\t        macro_input
+= data.get("macro_input", {})\n   474\t        if not macro_input.get("rating")
+:\n   475\t            errors.append("[内容] 板块产物缺少 macro_input.rating，
+未体现上游宏观输入")\n   476\t        if not sectors:\n   477\t            erro
+rs.append("[内容] 板块产物 sectors 为空，未执行筛选逻辑")\n   478\t        for 
+idx, sec in enumerate(sectors):\n   479\t            # 五维评分字段检查（优化点
+9）\n   480\t            five_dim_fields = ["momentum_score", "fund_flow_score"
+, "valuation_score", "policy_score", "technical_score"]\n   481\t            fo
+r field in five_dim_fields:\n   482\t                if field not in sec:\n   4
+83\t                    errors.append(f"[内容] 板块[{idx}] {sec.get(\'sector\',
+\'?\')} 缺少五维评分字段: {field}")\n   484\t            required_fields = ["se
+ctor", "today_pct", "launch_days", "score", "recommendation"]\n   485\t        
+   for field in required_fields:\n   486\t                if field not in sec:\
+n   487\t                    errors.append(f"[内容] 板块[{idx}] {sec.get(\'sect
+or\', \'?\')} 缺少字段: {field}")\n   488\t            # 接盘风险检测：launch_d
+ays应合理\n   489\t            launch_days = sec.get("launch_days", 0)\n   490\
+t            if launch_days is not None and launch_days >= 6:\n   491\t        
+       errors.append(f"[内容] 板块[{idx}] {sec.get(\'sector\', \'?\')} launch_d
+ays={launch_days}，未触发接盘排除")\n   492\t        # 排除名单检查：必须记录排
+除原因\n   493\t        for idx, ex in enumerate(excluded):\n   494\t          
+ if not ex.get("reason"):\n   495\t                errors.append(f"[内容] 排除
+板块[{idx}] {ex.get(\'sector\', \'?\')} 未标注排除原因")\n   496\t\n   497\t   
+elif schema_name == "stock":\n   498\t        stocks = data.get("stocks", [])\n
+  499\t        excluded = data.get("excluded", [])\n   500\t        # A/B分桶检
+查：至少应有A轨或B轨\n   501\t        tracks = [s.get("track", "") for s in sto
+cks]\n   502\t        has_a = any(t in ("A", "A轨") for t in tracks)\n   503\t 
+      has_b = any(t in ("B", "B轨") for t in tracks)\n   504\t        if stocks
+and not (has_a or has_b):\n   505\t            errors.append("[内容] 个股产物未
+区分A/B轨，不符合分桶要求")\n   506\t        for idx, s in enumerate(stocks):\n
+  507\t            # 利润预测检查\n   508\t            pf = s.get("profit_forec
+ast", {})\n   509\t            for horizon in ("1y", "3y", "5y"):\n   510\t    
+           if horizon not in pf:\n   511\t                    errors.append(f"[
+内容] 个股[{idx}] {s.get(\'code\', \'?\')} 缺少 {horizon} 利润预测")\n   512\t 
+          # 技术面检查\n   513\t            tech = s.get("technical", {})\n   5
+14\t            if not tech.get("cycle_phase"):\n   515\t                errors
+.append(f"[内容] 个股[{idx}] {s.get(\'code\', \'?\')} 缺少 cycle_phase")\n   51
+6\t            # 基本面检查\n   517\t            analysis = s.get("analysis", {
+})\n   518\t            if not analysis.get("valuation", {}).get("pe"):\n   519
+\t                errors.append(f"[内容] 个股[{idx}] {s.get(\'code\', \'?\')} 
+缺少估值PE")\n   520\t        # 排除原因检查\n   521\t        if not excluded a
+nd stocks:\n   522\t            # 有入选但没排除记录，可能未做完整筛选\n   523\
+t            pass  # 暂不报错，因为可能全部通过\n   524\t\n   525\t    elif sch
+ema_name == "review":\n   526\t        decisions = data.get("decisions", [])\n 
+ 527\t        eliminated = data.get("eliminated", [])\n   528\t        for idx,
+d in enumerate(decisions):\n   529\t            candidate = d.get("candidate", 
+{})\n   530\t            stage2 = d.get("stage2", {})\n   531\t            deci
+sion = d.get("decision", {})\n   532\t            code = candidate.get("code", 
+decision.get("code", "?"))\n   533\t            # Stage1 数据风险核查（优化点11
+）\n   534\t            stage1 = d.get("stage1_risks", {})\n   535\t           
+stage1_checks = ["h1_st", "h2_limit_down", "h3_negative_news", "h4_fund_outflow
+"]\n   536\t            for check in stage1_checks:\n   537\t                if
+check not in stage1:\n   538\t                    errors.append(f"[内容] 审核[{
+idx}] {code} 缺少 Stage1 {check}（数据风险核查不完整）")\n   539\t            #
+Stage2 V4.0逻辑审计字段检查\n   540\t            if not stage2.get("falsificati
+on"):\n   541\t                errors.append(f"[内容] 审核[{idx}] {code} 缺少 S
+tage2 falsification（证伪条件）")\n   542\t            if not stage2.get("targe
+t_range_10d"):\n   543\t                errors.append(f"[内容] 审核[{idx}] {cod
+e} 缺少 Stage2 target_range_10d")\n   544\t            if not stage2.get("odds"
+):\n   545\t                errors.append(f"[内容] 审核[{idx}] {code} 缺少 Stag
+e2 odds（赔率分析）")\n   546\t            if not decision.get("action"):\n   5
+47\t                errors.append(f"[内容] 审核[{idx}] {code} 缺少 decision.act
+ion")\n   548\t        # 淘汰记录检查\n   549\t        for idx, e in enumerate(
+eliminated):\n   550\t            e_decision = e.get("decision", {})\n   551\t 
+          if not e_decision.get("hard_flags") and not e_decision.get("soft_flag
+s") and not e_decision.get("reason"):\n   552\t                e_code = e.get("
+candidate", {}).get("code", "?")\n   553\t                errors.append(f"[内容
+] 淘汰[{idx}] {e_code} 未标注淘汰原因")\n   554\t\n   555\t    elif schema_name
+== "backtest":\n   556\t        adjustments = data.get("key_adjustments", [])\n
+  557\t        if not adjustments:\n   558\t            errors.append("[内容] 
+回测产物 key_adjustments 为空，必须包含至少一条修正建议（即使样本不足也需说明）
+")\n   559\t        for idx, adj in enumerate(adjustments):\n   560\t          
+ required_adj_fields = ["target", "reason", "confidence"]\n   561\t            
+for field in required_adj_fields:\n   562\t                if field not in adj:
+\n   563\t                    errors.append(f"[内容] 回测修正[{idx}] 缺少字段: 
+{field}")\n   564\t        # module_scores检查\n   565\t        if not data.get
+("module_scores"):\n   566\t            errors.append("[内容] 回测产物缺少 modu
+le_scores，未对各模块做合格性判断")\n   567\t        # 指数回测检查（优化点13）
+\n   568\t        index_backtests = data.get("index_backtests", {})\n   569\t  
+     required_idx = ["sh000001", "sz399006", "sz399001", "sh000300", "sh000905"
+, "hkhsi"]\n   570\t        for idx_code in required_idx:\n   571\t            
+if idx_code not in index_backtests:\n   572\t                errors.append(f"[
+内容] 回测产物缺少指数回测: {idx_code}（必须对主要指数预测进行回测验证）")\n   
+573\t            else:\n   574\t                ib = index_backtests[idx_code]\
+n   575\t                if not ib.get("prediction_accuracy"):\n   576\t       
+            errors.append(f"[内容] 指数回测{idx_code}缺少prediction_accuracy（
+预测准确率）")\n   577\t                if not ib.get("failure_analysis"):\n   
+578\t                    errors.append(f"[内容] 指数回测{idx_code}缺少failure_a
+nalysis（失败原因分析）")\n   579\t        # 个股回测检查\n   580\t        stoc
+k_backtests = data.get("stock_backtests", {})\n   581\t        if not stock_bac
+ktests:\n   582\t            errors.append("[内容] 回测产物缺少 stock_backtests
+（必须对个股预测进行回测验证）")\n   583\t\n   584\t    return errors\n   585\t
+\n   586\t\n   587\tdef validate_all_products(analysis_date: str) -> Dict[str, 
+List[str]]:\n   588\t    """校验某分析日期的所有产物文件。"""\n   589\t    from
+pathlib import Path\n   590\t\n   591\t    tmp_dir = Path("data/products")\n   
+592\t    results: Dict[str, List[str]] = {}\n   593\t\n   594\t    for agent_ty
+pe in ("macro", "sector", "stock", "review", "backtest"):\n   595\t        prod
+uct_file = tmp_dir / f"{agent_type}_{analysis_date}.json"\n   596\t        if n
+ot product_file.exists():\n   597\t            results[agent_type] = ["产物文件
+不存在"]\n   598\t            continue\n   599\t\n   600\t        try:\n   601\
+t            import json\n   602\t            data = json.loads(product_file.re
+ad_text(encoding="utf-8"))\n   603\t            results[agent_type] = validate_
+product(data, agent_type)\n   604\t        except Exception as exc:\n   605\t  
+         results[agent_type] = [f"解析失败: {exc}"]\n   606\t\n   607\t    retu
+rn results\n',
+        message='607 lines read from file starting from line 1. Total lines in 
+file: 607. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(
+    arguments_part='{"path": "D:\\\\StockAI\\\\agent_runtime\\\\verification.py
+"}'
+)
+ToolCall(
+    type='function',
+    id='tool_I54tOJqlNGCe1EsOeW3Cq8rk',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "dir \\"D:\\\\'
+    ),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_0Zz9OcNVsaaSscBJ9KcpxqWw',
+    return_value=ToolOk(
+        is_error=False,
+        output='     1\t"""Agent产物数据核实与保存模块。\n     2\t\n     3\t提
+供自动化工具供 Agent 在 verify 阶段调用：\n     4\t1. 从产物中提取可核实的关键
+数据点\n     5\t2. 与指标仓库中的历史/已核实数据对比\n     6\t3. 返回差异报告和
+修复建议\n     7\t4. 将通过浏览器/搜索核实后的准确数据写入指标仓库\n     8\t\n 
+   9\t使用方式（Agent在verify阶段调用）：\n    10\t    from agent_runtime.verif
+ication import verify_product, save_verified_data\n    11\t    errors = verify_
+product("data/products/macro_2026-05-12.json", "macro")\n    12\t    if errors:
+\n    13\t        # 用Playwright/SearchWeb核实后，保存准确数据\n    14\t       
+save_verified_data([...], context)\n    15\t"""\n    16\t\n    17\tfrom __futur
+e__ import annotations\n    18\t\n    19\timport json\n    20\tfrom pathlib imp
+ort Path\n    21\tfrom typing import Any, Dict, List, Optional, Tuple\n    22\t
+\n    23\t\n    24\tdef extract_verifiable_data(product_data: Dict[str, Any], a
+gent_type: str) -> List[Dict[str, Any]]:\n    25\t    """从Agent产物中提取可验
+证的关键数据点。\n    26\t\n    27\t    返回列表，每项包含：field（字段路径）、
+ai_value（AI推理值）、\n    28\t    expected_type（期望数据类型）、verify_metho
+d（建议核实方式）。\n    29\t    """\n    30\t    points: List[Dict[str, Any]] 
+= []\n    31\t\n    32\t    if agent_type == "macro":\n    33\t        output =
+product_data.get("output", {})\n    34\t        # 宏观可核实数据点\n    35\t   
+    for key in ("rating", "position_coefficient", "emotion_stage"):\n    36\t  
+         if key in output:\n    37\t                points.append({\n    38\t  
+                 "field": f"output.{key}",\n    39\t                    "ai_val
+ue": output[key],\n    40\t                    "expected_type": "string" if key
+in ("rating", "emotion_stage") else "number",\n    41\t                    "ver
+ify_method": "none",  # 定性判断，难以自动核实\n    42\t                })\n   
+43\t        # key_drivers / key_risks 数量检查\n    44\t        points.append({
+\n    45\t            "field": "output.key_drivers.count",\n    46\t           
+"ai_value": len(output.get("key_drivers", [])),\n    47\t            "expected_
+type": "integer",\n    48\t            "verify_method": "schema_check",\n    49
+\t            "min": 2,\n    50\t        })\n    51\t        points.append({\n 
+  52\t            "field": "output.key_risks.count",\n    53\t            "ai_v
+alue": len(output.get("key_risks", [])),\n    54\t            "expected_type": 
+"integer",\n    55\t            "verify_method": "schema_check",\n    56\t     
+      "min": 2,\n    57\t        })\n    58\t\n    59\t    elif agent_type == "
+sector":\n    60\t        sectors = product_data.get("sectors", [])\n    61\t  
+     for idx, sec in enumerate(sectors):\n    62\t            prefix = f"sector
+s[{idx}]"\n    63\t            points.append({\n    64\t                "field"
+: f"{prefix}.sector",\n    65\t                "ai_value": sec.get("sector"),\n
+   66\t                "expected_type": "string",\n    67\t                "ver
+ify_method": "browser",\n    68\t                "url_hint": "https://quote.eas
+tmoney.com/center/gridlist.html#hs_a_board",\n    69\t            })\n    70\t 
+          points.append({\n    71\t                "field": f"{prefix}.today_pc
+t",\n    72\t                "ai_value": sec.get("today_pct"),\n    73\t       
+        "expected_type": "number",\n    74\t                "verify_method": "b
+rowser_or_search",\n    75\t                "tolerance": 0.5,  # 允许±0.5%误差\
+n    76\t            })\n    77\t            points.append({\n    78\t         
+      "field": f"{prefix}.score",\n    79\t                "ai_value": sec.get(
+"score"),\n    80\t                "expected_type": "number",\n    81\t        
+       "verify_method": "none",  # 综合评分难以自动核实\n    82\t            })
+\n    83\t        # sectors数量检查\n    84\t        points.append({\n    85\t 
+          "field": "sectors.count",\n    86\t            "ai_value": len(sector
+s),\n    87\t            "expected_type": "integer",\n    88\t            "veri
+fy_method": "schema_check",\n    89\t            "min": 1,\n    90\t        })\
+n    91\t\n    92\t    elif agent_type == "stock":\n    93\t        stocks = pr
+oduct_data.get("stocks", [])\n    94\t        for idx, s in enumerate(stocks):\
+n    95\t            prefix = f"stocks[{idx}]"\n    96\t            points.appe
+nd({\n    97\t                "field": f"{prefix}.code",\n    98\t             
+  "ai_value": s.get("code"),\n    99\t                "expected_type": "string"
+,\n   100\t                "verify_method": "pattern",\n   101\t               
+"pattern": r"^\\d{6}$",\n   102\t            })\n   103\t            points.app
+end({\n   104\t                "field": f"{prefix}.name",\n   105\t            
+   "ai_value": s.get("name"),\n   106\t                "expected_type": "string
+",\n   107\t                "verify_method": "browser_or_search",\n   108\t    
+       })\n   109\t            points.append({\n   110\t                "field"
+: f"{prefix}.track",\n   111\t                "ai_value": s.get("track"),\n   1
+12\t                "expected_type": "string",\n   113\t                "verify
+_method": "schema_check",\n   114\t                "allowed": ("A", "B", "A轨",
+"B轨"),\n   115\t            })\n   116\t            points.append({\n   117\t 
+              "field": f"{prefix}.score",\n   118\t                "ai_value": 
+s.get("score"),\n   119\t                "expected_type": "number",\n   120\t  
+             "verify_method": "range_check",\n   121\t                "min": 0,
+\n   122\t                "max": 100,\n   123\t            })\n   124\t        
+   # profit_forecast完整性\n   125\t            pf = s.get("profit_forecast", {
+})\n   126\t            for horizon in ("1y", "3y", "5y"):\n   127\t           
+    points.append({\n   128\t                    "field": f"{prefix}.profit_for
+ecast.{horizon}",\n   129\t                    "ai_value": pf.get(horizon),\n  
+130\t                    "expected_type": "object",\n   131\t                  
+ "verify_method": "schema_check",\n   132\t                })\n   133\t        
+# stocks数量检查\n   134\t        points.append({\n   135\t            "field":
+"stocks.count",\n   136\t            "ai_value": len(stocks),\n   137\t        
+   "expected_type": "integer",\n   138\t            "verify_method": "schema_ch
+eck",\n   139\t            "min": 1,\n   140\t        })\n   141\t        # A/B
+轨检查\n   142\t        tracks = [s.get("track", "") for s in stocks]\n   143\t
+       has_a = any(t in ("A", "A轨") for t in tracks)\n   144\t        has_b = 
+any(t in ("B", "B轨") for t in tracks)\n   145\t        points.append({\n   146
+\t            "field": "stocks.has_track_a_or_b",\n   147\t            "ai_valu
+e": has_a or has_b,\n   148\t            "expected_type": "boolean",\n   149\t 
+          "verify_method": "schema_check",\n   150\t            "expected": Tru
+e,\n   151\t        })\n   152\t\n   153\t    elif agent_type == "review":\n   
+154\t        decisions = product_data.get("decisions", [])\n   155\t        for
+idx, d in enumerate(decisions):\n   156\t            prefix = f"decisions[{idx}
+]"\n   157\t            candidate = d.get("candidate", {})\n   158\t           
+stage2 = d.get("stage2", {})\n   159\t            decision = d.get("decision", 
+{})\n   160\t            points.append({\n   161\t                "field": f"{p
+refix}.code",\n   162\t                "ai_value": decision.get("code") or cand
+idate.get("code"),\n   163\t                "expected_type": "string",\n   164\
+t                "verify_method": "pattern",\n   165\t                "pattern"
+: r"^\\d{6}$",\n   166\t            })\n   167\t            points.append({\n  
+168\t                "field": f"{prefix}.action",\n   169\t                "ai_
+value": decision.get("action"),\n   170\t                "expected_type": "stri
+ng",\n   171\t                "verify_method": "schema_check",\n   172\t       
+        "allowed": ("通过", "降级", "淘汰", "buy", "hold", "sell"),\n   173\t  
+         })\n   174\t            points.append({\n   175\t                "fiel
+d": f"{prefix}.stage2.falsification",\n   176\t                "ai_value": stag
+e2.get("falsification"),\n   177\t                "expected_type": "string",\n 
+ 178\t                "verify_method": "schema_check",\n   179\t            })\
+n   180\t            points.append({\n   181\t                "field": f"{prefi
+x}.stage2.target_range_10d",\n   182\t                "ai_value": stage2.get("t
+arget_range_10d"),\n   183\t                "expected_type": "list",\n   184\t 
+              "verify_method": "schema_check",\n   185\t            })\n   186\
+t        # eliminated原因检查\n   187\t        eliminated = product_data.get("e
+liminated", [])\n   188\t        for idx, e in enumerate(eliminated):\n   189\t
+           prefix = f"eliminated[{idx}]"\n   190\t            e_decision = e.ge
+t("decision", {})\n   191\t            has_reason = bool(\n   192\t            
+   e_decision.get("hard_flags") or e_decision.get("soft_flags") or e_decision.g
+et("reason")\n   193\t            )\n   194\t            points.append({\n   19
+5\t                "field": f"{prefix}.has_reason",\n   196\t                "a
+i_value": has_reason,\n   197\t                "expected_type": "boolean",\n   
+198\t                "verify_method": "schema_check",\n   199\t                
+"expected": True,\n   200\t            })\n   201\t\n   202\t    elif agent_typ
+e == "backtest":\n   203\t        adjustments = product_data.get("key_adjustmen
+ts", [])\n   204\t        for idx, adj in enumerate(adjustments):\n   205\t    
+       prefix = f"key_adjustments[{idx}]"\n   206\t            points.append({\
+n   207\t                "field": f"{prefix}.target",\n   208\t                
+"ai_value": adj.get("target"),\n   209\t                "expected_type": "strin
+g",\n   210\t                "verify_method": "schema_check",\n   211\t        
+   })\n   212\t            points.append({\n   213\t                "field": f"
+{prefix}.reason",\n   214\t                "ai_value": adj.get("reason"),\n   2
+15\t                "expected_type": "string",\n   216\t                "verify
+_method": "schema_check",\n   217\t            })\n   218\t        points.appen
+d({\n   219\t            "field": "key_adjustments.count",\n   220\t           
+"ai_value": len(adjustments),\n   221\t            "expected_type": "integer",\
+n   222\t            "verify_method": "schema_check",\n   223\t            "min
+": 1,\n   224\t        })\n   225\t        points.append({\n   226\t           
+"field": "module_scores",\n   227\t            "ai_value": product_data.get("mo
+dule_scores"),\n   228\t            "expected_type": "dict",\n   229\t         
+  "verify_method": "schema_check",\n   230\t        })\n   231\t\n   232\t    r
+eturn points\n   233\t\n   234\t\n   235\tdef _check_data_point(point: Dict[str
+, Any]) -> Optional[str]:\n   236\t    """检查单个数据点，返回错误信息或None。"
+""\n   237\t    value = point.get("ai_value")\n   238\t    verify_method = poin
+t.get("verify_method", "none")\n   239\t    field = point.get("field", "unknown
+")\n   240\t\n   241\t    if verify_method == "none":\n   242\t        return N
+one\n   243\t\n   244\t    if verify_method == "schema_check":\n   245\t       
+# 数量检查\n   246\t        if "min" in point:\n   247\t            try:\n   24
+8\t                if float(value) < float(point["min"]):\n   249\t            
+       return f"{field}: 值 {value} 小于最小要求 {point[\'min\']}"\n   250\t   
+        except (TypeError, ValueError):\n   251\t                return f"{fiel
+d}: 无法解析为数值: {value}"\n   252\t        if "max" in point:\n   253\t     
+      try:\n   254\t                if float(value) > float(point["max"]):\n   
+255\t                    return f"{field}: 值 {value} 超过最大限制 {point[\'max
+\']}"\n   256\t            except (TypeError, ValueError):\n   257\t           
+    return f"{field}: 无法解析为数值: {value}"\n   258\t        if "expected" i
+n point:\n   259\t            if value != point["expected"]:\n   260\t         
+      return f"{field}: 值 {value} 不符合期望 {point[\'expected\']}"\n   261\t 
+      if "allowed" in point:\n   262\t            if value not in point["allowe
+d"]:\n   263\t                return f"{field}: 值 \'{value}\' 不在允许列表 {po
+int[\'allowed\']}"\n   264\t        # 空值检查\n   265\t        if value is Non
+e or (isinstance(value, str) and not value.strip()):\n   266\t            retur
+n f"{field}: 值为空"\n   267\t        # 类型检查\n   268\t        expected_type
+= point.get("expected_type", "")\n   269\t        if expected_type == "object" 
+or expected_type == "dict":\n   270\t            if not isinstance(value, dict)
+:\n   271\t                return f"{field}: 期望为对象，实际为 {type(value).__
+name__}"\n   272\t        elif expected_type == "list":\n   273\t            if
+not isinstance(value, (list, tuple)):\n   274\t                return f"{field}
+: 期望为列表，实际为 {type(value).__name__}"\n   275\t        return None\n   2
+76\t\n   277\t    if verify_method == "pattern":\n   278\t        import re\n  
+279\t        pattern = point.get("pattern", "")\n   280\t        if not value:\
+n   281\t            return f"{field}: 值为空"\n   282\t        if pattern and 
+not re.match(pattern, str(value)):\n   283\t            return f"{field}: 值 \'
+{value}\' 不符合格式要求 {pattern}"\n   284\t        return None\n   285\t\n   
+286\t    if verify_method == "range_check":\n   287\t        try:\n   288\t    
+       v = float(value)\n   289\t            min_v = point.get("min")\n   290\t
+           max_v = point.get("max")\n   291\t            if min_v is not None a
+nd v < min_v:\n   292\t                return f"{field}: 值 {v} 低于范围 [{min_
+v}, {max_v}]"\n   293\t            if max_v is not None and v > max_v:\n   294\
+t                return f"{field}: 值 {v} 超出范围 [{min_v}, {max_v}]"\n   295\
+t        except (TypeError, ValueError):\n   296\t            return f"{field}:
+无法解析为数值: {value}"\n   297\t        return None\n   298\t\n   299\t    # 
+browser_or_search 等需要外部工具的验证，这里只做空值检查\n   300\t    if value 
+is None:\n   301\t        return f"{field}: 值为空（需通过浏览器/搜索核实）"\n 
+ 302\t    return None\n   303\t\n   304\t\n   305\tdef verify_product(product_p
+ath: str, agent_type: str) -> List[str]:\n   306\t    """核实Agent产物，返回错
+误列表。\n   307\t\n   308\t    供Agent在verify阶段调用，自动检查产物内容质量。
+\n   309\t    用法：\n   310\t        errors = verify_product("data/products/ma
+cro_2026-05-12.json", "macro")\n   311\t        if errors:\n   312\t           
+print("需要修复的问题:")\n   313\t            for e in errors: print(f"  - {e}"
+)\n   314\t    """\n   315\t    errors: List[str] = []\n   316\t    path = Path
+(product_path)\n   317\t    if not path.exists():\n   318\t        errors.appen
+d(f"产物文件不存在: {product_path}")\n   319\t        return errors\n   320\t\n
+  321\t    try:\n   322\t        data = json.loads(path.read_text(encoding="utf
+-8"))\n   323\t    except Exception as exc:\n   324\t        errors.append(f"产
+物解析失败: {exc}")\n   325\t        return errors\n   326\t\n   327\t    # 先
+跑Schema校验\n   328\t    try:\n   329\t        from agent_runtime.schemas impo
+rt validate_product\n   330\t        schema_errors = validate_product(data, age
+nt_type)\n   331\t        # 过滤掉内容错误（本函数处理），保留Schema错误\n   33
+2\t        schema_errors = [e for e in schema_errors if e.startswith("[Schema]"
+) or "必填字段" in e or "产物" in e]\n   333\t        errors.extend(schema_erro
+rs)\n   334\t    except Exception:\n   335\t        pass\n   336\t\n   337\t   
+# 提取并检查可验证数据点\n   338\t    points = extract_verifiable_data(data, ag
+ent_type)\n   339\t    for point in points:\n   340\t        err = _check_data_
+point(point)\n   341\t        if err:\n   342\t            errors.append(f"[内
+容] {err}")\n   343\t\n   344\t    # 反馈文件处理提示\n   345\t    if errors:\n
+  346\t        feedback_path = path.parent.parent / "inputs" / f"validation_fee
+dback_{agent_type}_{data.get(\'analysis_date\', \'unknown\')}.json"\n   347\t  
+     if feedback_path.exists():\n   348\t            errors.append(f"提示: orch
+estrator已写入反馈文件 {feedback_path.name}，请读取并修复")\n   349\t\n   350\t
+   return errors\n   351\t\n   352\t\n   353\tdef save_verified_data(\n   354\t
+   verified_items: List[Dict[str, Any]],\n   355\t    context: Any,\n   356\t  
+ analysis_date: Optional[str] = None,\n   357\t) -> List[str]:\n   358\t    """
+将通过浏览器/搜索核实后的准确数据保存到指标仓库。\n   359\t\n   360\t    参数：
+\n   361\t        verified_items: 核实后的数据项列表，每项包含：\n   362\t     
+      {\n   363\t                "indicator_type": "stock_hist" | "sector_hist"
+| "macro_cpi" | ...,\n   364\t                "indicator_key": "000001" 或 "半
+导体",\n   365\t                "data": { ... },  # 核实后的数据\n   366\t     
+          "source": "browser_verified" | "search_verified",\n   367\t          
+     "is_realtime": False,\n   368\t            }\n   369\t        context: Pro
+cessContext 实例\n   370\t        analysis_date: 数据日期，默认从context获取\n 
+ 371\t\n   372\t    返回保存成功的键列表。\n   373\t    """\n   374\t    saved:
+List[str] = []\n   375\t    data_date = analysis_date or (context.analysis_date
+if context else "")\n   376\t    if not data_date:\n   377\t        return save
+d\n   378\t\n   379\t    for item in verified_items:\n   380\t        try:\n   
+381\t            indicator_type = item.get("indicator_type", "")\n   382\t     
+      indicator_key = item.get("indicator_key", "")\n   383\t            data =
+item.get("data", {})\n   384\t            source = item.get("source", "verified
+")\n   385\t            is_realtime = item.get("is_realtime", False)\n   386\t\
+n   387\t            if not indicator_type or not indicator_key:\n   388\t     
+          continue\n   389\t\n   390\t            context.write_indicator(\n   
+391\t                indicator_type=indicator_type,\n   392\t                da
+ta_date=data_date,\n   393\t                indicator_key=indicator_key,\n   39
+4\t                data=data,\n   395\t                source=source,\n   396\t
+               is_realtime=is_realtime,\n   397\t            )\n   398\t       
+    saved.append(f"{indicator_type}/{indicator_key}")\n   399\t        except E
+xception as exc:\n   400\t            saved.append(f"ERROR: {exc}")\n   401\t\n
+  402\t    return saved\n   403\t\n   404\t\n   405\tdef generate_fix_instructi
+ons(errors: List[str], agent_type: str) -> str:\n   406\t    """根据错误列表生
+成修复指导文本。"""\n   407\t    if not errors:\n   408\t        return "产物校
+验通过，无需修复。"\n   409\t\n   410\t    lines = [f"你的产物存在 {len(errors)
+} 个问题，请按以下指导修复：", ""]\n   411\t    for idx, err in enumerate(error
+s, 1):\n   412\t        lines.append(f"{idx}. {err}")\n   413\t    lines.append
+("")\n   414\t    lines.append("修复步骤：")\n   415\t    lines.append("1. 用 R
+eadFile 读取当前产物文件")\n   416\t    lines.append("2. 根据上述错误列表逐项修
+复")\n   417\t    lines.append("3. 修复后重新写入产物")\n   418\t    lines.appe
+nd("4. 运行 verify_product() 确认通过")\n   419\t    lines.append("5. 通过浏览
+器/SearchWeb核实关键数据，调用 save_verified_data() 保存准确数据")\n   420\t   
+return "\\n".join(lines)\n   421\t\n   422\t\n   423\tif __name__ == "__main__"
+:\n   424\t    import sys\n   425\t\n   426\t    if len(sys.argv) < 3:\n   427\
+t        print("Usage: python -m agent_runtime.verification <product_path> <age
+nt_type>")\n   428\t        sys.exit(1)\n   429\t\n   430\t    path = sys.argv[
+1]\n   431\t    agent = sys.argv[2]\n   432\t    errs = verify_product(path, ag
+ent)\n   433\t    if errs:\n   434\t        print("校验失败:")\n   435\t       
+for e in errs:\n   436\t            print(f"  - {e}")\n   437\t        sys.exit
+(1)\n   438\t    else:\n   439\t        print("校验通过")\n   440\t        sys.
+exit(0)\n',
+        message='440 lines read from file starting from line 1. Total lines in 
+file: 440. End of file reached.',
+        display=[],
+        extras=None
+    )
+)
+ToolCallPart(arguments_part='StockAI\\\\analysis\\" /b 2>nul"}')
+StatusUpdate(
+    context_usage=0.16884994506835938,
+    context_tokens=44263,
+    max_context_tokens=262144,
+    token_usage=TokenUsage(
+        input_other=8679,
+        output=243,
+        input_cache_read=35584,
+        input_cache_creation=0
+    ),
+    message_id='chatcmpl-FBMN1OY5F1X85I6V0ZbMOl8q',
+    plan_mode=False,
+    mcp_status=None
+)
+ToolResult(
+    tool_call_id='tool_I54tOJqlNGCe1EsOeW3Cq8rk',
+    return_value=ToolReturnValue(
+        is_error=True,
+        output='D\\:\\\\StockAI\\\\analysis:\n__init__.py\t\t    fundamental.py
+\t   ultimate_strategy.py\n__pycache__\t\t    policy_expectation.py\ndaily_anal
+ysis_pipeline.py  trading_calendar.py\n',
+        message='Command failed with exit code: 2.',
+        display=[
+            BriefDisplayBlock(type='brief', text='Failed with exit code: 2')
+        ],
+        extras=None
+    )
+)
+StepBegin(n=6)
+ThinkPart(
+    type='think',
+    think='好的，我已经获取了足够的信息来完成研究阶段。让我总结一下关键信息：\n
+\n1. **分析日期**：2026-05-12\n2. **宏观输入**：偏空，position_coefficient 0.3\
+n3. **市场概况**（来自宏观产物）：\n   - 上证收跌1.52%至4177点（前日大涨后正常
+回调）\n   - 创业板跌2.16%\n   - 沪深300跌1.68%，中证500跌2.78%\n   - 成交活跃
+，量比1.14\n   - 涨停55家/跌停17家\n   - 融资余额28212亿元\n4. **akshare 状态**
+：网络问题严重，board_hist_fetch_failed 183次，board_list_fetch_failed 13次，fu
+nd_flow_fetch_failed 13次\n5. **架构**：必须采用 "AI 推理为主 + 浏览器/搜索双层
+核实"\n6. **产物Schema要求**：\n   - SECTOR_SCHEMA 要求：analysis_date, agent, 
+stage, data_gaps, sectors, macro_input\n   - sectors 数组每个元素需要：sector, 
+today_pct, launch_days, cumulative_10d, turnover, vol_ratio, up_ratio, net_flow
+, score, recommendation\n   - 五维评分字段：momentum_score, fund_flow_score, va
+luation_score, policy_score, technical_score\n   - excluded 数组\n   - macro_in
+put 必须包含 rating 和 position_coefficient\n\n7. **筛选逻辑**：\n   - 涨幅 1.5
+%~4% → 80~100分；>5% 直接排除；4%~5% → 50分\n   - 宏观偏空时：涨幅门槛提高至2%
+，且4%~5%区间也直接排除\n   - 量比 1.5~3.0 → 100分；>3.0 → 70分\n   - 资金净流
+入为正 → 80~100分\n   - 启动第1~2天 → 100分；第3天 → 70分；第4~5天 → 30分；≥6天
+或10日累涨>15% → 0分（排除）\n   - 综合分 ≥ 60 才进入候选；维度4=0分直接排除\n\
+n现在让我注册 research 阶段，然后设置 todo list 进入 plan 阶段。\n\n考虑到今天
+是2026-05-12，市场大跌（上证-1.52%，创业板-2.16%）， macro 评级偏空。在这种环境
+下，强势板块应该是那些跌幅较小甚至逆势上涨的板块。\n\n但由于akshare网络不可用，
+我需要：\n1. 先用AI推理给出板块分析\n2. 用浏览器/搜索核实关键数据点\n3. 写入产
+物并校验\n\n让我开始执行五阶段工作流。\n\n实际上，我先尝试运行 service.py 看看 
+akshare 是否真的不可用。如果不可用，我再走AI推理+浏览器核实的路径。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_XqdrslWrCzubKugeb8fuc8i9',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "cd D:\\\\StockAI && python -c \\"import akshare
+as ak; df = ak.stock_board_industry_name_em(); print(df.head())\\" 2>&1 | head 
+-20", "timeout": 30}'
+    ),
+    extras=None
+)
+StatusUpdate(
+    context_usage=0.22103118896484375,
+    context_tokens=57942,
+    max_context_tokens=262144,
+    token_usage=TokenUsage(
+        input_other=13910,
+        output=678,
+        input_cache_read=44032,
+        input_cache_creation=0
+    ),
+    message_id='chatcmpl-EdeHY3RiJnyZP4qsGSQnVWeh',
+    plan_mode=False,
+    mcp_status=None
+)
+ToolResult(
+    tool_call_id='tool_XqdrslWrCzubKugeb8fuc8i9',
+    return_value=ToolReturnValue(
+        is_error=False,
+        output='Traceback (most recent call last):\r\n  File "E:\\Users\\MSN\\a
+naconda3\\lib\\site-packages\\urllib3\\connectionpool.py", line 715, in urlopen
+\r\n    httplib_response = self._make_request(\r\n  File "E:\\Users\\MSN\\anaco
+nda3\\lib\\site-packages\\urllib3\\connectionpool.py", line 467, in _make_reque
+st\r\n    six.raise_from(e, None)\r\n  File "<string>", line 3, in raise_from\r
+\n  File "E:\\Users\\MSN\\anaconda3\\lib\\site-packages\\urllib3\\connectionpoo
+l.py", line 462, in _make_request\r\n    httplib_response = conn.getresponse()\
+r\n  File "E:\\Users\\MSN\\anaconda3\\lib\\http\\client.py", line 1377, in getr
+esponse\r\n    response.begin()\r\n  File "E:\\Users\\MSN\\anaconda3\\lib\\http
+\\client.py", line 320, in begin\r\n    version, status, reason = self._read_st
+atus()\r\n  File "E:\\Users\\MSN\\anaconda3\\lib\\http\\client.py", line 289, i
+n _read_status\r\n    raise RemoteDisconnected("Remote end closed connection wi
+thout"\r\nhttp.client.RemoteDisconnected: Remote end closed connection without 
+response\r\n\r\nDuring handling of the above exception, another exception occur
+red:\r\n\r\nTraceback (most recent call last):\r\n  File "E:\\Users\\MSN\\anaco
+nda3\\lib\\site-packages\\requests\\adapters.py", line 486, in send\r\n',
+        message='Command executed successfully.',
+        display=[],
+        extras=None
+    )
+)
+StepBegin(n=7)
+ThinkPart(
+    type='think',
+    think='akshare 确实不可用（RemoteDisconnected）。这与重复错误手册的记录一致
+。我需要采用 "AI 推理为主 + 浏览器/搜索双层核实" 的架构。\n\n让我现在：\n1. 注
+册 research 阶段\n2. 设置 todo list 进入 plan 阶段\n3. 基于AI推理生成板块分析\n
+4. 用浏览器核实关键数据点\n5. 写入产物并校验\n\n首先，我需要基于模型知识推断202
+6-05-12的市场板块情况。注意：2026-05-12 是未来的日期，我的知识截止在较早的时间
+。但我可以基于宏观产物提供的市场环境进行合理推断。\n\n从宏观产物可知：\n- 2026-
+05-12 上证收跌1.52%至4177点\n- 创业板跌2.16%\n- 沪深300跌1.68%，中证500跌2.78%\
+n- 成交活跃，量比1.14\n- 涨停55家/跌停17家\n- 宏观环境：PPI大幅回升+2.8%，经济
+复苏确认\n- 外部流动性偏紧，北向净流出\n\n在这种"大涨次日回调"的市场环境下：\n1
+. 大多数板块会随大盘下跌\n2. 少数防御性板块可能逆势抗跌或微涨\n3. 前日强势的板
+块可能出现分化\n\n我需要基于这种市场环境，推断出可能的强势板块。然后使用浏览器
+去东方财富核实。\n\n让我先注册 workflow stage，设置 todo list。\n\n但是，等等——
+作为AI模型，我无法准确知道2026-05-12具体哪些板块涨跌。不过我可以基于以下逻辑进
+行推断：\n- 经济复苏确认（PPI回升）利好周期股、制造业\n- 但当日市场大跌，所以只
+有少数板块能逆势\n- 防御性板块（银行、公用事业、电力）通常在市场下跌时抗跌\n- 
+前日大涨的科技股可能回调\n\n让我用浏览器访问东方财富板块页面来获取实际数据。这
+是关键的核实步骤。\n\n先注册 research 和 plan 阶段，然后并行启动浏览器获取数据
+和搜索。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_oXeDMatSKeC5u8hzx7fXpcew',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "cd D:\\\\StockAI && python -c \\"\\nfrom agent_
+runtime.analysis_logging import ProcessContext\\ncontext = ProcessContext(analy
+sis_date=\'2026-05-12\', task_name=\'sector_scout\')\\ncontext.register_workflo
+w_stage(\'research\', {\'macro_rating\': \'偏空\', \'position_coefficient\': 0.
+3, \'akshare_status\': \'failed\', \'strategy\': \'ai_inference_plus_browser_ve
+rify\'})\\nprint(\'research registered\')\\nprint(context.get_workflow_report()
+)\\n\\""}'
+    ),
+    extras=None
+)
+StatusUpdate(
+    context_usage=0.22494888305664062,
+    context_tokens=58969,
+    max_context_tokens=262144,
+    token_usage=TokenUsage(
+        input_other=1113,
+        output=549,
+        input_cache_read=57856,
+        input_cache_creation=0
+    ),
+    message_id='chatcmpl-NiabJlBhtLDOdJD4dVelAuJG',
+    plan_mode=False,
+    mcp_status=None
+)
+ToolResult(
+    tool_call_id='tool_oXeDMatSKeC5u8hzx7fXpcew',
+    return_value=ToolReturnValue(
+        is_error=False,
+        output="research registered\r\n{'workflow_stages': {'research': {'regis
+tered_at': '2026-05-14T21:59:19.210777', 'payload': {ToolResult(
+    tool_call_id='tool_oXeDMatSKeC5u8hzx7fXpcew',
+    return_value=ToolReturnValue(
+        is_error=False,
+        output="research registered\r\n{'workflow_stages': {'research': {'regis
+
+To resume this session: kimi -r b490b307-6a28-48e5-b839-bfd9573c87fb
+'gbk' codec can't encode character '\u01ab' in position 17: illegal multibyte sequence
+See logs: C:\Users\MSN\.kimi\logs\kimi.log
+Run with --debug for full traceback, or run kimi export to share diagnostics.
+tered_at': '2026-05-14T21:59:19.210777', 'payload': {

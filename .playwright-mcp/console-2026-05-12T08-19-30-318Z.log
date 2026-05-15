@@ -1,0 +1,35 @@
+[     281ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     788ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     793ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     880ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssz399006&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778573971197_qfjvdap24xs @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1068ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1069ms] [LOG] tempData {data: Array(20), stockbar_code: zssz399006, view_more_url: http://guba.eastmoney.com/list,zssz399006.html, view_more_url_f: http://guba.eastmoney.com/list,zssz399006,f.html, view_more_ba_name: 创业板指} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1069ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1071ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1072ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1073ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1073ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1074ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1074ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1075ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1075ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1075ms] [LOG] post_title:A股退市新规大变局，牢记三招远离踩雷。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:A股：高位震荡为哪般，调整结束了吗，明天大盘，能 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:百万账户满仓迎暴跌的第102个交易日 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:今天，光模块领涨。今天，我继续加仓光模板 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:五月还剩大半，成交额比去年四五月已增长超50%， reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:机器人大军，高端装备航空发动机。巨轮智能0020 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:潜在的百倍大牛股：人形机器人方向：随着技术的进步 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:短线之路第二站（双杰电气） reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:午后大盘风云走向｜金蝶展翅待风云，震荡之后蕴新机 reply:71 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:大盘没问题，赚钱效应需观察两点 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:★★★超级长线10倍市盈率投资股（收藏好） reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1076ms] [LOG] post_title:暴富暴美暴富冲，全民暴富冲，再无穷人 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:商业航天大调整，怎么办？ reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:马上上4000元了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:实盘净值翻倍！沪指5178不远了！？ reply:21 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:概念就是个坑 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:我算是整明白了，指数涨，我的票不涨，指数不涨，我 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:这次牛市的目的是什么还不懂吗？第一是让存款从银行 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:指数拉红，涨跌比1:3，真是 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1077ms] [LOG] post_title:与你无关的所谓繁华，也许正是你苦难的根源。 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

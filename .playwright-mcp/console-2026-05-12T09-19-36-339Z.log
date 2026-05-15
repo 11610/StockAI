@@ -1,0 +1,36 @@
+[     540ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     862ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     864ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     905ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000001&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778577577244_13sxbsa2zw7a @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1191ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1192ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000001, view_more_url: http://guba.eastmoney.com/list,zssh000001.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000001,f.html, view_more_ba_name: 上证指数} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1192ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1194ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1194ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1194ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1195ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1195ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1195ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1196ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1196ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1196ms] [LOG] post_title:买了芯片和半导体的，这辈子都可能出不来了，还好不 reply:15 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1196ms] [LOG] post_title:开始日期：26年1月1日；初始资金：68万；今日 reply:195 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1196ms] [LOG] post_title:标普500预测验证结果•预测点位：7422点（5 reply:11 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1196ms] [LOG] post_title:这是什么牛？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:涨的时候，都是一些500元以上的高价大盘垃圾股涨 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:以前钟于小黄油拿铁，现在偏爱橙C美式，爱情是流动 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:大盘收4200点就没有原因看空理由。明天资金就会 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:上涨趋势大跌爆买，趋势不拐头不下车 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:【5月13日上证指数预测】还有一次小级别回踩 reply:11 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:卖在疯狂，买在无人问津。现在有多疯狂。最后就走多 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:一杯浓香分天下，双雄逐鹿定王位 reply:22 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:再来说说超短线，哪怕今明两天回调，在15（18） reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:可转债：T+0刺激但是收获有待提升！ reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:要崩就赶紧崩吧！反正涨到了4200也还是在亏钱。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:指数碰4250是短期顶部 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:美丽国又要开始搞事啊 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:拉尾盘，基本确认是主力短期出货 reply:26 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:每天三四千家下跌是常态，三四千家上涨是稀有 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:开始日期：26年1月1日；初始资金：80万；今日 reply:99 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1197ms] [LOG] post_title:接下来成交额是关注点 reply:12 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[   22462ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=0&end=20500101&lmt=120:0

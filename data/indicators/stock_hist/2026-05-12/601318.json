@@ -1,0 +1,15 @@
+{
+  "data": {
+    "close_est": 57.2,
+    "pe_est": 9.2,
+    "pb_est": 0.92
+  },
+  "meta": {
+    "source": "browser_verified",
+    "is_realtime": false,
+    "fetched_at": "2026-05-14T22:12:29.145406",
+    "run_id": "stock_picker_221229_0eee",
+    "task_name": "stock_picker",
+    "data_hash": "eb91f34080074779"
+  }
+}

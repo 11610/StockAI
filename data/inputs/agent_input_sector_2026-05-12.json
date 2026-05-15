@@ -1,0 +1,13 @@
+{
+  "analysis_date": "2026-05-12",
+  "task": "sector_scan",
+  "output_file": "D:\\StockAI\\data\\products\\sector_2026-05-12.json",
+  "macro_rating": "偏空",
+  "instructions": "扫描A股强势板块，五维评分过滤接盘风险。",
+  "data_sources": [
+    "ai_inference",
+    "browser_verified",
+    "search_verified"
+  ],
+  "rate_limit_seconds": 2
+}

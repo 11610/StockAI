@@ -1,0 +1,35 @@
+[     445ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1066ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1070ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1129ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000905&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778766631024_p7jmshfog6m @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1448ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1449ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000905, view_more_url: http://guba.eastmoney.com/list,zssh000905.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000905,f.html, view_more_ba_name: 中证500} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1450ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1452ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1454ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1455ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1455ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1456ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1457ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1457ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1458ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1458ms] [LOG] post_title:发现一个主动基金的秘密~2026年5月11日 市 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:27年到9000.10000的可能性相当大了 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:麻酱的谜之自信 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:麻酱的迷之自信没了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:散户基本进场，主力今天正式出货了！ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:个人养老金买了3年了，我全仓买进了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:突破之前的高点就果断做多 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:市场拒绝调整，继续做多？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:英伟达确认黄仁勋随同特朗普访华 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1459ms] [LOG] post_title:5月13日 昨天的光比较暗 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:太顽强了，就是跌不下去 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:现在是牛市吗？我买的场外基金，适合定投还是做波段 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:$中证500(SH000905)$ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:诶，话说涨了这么多，真的没问题吗？麻酱现在其实有 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:接着奏乐接着舞，享受泡沫，只要不放量大跌，不要怕 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:做做多主力真坏！！利用上下节点变盘。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:中东传来特大利好消息，战争基本结束。抓紧买入。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:一定会拉出新高，再砸盘才会有人接！！！三重顶，极 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:今天拉垮的很，没劲了。。。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1460ms] [LOG] post_title:佩服佩服，创了2015年到现在近12年的新高，走 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

@@ -1,0 +1,2376 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - iframe [ref=e4]:
+      - link [ref=f42e3] [cursor=pointer]:
+        - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=1082&ci=1&or=3841&l=16129&bg=16129&b=18445&u=https%3A%2F%2Fzqhd.eastmoney.com%2Findex.html%3Fad_id%3Dwebtg_hskh_act_gbzwy1tz_01_01_01_0
+        - img [ref=f42e4]
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "财经" [ref=e8] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/
+      - listitem [ref=e10]:
+        - link "焦点" [ref=e11] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/yaowen.html
+      - listitem [ref=e13]:
+        - link "股票" [ref=e14] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/
+      - listitem [ref=e16]:
+        - link "新股" [ref=e18] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/newstock.html
+      - listitem [ref=e20]:
+        - link "期指" [ref=e21] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/gzqh.html
+      - listitem [ref=e23]:
+        - link "期权" [ref=e24] [cursor=pointer]:
+          - /url: //option.eastmoney.com/
+      - listitem [ref=e26]:
+        - link "行情" [ref=e28] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/flash/sz300059.html
+      - listitem [ref=e30]:
+        - link "数据" [ref=e31] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e33]:
+        - link "全球" [ref=e34] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/global.html
+      - listitem [ref=e36]:
+        - link "美股" [ref=e37] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/america.html
+      - listitem [ref=e39]:
+        - link "港股" [ref=e40] [cursor=pointer]:
+          - /url: //hk.eastmoney.com/
+      - listitem [ref=e42]:
+        - link "期货" [ref=e43] [cursor=pointer]:
+          - /url: //futures.eastmoney.com/
+      - listitem [ref=e45]:
+        - link "外汇" [ref=e46] [cursor=pointer]:
+          - /url: //forex.eastmoney.com/
+      - listitem [ref=e48]:
+        - link "黄金" [ref=e49] [cursor=pointer]:
+          - /url: //gold.eastmoney.com
+      - listitem [ref=e51]:
+        - link "银行" [ref=e52] [cursor=pointer]:
+          - /url: //bank.eastmoney.com/
+      - listitem [ref=e54]:
+        - link "基金" [ref=e55] [cursor=pointer]:
+          - /url: //www.1234567.com.cn/
+      - listitem [ref=e57]:
+        - link "理财" [ref=e58] [cursor=pointer]:
+          - /url: //money.eastmoney.com/
+      - listitem [ref=e60]:
+        - link "保险" [ref=e61] [cursor=pointer]:
+          - /url: //insurance.eastmoney.com/
+      - listitem [ref=e63]:
+        - link "债券" [ref=e64] [cursor=pointer]:
+          - /url: //bond.eastmoney.com/
+      - listitem [ref=e66]:
+        - link "视频" [ref=e67] [cursor=pointer]:
+          - /url: //video.eastmoney.com/
+      - listitem [ref=e69]:
+        - link "股吧" [ref=e71] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/
+      - listitem [ref=e73]:
+        - link "基金吧" [ref=e74] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/jj.html
+      - listitem [ref=e76]:
+        - link "博客" [ref=e77] [cursor=pointer]:
+          - /url: //blog.eastmoney.com/
+      - listitem [ref=e79]:
+        - link "搜索" [ref=e80] [cursor=pointer]:
+          - /url: //so.eastmoney.com/
+    - iframe [ref=e82]:
+      - link [ref=f41e3] [cursor=pointer]:
+        - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=28&c=1312&ci=1&or=47&l=13091&bg=13091&b=18697&u=https%3A%2F%2Fchoice.eastmoney.com%2Fterminal
+        - img [ref=f41e4]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - link [ref=e85] [cursor=pointer]:
+          - /url: //www.eastmoney.com/
+        - link "数据中心" [ref=e86] [cursor=pointer]:
+          - /url: /center/
+      - generic [ref=e87]:
+        - link "全球财经快讯" [ref=e89] [cursor=pointer]:
+          - /url: //kuaixun.eastmoney.com/
+          - generic [ref=e90]: 全球财经快讯
+        - link "行情中心" [ref=e92] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+          - generic [ref=e93]: 行情中心
+        - link "Choice数据" [ref=e95] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_sjzx_website_01_01_01_0
+          - generic [ref=e96]: Choice数据
+        - link "妙想大模型" [ref=e98] [cursor=pointer]:
+          - /url: //ai.eastmoney.com/miaoxiang/?adid=web_mx_sjzx_website_02_01_01_0
+          - generic [ref=e99]: 妙想大模型
+      - generic [ref=e101]:
+        - generic [ref=e102]: "1"
+        - textbox "输代码、名称或简拼" [ref=e103]
+        - button "搜索" [ref=e104] [cursor=pointer]
+    - list [ref=e106]:
+      - listitem [ref=e107]:
+        - link "特色" [ref=e108] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/center/
+        - link "龙虎榜单" [ref=e109] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/stock/lhb.html
+        - link "融资融券" [ref=e110] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/rzrq/
+        - link "股权质押" [ref=e111] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/gpzy/
+        - link "大宗交易" [ref=e112] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/dzjy/default.html
+        - link "机构调研" [ref=e113] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/jgdy/
+        - link "期指持仓" [ref=e114] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/IF/Data/Contract.html?va=IF
+        - link "公告大全" [ref=e115] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/notices/
+        - link "条件选股" [ref=e116] [cursor=pointer]:
+          - /url: https://xuangu.eastmoney.com/
+      - listitem [ref=e117]:
+        - link "财报" [ref=e118] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "业绩报表" [ref=e119] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "最新预告" [ref=e120] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/yjyg.html
+        - link "分红送配" [ref=e121] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/yjfp/
+      - listitem [ref=e122]:
+        - link "研报" [ref=e123] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/
+        - link "个股研报" [ref=e124] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/stock.jshtml
+        - link "行业研报" [ref=e125] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/industry.jshtml
+        - link "盈利预测" [ref=e126] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/profitforecast.jshtml
+      - listitem [ref=e127]:
+        - link "新股" [ref=e128] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/
+        - link "新股申购" [ref=e129] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/default.html
+        - link "新股日历" [ref=e130] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/calendar.html
+        - link "新股上会" [ref=e131] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/gh/default.html
+      - listitem [ref=e132]:
+        - link "资金" [ref=e133] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/
+        - link "大盘资金" [ref=e134] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/dpzjlx.html
+        - link "个股资金" [ref=e135] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/detail.html
+        - link "板块资金" [ref=e136] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bkzj/
+        - link "沪 港 通" [ref=e137] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/hsgt/hsgtV2.html
+      - listitem [ref=e138]:
+        - link "基金" [ref=e139] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/
+        - link "基金净值" [ref=e140] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/fund.html
+        - link "基金定投" [ref=e141] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/dingtou/syph_yndt.html
+        - link "基金排行" [ref=e142] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/fundranking.html
+      - listitem [ref=e143]:
+        - link "经济" [ref=e144] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "CPI" [ref=e145] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "PPI" [ref=e146] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/ppi.html
+        - link "PMI" [ref=e147] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/pmi.html
+        - link "GDP" [ref=e148] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/gdp.html
+        - link "LPR" [ref=e149] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/cjsj/globalRateLPR.html
+        - link "房价" [ref=e150] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/newhouse.html
+    - generic [ref=e151]:
+      - link "行情中心" [ref=e154] [cursor=pointer]:
+        - /url: //quote.eastmoney.com/center/
+      - generic [ref=e155]:
+        - link "指数" [ref=e156] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=654
+        - text: "|"
+        - link "期指" [ref=e157] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=655
+        - text: "|"
+        - link "期权" [ref=e158] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=3646
+        - text: "|"
+        - link "个股" [ref=e159] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=656
+        - text: "|"
+        - link "板块" [ref=e160] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=657
+        - text: "|"
+        - link "排行" [ref=e161] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=658
+        - text: "|"
+        - link "新股" [ref=e162] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=660
+        - text: "|"
+        - link "基金" [ref=e163] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=661
+        - text: "|"
+        - link "港股" [ref=e164] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=663
+        - text: "|"
+        - link "美股" [ref=e165] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=665
+        - text: "|"
+        - link "期货" [ref=e166] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=666
+        - text: "|"
+        - link "外汇" [ref=e167] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=667
+        - text: "|"
+        - link "黄金" [ref=e168] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=668
+        - text: "|"
+        - link "自选股" [ref=e169] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=669
+        - text: "|"
+        - link "自选基金" [ref=e170] [cursor=pointer]:
+          - /url: //favor.fund.eastmoney.com/
+    - generic:
+      - generic [ref=e172]:
+        - generic [ref=e173]: 全景图
+        - generic [ref=e174] [cursor=pointer]: 首页
+        - generic [ref=e176]: 我的数据
+        - list [ref=e179]:
+          - listitem [ref=e180]:
+            - link "热门数据" [ref=e181] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e183]: 热门数据
+          - listitem [ref=e185]:
+            - link "资金流向" [ref=e186] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/zjlx/
+              - generic [ref=e188]: 资金流向
+          - listitem [ref=e190]:
+            - link "特色数据" [ref=e191] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/stock/lhb.html
+              - generic [ref=e193]: 特色数据
+          - listitem [ref=e195]:
+            - link "新股数据" [ref=e196] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/xg/
+              - generic [ref=e198]: 新股数据
+          - listitem [ref=e200]:
+            - link "沪深港通" [ref=e201] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/hsgt/index.html
+              - generic [ref=e203]: 沪深港通
+          - listitem [ref=e205]:
+            - link "公告大全" [ref=e206] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/notices/
+              - generic [ref=e208]: 公告大全
+          - listitem [ref=e210]:
+            - link "研究报告" [ref=e211] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/report/
+              - generic [ref=e213]: 研究报告
+          - listitem [ref=e215]:
+            - link "年报季报" [ref=e216] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/bbsj/
+              - generic [ref=e218]: 年报季报
+          - listitem [ref=e220]:
+            - link "股东股本" [ref=e221] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/gdfx/
+              - generic [ref=e223]: 股东股本
+          - listitem [ref=e225]:
+            - link "期货期权" [ref=e226] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/futures/sh/data.html
+              - generic [ref=e228]: 期货期权
+          - listitem [ref=e230]:
+            - link "经济数据" [ref=e231] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/cjsj/cpi.html
+              - generic [ref=e233]: 经济数据
+          - listitem [ref=e235]:
+            - link "基金数据" [ref=e236] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/data/
+              - generic [ref=e238]: 基金数据
+      - generic [ref=e240]:
+        - generic [ref=e242]:
+          - link "东方财富网" [ref=e243] [cursor=pointer]:
+            - /url: //www.eastmoney.com/
+          - text: ">"
+          - link "数据中心" [ref=e244] [cursor=pointer]:
+            - /url: /center/
+          - text: "> 融资融券"
+        - generic [ref=e245]:
+          - generic [ref=e248]: 融资融券数据全览
+          - generic [ref=e250]:
+            - generic [ref=e251]: 证券融资融券数据：
+            - generic [ref=e252]:
+              - textbox "输代码、名称或简拼" [ref=e253]
+              - button "查询" [ref=e254] [cursor=pointer]
+        - generic [ref=e255]:
+          - list:
+            - listitem [ref=e256] [cursor=pointer]: 全部
+            - listitem [ref=e257] [cursor=pointer]: 沪市
+            - listitem [ref=e258] [cursor=pointer]: 深市
+            - listitem [ref=e259] [cursor=pointer]: 京市
+        - generic [ref=e260]:
+          - text: 区间排行：
+          - list [ref=e261]:
+            - listitem [ref=e262]: 1日
+            - listitem [ref=e264] [cursor=pointer]: 3日
+            - listitem [ref=e265] [cursor=pointer]: 5日
+            - listitem [ref=e266] [cursor=pointer]: 10日
+        - generic [ref=e271]:
+          - link "市场交易总量" [ref=e273] [cursor=pointer]:
+            - /url: /rzrq/total.html
+          - link "更多>>" [ref=e275] [cursor=pointer]:
+            - /url: /rzrq/total.html
+        - generic [ref=e276]:
+          - text: 区间排行：
+          - list [ref=e277]:
+            - listitem [ref=e278]: 1日
+            - listitem [ref=e280] [cursor=pointer]:
+              - link "3日" [ref=e281]:
+                - /url: /rzrq/total/all.3.html
+            - listitem [ref=e282] [cursor=pointer]:
+              - link "5日" [ref=e283]:
+                - /url: /rzrq/total/all.5.html
+            - listitem [ref=e284] [cursor=pointer]:
+              - link "10日" [ref=e285]:
+                - /url: /rzrq/total/all.10.html
+        - generic [ref=e286]:
+          - table [ref=e289]:
+            - rowgroup [ref=e290]:
+              - row "交易日期 融资余额（元） 融资买入额（元） 融券余额（元） 融资融券余额（元）" [ref=e291]:
+                - columnheader "交易日期" [ref=e292]
+                - columnheader "融资余额（元）" [ref=e293]
+                - columnheader "融资买入额（元）" [ref=e294]
+                - columnheader "融券余额（元）" [ref=e295]
+                - columnheader "融资融券余额（元）" [ref=e296]
+              - row "沪市 深市 京市 全部 沪市 深市 京市 全部 沪市 深市 京市 全部 沪市 深市 京市 全部" [ref=e297]:
+                - columnheader "沪市" [ref=e298]
+                - columnheader "深市" [ref=e299]
+                - columnheader "京市" [ref=e300]
+                - columnheader "全部" [ref=e301]
+                - columnheader "沪市" [ref=e302]
+                - columnheader "深市" [ref=e303]
+                - columnheader "京市" [ref=e304]
+                - columnheader "全部" [ref=e305]
+                - columnheader "沪市" [ref=e306]
+                - columnheader "深市" [ref=e307]
+                - columnheader "京市" [ref=e308]
+                - columnheader "全部" [ref=e309]
+                - columnheader "沪市" [ref=e310]
+                - columnheader "深市" [ref=e311]
+                - columnheader "京市" [ref=e312]
+                - columnheader "全部" [ref=e313]
+            - rowgroup [ref=e314]:
+              - row "2026-05-11 14326亿 13715亿 89.56亿 28130亿 1795亿 1941亿 12.60亿 3749亿 136.5亿 71.74亿 78.66万 208.2亿 14462亿 13787亿 89.57亿 28339亿" [ref=e315]:
+                - cell "2026-05-11" [ref=e316]
+                - cell "14326亿" [ref=e317]
+                - cell "13715亿" [ref=e318]
+                - cell "89.56亿" [ref=e319]
+                - cell "28130亿" [ref=e320]
+                - cell "1795亿" [ref=e321]
+                - cell "1941亿" [ref=e322]
+                - cell "12.60亿" [ref=e323]
+                - cell "3749亿" [ref=e324]
+                - cell "136.5亿" [ref=e325]
+                - cell "71.74亿" [ref=e326]
+                - cell "78.66万" [ref=e327]
+                - cell "208.2亿" [ref=e328]
+                - cell "14462亿" [ref=e329]
+                - cell "13787亿" [ref=e330]
+                - cell "89.57亿" [ref=e331]
+                - cell "28339亿" [ref=e332]
+              - row "2026-05-08 14167亿 13568亿 87.94亿 27823亿 1442亿 1622亿 12.59亿 3076亿 132.3亿 69.52亿 63.63万 201.8亿 14299亿 13638亿 87.95亿 28025亿" [ref=e333]:
+                - cell "2026-05-08" [ref=e334]
+                - cell "14167亿" [ref=e335]
+                - cell "13568亿" [ref=e336]
+                - cell "87.94亿" [ref=e337]
+                - cell "27823亿" [ref=e338]
+                - cell "1442亿" [ref=e339]
+                - cell "1622亿" [ref=e340]
+                - cell "12.59亿" [ref=e341]
+                - cell "3076亿" [ref=e342]
+                - cell "132.3亿" [ref=e343]
+                - cell "69.52亿" [ref=e344]
+                - cell "63.63万" [ref=e345]
+                - cell "201.8亿" [ref=e346]
+                - cell "14299亿" [ref=e347]
+                - cell "13638亿" [ref=e348]
+                - cell "87.95亿" [ref=e349]
+                - cell "28025亿" [ref=e350]
+              - row "2026-05-07 14092亿 13485亿 86.22亿 27663亿 1579亿 1755亿 10.90亿 3344亿 131.8亿 69.13亿 60.58万 200.9亿 14224亿 13554亿 86.22亿 27864亿" [ref=e351]:
+                - cell "2026-05-07" [ref=e352]
+                - cell "14092亿" [ref=e353]
+                - cell "13485亿" [ref=e354]
+                - cell "86.22亿" [ref=e355]
+                - cell "27663亿" [ref=e356]
+                - cell "1579亿" [ref=e357]
+                - cell "1755亿" [ref=e358]
+                - cell "10.90亿" [ref=e359]
+                - cell "3344亿" [ref=e360]
+                - cell "131.8亿" [ref=e361]
+                - cell "69.13亿" [ref=e362]
+                - cell "60.58万" [ref=e363]
+                - cell "200.9亿" [ref=e364]
+                - cell "14224亿" [ref=e365]
+                - cell "13554亿" [ref=e366]
+                - cell "86.22亿" [ref=e367]
+                - cell "27864亿" [ref=e368]
+              - row "2026-05-06 13935亿 13347亿 85.12亿 27367亿 1751亿 1743亿 8.71亿 3503亿 131.1亿 68.57亿 58.09万 199.7亿 14066亿 13416亿 85.12亿 27567亿" [ref=e369]:
+                - cell "2026-05-06" [ref=e370]
+                - cell "13935亿" [ref=e371]
+                - cell "13347亿" [ref=e372]
+                - cell "85.12亿" [ref=e373]
+                - cell "27367亿" [ref=e374]
+                - cell "1751亿" [ref=e375]
+                - cell "1743亿" [ref=e376]
+                - cell "8.71亿" [ref=e377]
+                - cell "3503亿" [ref=e378]
+                - cell "131.1亿" [ref=e379]
+                - cell "68.57亿" [ref=e380]
+                - cell "58.09万" [ref=e381]
+                - cell "199.7亿" [ref=e382]
+                - cell "14066亿" [ref=e383]
+                - cell "13416亿" [ref=e384]
+                - cell "85.12亿" [ref=e385]
+                - cell "27567亿" [ref=e386]
+              - row "2026-04-30 13709亿 13162亿 84.29亿 26956亿 1358亿 1323亿 7.20亿 2688亿 129.0亿 67.28亿 57.82万 196.3亿 13838亿 13229亿 84.30亿 27152亿" [ref=e387]:
+                - cell "2026-04-30" [ref=e388]
+                - cell "13709亿" [ref=e389]
+                - cell "13162亿" [ref=e390]
+                - cell "84.29亿" [ref=e391]
+                - cell "26956亿" [ref=e392]
+                - cell "1358亿" [ref=e393]
+                - cell "1323亿" [ref=e394]
+                - cell "7.20亿" [ref=e395]
+                - cell "2688亿" [ref=e396]
+                - cell "129.0亿" [ref=e397]
+                - cell "67.28亿" [ref=e398]
+                - cell "57.82万" [ref=e399]
+                - cell "196.3亿" [ref=e400]
+                - cell "13838亿" [ref=e401]
+                - cell "13229亿" [ref=e402]
+                - cell "84.30亿" [ref=e403]
+                - cell "27152亿" [ref=e404]
+              - row "2026-04-29 13785亿 13254亿 85.99亿 27125亿 1296亿 1327亿 8.08亿 2631亿 129.7亿 68.44亿 57.50万 198.1亿 13914亿 13323亿 85.99亿 27323亿" [ref=e405]:
+                - cell "2026-04-29" [ref=e406]
+                - cell "13785亿" [ref=e407]
+                - cell "13254亿" [ref=e408]
+                - cell "85.99亿" [ref=e409]
+                - cell "27125亿" [ref=e410]
+                - cell "1296亿" [ref=e411]
+                - cell "1327亿" [ref=e412]
+                - cell "8.08亿" [ref=e413]
+                - cell "2631亿" [ref=e414]
+                - cell "129.7亿" [ref=e415]
+                - cell "68.44亿" [ref=e416]
+                - cell "57.50万" [ref=e417]
+                - cell "198.1亿" [ref=e418]
+                - cell "13914亿" [ref=e419]
+                - cell "13323亿" [ref=e420]
+                - cell "85.99亿" [ref=e421]
+                - cell "27323亿" [ref=e422]
+              - row "2026-04-28 13734亿 13268亿 84.65亿 27087亿 1206亿 1268亿 6.09亿 2480亿 129.4亿 67.99亿 56.68万 197.4亿 13864亿 13336亿 84.66亿 27284亿" [ref=e423]:
+                - cell "2026-04-28" [ref=e424]
+                - cell "13734亿" [ref=e425]
+                - cell "13268亿" [ref=e426]
+                - cell "84.65亿" [ref=e427]
+                - cell "27087亿" [ref=e428]
+                - cell "1206亿" [ref=e429]
+                - cell "1268亿" [ref=e430]
+                - cell "6.09亿" [ref=e431]
+                - cell "2480亿" [ref=e432]
+                - cell "129.4亿" [ref=e433]
+                - cell "67.99亿" [ref=e434]
+                - cell "56.68万" [ref=e435]
+                - cell "197.4亿" [ref=e436]
+                - cell "13864亿" [ref=e437]
+                - cell "13336亿" [ref=e438]
+                - cell "84.66亿" [ref=e439]
+                - cell "27284亿" [ref=e440]
+              - row "2026-04-27 13739亿 13262亿 85.00亿 27086亿 1254亿 1356亿 6.68亿 2617亿 130.8亿 68.77亿 63.11万 199.6亿 13869亿 13331亿 85.01亿 27285亿" [ref=e441]:
+                - cell "2026-04-27" [ref=e442]
+                - cell "13739亿" [ref=e443]
+                - cell "13262亿" [ref=e444]
+                - cell "85.00亿" [ref=e445]
+                - cell "27086亿" [ref=e446]
+                - cell "1254亿" [ref=e447]
+                - cell "1356亿" [ref=e448]
+                - cell "6.68亿" [ref=e449]
+                - cell "2617亿" [ref=e450]
+                - cell "130.8亿" [ref=e451]
+                - cell "68.77亿" [ref=e452]
+                - cell "63.11万" [ref=e453]
+                - cell "199.6亿" [ref=e454]
+                - cell "13869亿" [ref=e455]
+                - cell "13331亿" [ref=e456]
+                - cell "85.01亿" [ref=e457]
+                - cell "27285亿" [ref=e458]
+              - row "2026-04-24 13645亿 13200亿 84.60亿 26930亿 1206亿 1377亿 6.87亿 2589亿 130.0亿 67.98亿 58.37万 198.0亿 13775亿 13268亿 84.61亿 27128亿" [ref=e459]:
+                - cell "2026-04-24" [ref=e460]
+                - cell "13645亿" [ref=e461]
+                - cell "13200亿" [ref=e462]
+                - cell "84.60亿" [ref=e463]
+                - cell "26930亿" [ref=e464]
+                - cell "1206亿" [ref=e465]
+                - cell "1377亿" [ref=e466]
+                - cell "6.87亿" [ref=e467]
+                - cell "2589亿" [ref=e468]
+                - cell "130.0亿" [ref=e469]
+                - cell "67.98亿" [ref=e470]
+                - cell "58.37万" [ref=e471]
+                - cell "198.0亿" [ref=e472]
+                - cell "13775亿" [ref=e473]
+                - cell "13268亿" [ref=e474]
+                - cell "84.61亿" [ref=e475]
+                - cell "27128亿" [ref=e476]
+              - row "2026-04-23 13676亿 13282亿 84.60亿 27042亿 1322亿 1500亿 8.15亿 2830亿 131.7亿 68.73亿 57.87万 200.4亿 13808亿 13350亿 84.60亿 27243亿" [ref=e477]:
+                - cell "2026-04-23" [ref=e478]
+                - cell "13676亿" [ref=e479]
+                - cell "13282亿" [ref=e480]
+                - cell "84.60亿" [ref=e481]
+                - cell "27042亿" [ref=e482]
+                - cell "1322亿" [ref=e483]
+                - cell "1500亿" [ref=e484]
+                - cell "8.15亿" [ref=e485]
+                - cell "2830亿" [ref=e486]
+                - cell "131.7亿" [ref=e487]
+                - cell "68.73亿" [ref=e488]
+                - cell "57.87万" [ref=e489]
+                - cell "200.4亿" [ref=e490]
+                - cell "13808亿" [ref=e491]
+                - cell "13350亿" [ref=e492]
+                - cell "84.60亿" [ref=e493]
+                - cell "27243亿" [ref=e494]
+          - link "点击查看更多数据>>" [ref=e497] [cursor=pointer]:
+            - /url: /rzrq/total.html
+        - generic [ref=e498]:
+          - generic [ref=e499]:
+            - text: 板块排行(2026-05-11)
+            - generic "温馨提示 由于融资融券数据更新时间不同（沪市数据于次日7:30左右披露，深市数据于次日9:00左右披露，京市数据于次日8:00左右披露。涉及跨周末，沪市周六披露，深市京市下周一披露。 ）在非交易日查看行业板块的融资融券数据时，仅有沪市成分股的最新数据。这会导致该板块融资余额等指标的趋势线在周六出现突变，这属于正常的数据更新时间差现象，并非实际市场突变。建议您在开盘后，数据全部更新完毕，再观察完整、连贯的趋势变化，以获取更准确的分析参考。" [ref=e500]: "?"
+          - generic [ref=e501]:
+            - generic:
+              - generic [ref=e502]: 板块查询：
+              - generic [ref=e504] [cursor=pointer]: 更多板块查询
+          - link "更多>>" [ref=e507] [cursor=pointer]:
+            - /url: /rzrq/bk.html
+        - generic [ref=e508]:
+          - list:
+            - listitem [ref=e509] [cursor=pointer]: 行业板块排行
+            - listitem [ref=e510] [cursor=pointer]: 概念板块排行
+            - listitem [ref=e511] [cursor=pointer]: 地域板块排行
+        - generic [ref=e515]:
+          - generic [ref=e516]:
+            - radio "融资净买额" [checked] [ref=e517]
+            - text: 融资净买额
+          - generic [ref=e518]:
+            - radio "融资买入额" [ref=e519]
+            - text: 融资买入额
+          - generic [ref=e520]:
+            - radio "融资余额" [ref=e521]
+            - text: 融资余额
+          - generic [ref=e522]:
+            - radio "融券净卖出额" [ref=e523]
+            - text: 融券净卖出额
+          - generic [ref=e524]:
+            - radio "融券余额" [ref=e525]
+            - text: 融券余额
+          - generic [ref=e526]:
+            - radio "融资融券余额差值" [ref=e527]
+            - text: 融资融券余额差值
+        - generic [ref=e528]:
+          - table [ref=e531]:
+            - rowgroup [ref=e532]:
+              - row "序号 名称 相关 融资 融券 融资融券 余额(元) 融资融券 余额差值 (元)" [ref=e533]:
+                - columnheader "序号" [ref=e534]
+                - columnheader "名称" [ref=e535]
+                - columnheader "相关" [ref=e536]
+                - columnheader "融资" [ref=e537]
+                - columnheader "融券" [ref=e538]
+                - columnheader "融资融券 余额(元)" [ref=e539]:
+                  - link "融资融券 余额(元)" [ref=e540] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=MARGIN_BALANCE
+                    - text: 融资融券
+                    - text: 余额(元)
+                - columnheader "融资融券 余额差值 (元)" [ref=e541]:
+                  - link "融资融券 余额差值 (元)" [ref=e542] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=FIN_BALANCE_DIFF
+                    - text: 融资融券
+                    - text: 余额差值
+                    - text: (元)
+              - row "余额 (元) 余额 占流通 市值比 买入额 (元) 偿还额 (元) 净买入 (元) 余额 (元) 余量 (股) 卖出量 (股) 偿还量 (股) 净卖出 (股) 卖出额 净卖额" [ref=e543]:
+                - columnheader "余额 (元)" [ref=e544]:
+                  - link "余额 (元)" [ref=e545] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=FIN_BALANCE
+                    - text: 余额
+                    - text: (元)
+                - columnheader "余额 占流通 市值比" [ref=e546]:
+                  - link "余额 占流通 市值比" [ref=e547] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=FIN_BALANCE_RATIO
+                    - text: 余额
+                    - text: 占流通
+                    - text: 市值比
+                - columnheader "买入额 (元)" [ref=e548]:
+                  - link "买入额 (元)" [ref=e549] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=FIN_BUY_AMT
+                    - text: 买入额
+                    - text: (元)
+                - columnheader "偿还额 (元)" [ref=e550]:
+                  - link "偿还额 (元)" [ref=e551] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=FIN_REPAY_AMT
+                    - text: 偿还额
+                    - text: (元)
+                - columnheader "净买入 (元)" [ref=e552]:
+                  - link "净买入 (元)" [ref=e553] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=FIN_NETBUY_AMT
+                    - text: 净买入
+                    - text: (元)
+                    - img [ref=e554]
+                - columnheader "余额 (元)" [ref=e555]:
+                  - link "余额 (元)" [ref=e556] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=LOAN_BALANCE
+                    - text: 余额
+                    - text: (元)
+                - columnheader "余量 (股)" [ref=e557]:
+                  - link "余量 (股)" [ref=e558] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=LOAN_BALANCE_VOL
+                    - text: 余量
+                    - text: (股)
+                - columnheader "卖出量 (股)" [ref=e559]:
+                  - link "卖出量 (股)" [ref=e560] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=LOAN_SELL_VOL
+                    - text: 卖出量
+                    - text: (股)
+                - columnheader "偿还量 (股)" [ref=e561]:
+                  - link "偿还量 (股)" [ref=e562] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=LOAN_REPAY_VOL
+                    - text: 偿还量
+                    - text: (股)
+                - columnheader "净卖出 (股)" [ref=e563]:
+                  - link "净卖出 (股)" [ref=e564] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=FIN_NETSELL_AMT
+                    - text: 净卖出
+                    - text: (股)
+                - columnheader "卖出额" [ref=e565]:
+                  - link "卖出额" [ref=e566] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=LOAN_SELL_AMT
+                - columnheader "净卖额" [ref=e567]:
+                  - link "净卖额" [ref=e568] [cursor=pointer]:
+                    - /url: /rzrq/hy.html?st=LOAN_NETSELL_AMT
+            - rowgroup [ref=e569]:
+              - row "1 半导体 详细 2473.39亿 3.23% 575.10亿 497.00亿 78.10亿 10.97亿 1071.23万 103.60万 108.33万 -4.73万 9686.44万 1029.16万 2484.36亿 2462.42亿" [ref=e570]:
+                - cell "1" [ref=e571]
+                - cell "半导体" [ref=e572]:
+                  - link "半导体" [ref=e573] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/center/boardlist.html#boards-BK1036
+                - cell "详细" [ref=e574]:
+                  - link "详细" [ref=e575] [cursor=pointer]:
+                    - /url: /rzrq/BK1036.html
+                - cell "2473.39亿" [ref=e576]
+                - cell "3.23%" [ref=e577]
+                - cell "575.10亿" [ref=e578]
+                - cell "497.00亿" [ref=e579]
+                - cell "78.10亿" [ref=e580]
+                - cell "10.97亿" [ref=e581]
+                - cell "1071.23万" [ref=e582]
+                - cell "103.60万" [ref=e583]
+                - cell "108.33万" [ref=e584]
+                - cell "-4.73万" [ref=e585]
+                - cell "9686.44万" [ref=e586]
+                - cell "1029.16万" [ref=e587]
+                - cell "2484.36亿" [ref=e588]
+                - cell "2462.42亿" [ref=e589]
+              - row "2 通信设备 详细 1292.38亿 3.34% 309.38亿 275.64亿 33.74亿 6.69亿 777.68万 63.50万 49.04万 14.46万 5012.30万 1348.18万 1299.06亿 1285.69亿" [ref=e590]:
+                - cell "2" [ref=e591]
+                - cell "通信设备" [ref=e592]:
+                  - link "通信设备" [ref=e593] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/center/boardlist.html#boards-BK0448
+                - cell "详细" [ref=e594]:
+                  - link "详细" [ref=e595] [cursor=pointer]:
+                    - /url: /rzrq/BK0448.html
+                - cell "1292.38亿" [ref=e596]
+                - cell "3.34%" [ref=e597]
+                - cell "309.38亿" [ref=e598]
+                - cell "275.64亿" [ref=e599]
+                - cell "33.74亿" [ref=e600]
+                - cell "6.69亿" [ref=e601]
+                - cell "777.68万" [ref=e602]
+                - cell "63.50万" [ref=e603]
+                - cell "49.04万" [ref=e604]
+                - cell "14.46万" [ref=e605]
+                - cell "5012.30万" [ref=e606]
+                - cell "1348.18万" [ref=e607]
+                - cell "1299.06亿" [ref=e608]
+                - cell "1285.69亿" [ref=e609]
+              - row "3 元件 详细 746.00亿 3.05% 170.87亿 149.56亿 21.31亿 2.77亿 385.13万 21.51万 16.67万 4.84万 1339.02万 142.99万 748.77亿 743.23亿" [ref=e610]:
+                - cell "3" [ref=e611]
+                - cell "元件" [ref=e612]:
+                  - link "元件" [ref=e613] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/center/boardlist.html#boards-BK0459
+                - cell "详细" [ref=e614]:
+                  - link "详细" [ref=e615] [cursor=pointer]:
+                    - /url: /rzrq/BK0459.html
+                - cell "746.00亿" [ref=e616]
+                - cell "3.05%" [ref=e617]
+                - cell "170.87亿" [ref=e618]
+                - cell "149.56亿" [ref=e619]
+                - cell "21.31亿" [ref=e620]
+                - cell "2.77亿" [ref=e621]
+                - cell "385.13万" [ref=e622]
+                - cell "21.51万" [ref=e623]
+                - cell "16.67万" [ref=e624]
+                - cell "4.84万" [ref=e625]
+                - cell "1339.02万" [ref=e626]
+                - cell "142.99万" [ref=e627]
+                - cell "748.77亿" [ref=e628]
+                - cell "743.23亿" [ref=e629]
+              - row "4 自动化设备 详细 469.06亿 3.89% 86.93亿 74.24亿 12.69亿 2.30亿 379.09万 26.90万 39.94万 -13.04万 1696.53万 -771.82万 471.36亿 466.75亿" [ref=e630]:
+                - cell "4" [ref=e631]
+                - cell "自动化设备" [ref=e632]:
+                  - link "自动化设备" [ref=e633] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/center/boardlist.html#boards-BK1237
+                - cell "详细" [ref=e634]:
+                  - link "详细" [ref=e635] [cursor=pointer]:
+                    - /url: /rzrq/BK1237.html
+                - cell "469.06亿" [ref=e636]
+                - cell "3.89%" [ref=e637]
+                - cell "86.93亿" [ref=e638]
+                - cell "74.24亿" [ref=e639]
+                - cell "12.69亿" [ref=e640]
+                - cell "2.30亿" [ref=e641]
+                - cell "379.09万" [ref=e642]
+                - cell "26.90万" [ref=e643]
+                - cell "39.94万" [ref=e644]
+                - cell "-13.04万" [ref=e645]
+                - cell "1696.53万" [ref=e646]
+                - cell "-771.82万" [ref=e647]
+                - cell "471.36亿" [ref=e648]
+                - cell "466.75亿" [ref=e649]
+              - row "5 光学光电子 详细 468.05亿 4.77% 67.92亿 57.88亿 10.04亿 1.46亿 1622.27万 104.09万 50.58万 53.51万 1697.79万 811.09万 469.50亿 466.59亿" [ref=e650]:
+                - cell "5" [ref=e651]
+                - cell "光学光电子" [ref=e652]:
+                  - link "光学光电子" [ref=e653] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/center/boardlist.html#boards-BK1038
+                - cell "详细" [ref=e654]:
+                  - link "详细" [ref=e655] [cursor=pointer]:
+                    - /url: /rzrq/BK1038.html
+                - cell "468.05亿" [ref=e656]
+                - cell "4.77%" [ref=e657]
+                - cell "67.92亿" [ref=e658]
+                - cell "57.88亿" [ref=e659]
+                - cell "10.04亿" [ref=e660]
+                - cell "1.46亿" [ref=e661]
+                - cell "1622.27万" [ref=e662]
+                - cell "104.09万" [ref=e663]
+                - cell "50.58万" [ref=e664]
+                - cell "53.51万" [ref=e665]
+                - cell "1697.79万" [ref=e666]
+                - cell "811.09万" [ref=e667]
+                - cell "469.50亿" [ref=e668]
+                - cell "466.59亿" [ref=e669]
+          - link "点击查看更多数据>>" [ref=e672] [cursor=pointer]:
+            - /url: /rzrq/hy.html
+        - generic [ref=e673]:
+          - link "交易明细(2026-05-11)" [ref=e675] [cursor=pointer]:
+            - /url: /rzrq/detail/all.html
+          - link "更多>>" [ref=e677] [cursor=pointer]:
+            - /url: /rzrq/detail/all.html
+        - generic [ref=e678]:
+          - list:
+            - listitem [ref=e679] [cursor=pointer]: 全部
+            - listitem [ref=e680] [cursor=pointer]: 沪深A股
+            - listitem [ref=e681] [cursor=pointer]: 沪市A股
+            - listitem [ref=e682] [cursor=pointer]: 科创板
+            - listitem [ref=e683] [cursor=pointer]: 深市A股
+            - listitem [ref=e684] [cursor=pointer]: 创业板
+            - listitem [ref=e685] [cursor=pointer]: 京市A股
+            - listitem [ref=e686] [cursor=pointer]: ETF
+        - generic [ref=e687]:
+          - text: 区间排行：
+          - list [ref=e688]:
+            - listitem [ref=e689]: 1日排行
+            - listitem [ref=e691] [cursor=pointer]: 3日排行
+            - listitem [ref=e692] [cursor=pointer]: 5日排行
+            - listitem [ref=e693] [cursor=pointer]: 10日排行
+        - generic [ref=e694]:
+          - table [ref=e697]:
+            - rowgroup [ref=e698]:
+              - row "序号 证券 代码 证券简称 收盘价(元) 涨跌幅(%) 相关 融资 融券 融资融券余额(元) 融资融券余额差值(元)" [ref=e699]:
+                - columnheader "序号" [ref=e700]
+                - columnheader "证券 代码" [ref=e701]:
+                  - link "证券 代码" [ref=e702] [cursor=pointer]:
+                    - /url: javascript:;
+                    - text: 证券
+                    - text: 代码
+                - columnheader "证券简称" [ref=e703]
+                - columnheader "收盘价(元)" [ref=e704]:
+                  - link "收盘价(元)" [ref=e705] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "涨跌幅(%)" [ref=e706]:
+                  - link "涨跌幅(%)" [ref=e707] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "相关" [ref=e708]
+                - columnheader "融资" [ref=e709]
+                - columnheader "融券" [ref=e710]
+                - columnheader "融资融券余额(元)" [ref=e711]:
+                  - link "融资融券余额(元)" [ref=e712] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "融资融券余额差值(元)" [ref=e713]:
+                  - link "融资融券余额差值(元)" [ref=e714] [cursor=pointer]:
+                    - /url: javascript:;
+              - row "余额(元) 余额占流通市值比 买入额(元) 偿还额(元) 净买入(元) 余额(元) 余量(股) 卖出量(股) 偿还量(股) 净卖出(股)" [ref=e715]:
+                - columnheader "余额(元)" [ref=e716]:
+                  - link "余额(元)" [ref=e717] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "余额占流通市值比" [ref=e718]:
+                  - link "余额占流通市值比" [ref=e719] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "买入额(元)" [ref=e720]:
+                  - link "买入额(元)" [ref=e721] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "偿还额(元)" [ref=e722]:
+                  - link "偿还额(元)" [ref=e723] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "净买入(元)" [ref=e724]:
+                  - link "净买入(元)" [ref=e725] [cursor=pointer]:
+                    - /url: javascript:;
+                    - text: 净买入(元)
+                - columnheader "余额(元)" [ref=e727]:
+                  - link "余额(元)" [ref=e728] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "余量(股)" [ref=e729]:
+                  - link "余量(股)" [ref=e730] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "卖出量(股)" [ref=e731]:
+                  - link "卖出量(股)" [ref=e732] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "偿还量(股)" [ref=e733]:
+                  - link "偿还量(股)" [ref=e734] [cursor=pointer]:
+                    - /url: javascript:;
+                - columnheader "净卖出(股)" [ref=e735]:
+                  - link "净卖出(股)" [ref=e736] [cursor=pointer]:
+                    - /url: javascript:;
+            - rowgroup [ref=e737]:
+              - row "1 300476 胜宏科技 378.24 5.46 详细 211.1亿 6.45% 49.90亿 35.70亿 14.21亿 4768万 12.61万 2900 4100 -1200 211.6亿 210.6亿" [ref=e738]:
+                - cell "1" [ref=e739]
+                - cell "300476" [ref=e740]:
+                  - link "300476" [ref=e741] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300476
+                - cell "胜宏科技" [ref=e742]:
+                  - link "胜宏科技" [ref=e743] [cursor=pointer]:
+                    - /url: /stockdata/300476.html
+                - cell "378.24" [ref=e744]
+                - cell "5.46" [ref=e745]
+                - cell "详细" [ref=e746]:
+                  - link "详细" [ref=e747] [cursor=pointer]:
+                    - /url: /rzrq/stock/300476.html
+                - cell "211.1亿" [ref=e748]
+                - cell "6.45%" [ref=e749]
+                - cell "49.90亿" [ref=e750]
+                - cell "35.70亿" [ref=e751]
+                - cell "14.21亿" [ref=e752]
+                - cell "4768万" [ref=e753]
+                - cell "12.61万" [ref=e754]
+                - cell "2900" [ref=e755]
+                - cell "4100" [ref=e756]
+                - cell "-1200" [ref=e757]
+                - cell "211.6亿" [ref=e758]
+                - cell "210.6亿" [ref=e759]
+              - row "2 688008 澜起科技 249.22 18.52 详细 114.4亿 4.01% 49.75亿 38.88亿 10.88亿 4921万 19.75万 2.01万 1.31万 7074 114.9亿 114.0亿" [ref=e760]:
+                - cell "2" [ref=e761]
+                - cell "688008" [ref=e762]:
+                  - link "688008" [ref=e763] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.688008
+                - cell "澜起科技" [ref=e764]:
+                  - link "澜起科技" [ref=e765] [cursor=pointer]:
+                    - /url: /stockdata/688008.html
+                - cell "249.22" [ref=e766]
+                - cell "18.52" [ref=e767]
+                - cell "详细" [ref=e768]:
+                  - link "详细" [ref=e769] [cursor=pointer]:
+                    - /url: /rzrq/stock/688008.html
+                - cell "114.4亿" [ref=e770]
+                - cell "4.01%" [ref=e771]
+                - cell "49.75亿" [ref=e772]
+                - cell "38.88亿" [ref=e773]
+                - cell "10.88亿" [ref=e774]
+                - cell "4921万" [ref=e775]
+                - cell "19.75万" [ref=e776]
+                - cell "2.01万" [ref=e777]
+                - cell "1.31万" [ref=e778]
+                - cell "7074" [ref=e779]
+                - cell "114.9亿" [ref=e780]
+                - cell "114.0亿" [ref=e781]
+              - row "3 300308 中际旭创 940.13 6.11 详细 260.0亿 2.49% 49.13亿 40.49亿 8.65亿 1.13亿 12.02万 5300 8700 -3400 261.1亿 258.8亿" [ref=e782]:
+                - cell "3" [ref=e783]
+                - cell "300308" [ref=e784]:
+                  - link "300308" [ref=e785] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300308
+                - cell "中际旭创" [ref=e786]:
+                  - link "中际旭创" [ref=e787] [cursor=pointer]:
+                    - /url: /stockdata/300308.html
+                - cell "940.13" [ref=e788]
+                - cell "6.11" [ref=e789]
+                - cell "详细" [ref=e790]:
+                  - link "详细" [ref=e791] [cursor=pointer]:
+                    - /url: /rzrq/stock/300308.html
+                - cell "260.0亿" [ref=e792]
+                - cell "2.49%" [ref=e793]
+                - cell "49.13亿" [ref=e794]
+                - cell "40.49亿" [ref=e795]
+                - cell "8.65亿" [ref=e796]
+                - cell "1.13亿" [ref=e797]
+                - cell "12.02万" [ref=e798]
+                - cell "5300" [ref=e799]
+                - cell "8700" [ref=e800]
+                - cell "-3400" [ref=e801]
+                - cell "261.1亿" [ref=e802]
+                - cell "258.8亿" [ref=e803]
+              - row "4 300604 长川科技 218.41 20.00 详细 36.35亿 3.40% 15.29亿 7.50亿 7.79亿 2114万 9.68万 3.06万 5300 2.53万 36.56亿 36.14亿" [ref=e804]:
+                - cell "4" [ref=e805]
+                - cell "300604" [ref=e806]:
+                  - link "300604" [ref=e807] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300604
+                - cell "长川科技" [ref=e808]:
+                  - link "长川科技" [ref=e809] [cursor=pointer]:
+                    - /url: /stockdata/300604.html
+                - cell "218.41" [ref=e810]
+                - cell "20.00" [ref=e811]
+                - cell "详细" [ref=e812]:
+                  - link "详细" [ref=e813] [cursor=pointer]:
+                    - /url: /rzrq/stock/300604.html
+                - cell "36.35亿" [ref=e814]
+                - cell "3.40%" [ref=e815]
+                - cell "15.29亿" [ref=e816]
+                - cell "7.50亿" [ref=e817]
+                - cell "7.79亿" [ref=e818]
+                - cell "2114万" [ref=e819]
+                - cell "9.68万" [ref=e820]
+                - cell "3.06万" [ref=e821]
+                - cell "5300" [ref=e822]
+                - cell "2.53万" [ref=e823]
+                - cell "36.56亿" [ref=e824]
+                - cell "36.14亿" [ref=e825]
+              - row "5 002008 大族激光 134.27 10.00 详细 59.79亿 4.65% 13.48亿 7.27亿 6.20亿 5036万 37.51万 6.43万 5.84万 5900 60.29亿 59.28亿" [ref=e826]:
+                - cell "5" [ref=e827]
+                - cell "002008" [ref=e828]:
+                  - link "002008" [ref=e829] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002008
+                - cell "大族激光" [ref=e830]:
+                  - link "大族激光" [ref=e831] [cursor=pointer]:
+                    - /url: /stockdata/002008.html
+                - cell "134.27" [ref=e832]
+                - cell "10.00" [ref=e833]
+                - cell "详细" [ref=e834]:
+                  - link "详细" [ref=e835] [cursor=pointer]:
+                    - /url: /rzrq/stock/002008.html
+                - cell "59.79亿" [ref=e836]
+                - cell "4.65%" [ref=e837]
+                - cell "13.48亿" [ref=e838]
+                - cell "7.27亿" [ref=e839]
+                - cell "6.20亿" [ref=e840]
+                - cell "5036万" [ref=e841]
+                - cell "37.51万" [ref=e842]
+                - cell "6.43万" [ref=e843]
+                - cell "5.84万" [ref=e844]
+                - cell "5900" [ref=e845]
+                - cell "60.29亿" [ref=e846]
+                - cell "59.28亿" [ref=e847]
+              - row "6 688012 中微公司 383.64 3.69 详细 45.38亿 1.89% 14.71亿 8.71亿 6.01亿 2192万 5.71万 8910 3899 5011 45.59亿 45.16亿" [ref=e848]:
+                - cell "6" [ref=e849]
+                - cell "688012" [ref=e850]:
+                  - link "688012" [ref=e851] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.688012
+                - cell "中微公司" [ref=e852]:
+                  - link "中微公司" [ref=e853] [cursor=pointer]:
+                    - /url: /stockdata/688012.html
+                - cell "383.64" [ref=e854]
+                - cell "3.69" [ref=e855]
+                - cell "详细" [ref=e856]:
+                  - link "详细" [ref=e857] [cursor=pointer]:
+                    - /url: /rzrq/stock/688012.html
+                - cell "45.38亿" [ref=e858]
+                - cell "1.89%" [ref=e859]
+                - cell "14.71亿" [ref=e860]
+                - cell "8.71亿" [ref=e861]
+                - cell "6.01亿" [ref=e862]
+                - cell "2192万" [ref=e863]
+                - cell "5.71万" [ref=e864]
+                - cell "8910" [ref=e865]
+                - cell "3899" [ref=e866]
+                - cell "5011" [ref=e867]
+                - cell "45.59亿" [ref=e868]
+                - cell "45.16亿" [ref=e869]
+              - row "7 002281 光迅科技 198.79 10.00 详细 52.39亿 3.38% 18.33亿 12.66亿 5.67亿 3481万 17.51万 1.98万 1.55万 4300 52.74亿 52.05亿" [ref=e870]:
+                - cell "7" [ref=e871]
+                - cell "002281" [ref=e872]:
+                  - link "002281" [ref=e873] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002281
+                - cell "光迅科技" [ref=e874]:
+                  - link "光迅科技" [ref=e875] [cursor=pointer]:
+                    - /url: /stockdata/002281.html
+                - cell "198.79" [ref=e876]
+                - cell "10.00" [ref=e877]
+                - cell "详细" [ref=e878]:
+                  - link "详细" [ref=e879] [cursor=pointer]:
+                    - /url: /rzrq/stock/002281.html
+                - cell "52.39亿" [ref=e880]
+                - cell "3.38%" [ref=e881]
+                - cell "18.33亿" [ref=e882]
+                - cell "12.66亿" [ref=e883]
+                - cell "5.67亿" [ref=e884]
+                - cell "3481万" [ref=e885]
+                - cell "17.51万" [ref=e886]
+                - cell "1.98万" [ref=e887]
+                - cell "1.55万" [ref=e888]
+                - cell "4300" [ref=e889]
+                - cell "52.74亿" [ref=e890]
+                - cell "52.05亿" [ref=e891]
+              - row "8 603986 兆易创新 362.13 8.39 详细 136.7亿 5.65% 33.68亿 28.06亿 5.62亿 3519万 9.72万 8800 900.0 7900 137.1亿 136.4亿" [ref=e892]:
+                - cell "8" [ref=e893]
+                - cell "603986" [ref=e894]:
+                  - link "603986" [ref=e895] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.603986
+                - cell "兆易创新" [ref=e896]:
+                  - link "兆易创新" [ref=e897] [cursor=pointer]:
+                    - /url: /stockdata/603986.html
+                - cell "362.13" [ref=e898]
+                - cell "8.39" [ref=e899]
+                - cell "详细" [ref=e900]:
+                  - link "详细" [ref=e901] [cursor=pointer]:
+                    - /url: /rzrq/stock/603986.html
+                - cell "136.7亿" [ref=e902]
+                - cell "5.65%" [ref=e903]
+                - cell "33.68亿" [ref=e904]
+                - cell "28.06亿" [ref=e905]
+                - cell "5.62亿" [ref=e906]
+                - cell "3519万" [ref=e907]
+                - cell "9.72万" [ref=e908]
+                - cell "8800" [ref=e909]
+                - cell "900.0" [ref=e910]
+                - cell "7900" [ref=e911]
+                - cell "137.1亿" [ref=e912]
+                - cell "136.4亿" [ref=e913]
+              - row "9 688256 寒武纪 1200.00 1.48 详细 227.9亿 3.02% 36.57亿 31.06亿 5.51亿 6114万 5.09万 1870 5227 -3357 228.5亿 227.3亿" [ref=e914]:
+                - cell "9" [ref=e915]
+                - cell "688256" [ref=e916]:
+                  - link "688256" [ref=e917] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.688256
+                - cell "寒武纪" [ref=e918]:
+                  - link "寒武纪" [ref=e919] [cursor=pointer]:
+                    - /url: /stockdata/688256.html
+                - cell "1200.00" [ref=e920]
+                - cell "1.48" [ref=e921]
+                - cell "详细" [ref=e922]:
+                  - link "详细" [ref=e923] [cursor=pointer]:
+                    - /url: /rzrq/stock/688256.html
+                - cell "227.9亿" [ref=e924]
+                - cell "3.02%" [ref=e925]
+                - cell "36.57亿" [ref=e926]
+                - cell "31.06亿" [ref=e927]
+                - cell "5.51亿" [ref=e928]
+                - cell "6114万" [ref=e929]
+                - cell "5.09万" [ref=e930]
+                - cell "1870" [ref=e931]
+                - cell "5227" [ref=e932]
+                - cell "-3357" [ref=e933]
+                - cell "228.5亿" [ref=e934]
+                - cell "227.3亿" [ref=e935]
+              - row "10 600111 北方稀土 57.85 5.66 详细 77.86亿 3.72% 17.67亿 12.53亿 5.14亿 3022万 52.24万 11.13万 4.51万 6.62万 78.16亿 77.55亿" [ref=e936]:
+                - cell "10" [ref=e937]
+                - cell "600111" [ref=e938]:
+                  - link "600111" [ref=e939] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600111
+                - cell "北方稀土" [ref=e940]:
+                  - link "北方稀土" [ref=e941] [cursor=pointer]:
+                    - /url: /stockdata/600111.html
+                - cell "57.85" [ref=e942]
+                - cell "5.66" [ref=e943]
+                - cell "详细" [ref=e944]:
+                  - link "详细" [ref=e945] [cursor=pointer]:
+                    - /url: /rzrq/stock/600111.html
+                - cell "77.86亿" [ref=e946]
+                - cell "3.72%" [ref=e947]
+                - cell "17.67亿" [ref=e948]
+                - cell "12.53亿" [ref=e949]
+                - cell "5.14亿" [ref=e950]
+                - cell "3022万" [ref=e951]
+                - cell "52.24万" [ref=e952]
+                - cell "11.13万" [ref=e953]
+                - cell "4.51万" [ref=e954]
+                - cell "6.62万" [ref=e955]
+                - cell "78.16亿" [ref=e956]
+                - cell "77.55亿" [ref=e957]
+              - row "11 688766 普冉股份 381.00 20.00 详细 20.38亿 3.61% 9.85亿 4.83亿 5.02亿 555.3万 1.46万 5220 200.0 5020 20.43亿 20.32亿" [ref=e958]:
+                - cell "11" [ref=e959]
+                - cell "688766" [ref=e960]:
+                  - link "688766" [ref=e961] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.688766
+                - cell "普冉股份" [ref=e962]:
+                  - link "普冉股份" [ref=e963] [cursor=pointer]:
+                    - /url: /stockdata/688766.html
+                - cell "381.00" [ref=e964]
+                - cell "20.00" [ref=e965]
+                - cell "详细" [ref=e966]:
+                  - link "详细" [ref=e967] [cursor=pointer]:
+                    - /url: /rzrq/stock/688766.html
+                - cell "20.38亿" [ref=e968]
+                - cell "3.61%" [ref=e969]
+                - cell "9.85亿" [ref=e970]
+                - cell "4.83亿" [ref=e971]
+                - cell "5.02亿" [ref=e972]
+                - cell "555.3万" [ref=e973]
+                - cell "1.46万" [ref=e974]
+                - cell "5220" [ref=e975]
+                - cell "200.0" [ref=e976]
+                - cell "5020" [ref=e977]
+                - cell "20.43亿" [ref=e978]
+                - cell "20.32亿" [ref=e979]
+              - row "12 000988 华工科技 147.56 7.95 详细 100.8亿 6.80% 27.19亿 22.37亿 4.83亿 3813万 25.84万 1.28万 1.16万 1200 101.2亿 100.4亿" [ref=e980]:
+                - cell "12" [ref=e981]
+                - cell "000988" [ref=e982]:
+                  - link "000988" [ref=e983] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.000988
+                - cell "华工科技" [ref=e984]:
+                  - link "华工科技" [ref=e985] [cursor=pointer]:
+                    - /url: /stockdata/000988.html
+                - cell "147.56" [ref=e986]
+                - cell "7.95" [ref=e987]
+                - cell "详细" [ref=e988]:
+                  - link "详细" [ref=e989] [cursor=pointer]:
+                    - /url: /rzrq/stock/000988.html
+                - cell "100.8亿" [ref=e990]
+                - cell "6.80%" [ref=e991]
+                - cell "27.19亿" [ref=e992]
+                - cell "22.37亿" [ref=e993]
+                - cell "4.83亿" [ref=e994]
+                - cell "3813万" [ref=e995]
+                - cell "25.84万" [ref=e996]
+                - cell "1.28万" [ref=e997]
+                - cell "1.16万" [ref=e998]
+                - cell "1200" [ref=e999]
+                - cell "101.2亿" [ref=e1000]
+                - cell "100.4亿" [ref=e1001]
+              - row "13 688041 海光信息 349.18 8.01 详细 111.7亿 1.38% 26.52亿 21.86亿 4.65亿 5212万 14.93万 2.13万 1.02万 1.11万 112.2亿 111.2亿" [ref=e1002]:
+                - cell "13" [ref=e1003]
+                - cell "688041" [ref=e1004]:
+                  - link "688041" [ref=e1005] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.688041
+                - cell "海光信息" [ref=e1006]:
+                  - link "海光信息" [ref=e1007] [cursor=pointer]:
+                    - /url: /stockdata/688041.html
+                - cell "349.18" [ref=e1008]
+                - cell "8.01" [ref=e1009]
+                - cell "详细" [ref=e1010]:
+                  - link "详细" [ref=e1011] [cursor=pointer]:
+                    - /url: /rzrq/stock/688041.html
+                - cell "111.7亿" [ref=e1012]
+                - cell "1.38%" [ref=e1013]
+                - cell "26.52亿" [ref=e1014]
+                - cell "21.86亿" [ref=e1015]
+                - cell "4.65亿" [ref=e1016]
+                - cell "5212万" [ref=e1017]
+                - cell "14.93万" [ref=e1018]
+                - cell "2.13万" [ref=e1019]
+                - cell "1.02万" [ref=e1020]
+                - cell "1.11万" [ref=e1021]
+                - cell "112.2亿" [ref=e1022]
+                - cell "111.2亿" [ref=e1023]
+              - row "14 300502 新易盛 563.70 2.18 详细 207.3亿 4.15% 49.90亿 45.55亿 4.35亿 7901万 14.02万 6500 2300 4200 208.1亿 206.5亿" [ref=e1024]:
+                - cell "14" [ref=e1025]
+                - cell "300502" [ref=e1026]:
+                  - link "300502" [ref=e1027] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300502
+                - cell "新易盛" [ref=e1028]:
+                  - link "新易盛" [ref=e1029] [cursor=pointer]:
+                    - /url: /stockdata/300502.html
+                - cell "563.70" [ref=e1030]
+                - cell "2.18" [ref=e1031]
+                - cell "详细" [ref=e1032]:
+                  - link "详细" [ref=e1033] [cursor=pointer]:
+                    - /url: /rzrq/stock/300502.html
+                - cell "207.3亿" [ref=e1034]
+                - cell "4.15%" [ref=e1035]
+                - cell "49.90亿" [ref=e1036]
+                - cell "45.55亿" [ref=e1037]
+                - cell "4.35亿" [ref=e1038]
+                - cell "7901万" [ref=e1039]
+                - cell "14.02万" [ref=e1040]
+                - cell "6500" [ref=e1041]
+                - cell "2300" [ref=e1042]
+                - cell "4200" [ref=e1043]
+                - cell "208.1亿" [ref=e1044]
+                - cell "206.5亿" [ref=e1045]
+              - row "15 002273 水晶光电 37.74 4.34 详细 27.74亿 5.40% 7.37亿 3.22亿 4.15亿 2059万 54.55万 2.95万 2800 2.67万 27.94亿 27.53亿" [ref=e1046]:
+                - cell "15" [ref=e1047]
+                - cell "002273" [ref=e1048]:
+                  - link "002273" [ref=e1049] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002273
+                - cell "水晶光电" [ref=e1050]:
+                  - link "水晶光电" [ref=e1051] [cursor=pointer]:
+                    - /url: /stockdata/002273.html
+                - cell "37.74" [ref=e1052]
+                - cell "4.34" [ref=e1053]
+                - cell "详细" [ref=e1054]:
+                  - link "详细" [ref=e1055] [cursor=pointer]:
+                    - /url: /rzrq/stock/002273.html
+                - cell "27.74亿" [ref=e1056]
+                - cell "5.40%" [ref=e1057]
+                - cell "7.37亿" [ref=e1058]
+                - cell "3.22亿" [ref=e1059]
+                - cell "4.15亿" [ref=e1060]
+                - cell "2059万" [ref=e1061]
+                - cell "54.55万" [ref=e1062]
+                - cell "2.95万" [ref=e1063]
+                - cell "2800" [ref=e1064]
+                - cell "2.67万" [ref=e1065]
+                - cell "27.94亿" [ref=e1066]
+                - cell "27.53亿" [ref=e1067]
+              - row "16 002938 鹏鼎控股 80.10 6.04 详细 19.64亿 1.06% 6.40亿 2.49亿 3.92亿 1110万 13.86万 1.12万 8300 2900 19.76亿 19.53亿" [ref=e1068]:
+                - cell "16" [ref=e1069]
+                - cell "002938" [ref=e1070]:
+                  - link "002938" [ref=e1071] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002938
+                - cell "鹏鼎控股" [ref=e1072]:
+                  - link "鹏鼎控股" [ref=e1073] [cursor=pointer]:
+                    - /url: /stockdata/002938.html
+                - cell "80.10" [ref=e1074]
+                - cell "6.04" [ref=e1075]
+                - cell "详细" [ref=e1076]:
+                  - link "详细" [ref=e1077] [cursor=pointer]:
+                    - /url: /rzrq/stock/002938.html
+                - cell "19.64亿" [ref=e1078]
+                - cell "1.06%" [ref=e1079]
+                - cell "6.40亿" [ref=e1080]
+                - cell "2.49亿" [ref=e1081]
+                - cell "3.92亿" [ref=e1082]
+                - cell "1110万" [ref=e1083]
+                - cell "13.86万" [ref=e1084]
+                - cell "1.12万" [ref=e1085]
+                - cell "8300" [ref=e1086]
+                - cell "2900" [ref=e1087]
+                - cell "19.76亿" [ref=e1088]
+                - cell "19.53亿" [ref=e1089]
+              - row "17 000547 航天发展 28.81 4.42 详细 18.74亿 4.09% 10.15亿 6.55亿 3.60亿 475.4万 16.50万 0.00 8000 -8000 18.79亿 18.69亿" [ref=e1090]:
+                - cell "17" [ref=e1091]
+                - cell "000547" [ref=e1092]:
+                  - link "000547" [ref=e1093] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.000547
+                - cell "航天发展" [ref=e1094]:
+                  - link "航天发展" [ref=e1095] [cursor=pointer]:
+                    - /url: /stockdata/000547.html
+                - cell "28.81" [ref=e1096]
+                - cell "4.42" [ref=e1097]
+                - cell "详细" [ref=e1098]:
+                  - link "详细" [ref=e1099] [cursor=pointer]:
+                    - /url: /rzrq/stock/000547.html
+                - cell "18.74亿" [ref=e1100]
+                - cell "4.09%" [ref=e1101]
+                - cell "10.15亿" [ref=e1102]
+                - cell "6.55亿" [ref=e1103]
+                - cell "3.60亿" [ref=e1104]
+                - cell "475.4万" [ref=e1105]
+                - cell "16.50万" [ref=e1106]
+                - cell "0.00" [ref=e1107]
+                - cell "8000" [ref=e1108]
+                - cell "-8000" [ref=e1109]
+                - cell "18.79亿" [ref=e1110]
+                - cell "18.69亿" [ref=e1111]
+              - row "18 002156 通富微电 61.22 7.10 详细 45.77亿 4.93% 15.98亿 12.52亿 3.45亿 2042万 33.35万 7.25万 26.12万 -18.87万 45.98亿 45.57亿" [ref=e1112]:
+                - cell "18" [ref=e1113]
+                - cell "002156" [ref=e1114]:
+                  - link "002156" [ref=e1115] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002156
+                - cell "通富微电" [ref=e1116]:
+                  - link "通富微电" [ref=e1117] [cursor=pointer]:
+                    - /url: /stockdata/002156.html
+                - cell "61.22" [ref=e1118]
+                - cell "7.10" [ref=e1119]
+                - cell "详细" [ref=e1120]:
+                  - link "详细" [ref=e1121] [cursor=pointer]:
+                    - /url: /rzrq/stock/002156.html
+                - cell "45.77亿" [ref=e1122]
+                - cell "4.93%" [ref=e1123]
+                - cell "15.98亿" [ref=e1124]
+                - cell "12.52亿" [ref=e1125]
+                - cell "3.45亿" [ref=e1126]
+                - cell "2042万" [ref=e1127]
+                - cell "33.35万" [ref=e1128]
+                - cell "7.25万" [ref=e1129]
+                - cell "26.12万" [ref=e1130]
+                - cell "-18.87万" [ref=e1131]
+                - cell "45.98亿" [ref=e1132]
+                - cell "45.57亿" [ref=e1133]
+              - row "19 601211 国泰海通 16.17 0.06 详细 98.16亿 4.50% 5.97亿 2.60亿 3.38亿 616.5万 38.13万 1.21万 2100 1.00万 98.23亿 98.10亿" [ref=e1134]:
+                - cell "19" [ref=e1135]
+                - cell "601211" [ref=e1136]:
+                  - link "601211" [ref=e1137] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.601211
+                - cell "国泰海通" [ref=e1138]:
+                  - link "国泰海通" [ref=e1139] [cursor=pointer]:
+                    - /url: /stockdata/601211.html
+                - cell "16.17" [ref=e1140]
+                - cell "0.06" [ref=e1141]
+                - cell "详细" [ref=e1142]:
+                  - link "详细" [ref=e1143] [cursor=pointer]:
+                    - /url: /rzrq/stock/601211.html
+                - cell "98.16亿" [ref=e1144]
+                - cell "4.50%" [ref=e1145]
+                - cell "5.97亿" [ref=e1146]
+                - cell "2.60亿" [ref=e1147]
+                - cell "3.38亿" [ref=e1148]
+                - cell "616.5万" [ref=e1149]
+                - cell "38.13万" [ref=e1150]
+                - cell "1.21万" [ref=e1151]
+                - cell "2100" [ref=e1152]
+                - cell "1.00万" [ref=e1153]
+                - cell "98.23亿" [ref=e1154]
+                - cell "98.10亿" [ref=e1155]
+              - row "20 600487 亨通光电 74.99 -2.95 详细 58.89亿 3.21% 20.68亿 17.32亿 3.36亿 8345万 111.3万 4.11万 6.71万 -2.60万 59.73亿 58.06亿" [ref=e1156]:
+                - cell "20" [ref=e1157]
+                - cell "600487" [ref=e1158]:
+                  - link "600487" [ref=e1159] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600487
+                - cell "亨通光电" [ref=e1160]:
+                  - link "亨通光电" [ref=e1161] [cursor=pointer]:
+                    - /url: /stockdata/600487.html
+                - cell "74.99" [ref=e1162]
+                - cell "-2.95" [ref=e1163]
+                - cell "详细" [ref=e1164]:
+                  - link "详细" [ref=e1165] [cursor=pointer]:
+                    - /url: /rzrq/stock/600487.html
+                - cell "58.89亿" [ref=e1166]
+                - cell "3.21%" [ref=e1167]
+                - cell "20.68亿" [ref=e1168]
+                - cell "17.32亿" [ref=e1169]
+                - cell "3.36亿" [ref=e1170]
+                - cell "8345万" [ref=e1171]
+                - cell "111.3万" [ref=e1172]
+                - cell "4.11万" [ref=e1173]
+                - cell "6.71万" [ref=e1174]
+                - cell "-2.60万" [ref=e1175]
+                - cell "59.73亿" [ref=e1176]
+                - cell "58.06亿" [ref=e1177]
+              - row "21 600584 长电科技 55.83 10.01 详细 41.27亿 4.13% 11.59亿 8.33亿 3.26亿 1180万 21.13万 1.46万 2.87万 -1.41万 41.39亿 41.15亿" [ref=e1178]:
+                - cell "21" [ref=e1179]
+                - cell "600584" [ref=e1180]:
+                  - link "600584" [ref=e1181] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600584
+                - cell "长电科技" [ref=e1182]:
+                  - link "长电科技" [ref=e1183] [cursor=pointer]:
+                    - /url: /stockdata/600584.html
+                - cell "55.83" [ref=e1184]
+                - cell "10.01" [ref=e1185]
+                - cell "详细" [ref=e1186]:
+                  - link "详细" [ref=e1187] [cursor=pointer]:
+                    - /url: /rzrq/stock/600584.html
+                - cell "41.27亿" [ref=e1188]
+                - cell "4.13%" [ref=e1189]
+                - cell "11.59亿" [ref=e1190]
+                - cell "8.33亿" [ref=e1191]
+                - cell "3.26亿" [ref=e1192]
+                - cell "1180万" [ref=e1193]
+                - cell "21.13万" [ref=e1194]
+                - cell "1.46万" [ref=e1195]
+                - cell "2.87万" [ref=e1196]
+                - cell "-1.41万" [ref=e1197]
+                - cell "41.39亿" [ref=e1198]
+                - cell "41.15亿" [ref=e1199]
+              - row "22 601727 上海电气 8.90 9.47 详细 26.21亿 2.33% 7.11亿 3.98亿 3.13亿 223.2万 25.08万 4.58万 1600 4.42万 26.23亿 26.19亿" [ref=e1200]:
+                - cell "22" [ref=e1201]
+                - cell "601727" [ref=e1202]:
+                  - link "601727" [ref=e1203] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.601727
+                - cell "上海电气" [ref=e1204]:
+                  - link "上海电气" [ref=e1205] [cursor=pointer]:
+                    - /url: /stockdata/601727.html
+                - cell "8.90" [ref=e1206]
+                - cell "9.47" [ref=e1207]
+                - cell "详细" [ref=e1208]:
+                  - link "详细" [ref=e1209] [cursor=pointer]:
+                    - /url: /rzrq/stock/601727.html
+                - cell "26.21亿" [ref=e1210]
+                - cell "2.33%" [ref=e1211]
+                - cell "7.11亿" [ref=e1212]
+                - cell "3.98亿" [ref=e1213]
+                - cell "3.13亿" [ref=e1214]
+                - cell "223.2万" [ref=e1215]
+                - cell "25.08万" [ref=e1216]
+                - cell "4.58万" [ref=e1217]
+                - cell "1600" [ref=e1218]
+                - cell "4.42万" [ref=e1219]
+                - cell "26.23亿" [ref=e1220]
+                - cell "26.19亿" [ref=e1221]
+              - row "23 000792 盐湖股份 37.54 -1.34 详细 56.76亿 2.86% 7.79亿 4.69亿 3.10亿 1687万 44.93万 1.05万 1.12万 -700.0 56.93亿 56.59亿" [ref=e1222]:
+                - cell "23" [ref=e1223]
+                - cell "000792" [ref=e1224]:
+                  - link "000792" [ref=e1225] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.000792
+                - cell "盐湖股份" [ref=e1226]:
+                  - link "盐湖股份" [ref=e1227] [cursor=pointer]:
+                    - /url: /stockdata/000792.html
+                - cell "37.54" [ref=e1228]
+                - cell "-1.34" [ref=e1229]
+                - cell "详细" [ref=e1230]:
+                  - link "详细" [ref=e1231] [cursor=pointer]:
+                    - /url: /rzrq/stock/000792.html
+                - cell "56.76亿" [ref=e1232]
+                - cell "2.86%" [ref=e1233]
+                - cell "7.79亿" [ref=e1234]
+                - cell "4.69亿" [ref=e1235]
+                - cell "3.10亿" [ref=e1236]
+                - cell "1687万" [ref=e1237]
+                - cell "44.93万" [ref=e1238]
+                - cell "1.05万" [ref=e1239]
+                - cell "1.12万" [ref=e1240]
+                - cell "-700.0" [ref=e1241]
+                - cell "56.93亿" [ref=e1242]
+                - cell "56.59亿" [ref=e1243]
+              - row "24 603063 禾望电气 56.65 10.00 详细 23.47亿 9.01% 6.03亿 3.09亿 2.94亿 822.6万 14.52万 4.62万 300.0 4.59万 23.55亿 23.39亿" [ref=e1244]:
+                - cell "24" [ref=e1245]
+                - cell "603063" [ref=e1246]:
+                  - link "603063" [ref=e1247] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.603063
+                - cell "禾望电气" [ref=e1248]:
+                  - link "禾望电气" [ref=e1249] [cursor=pointer]:
+                    - /url: /stockdata/603063.html
+                - cell "56.65" [ref=e1250]
+                - cell "10.00" [ref=e1251]
+                - cell "详细" [ref=e1252]:
+                  - link "详细" [ref=e1253] [cursor=pointer]:
+                    - /url: /rzrq/stock/603063.html
+                - cell "23.47亿" [ref=e1254]
+                - cell "9.01%" [ref=e1255]
+                - cell "6.03亿" [ref=e1256]
+                - cell "3.09亿" [ref=e1257]
+                - cell "2.94亿" [ref=e1258]
+                - cell "822.6万" [ref=e1259]
+                - cell "14.52万" [ref=e1260]
+                - cell "4.62万" [ref=e1261]
+                - cell "300.0" [ref=e1262]
+                - cell "4.59万" [ref=e1263]
+                - cell "23.55亿" [ref=e1264]
+                - cell "23.39亿" [ref=e1265]
+              - row "25 601318 中国平安 60.10 0.07 详细 373.2亿 5.83% 8.10亿 5.22亿 2.88亿 5738万 95.47万 7.29万 8.33万 -1.04万 373.8亿 372.7亿" [ref=e1266]:
+                - cell "25" [ref=e1267]
+                - cell "601318" [ref=e1268]:
+                  - link "601318" [ref=e1269] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.601318
+                - cell "中国平安" [ref=e1270]:
+                  - link "中国平安" [ref=e1271] [cursor=pointer]:
+                    - /url: /stockdata/601318.html
+                - cell "60.10" [ref=e1272]
+                - cell "0.07" [ref=e1273]
+                - cell "详细" [ref=e1274]:
+                  - link "详细" [ref=e1275] [cursor=pointer]:
+                    - /url: /rzrq/stock/601318.html
+                - cell "373.2亿" [ref=e1276]
+                - cell "5.83%" [ref=e1277]
+                - cell "8.10亿" [ref=e1278]
+                - cell "5.22亿" [ref=e1279]
+                - cell "2.88亿" [ref=e1280]
+                - cell "5738万" [ref=e1281]
+                - cell "95.47万" [ref=e1282]
+                - cell "7.29万" [ref=e1283]
+                - cell "8.33万" [ref=e1284]
+                - cell "-1.04万" [ref=e1285]
+                - cell "373.8亿" [ref=e1286]
+                - cell "372.7亿" [ref=e1287]
+              - row "26 600519 贵州茅台 1361.33 -0.85 详细 187.5亿 1.10% 7.60亿 4.76亿 2.84亿 1.40亿 10.29万 1200 1500 -300.0 188.9亿 186.1亿" [ref=e1288]:
+                - cell "26" [ref=e1289]
+                - cell "600519" [ref=e1290]:
+                  - link "600519" [ref=e1291] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600519
+                - cell "贵州茅台" [ref=e1292]:
+                  - link "贵州茅台" [ref=e1293] [cursor=pointer]:
+                    - /url: /stockdata/600519.html
+                - cell "1361.33" [ref=e1294]
+                - cell "-0.85" [ref=e1295]
+                - cell "详细" [ref=e1296]:
+                  - link "详细" [ref=e1297] [cursor=pointer]:
+                    - /url: /rzrq/stock/600519.html
+                - cell "187.5亿" [ref=e1298]
+                - cell "1.10%" [ref=e1299]
+                - cell "7.60亿" [ref=e1300]
+                - cell "4.76亿" [ref=e1301]
+                - cell "2.84亿" [ref=e1302]
+                - cell "1.40亿" [ref=e1303]
+                - cell "10.29万" [ref=e1304]
+                - cell "1200" [ref=e1305]
+                - cell "1500" [ref=e1306]
+                - cell "-300.0" [ref=e1307]
+                - cell "188.9亿" [ref=e1308]
+                - cell "186.1亿" [ref=e1309]
+              - row "27 300442 润泽科技 97.91 -0.17 详细 43.56亿 2.73% 11.85亿 9.01亿 2.83亿 873.1万 8.92万 2700 8225 -5525 43.64亿 43.47亿" [ref=e1310]:
+                - cell "27" [ref=e1311]
+                - cell "300442" [ref=e1312]:
+                  - link "300442" [ref=e1313] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300442
+                - cell "润泽科技" [ref=e1314]:
+                  - link "润泽科技" [ref=e1315] [cursor=pointer]:
+                    - /url: /stockdata/300442.html
+                - cell "97.91" [ref=e1316]
+                - cell "-0.17" [ref=e1317]
+                - cell "详细" [ref=e1318]:
+                  - link "详细" [ref=e1319] [cursor=pointer]:
+                    - /url: /rzrq/stock/300442.html
+                - cell "43.56亿" [ref=e1320]
+                - cell "2.73%" [ref=e1321]
+                - cell "11.85亿" [ref=e1322]
+                - cell "9.01亿" [ref=e1323]
+                - cell "2.83亿" [ref=e1324]
+                - cell "873.1万" [ref=e1325]
+                - cell "8.92万" [ref=e1326]
+                - cell "2700" [ref=e1327]
+                - cell "8225" [ref=e1328]
+                - cell "-5525" [ref=e1329]
+                - cell "43.64亿" [ref=e1330]
+                - cell "43.47亿" [ref=e1331]
+              - row "28 600703 三安光电 16.04 4.97 详细 51.21亿 6.40% 6.96亿 4.15亿 2.81亿 200.7万 12.51万 3.79万 1.29万 2.50万 51.23亿 51.19亿" [ref=e1332]:
+                - cell "28" [ref=e1333]
+                - cell "600703" [ref=e1334]:
+                  - link "600703" [ref=e1335] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600703
+                - cell "三安光电" [ref=e1336]:
+                  - link "三安光电" [ref=e1337] [cursor=pointer]:
+                    - /url: /stockdata/600703.html
+                - cell "16.04" [ref=e1338]
+                - cell "4.97" [ref=e1339]
+                - cell "详细" [ref=e1340]:
+                  - link "详细" [ref=e1341] [cursor=pointer]:
+                    - /url: /rzrq/stock/600703.html
+                - cell "51.21亿" [ref=e1342]
+                - cell "6.40%" [ref=e1343]
+                - cell "6.96亿" [ref=e1344]
+                - cell "4.15亿" [ref=e1345]
+                - cell "2.81亿" [ref=e1346]
+                - cell "200.7万" [ref=e1347]
+                - cell "12.51万" [ref=e1348]
+                - cell "3.79万" [ref=e1349]
+                - cell "1.29万" [ref=e1350]
+                - cell "2.50万" [ref=e1351]
+                - cell "51.23亿" [ref=e1352]
+                - cell "51.19亿" [ref=e1353]
+              - row "29 000967 盈峰环境 14.83 -9.02 详细 19.60亿 4.04% 7.81亿 5.07亿 2.74亿 1289万 86.91万 5900 1.22万 -6300 19.73亿 19.47亿" [ref=e1354]:
+                - cell "29" [ref=e1355]
+                - cell "000967" [ref=e1356]:
+                  - link "000967" [ref=e1357] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.000967
+                - cell "盈峰环境" [ref=e1358]:
+                  - link "盈峰环境" [ref=e1359] [cursor=pointer]:
+                    - /url: /stockdata/000967.html
+                - cell "14.83" [ref=e1360]
+                - cell "-9.02" [ref=e1361]
+                - cell "详细" [ref=e1362]:
+                  - link "详细" [ref=e1363] [cursor=pointer]:
+                    - /url: /rzrq/stock/000967.html
+                - cell "19.60亿" [ref=e1364]
+                - cell "4.04%" [ref=e1365]
+                - cell "7.81亿" [ref=e1366]
+                - cell "5.07亿" [ref=e1367]
+                - cell "2.74亿" [ref=e1368]
+                - cell "1289万" [ref=e1369]
+                - cell "86.91万" [ref=e1370]
+                - cell "5900" [ref=e1371]
+                - cell "1.22万" [ref=e1372]
+                - cell "-6300" [ref=e1373]
+                - cell "19.73亿" [ref=e1374]
+                - cell "19.47亿" [ref=e1375]
+              - row "30 603881 数据港 42.31 5.25 详细 14.44亿 4.75% 8.07亿 5.45亿 2.62亿 901.7万 21.31万 3.77万 9500 2.82万 14.53亿 14.35亿" [ref=e1376]:
+                - cell "30" [ref=e1377]
+                - cell "603881" [ref=e1378]:
+                  - link "603881" [ref=e1379] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.603881
+                - cell "数据港" [ref=e1380]:
+                  - link "数据港" [ref=e1381] [cursor=pointer]:
+                    - /url: /stockdata/603881.html
+                - cell "42.31" [ref=e1382]
+                - cell "5.25" [ref=e1383]
+                - cell "详细" [ref=e1384]:
+                  - link "详细" [ref=e1385] [cursor=pointer]:
+                    - /url: /rzrq/stock/603881.html
+                - cell "14.44亿" [ref=e1386]
+                - cell "4.75%" [ref=e1387]
+                - cell "8.07亿" [ref=e1388]
+                - cell "5.45亿" [ref=e1389]
+                - cell "2.62亿" [ref=e1390]
+                - cell "901.7万" [ref=e1391]
+                - cell "21.31万" [ref=e1392]
+                - cell "3.77万" [ref=e1393]
+                - cell "9500" [ref=e1394]
+                - cell "2.82万" [ref=e1395]
+                - cell "14.53亿" [ref=e1396]
+                - cell "14.35亿" [ref=e1397]
+              - row "31 300433 蓝思科技 30.82 7.95 详细 37.34亿 2.44% 8.11亿 5.53亿 2.59亿 863.6万 28.02万 4.38万 2.33万 2.05万 37.43亿 37.25亿" [ref=e1398]:
+                - cell "31" [ref=e1399]
+                - cell "300433" [ref=e1400]:
+                  - link "300433" [ref=e1401] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300433
+                - cell "蓝思科技" [ref=e1402]:
+                  - link "蓝思科技" [ref=e1403] [cursor=pointer]:
+                    - /url: /stockdata/300433.html
+                - cell "30.82" [ref=e1404]
+                - cell "7.95" [ref=e1405]
+                - cell "详细" [ref=e1406]:
+                  - link "详细" [ref=e1407] [cursor=pointer]:
+                    - /url: /rzrq/stock/300433.html
+                - cell "37.34亿" [ref=e1408]
+                - cell "2.44%" [ref=e1409]
+                - cell "8.11亿" [ref=e1410]
+                - cell "5.53亿" [ref=e1411]
+                - cell "2.59亿" [ref=e1412]
+                - cell "863.6万" [ref=e1413]
+                - cell "28.02万" [ref=e1414]
+                - cell "4.38万" [ref=e1415]
+                - cell "2.33万" [ref=e1416]
+                - cell "2.05万" [ref=e1417]
+                - cell "37.43亿" [ref=e1418]
+                - cell "37.25亿" [ref=e1419]
+              - row "32 600105 永鼎股份 51.40 2.92 详细 26.19亿 3.49% 9.16亿 6.64亿 2.52亿 1221万 23.75万 2.52万 5.29万 -2.77万 26.31亿 26.07亿" [ref=e1420]:
+                - cell "32" [ref=e1421]
+                - cell "600105" [ref=e1422]:
+                  - link "600105" [ref=e1423] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600105
+                - cell "永鼎股份" [ref=e1424]:
+                  - link "永鼎股份" [ref=e1425] [cursor=pointer]:
+                    - /url: /stockdata/600105.html
+                - cell "51.40" [ref=e1426]
+                - cell "2.92" [ref=e1427]
+                - cell "详细" [ref=e1428]:
+                  - link "详细" [ref=e1429] [cursor=pointer]:
+                    - /url: /rzrq/stock/600105.html
+                - cell "26.19亿" [ref=e1430]
+                - cell "3.49%" [ref=e1431]
+                - cell "9.16亿" [ref=e1432]
+                - cell "6.64亿" [ref=e1433]
+                - cell "2.52亿" [ref=e1434]
+                - cell "1221万" [ref=e1435]
+                - cell "23.75万" [ref=e1436]
+                - cell "2.52万" [ref=e1437]
+                - cell "5.29万" [ref=e1438]
+                - cell "-2.77万" [ref=e1439]
+                - cell "26.31亿" [ref=e1440]
+                - cell "26.07亿" [ref=e1441]
+              - row "33 600601 方正科技 13.33 9.98 详细 22.34亿 4.02% 6.67亿 4.37亿 2.30亿 391.0万 29.33万 7.18万 9000 6.28万 22.37亿 22.30亿" [ref=e1442]:
+                - cell "33" [ref=e1443]
+                - cell "600601" [ref=e1444]:
+                  - link "600601" [ref=e1445] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600601
+                - cell "方正科技" [ref=e1446]:
+                  - link "方正科技" [ref=e1447] [cursor=pointer]:
+                    - /url: /stockdata/600601.html
+                - cell "13.33" [ref=e1448]
+                - cell "9.98" [ref=e1449]
+                - cell "详细" [ref=e1450]:
+                  - link "详细" [ref=e1451] [cursor=pointer]:
+                    - /url: /rzrq/stock/600601.html
+                - cell "22.34亿" [ref=e1452]
+                - cell "4.02%" [ref=e1453]
+                - cell "6.67亿" [ref=e1454]
+                - cell "4.37亿" [ref=e1455]
+                - cell "2.30亿" [ref=e1456]
+                - cell "391.0万" [ref=e1457]
+                - cell "29.33万" [ref=e1458]
+                - cell "7.18万" [ref=e1459]
+                - cell "9000" [ref=e1460]
+                - cell "6.28万" [ref=e1461]
+                - cell "22.37亿" [ref=e1462]
+                - cell "22.30亿" [ref=e1463]
+              - row "34 600000 浦发银行 9.09 0.22 详细 40.33亿 1.33% 2.64亿 4353万 2.20亿 1327万 146.0万 8900 39.06万 -38.17万 40.46亿 40.20亿" [ref=e1464]:
+                - cell "34" [ref=e1465]
+                - cell "600000" [ref=e1466]:
+                  - link "600000" [ref=e1467] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600000
+                - cell "浦发银行" [ref=e1468]:
+                  - link "浦发银行" [ref=e1469] [cursor=pointer]:
+                    - /url: /stockdata/600000.html
+                - cell "9.09" [ref=e1470]
+                - cell "0.22" [ref=e1471]
+                - cell "详细" [ref=e1472]:
+                  - link "详细" [ref=e1473] [cursor=pointer]:
+                    - /url: /rzrq/stock/600000.html
+                - cell "40.33亿" [ref=e1474]
+                - cell "1.33%" [ref=e1475]
+                - cell "2.64亿" [ref=e1476]
+                - cell "4353万" [ref=e1477]
+                - cell "2.20亿" [ref=e1478]
+                - cell "1327万" [ref=e1479]
+                - cell "146.0万" [ref=e1480]
+                - cell "8900" [ref=e1481]
+                - cell "39.06万" [ref=e1482]
+                - cell "-38.17万" [ref=e1483]
+                - cell "40.46亿" [ref=e1484]
+                - cell "40.20亿" [ref=e1485]
+              - row "35 603083 剑桥科技 197.80 4.19 详细 31.92亿 5.86% 7.62亿 5.42亿 2.19亿 1814万 9.17万 4600 300.0 4300 32.10亿 31.74亿" [ref=e1486]:
+                - cell "35" [ref=e1487]
+                - cell "603083" [ref=e1488]:
+                  - link "603083" [ref=e1489] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.603083
+                - cell "剑桥科技" [ref=e1490]:
+                  - link "剑桥科技" [ref=e1491] [cursor=pointer]:
+                    - /url: /stockdata/603083.html
+                - cell "197.80" [ref=e1492]
+                - cell "4.19" [ref=e1493]
+                - cell "详细" [ref=e1494]:
+                  - link "详细" [ref=e1495] [cursor=pointer]:
+                    - /url: /rzrq/stock/603083.html
+                - cell "31.92亿" [ref=e1496]
+                - cell "5.86%" [ref=e1497]
+                - cell "7.62亿" [ref=e1498]
+                - cell "5.42亿" [ref=e1499]
+                - cell "2.19亿" [ref=e1500]
+                - cell "1814万" [ref=e1501]
+                - cell "9.17万" [ref=e1502]
+                - cell "4600" [ref=e1503]
+                - cell "300.0" [ref=e1504]
+                - cell "4300" [ref=e1505]
+                - cell "32.10亿" [ref=e1506]
+                - cell "31.74亿" [ref=e1507]
+              - row "36 301531 N春光集... 97.50 633.08 详细 2.19亿 4.78% 2.31亿 1228万 2.19亿 0.00 0.00 0.00 0.00 0.00 2.19亿 2.19亿" [ref=e1508]:
+                - cell "36" [ref=e1509]
+                - cell "301531" [ref=e1510]:
+                  - link "301531" [ref=e1511] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.301531
+                - cell "N春光集..." [ref=e1512]:
+                  - link "N春光集..." [ref=e1513] [cursor=pointer]:
+                    - /url: /stockdata/301531.html
+                - cell "97.50" [ref=e1514]
+                - cell "633.08" [ref=e1515]
+                - cell "详细" [ref=e1516]:
+                  - link "详细" [ref=e1517] [cursor=pointer]:
+                    - /url: /rzrq/stock/301531.html
+                - cell "2.19亿" [ref=e1518]
+                - cell "4.78%" [ref=e1519]
+                - cell "2.31亿" [ref=e1520]
+                - cell "1228万" [ref=e1521]
+                - cell "2.19亿" [ref=e1522]
+                - cell "0.00" [ref=e1523]
+                - cell "0.00" [ref=e1524]
+                - cell "0.00" [ref=e1525]
+                - cell "0.00" [ref=e1526]
+                - cell "0.00" [ref=e1527]
+                - cell "2.19亿" [ref=e1528]
+                - cell "2.19亿" [ref=e1529]
+              - row "37 300846 首都在线 31.93 4.83 详细 11.94亿 9.54% 3.70亿 1.52亿 2.17亿 45.34万 1.42万 1000 200.0 800.0 11.94亿 11.93亿" [ref=e1530]:
+                - cell "37" [ref=e1531]
+                - cell "300846" [ref=e1532]:
+                  - link "300846" [ref=e1533] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300846
+                - cell "首都在线" [ref=e1534]:
+                  - link "首都在线" [ref=e1535] [cursor=pointer]:
+                    - /url: /stockdata/300846.html
+                - cell "31.93" [ref=e1536]
+                - cell "4.83" [ref=e1537]
+                - cell "详细" [ref=e1538]:
+                  - link "详细" [ref=e1539] [cursor=pointer]:
+                    - /url: /rzrq/stock/300846.html
+                - cell "11.94亿" [ref=e1540]
+                - cell "9.54%" [ref=e1541]
+                - cell "3.70亿" [ref=e1542]
+                - cell "1.52亿" [ref=e1543]
+                - cell "2.17亿" [ref=e1544]
+                - cell "45.34万" [ref=e1545]
+                - cell "1.42万" [ref=e1546]
+                - cell "1000" [ref=e1547]
+                - cell "200.0" [ref=e1548]
+                - cell "800.0" [ref=e1549]
+                - cell "11.94亿" [ref=e1550]
+                - cell "11.93亿" [ref=e1551]
+              - row "38 300672 国科微 235.50 9.76 详细 30.22亿 6.10% 6.16亿 4.01亿 2.15亿 911.4万 3.87万 6100 5200 900.0 30.31亿 30.12亿" [ref=e1552]:
+                - cell "38" [ref=e1553]
+                - cell "300672" [ref=e1554]:
+                  - link "300672" [ref=e1555] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300672
+                - cell "国科微" [ref=e1556]:
+                  - link "国科微" [ref=e1557] [cursor=pointer]:
+                    - /url: /stockdata/300672.html
+                - cell "235.50" [ref=e1558]
+                - cell "9.76" [ref=e1559]
+                - cell "详细" [ref=e1560]:
+                  - link "详细" [ref=e1561] [cursor=pointer]:
+                    - /url: /rzrq/stock/300672.html
+                - cell "30.22亿" [ref=e1562]
+                - cell "6.10%" [ref=e1563]
+                - cell "6.16亿" [ref=e1564]
+                - cell "4.01亿" [ref=e1565]
+                - cell "2.15亿" [ref=e1566]
+                - cell "911.4万" [ref=e1567]
+                - cell "3.87万" [ref=e1568]
+                - cell "6100" [ref=e1569]
+                - cell "5200" [ref=e1570]
+                - cell "900.0" [ref=e1571]
+                - cell "30.31亿" [ref=e1572]
+                - cell "30.12亿" [ref=e1573]
+              - row "39 000938 紫光股份 31.69 -4.46 详细 42.43亿 4.68% 12.30亿 10.17亿 2.13亿 633.5万 19.99万 9800 7.32万 -6.34万 42.49亿 42.37亿" [ref=e1574]:
+                - cell "39" [ref=e1575]
+                - cell "000938" [ref=e1576]:
+                  - link "000938" [ref=e1577] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.000938
+                - cell "紫光股份" [ref=e1578]:
+                  - link "紫光股份" [ref=e1579] [cursor=pointer]:
+                    - /url: /stockdata/000938.html
+                - cell "31.69" [ref=e1580]
+                - cell "-4.46" [ref=e1581]
+                - cell "详细" [ref=e1582]:
+                  - link "详细" [ref=e1583] [cursor=pointer]:
+                    - /url: /rzrq/stock/000938.html
+                - cell "42.43亿" [ref=e1584]
+                - cell "4.68%" [ref=e1585]
+                - cell "12.30亿" [ref=e1586]
+                - cell "10.17亿" [ref=e1587]
+                - cell "2.13亿" [ref=e1588]
+                - cell "633.5万" [ref=e1589]
+                - cell "19.99万" [ref=e1590]
+                - cell "9800" [ref=e1591]
+                - cell "7.32万" [ref=e1592]
+                - cell "-6.34万" [ref=e1593]
+                - cell "42.49亿" [ref=e1594]
+                - cell "42.37亿" [ref=e1595]
+              - row "40 601208 东材科技 45.80 -0.65 详细 24.33亿 5.26% 6.22亿 4.14亿 2.08亿 1224万 26.72万 2.06万 4.02万 -1.96万 24.45亿 24.21亿" [ref=e1596]:
+                - cell "40" [ref=e1597]
+                - cell "601208" [ref=e1598]:
+                  - link "601208" [ref=e1599] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.601208
+                - cell "东材科技" [ref=e1600]:
+                  - link "东材科技" [ref=e1601] [cursor=pointer]:
+                    - /url: /stockdata/601208.html
+                - cell "45.80" [ref=e1602]
+                - cell "-0.65" [ref=e1603]
+                - cell "详细" [ref=e1604]:
+                  - link "详细" [ref=e1605] [cursor=pointer]:
+                    - /url: /rzrq/stock/601208.html
+                - cell "24.33亿" [ref=e1606]
+                - cell "5.26%" [ref=e1607]
+                - cell "6.22亿" [ref=e1608]
+                - cell "4.14亿" [ref=e1609]
+                - cell "2.08亿" [ref=e1610]
+                - cell "1224万" [ref=e1611]
+                - cell "26.72万" [ref=e1612]
+                - cell "2.06万" [ref=e1613]
+                - cell "4.02万" [ref=e1614]
+                - cell "-1.96万" [ref=e1615]
+                - cell "24.45亿" [ref=e1616]
+                - cell "24.21亿" [ref=e1617]
+              - row "41 301308 江波龙 556.66 15.97 详细 49.27亿 3.23% 18.15亿 16.09亿 2.06亿 4748万 8.53万 1.11万 1000 1.01万 49.74亿 48.79亿" [ref=e1618]:
+                - cell "41" [ref=e1619]
+                - cell "301308" [ref=e1620]:
+                  - link "301308" [ref=e1621] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.301308
+                - cell "江波龙" [ref=e1622]:
+                  - link "江波龙" [ref=e1623] [cursor=pointer]:
+                    - /url: /stockdata/301308.html
+                - cell "556.66" [ref=e1624]
+                - cell "15.97" [ref=e1625]
+                - cell "详细" [ref=e1626]:
+                  - link "详细" [ref=e1627] [cursor=pointer]:
+                    - /url: /rzrq/stock/301308.html
+                - cell "49.27亿" [ref=e1628]
+                - cell "3.23%" [ref=e1629]
+                - cell "18.15亿" [ref=e1630]
+                - cell "16.09亿" [ref=e1631]
+                - cell "2.06亿" [ref=e1632]
+                - cell "4748万" [ref=e1633]
+                - cell "8.53万" [ref=e1634]
+                - cell "1.11万" [ref=e1635]
+                - cell "1000" [ref=e1636]
+                - cell "1.01万" [ref=e1637]
+                - cell "49.74亿" [ref=e1638]
+                - cell "48.79亿" [ref=e1639]
+              - row "42 002361 神剑股份 22.25 1.60 详细 9.02亿 5.01% 6.19亿 4.12亿 2.06亿 99.46万 4.47万 0.00 0.00 0.00 9.03亿 9.01亿" [ref=e1640]:
+                - cell "42" [ref=e1641]
+                - cell "002361" [ref=e1642]:
+                  - link "002361" [ref=e1643] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002361
+                - cell "神剑股份" [ref=e1644]:
+                  - link "神剑股份" [ref=e1645] [cursor=pointer]:
+                    - /url: /stockdata/002361.html
+                - cell "22.25" [ref=e1646]
+                - cell "1.60" [ref=e1647]
+                - cell "详细" [ref=e1648]:
+                  - link "详细" [ref=e1649] [cursor=pointer]:
+                    - /url: /rzrq/stock/002361.html
+                - cell "9.02亿" [ref=e1650]
+                - cell "5.01%" [ref=e1651]
+                - cell "6.19亿" [ref=e1652]
+                - cell "4.12亿" [ref=e1653]
+                - cell "2.06亿" [ref=e1654]
+                - cell "99.46万" [ref=e1655]
+                - cell "4.47万" [ref=e1656]
+                - cell "0.00" [ref=e1657]
+                - cell "0.00" [ref=e1658]
+                - cell "0.00" [ref=e1659]
+                - cell "9.03亿" [ref=e1660]
+                - cell "9.01亿" [ref=e1661]
+              - row "43 600498 烽火通信 58.61 2.82 详细 26.23亿 3.52% 11.78亿 9.74亿 2.04亿 2552万 43.55万 12.43万 3.03万 9.40万 26.49亿 25.98亿" [ref=e1662]:
+                - cell "43" [ref=e1663]
+                - cell "600498" [ref=e1664]:
+                  - link "600498" [ref=e1665] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600498
+                - cell "烽火通信" [ref=e1666]:
+                  - link "烽火通信" [ref=e1667] [cursor=pointer]:
+                    - /url: /stockdata/600498.html
+                - cell "58.61" [ref=e1668]
+                - cell "2.82" [ref=e1669]
+                - cell "详细" [ref=e1670]:
+                  - link "详细" [ref=e1671] [cursor=pointer]:
+                    - /url: /rzrq/stock/600498.html
+                - cell "26.23亿" [ref=e1672]
+                - cell "3.52%" [ref=e1673]
+                - cell "11.78亿" [ref=e1674]
+                - cell "9.74亿" [ref=e1675]
+                - cell "2.04亿" [ref=e1676]
+                - cell "2552万" [ref=e1677]
+                - cell "43.55万" [ref=e1678]
+                - cell "12.43万" [ref=e1679]
+                - cell "3.03万" [ref=e1680]
+                - cell "9.40万" [ref=e1681]
+                - cell "26.49亿" [ref=e1682]
+                - cell "25.98亿" [ref=e1683]
+              - row "44 688167 炬光科技 478.10 10.00 详细 23.17亿 5.39% 6.49亿 4.53亿 1.97亿 318.1万 6653 1700 0.00 1700 23.21亿 23.14亿" [ref=e1684]:
+                - cell "44" [ref=e1685]
+                - cell "688167" [ref=e1686]:
+                  - link "688167" [ref=e1687] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.688167
+                - cell "炬光科技" [ref=e1688]:
+                  - link "炬光科技" [ref=e1689] [cursor=pointer]:
+                    - /url: /stockdata/688167.html
+                - cell "478.10" [ref=e1690]
+                - cell "10.00" [ref=e1691]
+                - cell "详细" [ref=e1692]:
+                  - link "详细" [ref=e1693] [cursor=pointer]:
+                    - /url: /rzrq/stock/688167.html
+                - cell "23.17亿" [ref=e1694]
+                - cell "5.39%" [ref=e1695]
+                - cell "6.49亿" [ref=e1696]
+                - cell "4.53亿" [ref=e1697]
+                - cell "1.97亿" [ref=e1698]
+                - cell "318.1万" [ref=e1699]
+                - cell "6653" [ref=e1700]
+                - cell "1700" [ref=e1701]
+                - cell "0.00" [ref=e1702]
+                - cell "1700" [ref=e1703]
+                - cell "23.21亿" [ref=e1704]
+                - cell "23.14亿" [ref=e1705]
+              - row "45 300570 太辰光 178.80 10.30 详细 20.57亿 5.99% 9.33亿 7.37亿 1.96亿 643.7万 3.60万 9200 400.0 8800 20.63亿 20.50亿" [ref=e1706]:
+                - cell "45" [ref=e1707]
+                - cell "300570" [ref=e1708]:
+                  - link "300570" [ref=e1709] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300570
+                - cell "太辰光" [ref=e1710]:
+                  - link "太辰光" [ref=e1711] [cursor=pointer]:
+                    - /url: /stockdata/300570.html
+                - cell "178.80" [ref=e1712]
+                - cell "10.30" [ref=e1713]
+                - cell "详细" [ref=e1714]:
+                  - link "详细" [ref=e1715] [cursor=pointer]:
+                    - /url: /rzrq/stock/300570.html
+                - cell "20.57亿" [ref=e1716]
+                - cell "5.99%" [ref=e1717]
+                - cell "9.33亿" [ref=e1718]
+                - cell "7.37亿" [ref=e1719]
+                - cell "1.96亿" [ref=e1720]
+                - cell "643.7万" [ref=e1721]
+                - cell "3.60万" [ref=e1722]
+                - cell "9200" [ref=e1723]
+                - cell "400.0" [ref=e1724]
+                - cell "8800" [ref=e1725]
+                - cell "20.63亿" [ref=e1726]
+                - cell "20.50亿" [ref=e1727]
+              - row "46 600536 中国软件 42.28 -2.69 详细 18.37亿 5.15% 2.73亿 8138万 1.91亿 412.0万 9.75万 1.07万 1.99万 -9200 18.41亿 18.32亿" [ref=e1728]:
+                - cell "46" [ref=e1729]
+                - cell "600536" [ref=e1730]:
+                  - link "600536" [ref=e1731] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.600536
+                - cell "中国软件" [ref=e1732]:
+                  - link "中国软件" [ref=e1733] [cursor=pointer]:
+                    - /url: /stockdata/600536.html
+                - cell "42.28" [ref=e1734]
+                - cell "-2.69" [ref=e1735]
+                - cell "详细" [ref=e1736]:
+                  - link "详细" [ref=e1737] [cursor=pointer]:
+                    - /url: /rzrq/stock/600536.html
+                - cell "18.37亿" [ref=e1738]
+                - cell "5.15%" [ref=e1739]
+                - cell "2.73亿" [ref=e1740]
+                - cell "8138万" [ref=e1741]
+                - cell "1.91亿" [ref=e1742]
+                - cell "412.0万" [ref=e1743]
+                - cell "9.75万" [ref=e1744]
+                - cell "1.07万" [ref=e1745]
+                - cell "1.99万" [ref=e1746]
+                - cell "-9200" [ref=e1747]
+                - cell "18.41亿" [ref=e1748]
+                - cell "18.32亿" [ref=e1749]
+              - row "47 300679 电连技术 51.90 2.77 详细 12.22亿 6.55% 2.97亿 1.15亿 1.82亿 948.2万 18.27万 5000 2.65万 -2.15万 12.31亿 12.12亿" [ref=e1750]:
+                - cell "47" [ref=e1751]
+                - cell "300679" [ref=e1752]:
+                  - link "300679" [ref=e1753] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.300679
+                - cell "电连技术" [ref=e1754]:
+                  - link "电连技术" [ref=e1755] [cursor=pointer]:
+                    - /url: /stockdata/300679.html
+                - cell "51.90" [ref=e1756]
+                - cell "2.77" [ref=e1757]
+                - cell "详细" [ref=e1758]:
+                  - link "详细" [ref=e1759] [cursor=pointer]:
+                    - /url: /rzrq/stock/300679.html
+                - cell "12.22亿" [ref=e1760]
+                - cell "6.55%" [ref=e1761]
+                - cell "2.97亿" [ref=e1762]
+                - cell "1.15亿" [ref=e1763]
+                - cell "1.82亿" [ref=e1764]
+                - cell "948.2万" [ref=e1765]
+                - cell "18.27万" [ref=e1766]
+                - cell "5000" [ref=e1767]
+                - cell "2.65万" [ref=e1768]
+                - cell "-2.15万" [ref=e1769]
+                - cell "12.31亿" [ref=e1770]
+                - cell "12.12亿" [ref=e1771]
+              - row "48 002436 兴森科技 33.17 3.62 详细 24.13亿 4.79% 6.52亿 4.74亿 1.77亿 2149万 64.79万 7900 4.12万 -3.33万 24.35亿 23.92亿" [ref=e1772]:
+                - cell "48" [ref=e1773]
+                - cell "002436" [ref=e1774]:
+                  - link "002436" [ref=e1775] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002436
+                - cell "兴森科技" [ref=e1776]:
+                  - link "兴森科技" [ref=e1777] [cursor=pointer]:
+                    - /url: /stockdata/002436.html
+                - cell "33.17" [ref=e1778]
+                - cell "3.62" [ref=e1779]
+                - cell "详细" [ref=e1780]:
+                  - link "详细" [ref=e1781] [cursor=pointer]:
+                    - /url: /rzrq/stock/002436.html
+                - cell "24.13亿" [ref=e1782]
+                - cell "4.79%" [ref=e1783]
+                - cell "6.52亿" [ref=e1784]
+                - cell "4.74亿" [ref=e1785]
+                - cell "1.77亿" [ref=e1786]
+                - cell "2149万" [ref=e1787]
+                - cell "64.79万" [ref=e1788]
+                - cell "7900" [ref=e1789]
+                - cell "4.12万" [ref=e1790]
+                - cell "-3.33万" [ref=e1791]
+                - cell "24.35亿" [ref=e1792]
+                - cell "23.92亿" [ref=e1793]
+              - row "49 688800 瑞可达 127.73 5.56 详细 11.02亿 4.19% 3.27亿 1.52亿 1.76亿 235.0万 1.84万 1100 1008 92.00 11.04亿 11.00亿" [ref=e1794]:
+                - cell "49" [ref=e1795]
+                - cell "688800" [ref=e1796]:
+                  - link "688800" [ref=e1797] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.688800
+                - cell "瑞可达" [ref=e1798]:
+                  - link "瑞可达" [ref=e1799] [cursor=pointer]:
+                    - /url: /stockdata/688800.html
+                - cell "127.73" [ref=e1800]
+                - cell "5.56" [ref=e1801]
+                - cell "详细" [ref=e1802]:
+                  - link "详细" [ref=e1803] [cursor=pointer]:
+                    - /url: /rzrq/stock/688800.html
+                - cell "11.02亿" [ref=e1804]
+                - cell "4.19%" [ref=e1805]
+                - cell "3.27亿" [ref=e1806]
+                - cell "1.52亿" [ref=e1807]
+                - cell "1.76亿" [ref=e1808]
+                - cell "235.0万" [ref=e1809]
+                - cell "1.84万" [ref=e1810]
+                - cell "1100" [ref=e1811]
+                - cell "1008" [ref=e1812]
+                - cell "92.00" [ref=e1813]
+                - cell "11.04亿" [ref=e1814]
+                - cell "11.00亿" [ref=e1815]
+              - row "50 002491 通鼎互联 22.73 10.02 详细 10.98亿 4.10% 3.92亿 2.21亿 1.72亿 121.2万 5.33万 300.0 0.00 300.0 10.99亿 10.96亿" [ref=e1816]:
+                - cell "50" [ref=e1817]
+                - cell "002491" [ref=e1818]:
+                  - link "002491" [ref=e1819] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.002491
+                - cell "通鼎互联" [ref=e1820]:
+                  - link "通鼎互联" [ref=e1821] [cursor=pointer]:
+                    - /url: /stockdata/002491.html
+                - cell "22.73" [ref=e1822]
+                - cell "10.02" [ref=e1823]
+                - cell "详细" [ref=e1824]:
+                  - link "详细" [ref=e1825] [cursor=pointer]:
+                    - /url: /rzrq/stock/002491.html
+                - cell "10.98亿" [ref=e1826]
+                - cell "4.10%" [ref=e1827]
+                - cell "3.92亿" [ref=e1828]
+                - cell "2.21亿" [ref=e1829]
+                - cell "1.72亿" [ref=e1830]
+                - cell "121.2万" [ref=e1831]
+                - cell "5.33万" [ref=e1832]
+                - cell "300.0" [ref=e1833]
+                - cell "0.00" [ref=e1834]
+                - cell "300.0" [ref=e1835]
+                - cell "10.99亿" [ref=e1836]
+                - cell "10.96亿" [ref=e1837]
+          - link "点击查看更多数据>>" [ref=e1840] [cursor=pointer]:
+            - /url: /rzrq/detail/all.html
+        - generic [ref=e1841]:
+          - generic [ref=e1842]:
+            - generic [ref=e1844]: 融资融券解读
+            - link "更多>>" [ref=e1846] [cursor=pointer]:
+              - /url: //so.eastmoney.com/news/s?keyword=%E8%9E%8D%E8%B5%84%E8%9E%8D%E5%88%B8&pageindex=1&searchrange=16384&sortfiled=4
+          - list [ref=e1848]:
+            - listitem [ref=e1849]:
+              - link "*“即时平仓线”突然刷屏！发生了什么？" [ref=e1850] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605123734360935.html
+              - generic [ref=e1851]: 05-12
+            - listitem [ref=e1852]:
+              - link "*参与融资融券交易投资者数量64.05万名，创2026年01月15日以来新高" [ref=e1853] [cursor=pointer]:
+                - /url: http://stock.eastmoney.com/a/202605123734245393.html
+              - generic [ref=e1854]: 05-12
+            - listitem [ref=e1855]:
+              - link "*芯片ETF大涨；机构看好国产存储芯片发展机遇丨ETF基金日报" [ref=e1856] [cursor=pointer]:
+                - /url: http://stock.eastmoney.com/a/202605123734237983.html
+              - generic [ref=e1857]: 05-12
+            - listitem [ref=e1858]:
+              - link "*两市ETF两融余额增加4.78亿元丨ETF融资融券日报" [ref=e1859] [cursor=pointer]:
+                - /url: http://stock.eastmoney.com/a/202605123734222155.html
+              - generic [ref=e1860]: 05-12
+            - listitem [ref=e1861]:
+              - link "*胜宏科技、新易盛获融资资金买入近50亿元丨资金流向日报" [ref=e1862] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605123734211986.html
+              - generic [ref=e1863]: 05-12
+            - listitem [ref=e1865]:
+              - link "*两融余额突破2.8万亿元，部分券商增设115%即时平仓线；上市券商去年自营收入总额超2250亿元 | 券商基金早参" [ref=e1866] [cursor=pointer]:
+                - /url: http://stock.eastmoney.com/a/202605123734197010.html
+              - generic [ref=e1867]: 05-12
+            - listitem [ref=e1868]:
+              - link "*佳电股份最新筹码趋于集中" [ref=e1869] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605123734134318.html
+              - generic [ref=e1870]: 05-12
+            - listitem [ref=e1871]:
+              - link "*两融余额突破2.8万亿元 部分券商增设115%即时平仓线" [ref=e1872] [cursor=pointer]:
+                - /url: http://stock.eastmoney.com/a/202605123733499797.html
+              - generic [ref=e1873]: 05-12
+            - listitem [ref=e1874]:
+              - link "*新宝股份：截至2026年5月8日股东总户数为37825户" [ref=e1875] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733384528.html
+              - generic [ref=e1876]: 05-11
+            - listitem [ref=e1877]:
+              - link "*沪指创10年新高 证券板块集体飘红！有券商新设“即时平仓线”" [ref=e1878] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733375385.html
+              - generic [ref=e1879]: 05-11
+    - generic [ref=e1880]:
+      - paragraph [ref=e1881]:
+        - text: 数据来源：
+        - link "东方财富Choice数据" [ref=e1882] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_dcsy_download_06_01_01_0
+      - paragraph [ref=e1883]:
+        - strong [ref=e1884]: 郑重声明：
+        - text: 东方财富网发布此信息的目的在于传播更多信息，与本站立场无关。东方财富网不保证该信息（包括但不限于文字、视频、音频、数据及图表）全部或者部分内容的准确性、真实性、完整性、有效性、及时性、原创性等。相关信息并未经过本网站证实，不对您构成任何投资建议，据此操作，风险自担。
+      - generic [ref=e1885]:
+        - generic [ref=e1886]:
+          - generic [ref=e1887]:
+            - link "东方财富" [ref=e1889] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+            - link [ref=e1890] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+              - emphasis [ref=e1891]
+            - text: 扫一扫下载APP
+          - generic [ref=e1892]:
+            - generic [ref=e1893]: 东方财富产品
+            - list [ref=e1894]:
+              - listitem [ref=e1895]:
+                - link "东方财富免费版" [ref=e1896] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+              - listitem [ref=e1897]:
+                - link "东方财富Level-2" [ref=e1898] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+              - listitem [ref=e1899]:
+                - link "东方财富策略版" [ref=e1900] [cursor=pointer]:
+                  - /url: https://www.dfcfw.com/CLB/
+              - listitem [ref=e1901]:
+                - link "妙想投研助理" [ref=e1902] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+              - listitem [ref=e1903]:
+                - link "Choice金融终端" [ref=e1904] [cursor=pointer]:
+                  - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+          - generic [ref=e1905]:
+            - generic [ref=e1906]: 证券交易
+            - list [ref=e1907]:
+              - listitem [ref=e1908]:
+                - link "东方财富证券开户" [ref=e1909] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+              - listitem [ref=e1910]:
+                - link "东方财富在线交易" [ref=e1911] [cursor=pointer]:
+                  - /url: https://jywg.18.cn/Trade/Buy
+              - listitem [ref=e1912]:
+                - link "东方财富证券交易" [ref=e1913] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+          - generic [ref=e1914]:
+            - generic [ref=e1915]: 关注东方财富
+            - list [ref=e1916]:
+              - listitem [ref=e1917]:
+                - link "东方财富网微博" [ref=e1918] [cursor=pointer]:
+                  - /url: http://weibo.com/dfcfw
+                  - emphasis [ref=e1919]
+                  - text: 东方财富网微博
+              - listitem [ref=e1920]:
+                - link "东方财富网微信" [ref=e1921] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e1922]
+                  - text: 东方财富网微信
+              - listitem [ref=e1923]:
+                - link "意见与建议" [ref=e1924] [cursor=pointer]:
+                  - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+                  - emphasis [ref=e1925]
+                  - text: 意见与建议
+          - generic [ref=e1926]:
+            - link "天天基金" [ref=e1928] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+            - link [ref=e1929] [cursor=pointer]:
+              - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+              - emphasis [ref=e1930]
+            - text: 扫一扫下载APP
+          - generic [ref=e1931]:
+            - generic [ref=e1932]: 基金交易
+            - list [ref=e1933]:
+              - listitem [ref=e1934]:
+                - link "基金开户" [ref=e1935] [cursor=pointer]:
+                  - /url: https://trade6.1234567.com.cn/reg/step1
+              - listitem [ref=e1936]:
+                - link "基金交易" [ref=e1937] [cursor=pointer]:
+                  - /url: https://trade.1234567.com.cn/login
+              - listitem [ref=e1938]:
+                - link "活期宝" [ref=e1939] [cursor=pointer]:
+                  - /url: http://huoqibao.1234567.com.cn/
+              - listitem [ref=e1940]:
+                - link "基金产品" [ref=e1941] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/trade/default.html
+              - listitem [ref=e1942]:
+                - link "稳健理财" [ref=e1943] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/gslc/
+          - generic [ref=e1944]:
+            - generic [ref=e1945]: 关注天天基金
+            - list [ref=e1946]:
+              - listitem [ref=e1947]:
+                - link "天天基金网微博" [ref=e1948] [cursor=pointer]:
+                  - /url: http://weibo.com/ttfund
+                  - emphasis [ref=e1949]
+                  - text: 天天基金网微博
+              - listitem [ref=e1950]:
+                - link "天天基金网微信" [ref=e1951] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e1952]
+                  - text: 天天基金网微信
+          - generic [ref=e1953]:
+            - link "东方财富期货" [ref=e1955] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1605
+            - link [ref=e1956] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+              - emphasis [ref=e1957]
+            - text: 扫一扫下载APP
+          - generic [ref=e1958]:
+            - generic [ref=e1959]: 期货交易
+            - list [ref=e1960]:
+              - listitem [ref=e1961]:
+                - link "期货手机开户" [ref=e1962] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1606
+              - listitem [ref=e1963]:
+                - link "期货电脑开户" [ref=e1964] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1607
+              - listitem [ref=e1965]:
+                - link "期货官方网站" [ref=e1966] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1608
+        - generic [ref=e1967]:
+          - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+          - link "jubao@eastmoney.com" [ref=e1968] [cursor=pointer]:
+            - /url: mailto:jubao@eastmoney.com
+        - generic [ref=e1969]:
+          - emphasis [ref=e1970]
+          - text: 沪ICP证:沪B2-20070217
+          - link "网站备案号:沪ICP备05006054号-11" [ref=e1971] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - link "沪公网安备 31010402000120号" [ref=e1972] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+            - emphasis [ref=e1973]
+            - text: 沪公网安备 31010402000120号
+          - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+        - generic [ref=e1974]:
+          - link "关于我们" [ref=e1975] [cursor=pointer]:
+            - /url: http://about.eastmoney.com
+          - link "可持续发展" [ref=e1976] [cursor=pointer]:
+            - /url: https://about.eastmoney.com/about/sdindex
+          - link "广告服务" [ref=e1977] [cursor=pointer]:
+            - /url: http://emhd2.eastmoney.com/market
+          - link "供应商平台" [ref=e1978] [cursor=pointer]:
+            - /url: https://srm.eastmoney.com/official-site/
+          - link "联系我们" [ref=e1979] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/contact
+          - link "诚聘英才" [ref=e1980] [cursor=pointer]:
+            - /url: https://zhaopin.eastmoney.com/
+          - link "法律声明" [ref=e1981] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/legal
+          - link "隐私保护" [ref=e1982] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/conceal
+          - link "征稿启事" [ref=e1983] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/parper
+          - link "友情链接" [ref=e1984] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/links
+        - generic [ref=e1985]:
+          - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e1986]
+          - generic "上海网警网络110" [ref=e1987]
+          - generic "网络社会征信网" [ref=e1988]
+          - link "上海违法和违规信息举报中心" [ref=e1989] [cursor=pointer]:
+            - /url: http://www.shjbzx.cn/
+          - link "中国互联网违法和不良信息举报中心" [ref=e1990] [cursor=pointer]:
+            - /url: http://www.12377.cn
+  - generic [ref=e1991]:
+    - generic:
+      - generic [ref=e1992]:
+        - link "网站首页" [ref=e1993] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e1994] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e1996] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e1998] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e2000] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e2002] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e2004] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e2006] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e2008] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e2010] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e2011]:
+        - link "登录" [ref=e2013] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//data.eastmoney.com/rzrq/
+        - link "我的菜单" [ref=e2015] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e2017] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e2019] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e2020]:
+    - list [ref=e2021]:
+      - listitem [ref=e2022]: 动态
+      - listitem [ref=e2025]: 个人
+      - listitem [ref=e2028]: 自选
+      - listitem [ref=e2031]: 消息
+      - listitem [ref=e2034]: 搜索
+    - list [ref=e2037]:
+      - listitem "设置" [ref=e2038]
+      - listitem [ref=e2040]:
+        - link "涉企 举报" [ref=e2041] [cursor=pointer]:
+          - /url: https://help.eastmoney.com/more_info.html?pagetype=9
+          - text: 涉企
+          - text: 举报
+      - listitem [ref=e2042]:
+        - link "意见 反馈" [ref=e2043] [cursor=pointer]:
+          - /url: http://corp.eastmoney.com/liuyan.html
+          - text: 意见
+          - text: 反馈
+      - listitem [ref=e2044]
+      - listitem [ref=e2046]:
+        - generic [ref=e2047]:
+          - text: 回到
+          - text: 顶部
+  - generic [ref=e2050]:
+    - img [ref=e2051] [cursor=pointer]
+    - img [ref=e2052]
+    - link [ref=e2053] [cursor=pointer]:
+      - /url: "#"

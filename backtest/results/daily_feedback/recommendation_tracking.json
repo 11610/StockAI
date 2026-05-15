@@ -1,0 +1,2106 @@
+{
+  "generated_at": "2026-05-14T22:49:48.027602",
+  "windows": [
+    1,
+    3,
+    5,
+    10,
+    20
+  ],
+  "tracking_timeout_trade_days": 20,
+  "record_count": 14,
+  "records": [
+    {
+      "analysis_date": "2026-05-10",
+      "code": "601615",
+      "name": "明阳智能",
+      "signal": "hold",
+      "suggested_position": 0.052,
+      "discovery_price": 16.66,
+      "target_price": 19.66,
+      "stop_loss_price": 16.06,
+      "expected_return_pct": 2.0,
+      "evaluation_target_price": 19.66,
+      "evaluation_target_source": "explicit_target_price",
+      "current_state": "unavailable",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "未指定板块 | 筑底观察 | 观望",
+      "valuation_analysis": {
+        "valuation_score": 50.0,
+        "technical_score": 56.0,
+        "fundamental_score": 50.0,
+        "cycle_score": 55.0
+      },
+      "windows": {
+        "1": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "3": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "5": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "10": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "20": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        }
+      },
+      "daily_tracking": []
+    },
+    {
+      "analysis_date": "2026-05-10",
+      "code": "002310",
+      "name": "东方新能",
+      "signal": "hold",
+      "suggested_position": 0.052,
+      "discovery_price": 3.22,
+      "target_price": 3.8,
+      "stop_loss_price": 3.0,
+      "expected_return_pct": 2.0,
+      "evaluation_target_price": 3.8,
+      "evaluation_target_source": "explicit_target_price",
+      "current_state": "unavailable",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "未指定板块 | 复苏早期 | 观望",
+      "valuation_analysis": {
+        "valuation_score": 50.0,
+        "technical_score": 60.8,
+        "fundamental_score": 50.0,
+        "cycle_score": 75.0
+      },
+      "windows": {
+        "1": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "3": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "5": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "10": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "20": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        }
+      },
+      "daily_tracking": []
+    },
+    {
+      "analysis_date": "2026-05-10",
+      "code": "601615",
+      "name": "明阳智能",
+      "signal": "hold",
+      "suggested_position": 0.052,
+      "discovery_price": 16.66,
+      "target_price": 19.66,
+      "stop_loss_price": 16.06,
+      "expected_return_pct": 2.0,
+      "evaluation_target_price": 19.66,
+      "evaluation_target_source": "explicit_target_price",
+      "current_state": "unavailable",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "未指定板块 | 筑底观察 | 观望",
+      "valuation_analysis": {
+        "valuation_score": 50.0,
+        "technical_score": 56.0,
+        "fundamental_score": 50.0,
+        "cycle_score": 55.0
+      },
+      "windows": {
+        "1": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "3": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "5": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "10": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "20": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        }
+      },
+      "daily_tracking": []
+    },
+    {
+      "analysis_date": "2026-05-10",
+      "code": "002310",
+      "name": "东方新能",
+      "signal": "hold",
+      "suggested_position": 0.052,
+      "discovery_price": 3.22,
+      "target_price": 3.8,
+      "stop_loss_price": 3.0,
+      "expected_return_pct": 2.0,
+      "evaluation_target_price": 3.8,
+      "evaluation_target_source": "explicit_target_price",
+      "current_state": "unavailable",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "未指定板块 | 复苏早期 | 观望",
+      "valuation_analysis": {
+        "valuation_score": 50.0,
+        "technical_score": 60.8,
+        "fundamental_score": 50.0,
+        "cycle_score": 75.0
+      },
+      "windows": {
+        "1": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "3": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "5": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "10": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        },
+        "20": {
+          "status": "unavailable",
+          "reason": "trade_calendar_unavailable_or_base_day_not_found"
+        }
+      },
+      "daily_tracking": []
+    },
+    {
+      "analysis_date": "2026-05-11",
+      "code": "300592",
+      "name": "华凯易佰",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 13.01,
+      "target_price": null,
+      "stop_loss_price": 12.89,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 13.6605,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "跨境电商 | 扩张中段 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-12",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-14",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-18",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-25",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-08",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-12",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-11",
+      "code": "600366",
+      "name": "宁波韵升",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 13.27,
+      "target_price": null,
+      "stop_loss_price": 12.35,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 13.9335,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "磁性材料 | 扩张中段 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-12",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-14",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-18",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-25",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-08",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-12",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-11",
+      "code": "688261",
+      "name": "东微半导",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 73.46,
+      "target_price": null,
+      "stop_loss_price": 71.41,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 77.133,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "分立器件 | 扩张中段 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-12",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-14",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-18",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-25",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-08",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-12",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-11",
+      "code": "002194",
+      "name": "武汉凡谷",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 11.03,
+      "target_price": null,
+      "stop_loss_price": 10.63,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 11.5815,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "通信网络设备及器件 | 扩张中段 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-12",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-14",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-18",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-25",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-08",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-12",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-11",
+      "code": "300831",
+      "name": "派瑞股份",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 20.22,
+      "target_price": null,
+      "stop_loss_price": 17.25,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 21.231,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "分立器件 | 扩张中段 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-12",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-14",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-18",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-25",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-08",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-12",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-11",
+      "code": "002796",
+      "name": "世嘉科技",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 55.07,
+      "target_price": null,
+      "stop_loss_price": 51.97,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 57.8235,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "通信网络设备及器件 | 扩张中段 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-12",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-14",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-18",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-25",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-08",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-12",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-12",
+      "code": "300413",
+      "name": "芒果超媒",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 19.91,
+      "target_price": null,
+      "stop_loss_price": 19.51,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 20.9055,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "其他数字媒体 | 筑底观察 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-13",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-15",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-19",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-26",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-09",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-09",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-12",
+      "code": "000558",
+      "name": "天府文旅",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 4.05,
+      "target_price": null,
+      "stop_loss_price": 3.97,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 4.2525,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "体育Ⅱ | 筑底观察 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-13",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-15",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-19",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-26",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-09",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-09",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-12",
+      "code": "300651",
+      "name": "金陵体育",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 32.27,
+      "target_price": null,
+      "stop_loss_price": 31.62,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 33.8835,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "体育Ⅲ | 筑底观察 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-13",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-15",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-19",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-26",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-09",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-09",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    },
+    {
+      "analysis_date": "2026-05-12",
+      "code": "300364",
+      "name": "中文在线",
+      "signal": null,
+      "suggested_position": null,
+      "discovery_price": 30.55,
+      "target_price": null,
+      "stop_loss_price": 29.94,
+      "expected_return_pct": 5.0,
+      "evaluation_target_price": 32.0775,
+      "evaluation_target_source": "derived_expected_return_pct",
+      "current_state": "pending",
+      "terminal_window": null,
+      "terminal_trade_date": null,
+      "reason": "其他数字媒体 | 筑底观察 | 观望",
+      "valuation_analysis": {},
+      "windows": {
+        "1": {
+          "status": "pending",
+          "target_trade_date": "2026-05-13",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "3": {
+          "status": "pending",
+          "target_trade_date": "2026-05-15",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "5": {
+          "status": "pending",
+          "target_trade_date": "2026-05-19",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "10": {
+          "status": "pending",
+          "target_trade_date": "2026-05-26",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        },
+        "20": {
+          "status": "pending",
+          "target_trade_date": "2026-06-09",
+          "actual_close": null,
+          "return_pct": null,
+          "evaluation_target_price": null,
+          "stop_loss_price": null,
+          "reason": "missing_price_data"
+        }
+      },
+      "daily_tracking": [
+        {
+          "trade_day_count": 1,
+          "target_trade_date": "2026-05-13",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 2,
+          "target_trade_date": "2026-05-14",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 3,
+          "target_trade_date": "2026-05-15",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 4,
+          "target_trade_date": "2026-05-18",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 5,
+          "target_trade_date": "2026-05-19",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 6,
+          "target_trade_date": "2026-05-20",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 7,
+          "target_trade_date": "2026-05-21",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 8,
+          "target_trade_date": "2026-05-22",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 9,
+          "target_trade_date": "2026-05-25",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 10,
+          "target_trade_date": "2026-05-26",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 11,
+          "target_trade_date": "2026-05-27",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 12,
+          "target_trade_date": "2026-05-28",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 13,
+          "target_trade_date": "2026-05-29",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 14,
+          "target_trade_date": "2026-06-01",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 15,
+          "target_trade_date": "2026-06-02",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 16,
+          "target_trade_date": "2026-06-03",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 17,
+          "target_trade_date": "2026-06-04",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 18,
+          "target_trade_date": "2026-06-05",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 19,
+          "target_trade_date": "2026-06-08",
+          "state": "pending",
+          "reason": "missing_price_data"
+        },
+        {
+          "trade_day_count": 20,
+          "target_trade_date": "2026-06-09",
+          "state": "pending",
+          "reason": "missing_price_data"
+        }
+      ]
+    }
+  ],
+  "2026-05-12": {
+    "300413": {
+      "name": "芒果超媒",
+      "recommend_price": 19.91,
+      "stop_loss": 19.51,
+      "status": "hit_stop_loss",
+      "exit_price": 19.4,
+      "exit_date": "2026-05-14",
+      "days_held": 2
+    },
+    "000558": {
+      "name": "天府文旅",
+      "recommend_price": 4.05,
+      "stop_loss": 3.97,
+      "status": "hit_stop_loss",
+      "exit_price": 3.9,
+      "exit_date": "2026-05-14",
+      "days_held": 2
+    },
+    "300651": {
+      "name": "金陵体育",
+      "recommend_price": 32.27,
+      "stop_loss": 31.62,
+      "status": "hit_stop_loss",
+      "exit_price": 31.36,
+      "exit_date": "2026-05-14",
+      "days_held": 2
+    },
+    "300364": {
+      "name": "中文在线",
+      "recommend_price": 30.55,
+      "stop_loss": 29.94,
+      "status": "hit_stop_loss",
+      "exit_price": 27.83,
+      "exit_date": "2026-05-14",
+      "days_held": 2
+    }
+  }
+}

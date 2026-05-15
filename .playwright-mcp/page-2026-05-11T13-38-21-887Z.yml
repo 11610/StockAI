@@ -1,0 +1,847 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - iframe [ref=e4]:
+      - generic [ref=f65e2]:
+        - list:
+          - listitem [ref=f65e3] [cursor=pointer]:
+            - link "闲钱理财存活期宝（关联基金） 1.49 % 最高7日年化收益(05-11) 〉" [ref=f65e4]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_01_0?spm=001001001.sbb
+              - generic [ref=f65e5]:
+                - heading "闲钱理财存活期宝（关联基金）" [level=3] [ref=f65e6]
+                - paragraph [ref=f65e7]:
+                  - text: "1.49"
+                  - generic [ref=f65e8]: "%"
+                - paragraph [ref=f65e9]: 最高7日年化收益(05-11)
+              - generic [ref=f65e12]: 〉
+          - listitem [ref=f65e13] [cursor=pointer]:
+            - link "稳健理财 81.48 % 近1年收益 〉" [ref=f65e14]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_02_0?spm=001001001.sbb
+              - generic [ref=f65e15]:
+                - heading "稳健理财" [level=3] [ref=f65e16]
+                - paragraph [ref=f65e17]:
+                  - text: "81.48"
+                  - generic [ref=f65e18]: "%"
+                - paragraph [ref=f65e19]: 近1年收益
+              - generic [ref=f65e22]: 〉
+          - listitem [ref=f65e23] [cursor=pointer]:
+            - link "连续3年五星评级基金 70.60 % 近3年收益率 〉" [ref=f65e24]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_03_0
+              - generic [ref=f65e25]:
+                - heading "连续3年五星评级基金" [level=3] [ref=f65e26]
+                - paragraph [ref=f65e27]:
+                  - text: "70.60"
+                  - generic [ref=f65e28]: "%"
+                - paragraph [ref=f65e29]: 近3年收益率
+              - generic [ref=f65e32]: 〉
+          - listitem [ref=f65e33] [cursor=pointer]:
+            - link "看好的盘不错过 44.24 % 近3年收益率 〉" [ref=f65e34]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_04_0?spm=001001001.sbb
+              - generic [ref=f65e35]:
+                - heading "看好的盘不错过" [level=3] [ref=f65e36]
+                - paragraph [ref=f65e37]:
+                  - text: "44.24"
+                  - generic [ref=f65e38]: "%"
+                - paragraph [ref=f65e39]: 近3年收益率
+              - generic [ref=f65e42]: 〉
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "财经" [ref=e8] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/
+      - listitem [ref=e10]:
+        - link "焦点" [ref=e11] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/yaowen.html
+      - listitem [ref=e13]:
+        - link "股票" [ref=e14] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/
+      - listitem [ref=e16]:
+        - link "新股" [ref=e18] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/newstock.html
+      - listitem [ref=e20]:
+        - link "期指" [ref=e21] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/gzqh.html
+      - listitem [ref=e23]:
+        - link "期权" [ref=e24] [cursor=pointer]:
+          - /url: //option.eastmoney.com/
+      - listitem [ref=e26]:
+        - link "行情" [ref=e28] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/flash/sz300059.html
+      - listitem [ref=e30]:
+        - link "数据" [ref=e31] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e33]:
+        - link "全球" [ref=e34] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/global.html
+      - listitem [ref=e36]:
+        - link "美股" [ref=e37] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/america.html
+      - listitem [ref=e39]:
+        - link "港股" [ref=e40] [cursor=pointer]:
+          - /url: //hk.eastmoney.com/
+      - listitem [ref=e42]:
+        - link "期货" [ref=e43] [cursor=pointer]:
+          - /url: //futures.eastmoney.com/
+      - listitem [ref=e45]:
+        - link "外汇" [ref=e46] [cursor=pointer]:
+          - /url: //forex.eastmoney.com/
+      - listitem [ref=e48]:
+        - link "黄金" [ref=e49] [cursor=pointer]:
+          - /url: //gold.eastmoney.com
+      - listitem [ref=e51]:
+        - link "银行" [ref=e52] [cursor=pointer]:
+          - /url: //bank.eastmoney.com/
+      - listitem [ref=e54]:
+        - link "基金" [ref=e55] [cursor=pointer]:
+          - /url: //www.1234567.com.cn/
+      - listitem [ref=e57]:
+        - link "理财" [ref=e58] [cursor=pointer]:
+          - /url: //money.eastmoney.com/
+      - listitem [ref=e60]:
+        - link "保险" [ref=e61] [cursor=pointer]:
+          - /url: //insurance.eastmoney.com/
+      - listitem [ref=e63]:
+        - link "债券" [ref=e64] [cursor=pointer]:
+          - /url: //bond.eastmoney.com/
+      - listitem [ref=e66]:
+        - link "视频" [ref=e67] [cursor=pointer]:
+          - /url: //video.eastmoney.com/
+      - listitem [ref=e69]:
+        - link "股吧" [ref=e71] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/
+      - listitem [ref=e73]:
+        - link "基金吧" [ref=e74] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/jj.html
+      - listitem [ref=e76]:
+        - link "博客" [ref=e77] [cursor=pointer]:
+          - /url: //blog.eastmoney.com/
+      - listitem [ref=e79]:
+        - link "搜索" [ref=e80] [cursor=pointer]:
+          - /url: //so.eastmoney.com/
+    - iframe [ref=e82]:
+      - link [ref=f64e3] [cursor=pointer]:
+        - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=28&c=1312&ci=1&or=47&l=13091&bg=13091&b=18697&u=https%3A%2F%2Fchoice.eastmoney.com%2Fterminal
+        - img [ref=f64e4]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - link [ref=e85] [cursor=pointer]:
+          - /url: //www.eastmoney.com/
+        - link "数据中心" [ref=e86] [cursor=pointer]:
+          - /url: /center/
+      - generic [ref=e87]:
+        - link "全球财经快讯" [ref=e89] [cursor=pointer]:
+          - /url: //kuaixun.eastmoney.com/
+          - generic [ref=e90]: 全球财经快讯
+        - link "行情中心" [ref=e92] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+          - generic [ref=e93]: 行情中心
+        - link "Choice数据" [ref=e95] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_sjzx_website_01_01_01_0
+          - generic [ref=e96]: Choice数据
+        - link "妙想大模型" [ref=e98] [cursor=pointer]:
+          - /url: //ai.eastmoney.com/miaoxiang/?adid=web_mx_sjzx_website_02_01_01_0
+          - generic [ref=e99]: 妙想大模型
+      - generic [ref=e101]:
+        - generic [ref=e102]: "0"
+        - textbox "输代码、名称或简拼" [ref=e103]
+        - button "搜索" [ref=e104] [cursor=pointer]
+    - list [ref=e106]:
+      - listitem [ref=e107]:
+        - link "特色" [ref=e108] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/center/
+        - link "龙虎榜单" [ref=e109] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/stock/lhb.html
+        - link "融资融券" [ref=e110] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/rzrq/
+        - link "股权质押" [ref=e111] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/gpzy/
+        - link "大宗交易" [ref=e112] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/dzjy/default.html
+        - link "机构调研" [ref=e113] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/jgdy/
+        - link "期指持仓" [ref=e114] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/IF/Data/Contract.html?va=IF
+        - link "公告大全" [ref=e115] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/notices/
+        - link "条件选股" [ref=e116] [cursor=pointer]:
+          - /url: https://xuangu.eastmoney.com/
+      - listitem [ref=e117]:
+        - link "财报" [ref=e118] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "业绩报表" [ref=e119] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "最新预告" [ref=e120] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/yjyg.html
+        - link "分红送配" [ref=e121] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/yjfp/
+      - listitem [ref=e122]:
+        - link "研报" [ref=e123] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/
+        - link "个股研报" [ref=e124] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/stock.jshtml
+        - link "行业研报" [ref=e125] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/industry.jshtml
+        - link "盈利预测" [ref=e126] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/profitforecast.jshtml
+      - listitem [ref=e127]:
+        - link "新股" [ref=e128] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/
+        - link "新股申购" [ref=e129] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/default.html
+        - link "新股日历" [ref=e130] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/calendar.html
+        - link "新股上会" [ref=e131] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/gh/default.html
+      - listitem [ref=e132]:
+        - link "资金" [ref=e133] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/
+        - link "大盘资金" [ref=e134] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/dpzjlx.html
+        - link "个股资金" [ref=e135] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/detail.html
+        - link "板块资金" [ref=e136] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bkzj/
+        - link "沪 港 通" [ref=e137] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/hsgt/hsgtV2.html
+      - listitem [ref=e138]:
+        - link "基金" [ref=e139] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/
+        - link "基金净值" [ref=e140] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/fund.html
+        - link "基金定投" [ref=e141] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/dingtou/syph_yndt.html
+        - link "基金排行" [ref=e142] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/fundranking.html
+      - listitem [ref=e143]:
+        - link "经济" [ref=e144] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "CPI" [ref=e145] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "PPI" [ref=e146] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/ppi.html
+        - link "PMI" [ref=e147] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/pmi.html
+        - link "GDP" [ref=e148] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/gdp.html
+        - link "LPR" [ref=e149] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/cjsj/globalRateLPR.html
+        - link "房价" [ref=e150] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/newhouse.html
+    - generic [ref=e151]:
+      - link "行情中心" [ref=e154] [cursor=pointer]:
+        - /url: //quote.eastmoney.com/center/
+      - generic [ref=e155]:
+        - link "指数" [ref=e156] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=654
+        - text: "|"
+        - link "期指" [ref=e157] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=655
+        - text: "|"
+        - link "期权" [ref=e158] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=3646
+        - text: "|"
+        - link "个股" [ref=e159] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=656
+        - text: "|"
+        - link "板块" [ref=e160] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=657
+        - text: "|"
+        - link "排行" [ref=e161] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=658
+        - text: "|"
+        - link "新股" [ref=e162] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=660
+        - text: "|"
+        - link "基金" [ref=e163] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=661
+        - text: "|"
+        - link "港股" [ref=e164] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=663
+        - text: "|"
+        - link "美股" [ref=e165] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=665
+        - text: "|"
+        - link "期货" [ref=e166] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=666
+        - text: "|"
+        - link "外汇" [ref=e167] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=667
+        - text: "|"
+        - link "黄金" [ref=e168] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=668
+        - text: "|"
+        - link "自选股" [ref=e169] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=669
+        - text: "|"
+        - link "自选基金" [ref=e170] [cursor=pointer]:
+          - /url: //favor.fund.eastmoney.com/
+    - generic [ref=e174]: 经济数据一览
+    - generic:
+      - generic [ref=e176]:
+        - generic [ref=e180] [cursor=pointer]: 中国
+        - list [ref=e184]:
+          - listitem [ref=e185]:
+            - generic [ref=e186]:
+              - text: ·
+              - link "居民消费价格指数(CPI)" [ref=e187] [cursor=pointer]:
+                - /url: /cjsj/cpi.html
+          - listitem [ref=e188]:
+            - generic [ref=e189]:
+              - text: ·
+              - link "工业品出厂价格指数(PPI)" [ref=e190] [cursor=pointer]:
+                - /url: /cjsj/ppi.html
+          - listitem [ref=e193]:
+            - generic [ref=e194]:
+              - text: ·
+              - link "国内生产总值(GDP)" [ref=e195] [cursor=pointer]:
+                - /url: /cjsj/gdp.html
+          - listitem [ref=e196]:
+            - generic [ref=e197]:
+              - text: ·
+              - link "采购经理人指数(PMI)" [ref=e198] [cursor=pointer]:
+                - /url: /cjsj/pmi.html
+          - listitem [ref=e199]:
+            - generic [ref=e200]:
+              - text: ·
+              - link "城镇固定资产投资" [ref=e201] [cursor=pointer]:
+                - /url: /cjsj/gdzctz.html
+          - listitem [ref=e202]:
+            - generic [ref=e203]:
+              - text: ·
+              - link "房价指数(08—10年)" [ref=e204] [cursor=pointer]:
+                - /url: /cjsj/house.html
+          - listitem [ref=e205]:
+            - generic [ref=e206]:
+              - text: ·
+              - link "新房价指数" [ref=e207] [cursor=pointer]:
+                - /url: /cjsj/newhouse.html
+          - listitem [ref=e208]:
+            - generic [ref=e209]:
+              - text: ·
+              - link "企业景气及企业家信心指数" [ref=e210] [cursor=pointer]:
+                - /url: /cjsj/qyjqzs.html
+          - listitem [ref=e211]:
+            - generic [ref=e212]:
+              - text: ·
+              - link "工业增加值增长" [ref=e213] [cursor=pointer]:
+                - /url: /cjsj/gyzjz.html
+          - listitem [ref=e214]:
+            - generic [ref=e215]:
+              - text: ·
+              - link "企业商品价格指数" [ref=e216] [cursor=pointer]:
+                - /url: /cjsj/qyspjg.html
+          - listitem [ref=e217]:
+            - generic [ref=e218]:
+              - text: ·
+              - link "消费者信心指数" [ref=e219] [cursor=pointer]:
+                - /url: /cjsj/xfzxx.html
+          - listitem [ref=e220]:
+            - generic [ref=e221]:
+              - text: ·
+              - link "社会消费品零售总额" [ref=e222] [cursor=pointer]:
+                - /url: /cjsj/xfp.html
+          - listitem [ref=e223]:
+            - generic [ref=e224]:
+              - text: ·
+              - link "货币供应量" [ref=e225] [cursor=pointer]:
+                - /url: /cjsj/hbgyl.html
+          - listitem [ref=e226]:
+            - generic [ref=e227]:
+              - text: ·
+              - link "海关进出口增减情况一览表" [ref=e228] [cursor=pointer]:
+                - /url: /cjsj/hgjck.html
+          - listitem [ref=e229]:
+            - generic [ref=e230]:
+              - text: ·
+              - link "全国股票交易统计表" [ref=e231] [cursor=pointer]:
+                - /url: /cjsj/gpjytj.html
+          - listitem [ref=e232]:
+            - generic [ref=e233]:
+              - text: ·
+              - link "外汇和黄金储备" [ref=e234] [cursor=pointer]:
+                - /url: /cjsj/hjwh.html
+          - listitem [ref=e235]:
+            - generic [ref=e236]:
+              - text: ·
+              - link "交易结算资金(银证转账)" [ref=e237] [cursor=pointer]:
+                - /url: /cjsj/banktransfer.html
+          - listitem [ref=e238]:
+            - generic [ref=e239]:
+              - text: ·
+              - link "外商直接投资:实际利用外资金额" [ref=e240] [cursor=pointer]:
+                - /url: /cjsj/fdi.html
+          - listitem [ref=e241]:
+            - generic [ref=e242]:
+              - text: ·
+              - link "财政收入" [ref=e243] [cursor=pointer]:
+                - /url: /cjsj/czsr.html
+          - listitem [ref=e244]:
+            - generic [ref=e245]:
+              - text: ·
+              - link "全国税收收入" [ref=e246] [cursor=pointer]:
+                - /url: /cjsj/qgsssr.html
+          - listitem [ref=e247]:
+            - generic [ref=e248]:
+              - text: ·
+              - link "新增信贷数据" [ref=e249] [cursor=pointer]:
+                - /url: /cjsj/xzxd.html
+          - listitem [ref=e250]:
+            - generic [ref=e251]:
+              - text: ·
+              - link "银行间拆借利率" [ref=e252] [cursor=pointer]:
+                - /url: /shibor/default.html
+          - listitem [ref=e253]:
+            - generic [ref=e254]:
+              - text: ·
+              - link "本外币存款" [ref=e255] [cursor=pointer]:
+                - /url: /cjsj/wbck.html
+          - listitem [ref=e256]:
+            - generic [ref=e257]:
+              - text: ·
+              - link "外汇贷款数据" [ref=e258] [cursor=pointer]:
+                - /url: /cjsj/whxd.html
+          - listitem [ref=e259]:
+            - generic [ref=e260]:
+              - text: ·
+              - link "存款准备金率" [ref=e261] [cursor=pointer]:
+                - /url: /cjsj/ckzbj.html
+          - listitem [ref=e262]:
+            - generic [ref=e263]:
+              - text: ·
+              - link "利率调整" [ref=e264] [cursor=pointer]:
+                - /url: /cjsj/yhll.html
+          - listitem [ref=e265]:
+            - generic [ref=e266]:
+              - text: ·
+              - link "油价" [ref=e267] [cursor=pointer]:
+                - /url: /cjsj/oil_default.html
+          - listitem [ref=e268]:
+            - generic [ref=e269]:
+              - text: ·
+              - link "LPR数据" [ref=e270] [cursor=pointer]:
+                - /url: /cjsj/globalRateLPR.html
+        - generic [ref=e274] [cursor=pointer]: 美国
+        - generic [ref=e281] [cursor=pointer]: 德国
+        - generic [ref=e288] [cursor=pointer]: 瑞士
+        - generic [ref=e295] [cursor=pointer]: 日本
+        - generic [ref=e302] [cursor=pointer]: 英国
+        - generic [ref=e309] [cursor=pointer]: 澳大利亚
+        - generic [ref=e316] [cursor=pointer]: 欧元区
+        - generic [ref=e323] [cursor=pointer]: 加拿大
+        - generic [ref=e330] [cursor=pointer]: 中国香港
+        - generic [ref=e337] [cursor=pointer]: 行业指数
+      - generic [ref=e341]:
+        - generic [ref=e345]: 中国 工业品出厂价格指数(PPI)
+        - generic [ref=e350]:
+          - table [ref=e352]:
+            - rowgroup [ref=e353]:
+              - row "月 份 当月 当月同比增长 累计" [ref=e354]:
+                - columnheader "月 份" [ref=e355]
+                - columnheader "当月" [ref=e356]
+                - columnheader "当月同比增长" [ref=e357]
+                - columnheader "累计" [ref=e358]
+            - rowgroup [ref=e359]:
+              - row "2026年04月份 102.8 2.80% 100.2" [ref=e360]:
+                - cell "2026年04月份" [ref=e361]
+                - cell "102.8" [ref=e362]
+                - cell "2.80%" [ref=e363]
+                - cell "100.2" [ref=e364]
+              - row "2026年03月份 100.5 0.50% 99.4" [ref=e365]:
+                - cell "2026年03月份" [ref=e366]
+                - cell "100.5" [ref=e367]
+                - cell "0.50%" [ref=e368]
+                - cell "99.4" [ref=e369]
+              - row "2026年02月份 99.1 -0.90% 98.8" [ref=e370]:
+                - cell "2026年02月份" [ref=e371]
+                - cell "99.1" [ref=e372]
+                - cell "-0.90%" [ref=e373]
+                - cell "98.8" [ref=e374]
+              - row "2026年01月份 98.6 -1.40% 98.6" [ref=e375]:
+                - cell "2026年01月份" [ref=e376]
+                - cell "98.6" [ref=e377]
+                - cell "-1.40%" [ref=e378]
+                - cell "98.6" [ref=e379]
+              - row "2025年12月份 98.1 -1.90% 97.4" [ref=e380]:
+                - cell "2025年12月份" [ref=e381]
+                - cell "98.1" [ref=e382]
+                - cell "-1.90%" [ref=e383]
+                - cell "97.4" [ref=e384]
+              - row "2025年11月份 97.8 -2.20% 97.3" [ref=e385]:
+                - cell "2025年11月份" [ref=e386]
+                - cell "97.8" [ref=e387]
+                - cell "-2.20%" [ref=e388]
+                - cell "97.3" [ref=e389]
+              - row "2025年10月份 97.9 -2.10% 97.3" [ref=e390]:
+                - cell "2025年10月份" [ref=e391]
+                - cell "97.9" [ref=e392]
+                - cell "-2.10%" [ref=e393]
+                - cell "97.3" [ref=e394]
+              - row "2025年09月份 97.7 -2.30% 97.2" [ref=e395]:
+                - cell "2025年09月份" [ref=e396]
+                - cell "97.7" [ref=e397]
+                - cell "-2.30%" [ref=e398]
+                - cell "97.2" [ref=e399]
+              - row "2025年08月份 97.1 -2.90% 97.1" [ref=e400]:
+                - cell "2025年08月份" [ref=e401]
+                - cell "97.1" [ref=e402]
+                - cell "-2.90%" [ref=e403]
+                - cell "97.1" [ref=e404]
+              - row "2025年07月份 96.4 -3.60% 97.1" [ref=e405]:
+                - cell "2025年07月份" [ref=e406]
+                - cell "96.4" [ref=e407]
+                - cell "-3.60%" [ref=e408]
+                - cell "97.1" [ref=e409]
+              - row "2025年06月份 96.4 -3.60% 97.2" [ref=e410]:
+                - cell "2025年06月份" [ref=e411]
+                - cell "96.4" [ref=e412]
+                - cell "-3.60%" [ref=e413]
+                - cell "97.2" [ref=e414]
+              - row "2025年05月份 96.7 -3.30% 97.4" [ref=e415]:
+                - cell "2025年05月份" [ref=e416]
+                - cell "96.7" [ref=e417]
+                - cell "-3.30%" [ref=e418]
+                - cell "97.4" [ref=e419]
+              - row "2025年04月份 97.3 -2.70% 97.6" [ref=e420]:
+                - cell "2025年04月份" [ref=e421]
+                - cell "97.3" [ref=e422]
+                - cell "-2.70%" [ref=e423]
+                - cell "97.6" [ref=e424]
+              - row "2025年03月份 97.5 -2.50% 97.7" [ref=e425]:
+                - cell "2025年03月份" [ref=e426]
+                - cell "97.5" [ref=e427]
+                - cell "-2.50%" [ref=e428]
+                - cell "97.7" [ref=e429]
+              - row "2025年02月份 97.8 -2.20% 97.8" [ref=e430]:
+                - cell "2025年02月份" [ref=e431]
+                - cell "97.8" [ref=e432]
+                - cell "-2.20%" [ref=e433]
+                - cell "97.8" [ref=e434]
+              - row "2025年01月份 97.7 -2.30% 97.7" [ref=e435]:
+                - cell "2025年01月份" [ref=e436]
+                - cell "97.7" [ref=e437]
+                - cell "-2.30%" [ref=e438]
+                - cell "97.7" [ref=e439]
+              - row "2024年12月份 97.7 -2.30% 97.8" [ref=e440]:
+                - cell "2024年12月份" [ref=e441]
+                - cell "97.7" [ref=e442]
+                - cell "-2.30%" [ref=e443]
+                - cell "97.8" [ref=e444]
+              - row "2024年11月份 97.5 -2.50% 97.9" [ref=e445]:
+                - cell "2024年11月份" [ref=e446]
+                - cell "97.5" [ref=e447]
+                - cell "-2.50%" [ref=e448]
+                - cell "97.9" [ref=e449]
+              - row "2024年10月份 97.1 -2.90% 97.89" [ref=e450]:
+                - cell "2024年10月份" [ref=e451]
+                - cell "97.1" [ref=e452]
+                - cell "-2.90%" [ref=e453]
+                - cell "97.89" [ref=e454]
+              - row "2024年09月份 97.2 -2.80% 98" [ref=e455]:
+                - cell "2024年09月份" [ref=e456]
+                - cell "97.2" [ref=e457]
+                - cell "-2.80%" [ref=e458]
+                - cell "98" [ref=e459]
+          - generic [ref=e460]:
+            - generic [ref=e461]:
+              - generic [ref=e462]: "1"
+              - link "2" [ref=e463] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "3" [ref=e464] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "4" [ref=e465] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "5" [ref=e466] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "..." [ref=e467] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "13" [ref=e468] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "下一页" [ref=e469] [cursor=pointer]:
+                - /url: "javascript:"
+            - generic [ref=e471]:
+              - text: 跳转到
+              - textbox [ref=e472]: "1"
+              - button "确定" [ref=e473]
+        - generic [ref=e474]:
+          - generic [ref=e475]:
+            - generic [ref=e476]:
+              - generic [ref=e478]: 相关文章
+              - link "更多>>" [ref=e480] [cursor=pointer]:
+                - /url: //so.eastmoney.com/News/s?KeyWord=%E5%B7%A5%E4%B8%9A%E5%93%81%E5%87%BA%E5%8E%82%E4%BB%B7%E6%A0%BC%E6%8C%87%E6%95%B0
+            - list [ref=e482]:
+              - listitem [ref=e483]:
+                - link "* 著名财经作家吴晓波：在“三周期叠加”中..." [ref=e484] [cursor=pointer]:
+                  - /url: http://finance.eastmoney.com/a/202605093732294437.html
+                - generic [ref=e485]: 05-09
+              - listitem [ref=e486]:
+                - link "* 4月制造业PMI为50.3% 经济总体产出保持扩..." [ref=e487] [cursor=pointer]:
+                  - /url: http://finance.eastmoney.com/a/202605053727982140.html
+                - generic [ref=e488]: 05-05
+              - listitem [ref=e489]:
+                - link "* 4月制造业PMI指数表现强于季节性！这些行..." [ref=e490] [cursor=pointer]:
+                  - /url: http://finance.eastmoney.com/a/202604303726846563.html
+                - generic [ref=e491]: 04-30
+              - listitem [ref=e492]:
+                - link "* 中东冲突与“反内卷”共振，中国经济迎温..." [ref=e493] [cursor=pointer]:
+                  - /url: http://finance.eastmoney.com/a/202604203710393462.html
+                - generic [ref=e494]: 04-20
+              - listitem [ref=e495]:
+                - link "* 大类资产同涨同跌频现 基金重新审视多元..." [ref=e496] [cursor=pointer]:
+                  - /url: http://finance.eastmoney.com/a/202604203710013359.html
+                - generic [ref=e497]: 04-20
+          - generic [ref=e498]:
+            - generic [ref=e499]:
+              - generic [ref=e501]: 宏观专题
+              - link "更多>>" [ref=e503] [cursor=pointer]:
+                - /url: //topic.eastmoney.com/list/hongguan.html
+            - list [ref=e505]:
+              - listitem [ref=e506]:
+                - link "* 4月宏观经济数据" [ref=e507] [cursor=pointer]:
+                  - /url: https://topic.eastmoney.com/detail/syggjjsj2026.html
+                - generic [ref=e508]: 05-11
+              - listitem [ref=e509]:
+                - link "* 美联储维持利率不变" [ref=e510] [cursor=pointer]:
+                  - /url: https://topic.eastmoney.com/detail/mlcyx2604.html
+                - generic [ref=e511]: 04-30
+              - listitem [ref=e512]:
+                - link "* 政治局召开会议 研究当前经济工作" [ref=e513] [cursor=pointer]:
+                  - /url: https://topic.eastmoney.com/detail/zzjhy2026.html
+                - generic [ref=e514]: 04-28
+              - listitem [ref=e515]:
+                - link "* 国务院发文推进服务业扩能提质" [ref=e516] [cursor=pointer]:
+                  - /url: https://topic.eastmoney.com/detail/fwykntz2026.html
+                - generic [ref=e517]: 04-22
+              - listitem [ref=e518]:
+                - link "* 特朗普称与伊朗敌对行动已“结束”" [ref=e519] [cursor=pointer]:
+                  - /url: https://topic.eastmoney.com/detail/myythlz2026.html
+                - generic [ref=e520]: 04-18
+        - generic [ref=e524]: 相关资料
+        - generic [ref=e525]:
+          - generic [ref=e526]:
+            - generic [ref=e527]: 定义
+            - generic [ref=e529]: 工业品出厂价格指数是反映全部工业产品出厂价格总水平的变动趋势和程度的相对数。
+          - generic [ref=e530]:
+            - generic [ref=e531]: 重要性
+            - generic [ref=e533]: 非常高：工业品出厂价格指数是衡量工业企业产品出厂价格变动趋势和变动程度的指数，是反映某一时期生产领域价格变动情况的重要经济指标，也是制定有关经济政策和国民经济核算的重要依据。
+          - generic [ref=e534]:
+            - generic [ref=e535]: 数据来源
+            - generic [ref=e537]: 国家统计局
+    - generic [ref=e538]:
+      - paragraph [ref=e539]:
+        - text: 数据来源：
+        - link "东方财富Choice数据" [ref=e540] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_dcsy_download_06_01_01_0
+      - paragraph [ref=e541]:
+        - strong [ref=e542]: 郑重声明：
+        - text: 东方财富网发布此信息的目的在于传播更多信息，与本站立场无关。东方财富网不保证该信息（包括但不限于文字、视频、音频、数据及图表）全部或者部分内容的准确性、真实性、完整性、有效性、及时性、原创性等。相关信息并未经过本网站证实，不对您构成任何投资建议，据此操作，风险自担。
+      - generic [ref=e543]:
+        - generic [ref=e544]:
+          - generic [ref=e545]:
+            - link "东方财富" [ref=e547] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+            - link [ref=e548] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+              - emphasis [ref=e549]
+            - text: 扫一扫下载APP
+          - generic [ref=e550]:
+            - generic [ref=e551]: 东方财富产品
+            - list [ref=e552]:
+              - listitem [ref=e553]:
+                - link "东方财富免费版" [ref=e554] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+              - listitem [ref=e555]:
+                - link "东方财富Level-2" [ref=e556] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+              - listitem [ref=e557]:
+                - link "东方财富策略版" [ref=e558] [cursor=pointer]:
+                  - /url: https://www.dfcfw.com/CLB/
+              - listitem [ref=e559]:
+                - link "妙想投研助理" [ref=e560] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+              - listitem [ref=e561]:
+                - link "Choice金融终端" [ref=e562] [cursor=pointer]:
+                  - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+          - generic [ref=e563]:
+            - generic [ref=e564]: 证券交易
+            - list [ref=e565]:
+              - listitem [ref=e566]:
+                - link "东方财富证券开户" [ref=e567] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+              - listitem [ref=e568]:
+                - link "东方财富在线交易" [ref=e569] [cursor=pointer]:
+                  - /url: https://jywg.18.cn/Trade/Buy
+              - listitem [ref=e570]:
+                - link "东方财富证券交易" [ref=e571] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+          - generic [ref=e572]:
+            - generic [ref=e573]: 关注东方财富
+            - list [ref=e574]:
+              - listitem [ref=e575]:
+                - link "东方财富网微博" [ref=e576] [cursor=pointer]:
+                  - /url: http://weibo.com/dfcfw
+                  - emphasis [ref=e577]
+                  - text: 东方财富网微博
+              - listitem [ref=e578]:
+                - link "东方财富网微信" [ref=e579] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e580]
+                  - text: 东方财富网微信
+              - listitem [ref=e581]:
+                - link "意见与建议" [ref=e582] [cursor=pointer]:
+                  - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+                  - emphasis [ref=e583]
+                  - text: 意见与建议
+          - generic [ref=e584]:
+            - link "天天基金" [ref=e586] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+            - link [ref=e587] [cursor=pointer]:
+              - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+              - emphasis [ref=e588]
+            - text: 扫一扫下载APP
+          - generic [ref=e589]:
+            - generic [ref=e590]: 基金交易
+            - list [ref=e591]:
+              - listitem [ref=e592]:
+                - link "基金开户" [ref=e593] [cursor=pointer]:
+                  - /url: https://trade6.1234567.com.cn/reg/step1
+              - listitem [ref=e594]:
+                - link "基金交易" [ref=e595] [cursor=pointer]:
+                  - /url: https://trade.1234567.com.cn/login
+              - listitem [ref=e596]:
+                - link "活期宝" [ref=e597] [cursor=pointer]:
+                  - /url: http://huoqibao.1234567.com.cn/
+              - listitem [ref=e598]:
+                - link "基金产品" [ref=e599] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/trade/default.html
+              - listitem [ref=e600]:
+                - link "稳健理财" [ref=e601] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/gslc/
+          - generic [ref=e602]:
+            - generic [ref=e603]: 关注天天基金
+            - list [ref=e604]:
+              - listitem [ref=e605]:
+                - link "天天基金网微博" [ref=e606] [cursor=pointer]:
+                  - /url: http://weibo.com/ttfund
+                  - emphasis [ref=e607]
+                  - text: 天天基金网微博
+              - listitem [ref=e608]:
+                - link "天天基金网微信" [ref=e609] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e610]
+                  - text: 天天基金网微信
+          - generic [ref=e611]:
+            - link "东方财富期货" [ref=e613] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1605
+            - link [ref=e614] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+              - emphasis [ref=e615]
+            - text: 扫一扫下载APP
+          - generic [ref=e616]:
+            - generic [ref=e617]: 期货交易
+            - list [ref=e618]:
+              - listitem [ref=e619]:
+                - link "期货手机开户" [ref=e620] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1606
+              - listitem [ref=e621]:
+                - link "期货电脑开户" [ref=e622] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1607
+              - listitem [ref=e623]:
+                - link "期货官方网站" [ref=e624] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1608
+        - generic [ref=e625]:
+          - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+          - link "jubao@eastmoney.com" [ref=e626] [cursor=pointer]:
+            - /url: mailto:jubao@eastmoney.com
+        - generic [ref=e627]:
+          - emphasis [ref=e628]
+          - text: 沪ICP证:沪B2-20070217
+          - link "网站备案号:沪ICP备05006054号-11" [ref=e629] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - link "沪公网安备 31010402000120号" [ref=e630] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+            - emphasis [ref=e631]
+            - text: 沪公网安备 31010402000120号
+          - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+        - generic [ref=e632]:
+          - link "关于我们" [ref=e633] [cursor=pointer]:
+            - /url: http://about.eastmoney.com
+          - link "可持续发展" [ref=e634] [cursor=pointer]:
+            - /url: https://about.eastmoney.com/about/sdindex
+          - link "广告服务" [ref=e635] [cursor=pointer]:
+            - /url: http://emhd2.eastmoney.com/market
+          - link "供应商平台" [ref=e636] [cursor=pointer]:
+            - /url: https://srm.eastmoney.com/official-site/
+          - link "联系我们" [ref=e637] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/contact
+          - link "诚聘英才" [ref=e638] [cursor=pointer]:
+            - /url: https://zhaopin.eastmoney.com/
+          - link "法律声明" [ref=e639] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/legal
+          - link "隐私保护" [ref=e640] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/conceal
+          - link "征稿启事" [ref=e641] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/parper
+          - link "友情链接" [ref=e642] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/links
+        - generic [ref=e643]:
+          - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e644]
+          - generic "上海网警网络110" [ref=e645]
+          - generic "网络社会征信网" [ref=e646]
+          - link "上海违法和违规信息举报中心" [ref=e647] [cursor=pointer]:
+            - /url: http://www.shjbzx.cn/
+          - link "中国互联网违法和不良信息举报中心" [ref=e648] [cursor=pointer]:
+            - /url: http://www.12377.cn
+  - generic [ref=e649]:
+    - generic:
+      - generic [ref=e650]:
+        - link "网站首页" [ref=e651] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e652] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e654] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e656] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e658] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e660] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e662] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e664] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e666] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e668] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e669]:
+        - link "登录" [ref=e671] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//data.eastmoney.com/cjsj/ppi.html
+        - link "我的菜单" [ref=e673] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e675] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e677] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e678]:
+    - list [ref=e679]:
+      - listitem [ref=e680]: 动态
+      - listitem [ref=e683]: 个人
+      - listitem [ref=e686]: 自选
+      - listitem [ref=e689]: 消息
+      - listitem [ref=e692]: 搜索
+    - list [ref=e695]:
+      - listitem "设置" [ref=e696]
+      - listitem [ref=e698]:
+        - link "涉企 举报" [ref=e699] [cursor=pointer]:
+          - /url: https://help.eastmoney.com/more_info.html?pagetype=9
+          - text: 涉企
+          - text: 举报
+      - listitem [ref=e700]:
+        - link "意见 反馈" [ref=e701] [cursor=pointer]:
+          - /url: http://corp.eastmoney.com/liuyan.html
+          - text: 意见
+          - text: 反馈
+      - listitem [ref=e702]
+      - listitem [ref=e704]:
+        - generic [ref=e705]:
+          - text: 回到
+          - text: 顶部

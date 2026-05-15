@@ -1,0 +1,9 @@
+[     289ms] [WARNING] 缺少FalconSDK @ https://s.thsi.cn/cb?cd/website-thsc-f10-utils/1.6.0/thsc-f10-utils.js:0
+[     289ms] [LOG] isInFalcon: false @ https://s.thsi.cn/cb?cd/website-thsc-f10-utils/1.6.0/thsc-f10-utils.js:0
+[     289ms] [LOG] F10Utils load success！ @ https://s.thsi.cn/cb?cd/website-thsc-f10-utils/1.6.0/thsc-f10-utils.js:0
+[     662ms] [LOG] sdk init successful @ https://basic.10jqka.com.cn/601985/finance.html:4376
+[     757ms] [WARNING] 缺少FalconSDK @ https://s.thsi.cn/cb?cd/weblog/0.0.1-alpha.29/weblog.js;cd/website-thsc-f10-utils/1.6.3/;thsc-f10-utils.js;js/m/common/;basic.js:1
+[     758ms] [LOG] isInFalcon: false @ https://s.thsi.cn/cb?cd/weblog/0.0.1-alpha.29/weblog.js;cd/website-thsc-f10-utils/1.6.3/;thsc-f10-utils.js;js/m/common/;basic.js:1
+[     758ms] [LOG] F10Utils load success！ @ https://s.thsi.cn/cb?cd/weblog/0.0.1-alpha.29/weblog.js;cd/website-thsc-f10-utils/1.6.3/;thsc-f10-utils.js;js/m/common/;basic.js:1
+[     800ms] [LOG] context e @ :3
+[     932ms] [INFO] parser: 运行结果：[object Object] @ https://s.thsi.cn/cd/website-thsc-f10-utils/1.4.39/parser.js:0

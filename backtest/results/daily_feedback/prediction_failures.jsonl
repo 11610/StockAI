@@ -1,0 +1,6 @@
+{"date": "2026-04-30", "code": "sh000001", "name": "上证指数", "terminal_state": "direction_miss", "reason": "市场偏空阶段下预期1日/5日/20日均down，实际1日后（05-06）上证涨1.17%", "module": "macro_analyst"}
+{"date": "2026-05-11", "code": "sh000001", "name": "上证指数", "terminal_state": "direction_miss", "reason": "市场neutral阶段下预期1日flat，实际05-12上证涨+1.08%，方向偏离", "module": "macro_analyst"}
+{"date": "2026-05-12", "code": "300413", "name": "芒果超媒", "terminal_state": "hit_stop_loss", "reason": "2个交易日内触发止损（19.91→19.40），止损位与MA20重合过于紧密", "module": "stock_picker"}
+{"date": "2026-05-12", "code": "000558", "name": "天府文旅", "terminal_state": "hit_stop_loss", "reason": "2个交易日内触发止损（4.05→3.90），体育板块持续性不足", "module": "stock_picker"}
+{"date": "2026-05-12", "code": "300651", "name": "金陵体育", "terminal_state": "hit_stop_loss", "reason": "推荐次日即跌破止损（32.27→31.59），入场时机判断失效", "module": "stock_picker"}
+{"date": "2026-05-12", "code": "300364", "name": "中文在线", "terminal_state": "hit_stop_loss", "reason": "2个交易日内触发止损（30.55→27.83），05-14单日暴跌9.82%，存在未识别突发风险", "module": "stock_picker"}

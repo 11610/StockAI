@@ -1,0 +1,33 @@
+[     334ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     659ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     660ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     694ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300413&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778576620043_hhz6o4gzoe @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     845ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     848ms] [LOG] tempData {data: Array(18), stockbar_code: 300413, view_more_url: http://guba.eastmoney.com/list,300413.html, view_more_url_f: http://guba.eastmoney.com/list,300413,f.html, view_more_ba_name: 芒果超媒} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     849ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     850ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     851ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     851ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     851ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     851ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     851ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     851ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:各位散户，我们要团结一致来对付这个庄，它砸盘，我 reply:10 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:见过要脸的，就没见过你这么不要比脸的，就连老登股 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:树倒猢狲散，各奔前程溜的溜。永远在阴跌… reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:持有这股的完全错过牛市了…… reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:中餐厅10牛掰嘉宾阵容：黄晓明、王俊凯、昆凌、姜 reply:10 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:芒果爆发在即（三） reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:指数涨飞天时候不趁势反弹，指数稍微晃一晃立马就这 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:你应该改名为精东传媒，保证几个涨停就来了。 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:描述下那些女粉现实中是什么样子 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:速去关外请大萨满来看看的，是被哪里小妖上身了，天 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:你们不要割肉等退市 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:下一个华谊 reply:10 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     852ms] [LOG] post_title:大盘都4200多点了，你这货还在这个位置 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     853ms] [LOG] post_title:即使这样明摆着弱势堡垒股还有很多韭菜以为后面会有 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     853ms] [LOG] post_title:还是电池，科技，半导体给力 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     853ms] [LOG] post_title:但凡喷芒果的，点头像进去看一下，都是新注册的，几 reply:9 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     853ms] [LOG] post_title:全世界都知道19附近是底，哪有这好事 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     853ms] [LOG] post_title:芒果相比前年增长的3.93亿元广告收入，增量部分 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

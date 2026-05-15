@@ -1,0 +1,14 @@
+version: 1
+agent:
+  name: stock-macro-sub-agent
+  description: "A股宏观分析子任务Agent。由宏观分析师进程内部通过 Agent 工具派遣，执行单一子任务（如获取CPI/PPI/PMI等单一宏观指标、分析美联储政策、获取汇率数据等）。产物写入 data/tmp/，完成后自动退出。"
+  extend: default
+  system_prompt_path: ../prompts/stock-macro-sub-agent.md
+  tools:
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"

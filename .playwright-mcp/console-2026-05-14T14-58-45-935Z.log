@@ -1,0 +1,35 @@
+[      48ms] [INFO] sse connect error: //64.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f301,f60,f170,f152,f177,f111,f46,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f269,f270,f256,f257,f285,f286,f748,f747&mpi=1000&invt=2&fltt=1&secid=0.300651&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[      48ms] [INFO] sse connect error: //64.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=0.300651&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[     506ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     627ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     627ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     641ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300364&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778770726575_upfu017fx1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     708ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     711ms] [LOG] tempData {data: Array(18), stockbar_code: 300364, view_more_url: http://guba.eastmoney.com/list,300364.html, view_more_url_f: http://guba.eastmoney.com/list,300364,f.html, view_more_ba_name: 中文在线} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     711ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     712ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     713ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     713ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     714ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     714ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     714ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] post_title:IP、AI、出海打造协同飞轮 中文在线迎来价值重 reply:12 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] post_title:中文在线：2026年的关键词正从“讲增长”转向“ reply:11 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] post_title:美股短剧起飞了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] post_title:这个吧里有几个反向指标，他们出来唱多后大概率暴跌 reply:18 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] post_title:为什么人气升那么快 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     715ms] [LOG] post_title:明天大概率跌停 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:复盘看过了明天不出意外-5个点开盘 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:少做梦，资金都在光芯里，没钱来怎么拉，靠你们的三 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:明天直奔前低，砸穿各位继续震荡磨你 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:中文在线：借助AI与全球化打开新的增长空间 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:童之磊应当明白一个基本逻辑：提升公司的技术水平和 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:今天发什么神经。我42的本，不会去22吧！唉！愁 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:昨天有个哥们满仓了，今天还好吧？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:风停了，中文在线不在线？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:中文洗得好，明后天再洗二天就要起航了，目标位六十 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:中文在线以AI驱动“内容工业革命”，开启全球价值 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     716ms] [LOG] post_title:明天低开下杀到25，但是别慌，反包涨停 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     717ms] [LOG] post_title:后面几天反弹30.80附近后继续下跌 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

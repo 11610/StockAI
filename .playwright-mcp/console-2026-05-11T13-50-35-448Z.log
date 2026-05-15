@@ -1,0 +1,68 @@
+[     544ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     858ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     859ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     882ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=600519&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778507436329_erusil44lca @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1004ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1007ms] [LOG] tempData {data: Array(18), stockbar_code: 600519, view_more_url: http://guba.eastmoney.com/list,600519.html, view_more_url_f: http://guba.eastmoney.com/list,600519,f.html, view_more_ba_name: 贵州茅台} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1007ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1008ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1009ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1009ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1009ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1009ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:茅台业绩说明会34问：望市场化改革得到广大股东支 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:茅台回应防伪进展：将集成物理、化学、生物等多项技 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:白酒消费“走淡”，去库存变难！多款高端名酒降价换 reply:9 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:茅台应邀参加2026世界品牌莫干山大会 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:茅台酒江浙沪省区、渠道商一季度整体执行率均达到全 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:贵州茅台-“真诚沟通强信心 提质增效促发展”20 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:贵州茅台回应会否再次提价 称自营与经销商非竞争关 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:黄金有价、爱情无价520 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] post_title:直击茅台业绩说明会！回应营收确认规则、一季度合同 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:段永平，再谈泡泡玛特 reply:30 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:买入茅台，作为金融挑战赛。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:市场疑虑可以打消了，贵州茅台回应：茅台酒直销增大 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:抓油干，10倍顶起 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:年底10倍，开干 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:段永平又加仓茅台了 reply:41 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:A股最符合巴菲特投资原则是哪家公司？ reply:22 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:去年业绩为何下降、 如何确认收入、代售要收缩？贵 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1011ms] [LOG] post_title:股息养老实盘第95天：在韩国的第十一年，博士也读 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  721330ms] [INFO] sse connect error: //70.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=1.600519&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[  721330ms] [INFO] sse connect error: //70.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f301,f60,f170,f152,f177,f111,f46,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f269,f270,f256,f257,f285,f286,f748,f747&mpi=1000&invt=2&fltt=1&secid=1.600519&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[  721503ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[  721864ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  721864ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  721883ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=600519&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778508157330_fvvn3cu7e4k @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723204ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723205ms] [LOG] tempData {data: Array(18), stockbar_code: 600519, view_more_url: http://guba.eastmoney.com/list,600519.html, view_more_url_f: http://guba.eastmoney.com/list,600519,f.html, view_more_ba_name: 贵州茅台} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723205ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723206ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723206ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723206ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] post_title:茅台业绩说明会34问：望市场化改革得到广大股东支 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] post_title:茅台回应防伪进展：将集成物理、化学、生物等多项技 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] post_title:白酒消费“走淡”，去库存变难！多款高端名酒降价换 reply:9 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] post_title:茅台应邀参加2026世界品牌莫干山大会 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] post_title:茅台酒江浙沪省区、渠道商一季度整体执行率均达到全 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723207ms] [LOG] post_title:贵州茅台-“真诚沟通强信心 提质增效促发展”20 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:茅台召开业绩说明会，回应年度目标、业绩及增速等热 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:贵州茅台最新回应，涉及调整营收、弱化经销渠道等 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:使命已完成，科技接棒，时代在变，科技只有不断向前 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:买一手玩玩 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:茅台也需要一次性业绩洗澡吗？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:茅台改革：“全面向C” reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:跪着毛坑 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:开始学潜龙了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:黄金有价、爱情无价520 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:贵州茅台业绩会直面营利波动，王莉“学习归来”坐镇 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:贵州茅台王莉：茅台已进入由高速增长向高质量发展的 reply:20 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723208ms] [LOG] post_title:贵州茅台回应会否再次提价 称自营与经销商非竞争关 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

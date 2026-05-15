@@ -1,0 +1,14 @@
+{
+  "data": {
+    "validation_passed": true,
+    "retry_count": 2
+  },
+  "meta": {
+    "source": "stock_picker_agent",
+    "is_realtime": false,
+    "fetched_at": "2026-05-12T17:10:22.870218",
+    "run_id": "stock_picker_171022_e765",
+    "task_name": "stock_picker",
+    "data_hash": "4fdb0b144365a481"
+  }
+}

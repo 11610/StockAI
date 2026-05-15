@@ -1,0 +1,8 @@
+﻿分析日期: 2026-05-11
+
+你的唯一任务：运行以下命令筛选个股
+  python agent_runtime/wrappers/run_agent.py stock --date 2026-05-11
+
+该命令会自动读取板块产物并保存个股产物到 data/products/stock_2026-05-11.json
+
+命令执行完成后，请读取产物文件并输出A/B轨候选股的摘要。

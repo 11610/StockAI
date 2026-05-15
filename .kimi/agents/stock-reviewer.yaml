@@ -1,0 +1,18 @@
+version: 1
+agent:
+  name: stock-reviewer
+  description: "A股个股审核专家。对候选个股进行风险审核，检查近期新闻、两融净偿还、跌停记录、量价背离、财务异常等硬性风险，输出通过/降级/淘汰结论。可作为独立Agent由用户直接调用，也可由Router调度。"
+  extend: default
+  system_prompt_path: ../prompts/stock-reviewer.md
+  tools:
+    - "kimi_cli.tools.todo:SetTodoList"
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.agent:Agent"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:StrReplaceFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"
+    - "kimi_cli.tools.ask_user:AskUserQuestion"

@@ -1,0 +1,15 @@
+{
+  "data": {
+    "close": 4914.6,
+    "change_pct": -1.68,
+    "name": "沪深300"
+  },
+  "meta": {
+    "source": "browser_verified",
+    "is_realtime": false,
+    "fetched_at": "2026-05-14T21:59:04.174451",
+    "run_id": "macro_analyst_215904_b7b6",
+    "task_name": "macro_analyst",
+    "data_hash": "9735ca41e4ac8e68"
+  }
+}

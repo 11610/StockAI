@@ -1,0 +1,18 @@
+version: 1
+agent:
+  name: stock-macro-analyst
+  description: "A股宏观环境分析专家。分析中国PPI/CPI/PMI/失业率/社融/M2、美联储利率与失业率、大宗商品与A股杠杆数据，输出宏观评级、仓位系数和牛熊概率。可作为独立Agent由用户直接调用，也可由Router调度。"
+  extend: default
+  system_prompt_path: ../prompts/stock-macro-analyst.md
+  tools:
+    - "kimi_cli.tools.todo:SetTodoList"
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.agent:Agent"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:StrReplaceFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"
+    - "kimi_cli.tools.ask_user:AskUserQuestion"

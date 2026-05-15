@@ -1,0 +1,35 @@
+[     120ms] [INFO] sse connect error: //13.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f301,f60,f170,f152,f177,f111,f46,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f269,f270,f256,f257,f285,f286,f748,f747&mpi=1000&invt=2&fltt=1&secid=0.300413&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[     120ms] [INFO] sse connect error: //13.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=0.300413&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[     461ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1026ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1027ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1028ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=000558&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778576701182_zj5bo3w4wjs @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1048ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1051ms] [LOG] tempData {data: Array(18), stockbar_code: 000558, view_more_url: http://guba.eastmoney.com/list,000558.html, view_more_url_f: http://guba.eastmoney.com/list,000558,f.html, view_more_ba_name: 天府文旅} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1052ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1054ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1054ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1055ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1056ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1056ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1057ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1058ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1059ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1059ms] [LOG] post_title:给你们写一个梦吧核心估值结论：以分阶段递进的视角 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1060ms] [LOG] post_title:周四投资者交流的那个公告删除了？不给机会开喷？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1060ms] [LOG] post_title:本人看完年报季报后，决定分批减持 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1060ms] [LOG] post_title:长线的同志们拿住，未来会感谢你自己的 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1061ms] [LOG] post_title:这个股确实运作的很让人做呕，但仅仅是针对短线持有 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1061ms] [LOG] post_title:面对此次定增方案，小股东并非完全被动，有几个关键 reply:9 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1062ms] [LOG] post_title:长城涨的我拿不住，天府跌的我想割肉。没输没赢，白 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1062ms] [LOG] post_title:明天破4，王薇开庆功会，每人五万奖金，金牛宾馆h reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1063ms] [LOG] post_title:川普发飙，股市腥风血雨，大科技遭抛弃，资金往哪里 reply:17 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1063ms] [LOG] post_title:今天天府小作文有点多，明天玄了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1063ms] [LOG] post_title:定增价没出来，说啥都没用 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1080ms] [LOG] post_title:快接近目标价格了，重新发一下我去年发的帖子。 reply:19 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1080ms] [LOG] post_title:主力天天这样砸毫无底线到底想怎么样成本5.93补 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1080ms] [LOG] post_title:哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1081ms] [LOG] post_title:明天破4了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1081ms] [LOG] post_title:明天直接跌停吧，直接一步到位 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1081ms] [LOG] post_title:地府文旅，你以为闹着玩呢 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1081ms] [LOG] post_title:该死的垃圾…… reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

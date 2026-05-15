@@ -1,0 +1,654 @@
+- generic [active] [ref=e1]:
+  - heading "每日行情分析总指挥体系 — 个股深度分析报告" [level=1] [ref=e2]
+  - paragraph [ref=e3]:
+    - strong [ref=e4]: 分析时间
+    - text: ": 2026-05-10 01:45"
+  - separator [ref=e5]
+  - heading "一、宏观环境定位" [level=2] [ref=e6]
+  - heading "1.1 总指挥体系宏观评分" [level=3] [ref=e7]
+  - listitem [ref=e8]:
+    - strong [ref=e9]: 情绪阶段
+    - text: ": 温和"
+  - listitem [ref=e10]:
+    - strong [ref=e11]: 宏观评分
+    - text: ": 0.0/100"
+  - listitem [ref=e12]:
+    - strong [ref=e13]: 流动性信号数
+    - text: ": 0"
+  - listitem [ref=e14]:
+    - strong [ref=e15]: Alpha系数
+    - text: ": 0.26"
+  - listitem [ref=e16]:
+    - strong [ref=e17]: 偏多概率
+    - text: ": 0%"
+  - paragraph [ref=e18]:
+    - strong [ref=e19]: 宏观判断
+    - text: ": 当前市场情绪处于"
+    - strong [ref=e20]: 温和阶段
+    - text: ，赚钱效应尚可但非全面过热。流动性中性偏松，适合精选个股、控制仓位参与。
+  - separator [ref=e21]
+  - heading "二、板块与风格定位" [level=2] [ref=e22]
+  - paragraph [ref=e23]: 本次分析的8只股票覆盖三大高景气赛道：
+  - listitem [ref=e24]:
+    - strong [ref=e25]: 机器人/减速器产业链
+    - text: ": 绿的谐波（谐波减速器龙头）、中大力德（减速器+机器人关节）、五洲新春（轴承+机器人零部件）"
+  - listitem [ref=e26]:
+    - strong [ref=e27]: 新能源赛道
+    - text: ": 明阳智能（海上风电）、江特电机（电机+锂矿）、东方新能（清洁能源运营）"
+  - listitem [ref=e28]:
+    - strong [ref=e29]: 前沿科技
+    - text: ": 永鼎股份（高温超导+核聚变概念）、盛视科技（AI+智慧口岸）"
+  - paragraph [ref=e30]:
+    - text: 当前市场风格特征：2/8只处于强势上涨状态（多头排列），5/8只当日收涨。科技成长风格占优，机器人/减速器板块资金集中度高，新能源板块出现企稳回升迹象。整体处于
+    - strong [ref=e31]: 震荡偏强
+    - text: 的市场阶段。
+  - separator [ref=e32]
+  - heading "三、个股逐一分析" [level=2] [ref=e33]
+  - heading "江特电机（002176）" [level=3] [ref=e34]
+  - paragraph [ref=e35]:
+    - strong [ref=e36]: 所属行业
+    - text: ": 电机/锂矿"
+  - paragraph [ref=e37]:
+    - strong [ref=e38]: 核心概念
+    - text: ": 新能源车、锂电池、稀土永磁"
+  - heading "技术面" [level=4] [ref=e39]
+  - table [ref=e40]:
+    - rowgroup [ref=e41]:
+      - row "指标 数值" [ref=e42]:
+        - columnheader "指标" [ref=e43]
+        - columnheader "数值" [ref=e44]
+      - row "最新价 ¥15.15" [ref=e45]:
+        - cell "最新价" [ref=e46]
+        - cell "¥15.15" [ref=e47]
+      - row "日涨跌 -2.38%" [ref=e48]:
+        - cell "日涨跌" [ref=e49]
+        - cell "-2.38%" [ref=e50]
+      - row "5日均线 ¥15.7" [ref=e51]:
+        - cell "5日均线" [ref=e52]
+        - cell "¥15.7" [ref=e53]
+      - row "10日均线 ¥14.6" [ref=e54]:
+        - cell "10日均线" [ref=e55]
+        - cell "¥14.6" [ref=e56]
+      - row "20日均线 ¥12.81" [ref=e57]:
+        - cell "20日均线" [ref=e58]
+        - cell "¥12.81" [ref=e59]
+      - row "60日均线 ¥10.77" [ref=e60]:
+        - cell "60日均线" [ref=e61]
+        - cell "¥10.77" [ref=e62]
+      - row "趋势判断 上升通道" [ref=e63]:
+        - cell "趋势判断" [ref=e64]
+        - cell "上升通道" [ref=e65]
+      - row "量能状态 放量（量比 1.76）" [ref=e66]:
+        - cell "量能状态" [ref=e67]
+        - cell "放量（量比 1.76）" [ref=e68]
+  - paragraph [ref=e69]:
+    - strong [ref=e70]: 技术解读
+    - text: ":"
+  - listitem [ref=e71]: 股价站稳MA20上方，中期趋势向好
+  - listitem [ref=e72]: 当前偏离MA20约 +18.3%，处于强势区域
+  - listitem [ref=e73]: 成交量显著放大（量比1.76），资金关注度提升
+  - heading "估值与资金流向" [level=4] [ref=e74]
+  - listitem [ref=e75]:
+    - strong [ref=e76]: PE(TTM)
+    - text: ": 亏损（净利润为负）"
+  - listitem [ref=e77]:
+    - strong [ref=e78]: 主力净流入
+    - text: ": 6179830.0 元（占比 0.34%）"
+  - listitem [ref=e79]:
+    - strong [ref=e80]: 超大单净流入
+    - text: ": 29966790.0 元（占比 1.63%）"
+  - heading "综合评估" [level=4] [ref=e81]
+  - paragraph [ref=e82]:
+    - strong [ref=e83]: 同花顺综合评分
+    - text: ": 49.2/100"
+  - paragraph [ref=e84]:
+    - strong [ref=e85]: 操作建议
+    - text: ": 小幅调整，若未破关键均线可继续持有观察"
+  - separator [ref=e86]
+  - heading "永鼎股份（600105）" [level=3] [ref=e87]
+  - paragraph [ref=e88]:
+    - strong [ref=e89]: 所属行业
+    - text: ": 通信设备/超导"
+  - paragraph [ref=e90]:
+    - strong [ref=e91]: 核心概念
+    - text: ": 高温超导、通信电缆、核聚变"
+  - heading "技术面" [level=4] [ref=e92]
+  - table [ref=e93]:
+    - rowgroup [ref=e94]:
+      - row "指标 数值" [ref=e95]:
+        - columnheader "指标" [ref=e96]
+        - columnheader "数值" [ref=e97]
+      - row "最新价 ¥49.94" [ref=e98]:
+        - cell "最新价" [ref=e99]
+        - cell "¥49.94" [ref=e100]
+      - row "日涨跌 +5.09%" [ref=e101]:
+        - cell "日涨跌" [ref=e102]
+        - cell "+5.09%" [ref=e103]
+      - row "5日均线 ¥45.37" [ref=e104]:
+        - cell "5日均线" [ref=e105]
+        - cell "¥45.37" [ref=e106]
+      - row "10日均线 ¥46.33" [ref=e107]:
+        - cell "10日均线" [ref=e108]
+        - cell "¥46.33" [ref=e109]
+      - row "20日均线 ¥42.33" [ref=e110]:
+        - cell "20日均线" [ref=e111]
+        - cell "¥42.33" [ref=e112]
+      - row "60日均线 ¥32.58" [ref=e113]:
+        - cell "60日均线" [ref=e114]
+        - cell "¥32.58" [ref=e115]
+      - row "趋势判断 上升通道" [ref=e116]:
+        - cell "趋势判断" [ref=e117]
+        - cell "上升通道" [ref=e118]
+      - row "量能状态 量平（量比 0.95）" [ref=e119]:
+        - cell "量能状态" [ref=e120]
+        - cell "量平（量比 0.95）" [ref=e121]
+  - paragraph [ref=e122]:
+    - strong [ref=e123]: 技术解读
+    - text: ":"
+  - listitem [ref=e124]: 股价站稳MA20上方，中期趋势向好
+  - listitem [ref=e125]: 当前偏离MA20约 +18.0%，处于强势区域
+  - heading "估值与资金流向" [level=4] [ref=e126]
+  - listitem [ref=e127]:
+    - strong [ref=e128]: PE(TTM)
+    - text: ": 114.92（极高，注意业绩兑现风险）"
+  - listitem [ref=e129]:
+    - strong [ref=e130]: 主力净流入
+    - text: ": 71168698.0 元（占比 4.46%）"
+  - listitem [ref=e131]:
+    - strong [ref=e132]: 超大单净流入
+    - text: ": 78735386.0 元（占比 4.93%）"
+  - heading "综合评估" [level=4] [ref=e133]
+  - paragraph [ref=e134]:
+    - strong [ref=e135]: 同花顺综合评分
+    - text: ": 68.8/100"
+  - paragraph [ref=e136]:
+    - strong [ref=e137]: 操作建议
+    - text: ": 强势上涨，趋势良好，可持有或逢低关注"
+  - separator [ref=e138]
+  - heading "明阳智能（601615）" [level=3] [ref=e139]
+  - paragraph [ref=e140]:
+    - strong [ref=e141]: 所属行业
+    - text: ": 风电设备"
+  - paragraph [ref=e142]:
+    - strong [ref=e143]: 核心概念
+    - text: ": 海上风电、新能源发电"
+  - heading "技术面" [level=4] [ref=e144]
+  - table [ref=e145]:
+    - rowgroup [ref=e146]:
+      - row "指标 数值" [ref=e147]:
+        - columnheader "指标" [ref=e148]
+        - columnheader "数值" [ref=e149]
+      - row "最新价 ¥16.66" [ref=e150]:
+        - cell "最新价" [ref=e151]
+        - cell "¥16.66" [ref=e152]
+      - row "日涨跌 +4.52%" [ref=e153]:
+        - cell "日涨跌" [ref=e154]
+        - cell "+4.52%" [ref=e155]
+      - row "5日均线 ¥15.9" [ref=e156]:
+        - cell "5日均线" [ref=e157]
+        - cell "¥15.9" [ref=e158]
+      - row "10日均线 ¥16.11" [ref=e159]:
+        - cell "10日均线" [ref=e160]
+        - cell "¥16.11" [ref=e161]
+      - row "20日均线 ¥16.39" [ref=e162]:
+        - cell "20日均线" [ref=e163]
+        - cell "¥16.39" [ref=e164]
+      - row "60日均线 ¥19.39" [ref=e165]:
+        - cell "60日均线" [ref=e166]
+        - cell "¥19.39" [ref=e167]
+      - row "趋势判断 上升通道" [ref=e168]:
+        - cell "趋势判断" [ref=e169]
+        - cell "上升通道" [ref=e170]
+      - row "量能状态 温和放量（量比 1.24）" [ref=e171]:
+        - cell "量能状态" [ref=e172]
+        - cell "温和放量（量比 1.24）" [ref=e173]
+  - paragraph [ref=e174]:
+    - strong [ref=e175]: 技术解读
+    - text: ":"
+  - listitem [ref=e176]: 股价站稳MA20上方，中期趋势向好
+  - heading "估值与资金流向" [level=4] [ref=e177]
+  - listitem [ref=e178]:
+    - strong [ref=e179]: PE(TTM)
+    - text: ": 381.98（极高，注意业绩兑现风险）"
+  - listitem [ref=e180]:
+    - strong [ref=e181]: 主力净流入
+    - text: ": -28266415.0 元（占比 -3.24%）"
+  - listitem [ref=e182]:
+    - strong [ref=e183]: 超大单净流入
+    - text: ": -52814029.0 元（占比 -6.06%）"
+  - heading "综合评估" [level=4] [ref=e184]
+  - paragraph [ref=e185]:
+    - strong [ref=e186]: 同花顺综合评分
+    - text: ": 65.5/100"
+  - paragraph [ref=e187]:
+    - strong [ref=e188]: 操作建议
+    - text: ": 温和上涨，趋势稳健，适宜持有"
+  - separator [ref=e189]
+  - heading "盛视科技（002990）" [level=3] [ref=e190]
+  - paragraph [ref=e191]:
+    - strong [ref=e192]: 所属行业
+    - text: ": 人工智能/智慧口岸"
+  - paragraph [ref=e193]:
+    - strong [ref=e194]: 核心概念
+    - text: ": AI视觉、智慧交通、口岸信息化"
+  - heading "技术面" [level=4] [ref=e195]
+  - table [ref=e196]:
+    - rowgroup [ref=e197]:
+      - row "指标 数值" [ref=e198]:
+        - columnheader "指标" [ref=e199]
+        - columnheader "数值" [ref=e200]
+      - row "最新价 ¥62.75" [ref=e201]:
+        - cell "最新价" [ref=e202]
+        - cell "¥62.75" [ref=e203]
+      - row "日涨跌 -2.33%" [ref=e204]:
+        - cell "日涨跌" [ref=e205]
+        - cell "-2.33%" [ref=e206]
+      - row "5日均线 ¥57.64" [ref=e207]:
+        - cell "5日均线" [ref=e208]
+        - cell "¥57.64" [ref=e209]
+      - row "10日均线 ¥53.78" [ref=e210]:
+        - cell "10日均线" [ref=e211]
+        - cell "¥53.78" [ref=e212]
+      - row "20日均线 ¥47.22" [ref=e213]:
+        - cell "20日均线" [ref=e214]
+        - cell "¥47.22" [ref=e215]
+      - row "60日均线 ¥34.44" [ref=e216]:
+        - cell "60日均线" [ref=e217]
+        - cell "¥34.44" [ref=e218]
+      - row "趋势判断 强势上涨" [ref=e219]:
+        - cell "趋势判断" [ref=e220]
+        - cell "强势上涨" [ref=e221]
+      - row "量能状态 量平（量比 0.82）" [ref=e222]:
+        - cell "量能状态" [ref=e223]
+        - cell "量平（量比 0.82）" [ref=e224]
+  - paragraph [ref=e225]:
+    - strong [ref=e226]: 技术解读
+    - text: ":"
+  - listitem [ref=e227]: 股价位于所有短期均线上方（MA5/MA10/MA20），多头排列明确
+  - listitem [ref=e228]: 当前偏离MA20约 +32.9%，短期强势特征明显，追高风险较大
+  - heading "估值与资金流向" [level=4] [ref=e229]
+  - listitem [ref=e230]:
+    - strong [ref=e231]: PE(TTM)
+    - text: ": 1078.32（极高，注意业绩兑现风险）"
+  - listitem [ref=e232]:
+    - strong [ref=e233]: 主力净流入
+    - text: ": 1605895.0 元（占比 1.75%）"
+  - listitem [ref=e234]:
+    - strong [ref=e235]: 超大单净流入
+    - text: ": -1389208.0 元（占比 -1.52%）"
+  - heading "综合评估" [level=4] [ref=e236]
+  - paragraph [ref=e237]:
+    - strong [ref=e238]: 同花顺综合评分
+    - text: ": 68.3/100"
+  - paragraph [ref=e239]:
+    - strong [ref=e240]: 操作建议
+    - text: ": 小幅调整，若未破关键均线可继续持有观察；股价偏离MA20过远，短期追高风险较大"
+  - separator [ref=e241]
+  - heading "绿的谐波（688017）" [level=3] [ref=e242]
+  - paragraph [ref=e243]:
+    - strong [ref=e244]: 所属行业
+    - text: ": 机器人/减速器"
+  - paragraph [ref=e245]:
+    - strong [ref=e246]: 核心概念
+    - text: ": 谐波减速器、工业机器人、人形机器人"
+  - heading "技术面" [level=4] [ref=e247]
+  - table [ref=e248]:
+    - rowgroup [ref=e249]:
+      - row "指标 数值" [ref=e250]:
+        - columnheader "指标" [ref=e251]
+        - columnheader "数值" [ref=e252]
+      - row "最新价 ¥262.99" [ref=e253]:
+        - cell "最新价" [ref=e254]
+        - cell "¥262.99" [ref=e255]
+      - row "日涨跌 +14.11%" [ref=e256]:
+        - cell "日涨跌" [ref=e257]
+        - cell "+14.11%" [ref=e258]
+      - row "5日均线 ¥231.88" [ref=e259]:
+        - cell "5日均线" [ref=e260]
+        - cell "¥231.88" [ref=e261]
+      - row "10日均线 ¥220.99" [ref=e262]:
+        - cell "10日均线" [ref=e263]
+        - cell "¥220.99" [ref=e264]
+      - row "20日均线 ¥213.9" [ref=e265]:
+        - cell "20日均线" [ref=e266]
+        - cell "¥213.9" [ref=e267]
+      - row "60日均线 ¥210.02" [ref=e268]:
+        - cell "60日均线" [ref=e269]
+        - cell "¥210.02" [ref=e270]
+      - row "趋势判断 强势上涨" [ref=e271]:
+        - cell "趋势判断" [ref=e272]
+        - cell "强势上涨" [ref=e273]
+      - row "量能状态 放量（量比 1.56）" [ref=e274]:
+        - cell "量能状态" [ref=e275]
+        - cell "放量（量比 1.56）" [ref=e276]
+  - paragraph [ref=e277]:
+    - strong [ref=e278]: 技术解读
+    - text: ":"
+  - listitem [ref=e279]: 股价位于所有短期均线上方（MA5/MA10/MA20），多头排列明确
+  - listitem [ref=e280]: 当前偏离MA20约 +22.9%，短期强势特征明显，追高风险较大
+  - listitem [ref=e281]: 成交量显著放大（量比1.56），资金关注度提升
+  - heading "估值与资金流向" [level=4] [ref=e282]
+  - listitem [ref=e283]:
+    - strong [ref=e284]: PE(TTM)
+    - text: ": 369.35（极高，注意业绩兑现风险）"
+  - listitem [ref=e285]:
+    - strong [ref=e286]: 主力净流入
+    - text: ": 21000188.0 元（占比 1.98%）"
+  - listitem [ref=e287]:
+    - strong [ref=e288]: 超大单净流入
+    - text: ": -1214908.0 元（占比 -0.11%）"
+  - heading "综合评估" [level=4] [ref=e289]
+  - paragraph [ref=e290]:
+    - strong [ref=e291]: 同花顺综合评分
+    - text: ": 74.9/100"
+  - paragraph [ref=e292]:
+    - strong [ref=e293]: 操作建议
+    - text: ": 强势涨停，短期情绪过热，持筹者继续持有，追涨需谨慎"
+  - separator [ref=e294]
+  - heading "五洲新春（603667）" [level=3] [ref=e295]
+  - paragraph [ref=e296]:
+    - strong [ref=e297]: 所属行业
+    - text: ": 轴承/机械零部件"
+  - paragraph [ref=e298]:
+    - strong [ref=e299]: 核心概念
+    - text: ": 精密轴承、汽车零部件、机器人"
+  - heading "技术面" [level=4] [ref=e300]
+  - table [ref=e301]:
+    - rowgroup [ref=e302]:
+      - row "指标 数值" [ref=e303]:
+        - columnheader "指标" [ref=e304]
+        - columnheader "数值" [ref=e305]
+      - row "最新价 ¥78.17" [ref=e306]:
+        - cell "最新价" [ref=e307]
+        - cell "¥78.17" [ref=e308]
+      - row "日涨跌 +10.01%" [ref=e309]:
+        - cell "日涨跌" [ref=e310]
+        - cell "+10.01%" [ref=e311]
+      - row "5日均线 ¥69.39" [ref=e312]:
+        - cell "5日均线" [ref=e313]
+        - cell "¥69.39" [ref=e314]
+      - row "10日均线 ¥68.33" [ref=e315]:
+        - cell "10日均线" [ref=e316]
+        - cell "¥68.33" [ref=e317]
+      - row "20日均线 ¥69.24" [ref=e318]:
+        - cell "20日均线" [ref=e319]
+        - cell "¥69.24" [ref=e320]
+      - row "60日均线 ¥72.81" [ref=e321]:
+        - cell "60日均线" [ref=e322]
+        - cell "¥72.81" [ref=e323]
+      - row "趋势判断 上升通道" [ref=e324]:
+        - cell "趋势判断" [ref=e325]
+        - cell "上升通道" [ref=e326]
+      - row "量能状态 量平（量比 1.1）" [ref=e327]:
+        - cell "量能状态" [ref=e328]
+        - cell "量平（量比 1.1）" [ref=e329]
+  - paragraph [ref=e330]:
+    - strong [ref=e331]: 技术解读
+    - text: ":"
+  - listitem [ref=e332]: 股价站稳MA20上方，中期趋势向好
+  - listitem [ref=e333]: 当前偏离MA20约 +12.9%，处于强势区域
+  - heading "估值与资金流向" [level=4] [ref=e334]
+  - listitem [ref=e335]:
+    - strong [ref=e336]: PE(TTM)
+    - text: ": 243.11（极高，注意业绩兑现风险）"
+  - listitem [ref=e337]:
+    - strong [ref=e338]: 主力净流入
+    - text: ": 622024032.0 元（占比 22.66%）"
+  - listitem [ref=e339]:
+    - strong [ref=e340]: 超大单净流入
+    - text: ": 444645280.0 元（占比 16.2%）"
+  - heading "综合评估" [level=4] [ref=e341]
+  - paragraph [ref=e342]:
+    - strong [ref=e343]: 同花顺综合评分
+    - text: ": 71.0/100"
+  - paragraph [ref=e344]:
+    - strong [ref=e345]: 操作建议
+    - text: ": 强势涨停，短期情绪过热，持筹者继续持有，追涨需谨慎"
+  - separator [ref=e346]
+  - heading "中大力德（002896）" [level=3] [ref=e347]
+  - paragraph [ref=e348]:
+    - strong [ref=e349]: 所属行业
+    - text: ": 减速器/机器人"
+  - paragraph [ref=e350]:
+    - strong [ref=e351]: 核心概念
+    - text: ": 精密减速器、机器人关节、自动化"
+  - heading "技术面" [level=4] [ref=e352]
+  - table [ref=e353]:
+    - rowgroup [ref=e354]:
+      - row "指标 数值" [ref=e355]:
+        - columnheader "指标" [ref=e356]
+        - columnheader "数值" [ref=e357]
+      - row "最新价 ¥76.0" [ref=e358]:
+        - cell "最新价" [ref=e359]
+        - cell "¥76.0" [ref=e360]
+      - row "日涨跌 +3.83%" [ref=e361]:
+        - cell "日涨跌" [ref=e362]
+        - cell "+3.83%" [ref=e363]
+      - row "5日均线 ¥71.74" [ref=e364]:
+        - cell "5日均线" [ref=e365]
+        - cell "¥71.74" [ref=e366]
+      - row "10日均线 ¥71.28" [ref=e367]:
+        - cell "10日均线" [ref=e368]
+        - cell "¥71.28" [ref=e369]
+      - row "20日均线 ¥72.5" [ref=e370]:
+        - cell "20日均线" [ref=e371]
+        - cell "¥72.5" [ref=e372]
+      - row "60日均线 ¥76.31" [ref=e373]:
+        - cell "60日均线" [ref=e374]
+        - cell "¥76.31" [ref=e375]
+      - row "趋势判断 上升通道" [ref=e376]:
+        - cell "趋势判断" [ref=e377]
+        - cell "上升通道" [ref=e378]
+      - row "量能状态 放量（量比 1.52）" [ref=e379]:
+        - cell "量能状态" [ref=e380]
+        - cell "放量（量比 1.52）" [ref=e381]
+  - paragraph [ref=e382]:
+    - strong [ref=e383]: 技术解读
+    - text: ":"
+  - listitem [ref=e384]: 股价站稳MA20上方，中期趋势向好
+  - listitem [ref=e385]: 成交量显著放大（量比1.52），资金关注度提升
+  - heading "估值与资金流向" [level=4] [ref=e386]
+  - listitem [ref=e387]:
+    - strong [ref=e388]: PE(TTM)
+    - text: ": 337.55（极高，注意业绩兑现风险）"
+  - listitem [ref=e389]:
+    - strong [ref=e390]: 主力净流入
+    - text: ": 21403090.0 元（占比 3.77%）"
+  - listitem [ref=e391]:
+    - strong [ref=e392]: 超大单净流入
+    - text: ": 40792208.0 元（占比 7.18%）"
+  - heading "综合评估" [level=4] [ref=e393]
+  - paragraph [ref=e394]:
+    - strong [ref=e395]: 同花顺综合评分
+    - text: ": 67.1/100"
+  - paragraph [ref=e396]:
+    - strong [ref=e397]: 操作建议
+    - text: ": 温和上涨，趋势稳健，适宜持有"
+  - separator [ref=e398]
+  - heading "东方新能（000958）" [level=3] [ref=e399]
+  - paragraph [ref=e400]:
+    - strong [ref=e401]: 所属行业
+    - text: ": 电力/新能源"
+  - paragraph [ref=e402]:
+    - strong [ref=e403]: 核心概念
+    - text: ": 清洁能源、电力运营、光伏风电"
+  - heading "技术面" [level=4] [ref=e404]
+  - table [ref=e405]:
+    - rowgroup [ref=e406]:
+      - row "指标 数值" [ref=e407]:
+        - columnheader "指标" [ref=e408]
+        - columnheader "数值" [ref=e409]
+      - row "最新价 ¥6.08" [ref=e410]:
+        - cell "最新价" [ref=e411]
+        - cell "¥6.08" [ref=e412]
+      - row "日涨跌 -0.82%" [ref=e413]:
+        - cell "日涨跌" [ref=e414]
+        - cell "-0.82%" [ref=e415]
+      - row "5日均线 ¥6.01" [ref=e416]:
+        - cell "5日均线" [ref=e417]
+        - cell "¥6.01" [ref=e418]
+      - row "10日均线 ¥6.03" [ref=e419]:
+        - cell "10日均线" [ref=e420]
+        - cell "¥6.03" [ref=e421]
+      - row "20日均线 ¥6.06" [ref=e422]:
+        - cell "20日均线" [ref=e423]
+        - cell "¥6.06" [ref=e424]
+      - row "60日均线 ¥6.38" [ref=e425]:
+        - cell "60日均线" [ref=e426]
+        - cell "¥6.38" [ref=e427]
+      - row "趋势判断 上升通道" [ref=e428]:
+        - cell "趋势判断" [ref=e429]
+        - cell "上升通道" [ref=e430]
+      - row "量能状态 温和放量（量比 1.45）" [ref=e431]:
+        - cell "量能状态" [ref=e432]
+        - cell "温和放量（量比 1.45）" [ref=e433]
+  - paragraph [ref=e434]:
+    - strong [ref=e435]: 技术解读
+    - text: ":"
+  - listitem [ref=e436]: 股价站稳MA20上方，中期趋势向好
+  - heading "估值与资金流向" [level=4] [ref=e437]
+  - listitem [ref=e438]:
+    - strong [ref=e439]: PE(TTM)
+    - text: ": 23.63（合理）"
+  - listitem [ref=e440]:
+    - strong [ref=e441]: 主力净流入
+    - text: ": 228360.0 元（占比 0.07%）"
+  - listitem [ref=e442]:
+    - strong [ref=e443]: 超大单净流入
+    - text: ": -25982646.0 元（占比 -7.59%）"
+  - heading "综合评估" [level=4] [ref=e444]
+  - paragraph [ref=e445]:
+    - strong [ref=e446]: 同花顺综合评分
+    - text: ": 62.3/100"
+  - paragraph [ref=e447]:
+    - strong [ref=e448]: 操作建议
+    - text: ": 小幅调整，若未破关键均线可继续持有观察"
+  - separator [ref=e449]
+  - heading "四、八股横向对比汇总" [level=2] [ref=e450]
+  - table [ref=e451]:
+    - rowgroup [ref=e452]:
+      - row "股票 代码 现价 涨跌 趋势 量能 主力净占比 评分 操作建议" [ref=e453]:
+        - columnheader "股票" [ref=e454]
+        - columnheader "代码" [ref=e455]
+        - columnheader "现价" [ref=e456]
+        - columnheader "涨跌" [ref=e457]
+        - columnheader "趋势" [ref=e458]
+        - columnheader "量能" [ref=e459]
+        - columnheader "主力净占比" [ref=e460]
+        - columnheader "评分" [ref=e461]
+        - columnheader "操作建议" [ref=e462]
+      - row "江特电机 002176 ¥15.15 -2.38% 上升通道 放量 0.34% 49.2 小幅调整，观察" [ref=e463]:
+        - cell "江特电机" [ref=e464]
+        - cell "002176" [ref=e465]
+        - cell "¥15.15" [ref=e466]
+        - cell "-2.38%" [ref=e467]
+        - cell "上升通道" [ref=e468]
+        - cell "放量" [ref=e469]
+        - cell "0.34%" [ref=e470]
+        - cell "49.2" [ref=e471]
+        - cell "小幅调整，观察" [ref=e472]
+      - row "永鼎股份 600105 ¥49.94 +5.09% 上升通道 量平 4.46% 68.8 强势，持有/关注" [ref=e473]:
+        - cell "永鼎股份" [ref=e474]
+        - cell "600105" [ref=e475]
+        - cell "¥49.94" [ref=e476]
+        - cell "+5.09%" [ref=e477]
+        - cell "上升通道" [ref=e478]
+        - cell "量平" [ref=e479]
+        - cell "4.46%" [ref=e480]
+        - cell "68.8" [ref=e481]
+        - cell "强势，持有/关注" [ref=e482]
+      - row "明阳智能 601615 ¥16.66 +4.52% 上升通道 温和放量 -3.24% 65.5 强势，持有/关注" [ref=e483]:
+        - cell "明阳智能" [ref=e484]
+        - cell "601615" [ref=e485]
+        - cell "¥16.66" [ref=e486]
+        - cell "+4.52%" [ref=e487]
+        - cell "上升通道" [ref=e488]
+        - cell "温和放量" [ref=e489]
+        - cell "-3.24%" [ref=e490]
+        - cell "65.5" [ref=e491]
+        - cell "强势，持有/关注" [ref=e492]
+      - row "盛视科技 002990 ¥62.75 -2.33% 强势上涨 量平 1.75% 68.3 小幅调整，观察" [ref=e493]:
+        - cell "盛视科技" [ref=e494]
+        - cell "002990" [ref=e495]
+        - cell "¥62.75" [ref=e496]
+        - cell "-2.33%" [ref=e497]
+        - cell "强势上涨" [ref=e498]
+        - cell "量平" [ref=e499]
+        - cell "1.75%" [ref=e500]
+        - cell "68.3" [ref=e501]
+        - cell "小幅调整，观察" [ref=e502]
+      - row "绿的谐波 688017 ¥262.99 +14.11% 强势上涨 放量 1.98% 74.9 涨停强势，谨慎追涨" [ref=e503]:
+        - cell "绿的谐波" [ref=e504]
+        - cell "688017" [ref=e505]
+        - cell "¥262.99" [ref=e506]
+        - cell "+14.11%" [ref=e507]
+        - cell "强势上涨" [ref=e508]
+        - cell "放量" [ref=e509]
+        - cell "1.98%" [ref=e510]
+        - cell "74.9" [ref=e511]
+        - cell "涨停强势，谨慎追涨" [ref=e512]
+      - row "五洲新春 603667 ¥78.17 +10.01% 上升通道 量平 22.66% 71.0 涨停强势，谨慎追涨" [ref=e513]:
+        - cell "五洲新春" [ref=e514]
+        - cell "603667" [ref=e515]
+        - cell "¥78.17" [ref=e516]
+        - cell "+10.01%" [ref=e517]
+        - cell "上升通道" [ref=e518]
+        - cell "量平" [ref=e519]
+        - cell "22.66%" [ref=e520]
+        - cell "71.0" [ref=e521]
+        - cell "涨停强势，谨慎追涨" [ref=e522]
+      - row "中大力德 002896 ¥76.0 +3.83% 上升通道 放量 3.77% 67.1 强势，持有/关注" [ref=e523]:
+        - cell "中大力德" [ref=e524]
+        - cell "002896" [ref=e525]
+        - cell "¥76.0" [ref=e526]
+        - cell "+3.83%" [ref=e527]
+        - cell "上升通道" [ref=e528]
+        - cell "放量" [ref=e529]
+        - cell "3.77%" [ref=e530]
+        - cell "67.1" [ref=e531]
+        - cell "强势，持有/关注" [ref=e532]
+      - row "东方新能 000958 ¥6.08 -0.82% 上升通道 温和放量 0.07% 62.3 小幅调整，观察" [ref=e533]:
+        - cell "东方新能" [ref=e534]
+        - cell "000958" [ref=e535]
+        - cell "¥6.08" [ref=e536]
+        - cell "-0.82%" [ref=e537]
+        - cell "上升通道" [ref=e538]
+        - cell "温和放量" [ref=e539]
+        - cell "0.07%" [ref=e540]
+        - cell "62.3" [ref=e541]
+        - cell "小幅调整，观察" [ref=e542]
+  - separator [ref=e543]
+  - heading "五、风险提示" [level=2] [ref=e544]
+  - paragraph [ref=e545]:
+    - text: "1."
+    - strong [ref=e546]: 短期过热风险
+    - text: ": 绿的谐波（+14.11%）、五洲新春（+10.01%）等短期涨幅较大，偏离均线较远，需防范获利回吐压力"
+  - paragraph [ref=e547]:
+    - text: "2."
+    - strong [ref=e548]: 量能不济风险
+    - text: ": 盛视科技上涨过程中量能配合不足（量比0.82），持续性需观察"
+  - paragraph [ref=e549]:
+    - text: "3."
+    - strong [ref=e550]: 板块轮动风险
+    - text: ": 当前热点集中于机器人和新能源，若资金轮动可能造成短期回调"
+  - paragraph [ref=e551]:
+    - text: "4."
+    - strong [ref=e552]: 估值风险
+    - text: ": 部分科技股PE较高（盛视科技PE超1000倍），需关注业绩兑现能力；江特电机当前亏损，需关注扭亏进展"
+  - paragraph [ref=e553]:
+    - text: "5."
+    - strong [ref=e554]: 资金分歧风险
+    - text: ": 明阳智能、东方新能出现超大单净流出，主力与散户方向可能分歧"
+  - paragraph [ref=e555]:
+    - text: "6."
+    - strong [ref=e556]: 系统性风险
+    - text: ": 宏观经济数据、政策变化、外围市场波动等可能影响整体走势"
+  - paragraph [ref=e557]:
+    - text: "7."
+    - strong [ref=e558]: 数据来源
+    - text: ": 本分析基于akshare（东方财富）公开行情数据，不构成投资建议"
+  - separator [ref=e559]
+  - paragraph [ref=e560]:
+    - emphasis [ref=e561]: "报告生成时间: 2026-05-10 01:45:23"
+  - paragraph [ref=e562]:
+    - emphasis [ref=e563]: "免责声明: 本报告仅供研究参考，不构成任何投资建议。股市有风险，投资需谨慎。"

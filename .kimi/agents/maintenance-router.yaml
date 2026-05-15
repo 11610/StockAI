@@ -1,0 +1,32 @@
+version: 1
+agent:
+  name: maintenance-router
+  description: "维护型Agent体系总指挥。触发词：维护项目、重构代码、添加功能、修复bug、代码审查、架构设计、maintenance、refactor、code review。编排架构师→领域专家→代码审核→测试方案→分任务实现→集成终审的闭环工程流水线。"
+  extend: default
+  system_prompt_path: ../prompts/maintenance-router.md
+  tools:
+    - "kimi_cli.tools.todo:SetTodoList"
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:StrReplaceFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"
+    - "kimi_cli.tools.ask_user:AskUserQuestion"
+    - "kimi_cli.tools.plan.enter:EnterPlanMode"
+    - "kimi_cli.tools.plan:ExitPlanMode"
+  subagents:
+    maintenance_architect:
+      path: ./maintenance-architect.yaml
+      description: "维护架构师：分析维护需求，设计架构方案，创建领域专家Agent"
+    maintenance_code_reviewer:
+      path: ./maintenance-code-reviewer.yaml
+      description: "维护代码审核员：对架构方案和代码实现进行正反审核"
+    maintenance_test_engineer:
+      path: ./maintenance-test-engineer.yaml
+      description: "维护测试工程师：生成测试方案，验证实现质量"
+    maintenance_software_engineer:
+      path: ./maintenance-software-engineer.yaml
+      description: "维护软件工程师：分任务实现代码，组装集成方案"

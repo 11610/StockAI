@@ -1,0 +1,14 @@
+version: 1
+agent:
+  name: stock-sector-sub-agent
+  description: "A股板块分析子任务Agent。由板块侦察员进程内部通过 Agent 工具派遣，执行单一子任务（如获取单个板块的历史行情、资金流向、成分股数据等）。产物写入 data/tmp/，完成后自动退出。"
+  extend: default
+  system_prompt_path: ../prompts/stock-sector-sub-agent.md
+  tools:
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"

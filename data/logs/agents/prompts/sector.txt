@@ -1,0 +1,8 @@
+﻿分析日期: 2026-05-11
+
+你的唯一任务：运行以下命令扫描强势板块
+  python agent_runtime/wrappers/run_agent.py sector --date 2026-05-11
+
+该命令会自动保存产物到 data/products/sector_2026-05-11.json
+
+命令执行完成后，请读取产物文件并输出3~5个强势板块的摘要。

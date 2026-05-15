@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-05-15",
+  "description": "StockAI 统一阈值配置中心。所有分析 Agent 的阈值、权重、约束均从此文件读取，避免多处定义导致不一致。",
+
+  "fundamental": {
+    "pe": {"min": 0, "max": 60, "description": "市盈率门槛，排除负PE和过高估值"},
+    "pb": {"min": 0.5, "max": 10, "description": "市净率门槛，排除破净和严重高估"},
+    "roe_min": 0.08,
+    "debt_ratio_max": 0.70,
+    "gross_margin_min": 0.15
+  },
+
+  "technical": {
+    "signal_thresholds": {
+      "strong_buy": 80,
+      "buy": 65,
+      "hold": 45,
+      "reduce": 35,
+      "sell": 20
+    },
+    "volume_surge_ratio": 2.0,
+    "price_surge_exclude": 0.05,
+    "track_a_gain_range": [0.01, 0.03],
+    "track_b_gain_max": 0.01,
+    "ma_structure": {
+      "bullish": "股价 > MA5 > MA20 > MA60",
+      "bearish": "股价 < MA5 < MA20 < MA60"
+    }
+  },
+
+  "risk_control": {
+    "stop_loss_percent": 15,
+    "take_profit_percent": 50,
+    "max_drawdown_percent": 10,
+    "single_position_max": 0.20,
+    "single_position_max_cautious": 0.10,
+    "description": "单票仓位上限：宏观偏多时≤20%，中性/偏空时≤10%"
+  },
+
+  "review": {
+    "hard_limits": {
+      "limit_down_threshold": -0.095,
+      "lookback_days_limit_down": 5,
+      "lookback_days_news": 7,
+      "consecutive_outflow_days": 4,
+      "description": "H1=ST, H2=近5日跌停, H3=近7日负面新闻, H4=近5日主力连续净流出>=4日"
+    },
+    "soft_limits": {
+      "gain_20d_max": 0.25,
+      "turnover_max": 0.12,
+      "margin_trend_min": -3,
+      "description": "S1=近20日累涨>25%, S2=换手率>12%, S3=融资余额趋势<=-3, S4=MA5死叉MA20"
+    }
+  },
+
+  "sector": {
+    "min_gain_percent": 1.5,
+    "up_ratio_min": 0.60,
+    "cumulative_gain_max": 0.30,
+    "launch_day_threshold": 5,
+    "volume_surge_vs_5d_avg": 1.5,
+    "sustained_score": {
+      "strong": 60,
+      "moderate": 40
+    },
+    "scoring_weights": {
+      "recent_5d_gain": 0.40,
+      "volume_ratio_5d_20d": 0.30,
+      "fund_flow_strength": 0.30
+    }
+  },
+
+  "signal_weights": {
+    "cycle": 0.40,
+    "valuation": 0.30,
+    "technical": 0.20,
+    "fundamental": 0.10
+  },
+
+  "macro": {
+    "bullish": {
+      "ppi_min": 0,
+      "social_financing_growth_min": 0.10,
+      "description": "PPI>0, 社融>10%, 美联储降息, 两融上升"
+    },
+    "neutral": {
+      "ppi_range": [-0.02, 0],
+      "social_financing_growth_range": [0.05, 0.10],
+      "description": "PPI -2%~0%, 社融 5%~10%, 美联储按兵不动"
+    },
+    "bearish": {
+      "ppi_max": -0.02,
+      "social_financing_growth_max": 0.05,
+      "description": "PPI<-2%, 社融<5%, 美联储加息, 两融萎缩"
+    },
+    "position_coefficient": {
+      "bullish": [0.8, 1.0],
+      "neutral": [0.5, 0.7],
+      "bearish": [0.0, 0.3]
+    }
+  },
+
+  "schema_constraints": {
+    "score": {"min": 0, "max": 100},
+    "position_coefficient": {"min": 0.0, "max": 1.0},
+    "confidence": {"min": 0, "max": 100}
+  },
+
+  "v4_audit": {
+    "odds_min": 1.0,
+    "odds_good": 2.0,
+    "volatility_multiplier": 1.5,
+    "forecast_days": 10,
+    "red_team_dimensions": ["技术层面", "估值/基本面层面", "市场结构/资金层面"],
+    "takeover_signals": {
+      "daily_gain": 0.05,
+      "launch_days": 5,
+      "cumulative_10d_gain": 0.15
+    }
+  }
+}

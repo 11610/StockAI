@@ -1,0 +1,57 @@
+{
+  "start_date": "2024-01-01",
+  "forward_windows": [
+    5,
+    10,
+    20,
+    40,
+    60
+  ],
+  "crash_thresholds": [
+    -0.08,
+    -0.12,
+    -0.15
+  ],
+  "breakpoints": [
+    "2015-07-01",
+    "2018-02-01",
+    "2020-02-01",
+    "2022-11-01"
+  ],
+  "trading_delay_days": 2,
+  "factor_load_errors": [
+    {
+      "series_key": "pmi",
+      "load_error": "SSLError: HTTPSConnectionPool(host='datacenter-api.jin10.com', port=443): Max retries exceeded with url: /reports/list_v2?category=ec&attr_id=65&max_date=&_=1777613248451 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+    },
+    {
+      "series_key": "cpi_yoy",
+      "load_error": "SSLError: HTTPSConnectionPool(host='datacenter-api.jin10.com', port=443): Max retries exceeded with url: /reports/list_v2?max_date=&category=ec&attr_id=56&_=1777613248461 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+    },
+    {
+      "series_key": "ppi_yoy",
+      "load_error": "SSLError: HTTPSConnectionPool(host='datacenter-api.jin10.com', port=443): Max retries exceeded with url: /reports/list_v2?max_date=&category=ec&attr_id=60&_=1777613248477 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+    },
+    {
+      "series_key": "m2_yoy",
+      "load_error": "SSLError: HTTPSConnectionPool(host='datacenter-api.jin10.com', port=443): Max retries exceeded with url: /reports/list_v2?max_date=&category=ec&attr_id=59&_=1777613248485 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+    },
+    {
+      "series_key": "social_financing_flow",
+      "load_error": "SSLError: HTTPSConnectionPool(host='data.mofcom.gov.cn', port=443): Max retries exceeded with url: /datamofcom/front/gnmy/shrzgmQuery (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+    },
+    {
+      "series_key": "industrial_added_value_yoy",
+      "load_error": "SSLError: HTTPSConnectionPool(host='datacenter-api.jin10.com', port=443): Max retries exceeded with url: /reports/list_v2?max_date=&category=ec&attr_id=58&_=1777613248519 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+    }
+  ],
+  "benchmark_rows": 0,
+  "factor_rows": 0,
+  "status": "partial",
+  "notes": [
+    "未加载到基准指数历史，当前环境下 AkShare 指数接口可能为空或 SSL 失败。",
+    "未加载到任何宏观因子序列，当前环境下部分 Jin10 宏观接口可能失败。",
+    "组合概率模型未产出有效结果，通常意味着可用样本不足、基准数据为空或宏观接口未返回数据。",
+    "部分宏观因子接口拉取失败，结果可能仅覆盖可用指标。"
+  ]
+}

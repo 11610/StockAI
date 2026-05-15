@@ -1,0 +1,1272 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic:
+      - generic [ref=e3]:
+        - link "同花顺" [ref=e4] [cursor=pointer]:
+          - /url: //www.10jqka.com.cn
+          - img "同花顺" [ref=e5]
+        - heading "行情中心" [level=1] [ref=e6]:
+          - link "行情中心" [ref=e7] [cursor=pointer]:
+            - /url: //q.10jqka.com.cn
+      - generic [ref=e8]:
+        - link "A股市场" [ref=e9] [cursor=pointer]:
+          - /url: //q.10jqka.com.cn/
+        - link "香港市场" [ref=e10] [cursor=pointer]:
+          - /url: //q.10jqka.com.cn/hk/
+        - link "美国市场" [ref=e11] [cursor=pointer]:
+          - /url: //q.10jqka.com.cn/usa/
+        - link "英国市场" [ref=e12] [cursor=pointer]:
+          - /url: //q.10jqka.com.cn/eu/
+        - link "板块" [ref=e13] [cursor=pointer]:
+          - /url: //q.10jqka.com.cn/gn/
+        - link "新三板" [ref=e14] [cursor=pointer]:
+          - /url: //q.10jqka.com.cn/xsb/
+        - link "数据中心" [ref=e15] [cursor=pointer]:
+          - /url: //data.10jqka.com.cn
+      - link "登录" [ref=e17] [cursor=pointer]:
+        - /url: //upass.10jqka.com.cn/login?redir=HTTP_REFERER
+  - generic [ref=e18]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e22]: A~E
+        - generic [ref=e23]:
+          - link "半导体" [ref=e24] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881121/
+          - link "白酒" [ref=e25] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881273/
+          - link "白色家电" [ref=e26] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881131/
+          - link "保险" [ref=e27] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881156/
+          - link "包装印刷" [ref=e28] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881138/
+          - link "厨卫电器" [ref=e29] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881174/
+          - link "电池" [ref=e30] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881281/
+          - link "电机" [ref=e31] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881277/
+          - link "电力" [ref=e32] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881145/
+          - link "电网设备" [ref=e33] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881278/
+          - link "多元金融" [ref=e34] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881283/
+          - link "电子化学品" [ref=e35] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881172/
+      - generic [ref=e36]:
+        - generic [ref=e37]: F~J
+        - generic [ref=e38]:
+          - link "房地产" [ref=e39] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881153/
+          - link "风电设备" [ref=e40] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881280/
+          - link "非金属材料" [ref=e41] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881167/
+          - link "服装家纺" [ref=e42] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881136/
+          - link "纺织制造" [ref=e43] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881135/
+          - link "工程机械" [ref=e44] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881268/
+          - link "光伏设备" [ref=e45] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881279/
+          - link "贵金属" [ref=e46] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881169/
+          - link "轨交设备" [ref=e47] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881269/
+          - link "港口航运" [ref=e48] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881148/
+          - link "公路铁路运输" [ref=e49] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881149/
+          - link "钢铁" [ref=e50] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881112/
+          - link "光学光电子" [ref=e51] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881122/
+          - link "工业金属" [ref=e52] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881168/
+          - link "环保设备" [ref=e53] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881284/
+          - link "环境治理" [ref=e54] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881181/
+          - link "互联网电商" [ref=e55] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881177/
+          - link "黑色家电" [ref=e56] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881132/
+          - link "化学纤维" [ref=e57] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881264/
+          - link "化学原料" [ref=e58] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881108/
+          - link "化学制品" [ref=e59] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881109/
+          - link "化学制药" [ref=e60] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881140/
+          - link "IT服务" [ref=e61] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881271/
+          - link "机场航运" [ref=e62] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881151/
+          - link "军工电子" [ref=e63] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881276/
+          - link "军工装备" [ref=e64] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881166/
+          - link "家居用品" [ref=e65] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881139/
+          - link "计算机设备" [ref=e66] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881130/
+          - link "金属新材料" [ref=e67] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881114/
+          - link "教育" [ref=e68] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881178/
+          - link "建筑材料" [ref=e69] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881115/
+          - link "建筑装饰" [ref=e70] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881116/
+      - generic [ref=e71]:
+        - generic [ref=e72]: K~O
+        - generic [ref=e73]:
+          - link "零售" [ref=e74] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881158/
+          - link "旅游及酒店" [ref=e75] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881160/
+          - link "美容护理" [ref=e76] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881182/
+          - link "煤炭开采加工" [ref=e77] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881105/
+          - link "贸易" [ref=e78] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881159/
+          - link "农产品加工" [ref=e79] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881103/
+          - link "农化制品" [ref=e80] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881263/
+          - link "能源金属" [ref=e81] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881267/
+      - generic [ref=e82]:
+        - generic [ref=e83]: P~T
+        - generic [ref=e84]:
+          - link "汽车服务及其他" [ref=e85] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881128/
+          - link "汽车零部件" [ref=e86] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881126/
+          - link "汽车整车" [ref=e87] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881125/
+          - link "其他电源设备" [ref=e88] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881282/
+          - link "其他电子" [ref=e89] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881123/
+          - link "其他社会服务" [ref=e90] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881179/
+          - link "软件开发" [ref=e91] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881272/
+          - link "燃气" [ref=e92] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881146/
+          - link "塑料制品" [ref=e93] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881265/
+          - link "食品加工制造" [ref=e94] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881134/
+          - link "生物制品" [ref=e95] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881142/
+          - link "石油加工贸易" [ref=e96] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881180/
+          - link "通信服务" [ref=e97] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881162/
+          - link "通信设备" [ref=e98] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881129/
+          - link "通用设备" [ref=e99] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881117/
+      - generic [ref=e100]:
+        - generic [ref=e101]: U~Z
+        - generic [ref=e102]:
+          - link "文化传媒" [ref=e103] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881164/
+          - link "物流" [ref=e104] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881152/
+          - link "消费电子" [ref=e105] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881124/
+          - link "小家电" [ref=e106] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881173/
+          - link "小金属" [ref=e107] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881170/
+          - link "橡胶制品" [ref=e108] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881266/
+          - link "元件" [ref=e109] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881270/
+          - link "医疗服务" [ref=e110] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881175/
+          - link "医疗器械" [ref=e111] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881144/
+          - link "饮料制造" [ref=e112] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881133/
+          - link "油气开采及服务" [ref=e113] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881107/
+          - link "影视院线" [ref=e114] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881274/
+          - link "游戏" [ref=e115] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881275/
+          - link "银行" [ref=e116] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881155/
+          - link "医药商业" [ref=e117] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881143/
+          - link "养殖业" [ref=e118] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881102/
+          - link "自动化设备" [ref=e119] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881171/
+          - link "综合" [ref=e120] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881165/
+          - link "证券" [ref=e121] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881157/
+          - link "中药" [ref=e122] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881141/
+          - link "专用设备" [ref=e123] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881118/
+          - link "造纸" [ref=e124] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881137/
+          - link "种植业与林业" [ref=e125] [cursor=pointer]:
+            - /url: http://q.10jqka.com.cn/thshy/detail/code/881101/
+    - generic [ref=e126]:
+      - heading "同花顺行业一览表" [level=2] [ref=e128]
+      - generic [ref=e129]:
+        - table [ref=e130]:
+          - rowgroup [ref=e131]:
+            - row "序号 板块 涨跌幅(%) 总成交量（万手） 总成交额（亿元） 净流入（亿元） 上涨家数 下跌家数 均价 领涨股 最新价 涨跌幅(%)" [ref=e132]:
+              - columnheader "序号" [ref=e133]
+              - columnheader "板块" [ref=e134]
+              - columnheader "涨跌幅(%)" [ref=e135]:
+                - link "涨跌幅(%)" [ref=e136] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - text: 涨跌幅(%)
+              - columnheader "总成交量（万手）" [ref=e138]:
+                - link "总成交量（万手）" [ref=e139] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - text: 总成交量（万手）
+              - columnheader "总成交额（亿元）" [ref=e141]:
+                - link "总成交额（亿元）" [ref=e142] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - text: 总成交额（亿元）
+              - columnheader "净流入（亿元）" [ref=e144]:
+                - link "净流入（亿元）" [ref=e145] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - text: 净流入（亿元）
+              - columnheader "上涨家数" [ref=e147]
+              - columnheader "下跌家数" [ref=e148]
+              - columnheader "均价" [ref=e149]:
+                - link "均价" [ref=e150] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - text: 均价
+              - columnheader "领涨股" [ref=e152]
+              - columnheader "最新价" [ref=e153]
+              - columnheader "涨跌幅(%)" [ref=e154]
+          - rowgroup [ref=e155]:
+            - row "1 电力 1.49 8438.20 634.69 22.87 84 22 7.52 韶能股份 8.09 10.07" [ref=e156]:
+              - cell "1" [ref=e157]
+              - cell "电力" [ref=e158]:
+                - link "电力" [ref=e159] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881145/
+              - cell "1.49" [ref=e160]
+              - cell "8438.20" [ref=e161]
+              - cell "634.69" [ref=e162]
+              - cell "22.87" [ref=e163]
+              - cell "84" [ref=e164]
+              - cell "22" [ref=e165]
+              - cell "7.52" [ref=e166]
+              - cell "韶能股份" [ref=e167]:
+                - link "韶能股份" [ref=e168] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/000601/
+              - cell "8.09" [ref=e169]
+              - cell "10.07" [ref=e170]
+            - row "2 电网设备 1.49 3861.80 647.59 20.97 75 59 16.77 通光线缆 23.22 20.00" [ref=e171]:
+              - cell "2" [ref=e172]
+              - cell "电网设备" [ref=e173]:
+                - link "电网设备" [ref=e174] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881278/
+              - cell "1.49" [ref=e175]
+              - cell "3861.80" [ref=e176]
+              - cell "647.59" [ref=e177]
+              - cell "20.97" [ref=e178]
+              - cell "75" [ref=e179]
+              - cell "59" [ref=e180]
+              - cell "16.77" [ref=e181]
+              - cell "通光线缆" [ref=e182]:
+                - link "通光线缆" [ref=e183] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300265/
+              - cell "23.22" [ref=e184]
+              - cell "20.00" [ref=e185]
+            - row "3 非金属材料 0.60 126.49 59.75 -1.05 7 7 47.24 联瑞新材 107.26 11.62" [ref=e186]:
+              - cell "3" [ref=e187]
+              - cell "非金属材料" [ref=e188]:
+                - link "非金属材料" [ref=e189] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881167/
+              - cell "0.60" [ref=e190]
+              - cell "126.49" [ref=e191]
+              - cell "59.75" [ref=e192]
+              - cell "-1.05" [ref=e193]
+              - cell "7" [ref=e194]
+              - cell "7" [ref=e195]
+              - cell "47.24" [ref=e196]
+              - cell "联瑞新材" [ref=e197]:
+                - link "联瑞新材" [ref=e198] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/688300/
+              - cell "107.26" [ref=e199]
+              - cell "11.62" [ref=e200]
+            - row "4 证券 0.57 2848.49 321.19 18.78 28 16 11.28 长城证券 9.97 8.72" [ref=e201]:
+              - cell "4" [ref=e202]
+              - cell "证券" [ref=e203]:
+                - link "证券" [ref=e204] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881157/
+              - cell "0.57" [ref=e205]
+              - cell "2848.49" [ref=e206]
+              - cell "321.19" [ref=e207]
+              - cell "18.78" [ref=e208]
+              - cell "28" [ref=e209]
+              - cell "16" [ref=e210]
+              - cell "11.28" [ref=e211]
+              - cell "长城证券" [ref=e212]:
+                - link "长城证券" [ref=e213] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/002939/
+              - cell "9.97" [ref=e214]
+              - cell "8.72" [ref=e215]
+            - row "5 电机 -0.02 336.27 71.43 -7.86 5 21 21.24 华瑞股份 33.43 13.32" [ref=e216]:
+              - cell "5" [ref=e217]
+              - cell "电机" [ref=e218]:
+                - link "电机" [ref=e219] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881277/
+              - cell "-0.02" [ref=e220]
+              - cell "336.27" [ref=e221]
+              - cell "71.43" [ref=e222]
+              - cell "-7.86" [ref=e223]
+              - cell "5" [ref=e224]
+              - cell "21" [ref=e225]
+              - cell "21.24" [ref=e226]
+              - cell "华瑞股份" [ref=e227]:
+                - link "华瑞股份" [ref=e228] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300626/
+              - cell "33.43" [ref=e229]
+              - cell "13.32" [ref=e230]
+            - row "6 公路铁路运输 -0.03 874.75 46.07 2.12 12 16 5.27 京沪高铁 5.05 3.48" [ref=e231]:
+              - cell "6" [ref=e232]
+              - cell "公路铁路运输" [ref=e233]:
+                - link "公路铁路运输" [ref=e234] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881149/
+              - cell "-0.03" [ref=e235]
+              - cell "874.75" [ref=e236]
+              - cell "46.07" [ref=e237]
+              - cell "2.12" [ref=e238]
+              - cell "12" [ref=e239]
+              - cell "16" [ref=e240]
+              - cell "5.27" [ref=e241]
+              - cell "京沪高铁" [ref=e242]:
+                - link "京沪高铁" [ref=e243] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/601816/
+              - cell "5.05" [ref=e244]
+              - cell "3.48" [ref=e245]
+            - row "7 银行 -0.10 1768.57 146.42 -7.82 11 19 8.28 重庆银行 10.47 1.26" [ref=e246]:
+              - cell "7" [ref=e247]
+              - cell "银行" [ref=e248]:
+                - link "银行" [ref=e249] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881155/
+              - cell "-0.10" [ref=e250]
+              - cell "1768.57" [ref=e251]
+              - cell "146.42" [ref=e252]
+              - cell "-7.82" [ref=e253]
+              - cell "11" [ref=e254]
+              - cell "19" [ref=e255]
+              - cell "8.28" [ref=e256]
+              - cell "重庆银行" [ref=e257]:
+                - link "重庆银行" [ref=e258] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/601963/
+              - cell "10.47" [ref=e259]
+              - cell "1.26" [ref=e260]
+            - row "8 房地产 -0.31 3047.83 189.61 -9.78 25 61 6.22 深深房A 26.49 10.01" [ref=e261]:
+              - cell "8" [ref=e262]
+              - cell "房地产" [ref=e263]:
+                - link "房地产" [ref=e264] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881153/
+              - cell "-0.31" [ref=e265]
+              - cell "3047.83" [ref=e266]
+              - cell "189.61" [ref=e267]
+              - cell "-9.78" [ref=e268]
+              - cell "25" [ref=e269]
+              - cell "61" [ref=e270]
+              - cell "6.22" [ref=e271]
+              - cell "深深房A" [ref=e272]:
+                - link "深深房A" [ref=e273] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/000029/
+              - cell "26.49" [ref=e274]
+              - cell "10.01" [ref=e275]
+            - row "9 保险 -0.33 157.14 53.16 -4.26 1 4 33.83 中国人保 7.48 1.35" [ref=e276]:
+              - cell "9" [ref=e277]
+              - cell "保险" [ref=e278]:
+                - link "保险" [ref=e279] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881156/
+              - cell "-0.33" [ref=e280]
+              - cell "157.14" [ref=e281]
+              - cell "53.16" [ref=e282]
+              - cell "-4.26" [ref=e283]
+              - cell "1" [ref=e284]
+              - cell "4" [ref=e285]
+              - cell "33.83" [ref=e286]
+              - cell "中国人保" [ref=e287]:
+                - link "中国人保" [ref=e288] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/601319/
+              - cell "7.48" [ref=e289]
+              - cell "1.35" [ref=e290]
+            - row "10 贵金属 -0.38 871.41 270.33 3.75 5 8 31.02 兴业银锡 51.44 4.36" [ref=e291]:
+              - cell "10" [ref=e292]
+              - cell "贵金属" [ref=e293]:
+                - link "贵金属" [ref=e294] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881169/
+              - cell "-0.38" [ref=e295]
+              - cell "871.41" [ref=e296]
+              - cell "270.33" [ref=e297]
+              - cell "3.75" [ref=e298]
+              - cell "5" [ref=e299]
+              - cell "8" [ref=e300]
+              - cell "31.02" [ref=e301]
+              - cell "兴业银锡" [ref=e302]:
+                - link "兴业银锡" [ref=e303] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/000426/
+              - cell "51.44" [ref=e304]
+              - cell "4.36" [ref=e305]
+            - row "11 半导体 -0.45 2942.93 2690.99 -30.07 54 125 91.44 芯源微 266 12.48" [ref=e306]:
+              - cell "11" [ref=e307]
+              - cell "半导体" [ref=e308]:
+                - link "半导体" [ref=e309] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881121/
+              - cell "-0.45" [ref=e310]
+              - cell "2942.93" [ref=e311]
+              - cell "2690.99" [ref=e312]
+              - cell "-30.07" [ref=e313]
+              - cell "54" [ref=e314]
+              - cell "125" [ref=e315]
+              - cell "91.44" [ref=e316]
+              - cell "芯源微" [ref=e317]:
+                - link "芯源微" [ref=e318] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/688037/
+              - cell "266" [ref=e319]
+              - cell "12.48" [ref=e320]
+            - row "12 机场航运 -0.47 629.38 27.02 -3.72 2 11 4.29 吉祥航空 11.74 2.18" [ref=e321]:
+              - cell "12" [ref=e322]
+              - cell "机场航运" [ref=e323]:
+                - link "机场航运" [ref=e324] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881151/
+              - cell "-0.47" [ref=e325]
+              - cell "629.38" [ref=e326]
+              - cell "27.02" [ref=e327]
+              - cell "-3.72" [ref=e328]
+              - cell "2" [ref=e329]
+              - cell "11" [ref=e330]
+              - cell "4.29" [ref=e331]
+              - cell "吉祥航空" [ref=e332]:
+                - link "吉祥航空" [ref=e333] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/603885/
+              - cell "11.74" [ref=e334]
+              - cell "2.18" [ref=e335]
+            - row "13 元件 -0.48 1765.00 860.07 -30.42 23 39 48.73 科翔股份 67.92 11.89" [ref=e336]:
+              - cell "13" [ref=e337]
+              - cell "元件" [ref=e338]:
+                - link "元件" [ref=e339] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881270/
+              - cell "-0.48" [ref=e340]
+              - cell "1765.00" [ref=e341]
+              - cell "860.07" [ref=e342]
+              - cell "-30.42" [ref=e343]
+              - cell "23" [ref=e344]
+              - cell "39" [ref=e345]
+              - cell "48.73" [ref=e346]
+              - cell "科翔股份" [ref=e347]:
+                - link "科翔股份" [ref=e348] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300903/
+              - cell "67.92" [ref=e349]
+              - cell "11.89" [ref=e350]
+            - row "14 服装家纺 -0.60 901.64 71.34 -1.90 20 52 7.91 *ST起步 4.97 5.07" [ref=e351]:
+              - cell "14" [ref=e352]
+              - cell "服装家纺" [ref=e353]:
+                - link "服装家纺" [ref=e354] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881136/
+              - cell "-0.60" [ref=e355]
+              - cell "901.64" [ref=e356]
+              - cell "71.34" [ref=e357]
+              - cell "-1.90" [ref=e358]
+              - cell "20" [ref=e359]
+              - cell "52" [ref=e360]
+              - cell "7.91" [ref=e361]
+              - cell "*ST起步" [ref=e362]:
+                - link "*ST起步" [ref=e363] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/603557/
+              - cell "4.97" [ref=e364]
+              - cell "5.07" [ref=e365]
+            - row "15 包装印刷 -0.63 644.60 98.64 -5.81 13 32 15.30 宏裕包材 26.72 17.19" [ref=e366]:
+              - cell "15" [ref=e367]
+              - cell "包装印刷" [ref=e368]:
+                - link "包装印刷" [ref=e369] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881138/
+              - cell "-0.63" [ref=e370]
+              - cell "644.60" [ref=e371]
+              - cell "98.64" [ref=e372]
+              - cell "-5.81" [ref=e373]
+              - cell "13" [ref=e374]
+              - cell "32" [ref=e375]
+              - cell "15.30" [ref=e376]
+              - cell "宏裕包材" [ref=e377]:
+                - link "宏裕包材" [ref=e378] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/920274/
+              - cell "26.72" [ref=e379]
+              - cell "17.19" [ref=e380]
+            - row "16 轨交设备 -0.67 689.01 57.66 -9.34 8 21 8.37 众合科技 10.76 10.02" [ref=e381]:
+              - cell "16" [ref=e382]
+              - cell "轨交设备" [ref=e383]:
+                - link "轨交设备" [ref=e384] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881269/
+              - cell "-0.67" [ref=e385]
+              - cell "689.01" [ref=e386]
+              - cell "57.66" [ref=e387]
+              - cell "-9.34" [ref=e388]
+              - cell "8" [ref=e389]
+              - cell "21" [ref=e390]
+              - cell "8.37" [ref=e391]
+              - cell "众合科技" [ref=e392]:
+                - link "众合科技" [ref=e393] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/000925/
+              - cell "10.76" [ref=e394]
+              - cell "10.02" [ref=e395]
+            - row "17 港口航运 -0.69 909.12 72.43 -2.80 10 25 7.97 重庆港 5.03 1.21" [ref=e396]:
+              - cell "17" [ref=e397]
+              - cell "港口航运" [ref=e398]:
+                - link "港口航运" [ref=e399] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881148/
+              - cell "-0.69" [ref=e400]
+              - cell "909.12" [ref=e401]
+              - cell "72.43" [ref=e402]
+              - cell "-2.80" [ref=e403]
+              - cell "10" [ref=e404]
+              - cell "25" [ref=e405]
+              - cell "7.97" [ref=e406]
+              - cell "重庆港" [ref=e407]:
+                - link "重庆港" [ref=e408] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/600279/
+              - cell "5.03" [ref=e409]
+              - cell "1.21" [ref=e410]
+            - row "18 通信服务 -0.81 1700.57 282.86 -23.62 8 37 16.63 线上线下 111.49 20.00" [ref=e411]:
+              - cell "18" [ref=e412]
+              - cell "通信服务" [ref=e413]:
+                - link "通信服务" [ref=e414] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881162/
+              - cell "-0.81" [ref=e415]
+              - cell "1700.57" [ref=e416]
+              - cell "282.86" [ref=e417]
+              - cell "-23.62" [ref=e418]
+              - cell "8" [ref=e419]
+              - cell "37" [ref=e420]
+              - cell "16.63" [ref=e421]
+              - cell "线上线下" [ref=e422]:
+                - link "线上线下" [ref=e423] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300959/
+              - cell "111.49" [ref=e424]
+              - cell "20.00" [ref=e425]
+            - row "19 黑色家电 -0.83 279.18 33.24 -0.38 3 6 11.91 *ST高斯 16.88 3.12" [ref=e426]:
+              - cell "19" [ref=e427]
+              - cell "黑色家电" [ref=e428]:
+                - link "黑色家电" [ref=e429] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881132/
+              - cell "-0.83" [ref=e430]
+              - cell "279.18" [ref=e431]
+              - cell "33.24" [ref=e432]
+              - cell "-0.38" [ref=e433]
+              - cell "3" [ref=e434]
+              - cell "6" [ref=e435]
+              - cell "11.91" [ref=e436]
+              - cell "*ST高斯" [ref=e437]:
+                - link "*ST高斯" [ref=e438] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/002848/
+              - cell "16.88" [ref=e439]
+              - cell "3.12" [ref=e440]
+            - row "20 其他电源设备 -0.86 762.56 181.90 -8.47 11 22 23.85 盛弘股份 62.43 5.22" [ref=e441]:
+              - cell "20" [ref=e442]
+              - cell "其他电源设备" [ref=e443]:
+                - link "其他电源设备" [ref=e444] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881282/
+              - cell "-0.86" [ref=e445]
+              - cell "762.56" [ref=e446]
+              - cell "181.90" [ref=e447]
+              - cell "-8.47" [ref=e448]
+              - cell "11" [ref=e449]
+              - cell "22" [ref=e450]
+              - cell "23.85" [ref=e451]
+              - cell "盛弘股份" [ref=e452]:
+                - link "盛弘股份" [ref=e453] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300693/
+              - cell "62.43" [ref=e454]
+              - cell "5.22" [ref=e455]
+            - row "21 家居用品 -0.87 567.46 78.03 -6.94 21 75 13.75 双枪科技 53.55 10.00" [ref=e456]:
+              - cell "21" [ref=e457]
+              - cell "家居用品" [ref=e458]:
+                - link "家居用品" [ref=e459] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881139/
+              - cell "-0.87" [ref=e460]
+              - cell "567.46" [ref=e461]
+              - cell "78.03" [ref=e462]
+              - cell "-6.94" [ref=e463]
+              - cell "21" [ref=e464]
+              - cell "75" [ref=e465]
+              - cell "13.75" [ref=e466]
+              - cell "双枪科技" [ref=e467]:
+                - link "双枪科技" [ref=e468] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/001211/
+              - cell "53.55" [ref=e469]
+              - cell "10.00" [ref=e470]
+            - row "22 通信设备 -0.88 2199.44 1729.46 -28.42 23 67 78.63 通鼎互联 25 9.99" [ref=e471]:
+              - cell "22" [ref=e472]
+              - cell "通信设备" [ref=e473]:
+                - link "通信设备" [ref=e474] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881129/
+              - cell "-0.88" [ref=e475]
+              - cell "2199.44" [ref=e476]
+              - cell "1729.46" [ref=e477]
+              - cell "-28.42" [ref=e478]
+              - cell "23" [ref=e479]
+              - cell "67" [ref=e480]
+              - cell "78.63" [ref=e481]
+              - cell "通鼎互联" [ref=e482]:
+                - link "通鼎互联" [ref=e483] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/002491/
+              - cell "25" [ref=e484]
+              - cell "9.99" [ref=e485]
+            - row "23 工业金属 -0.92 3154.32 437.96 -9.38 18 38 13.88 金田股份 12.26 7.45" [ref=e486]:
+              - cell "23" [ref=e487]
+              - cell "工业金属" [ref=e488]:
+                - link "工业金属" [ref=e489] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881168/
+              - cell "-0.92" [ref=e490]
+              - cell "3154.32" [ref=e491]
+              - cell "437.96" [ref=e492]
+              - cell "-9.38" [ref=e493]
+              - cell "18" [ref=e494]
+              - cell "38" [ref=e495]
+              - cell "13.88" [ref=e496]
+              - cell "金田股份" [ref=e497]:
+                - link "金田股份" [ref=e498] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/601609/
+              - cell "12.26" [ref=e499]
+              - cell "7.45" [ref=e500]
+            - row "24 光伏设备 -0.93 2185.81 461.42 -15.09 16 55 21.11 TCL中环 9.78 7.59" [ref=e501]:
+              - cell "24" [ref=e502]
+              - cell "光伏设备" [ref=e503]:
+                - link "光伏设备" [ref=e504] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881279/
+              - cell "-0.93" [ref=e505]
+              - cell "2185.81" [ref=e506]
+              - cell "461.42" [ref=e507]
+              - cell "-15.09" [ref=e508]
+              - cell "16" [ref=e509]
+              - cell "55" [ref=e510]
+              - cell "21.11" [ref=e511]
+              - cell "TCL中环" [ref=e512]:
+                - link "TCL中环" [ref=e513] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/002129/
+              - cell "9.78" [ref=e514]
+              - cell "7.59" [ref=e515]
+            - row "25 白色家电 -0.98 685.81 163.80 -11.96 10 34 23.89 海达尔 61.02 8.30" [ref=e516]:
+              - cell "25" [ref=e517]
+              - cell "白色家电" [ref=e518]:
+                - link "白色家电" [ref=e519] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881131/
+              - cell "-0.98" [ref=e520]
+              - cell "685.81" [ref=e521]
+              - cell "163.80" [ref=e522]
+              - cell "-11.96" [ref=e523]
+              - cell "10" [ref=e524]
+              - cell "34" [ref=e525]
+              - cell "23.89" [ref=e526]
+              - cell "海达尔" [ref=e527]:
+                - link "海达尔" [ref=e528] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/920699/
+              - cell "61.02" [ref=e529]
+              - cell "8.30" [ref=e530]
+            - row "26 汽车零部件 -0.99 3323.05 563.44 -40.06 40 224 16.96 花王股份 7.65 10.07" [ref=e531]:
+              - cell "26" [ref=e532]
+              - cell "汽车零部件" [ref=e533]:
+                - link "汽车零部件" [ref=e534] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881126/
+              - cell "-0.99" [ref=e535]
+              - cell "3323.05" [ref=e536]
+              - cell "563.44" [ref=e537]
+              - cell "-40.06" [ref=e538]
+              - cell "40" [ref=e539]
+              - cell "224" [ref=e540]
+              - cell "16.96" [ref=e541]
+              - cell "花王股份" [ref=e542]:
+                - link "花王股份" [ref=e543] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/603007/
+              - cell "7.65" [ref=e544]
+              - cell "10.07" [ref=e545]
+            - row "27 石油加工贸易 -1.01 638.55 56.79 -6.08 4 21 8.89 康普顿 19.24 5.14" [ref=e546]:
+              - cell "27" [ref=e547]
+              - cell "石油加工贸易" [ref=e548]:
+                - link "石油加工贸易" [ref=e549] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881180/
+              - cell "-1.01" [ref=e550]
+              - cell "638.55" [ref=e551]
+              - cell "56.79" [ref=e552]
+              - cell "-6.08" [ref=e553]
+              - cell "4" [ref=e554]
+              - cell "21" [ref=e555]
+              - cell "8.89" [ref=e556]
+              - cell "康普顿" [ref=e557]:
+                - link "康普顿" [ref=e558] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/603798/
+              - cell "19.24" [ref=e559]
+              - cell "5.14" [ref=e560]
+            - row "28 通用设备 -1.01 2930.63 628.94 -36.65 48 195 21.46 工大科雅 40.64 19.99" [ref=e561]:
+              - cell "28" [ref=e562]
+              - cell "通用设备" [ref=e563]:
+                - link "通用设备" [ref=e564] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881117/
+              - cell "-1.01" [ref=e565]
+              - cell "2930.63" [ref=e566]
+              - cell "628.94" [ref=e567]
+              - cell "-36.65" [ref=e568]
+              - cell "48" [ref=e569]
+              - cell "195" [ref=e570]
+              - cell "21.46" [ref=e571]
+              - cell "工大科雅" [ref=e572]:
+                - link "工大科雅" [ref=e573] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/301197/
+              - cell "40.64" [ref=e574]
+              - cell "19.99" [ref=e575]
+            - row "29 影视院线 -1.02 595.42 48.27 -0.47 2 18 8.11 华策影视 9.36 6.36" [ref=e576]:
+              - cell "29" [ref=e577]
+              - cell "影视院线" [ref=e578]:
+                - link "影视院线" [ref=e579] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881274/
+              - cell "-1.02" [ref=e580]
+              - cell "595.42" [ref=e581]
+              - cell "48.27" [ref=e582]
+              - cell "-0.47" [ref=e583]
+              - cell "2" [ref=e584]
+              - cell "18" [ref=e585]
+              - cell "8.11" [ref=e586]
+              - cell "华策影视" [ref=e587]:
+                - link "华策影视" [ref=e588] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300133/
+              - cell "9.36" [ref=e589]
+              - cell "6.36" [ref=e590]
+            - row "30 计算机设备 -1.02 1452.81 480.89 -30.87 19 64 33.10 汉邦高科 11.47 19.98" [ref=e591]:
+              - cell "30" [ref=e592]
+              - cell "计算机设备" [ref=e593]:
+                - link "计算机设备" [ref=e594] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881130/
+              - cell "-1.02" [ref=e595]
+              - cell "1452.81" [ref=e596]
+              - cell "480.89" [ref=e597]
+              - cell "-30.87" [ref=e598]
+              - cell "19" [ref=e599]
+              - cell "64" [ref=e600]
+              - cell "33.10" [ref=e601]
+              - cell "汉邦高科" [ref=e602]:
+                - link "汉邦高科" [ref=e603] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300449/
+              - cell "11.47" [ref=e604]
+              - cell "19.98" [ref=e605]
+            - row "31 多元金融 -1.06 629.08 60.58 -6.63 4 22 9.63 四川双马 30.89 7.67" [ref=e606]:
+              - cell "31" [ref=e607]
+              - cell "多元金融" [ref=e608]:
+                - link "多元金融" [ref=e609] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881283/
+              - cell "-1.06" [ref=e610]
+              - cell "629.08" [ref=e611]
+              - cell "60.58" [ref=e612]
+              - cell "-6.63" [ref=e613]
+              - cell "4" [ref=e614]
+              - cell "22" [ref=e615]
+              - cell "9.63" [ref=e616]
+              - cell "四川双马" [ref=e617]:
+                - link "四川双马" [ref=e618] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/000935/
+              - cell "30.89" [ref=e619]
+              - cell "7.67" [ref=e620]
+            - row "32 饮料制造 -1.07 304.05 46.05 -3.54 7 37 15.14 安德利 51.66 7.00" [ref=e621]:
+              - cell "32" [ref=e622]
+              - cell "饮料制造" [ref=e623]:
+                - link "饮料制造" [ref=e624] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881133/
+              - cell "-1.07" [ref=e625]
+              - cell "304.05" [ref=e626]
+              - cell "46.05" [ref=e627]
+              - cell "-3.54" [ref=e628]
+              - cell "7" [ref=e629]
+              - cell "37" [ref=e630]
+              - cell "15.14" [ref=e631]
+              - cell "安德利" [ref=e632]:
+                - link "安德利" [ref=e633] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/605198/
+              - cell "51.66" [ref=e634]
+              - cell "7.00" [ref=e635]
+            - row "33 油气开采及服务 -1.13 338.63 35.00 -3.46 4 14 10.34 *ST准油 8.77 5.03" [ref=e636]:
+              - cell "33" [ref=e637]
+              - cell "油气开采及服务" [ref=e638]:
+                - link "油气开采及服务" [ref=e639] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881107/
+              - cell "-1.13" [ref=e640]
+              - cell "338.63" [ref=e641]
+              - cell "35.00" [ref=e642]
+              - cell "-3.46" [ref=e643]
+              - cell "4" [ref=e644]
+              - cell "14" [ref=e645]
+              - cell "10.34" [ref=e646]
+              - cell "*ST准油" [ref=e647]:
+                - link "*ST准油" [ref=e648] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/002207/
+              - cell "8.77" [ref=e649]
+              - cell "5.03" [ref=e650]
+            - row "34 塑料制品 -1.13 1159.15 218.44 -14.52 15 64 18.84 唯科科技 152.69 20.00" [ref=e651]:
+              - cell "34" [ref=e652]
+              - cell "塑料制品" [ref=e653]:
+                - link "塑料制品" [ref=e654] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881265/
+              - cell "-1.13" [ref=e655]
+              - cell "1159.15" [ref=e656]
+              - cell "218.44" [ref=e657]
+              - cell "-14.52" [ref=e658]
+              - cell "15" [ref=e659]
+              - cell "64" [ref=e660]
+              - cell "18.84" [ref=e661]
+              - cell "唯科科技" [ref=e662]:
+                - link "唯科科技" [ref=e663] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/301196/
+              - cell "152.69" [ref=e664]
+              - cell "20.00" [ref=e665]
+            - row "35 自动化设备 -1.13 808.14 461.34 -21.07 20 72 57.09 大族数控 215.51 6.74" [ref=e666]:
+              - cell "35" [ref=e667]
+              - cell "自动化设备" [ref=e668]:
+                - link "自动化设备" [ref=e669] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881171/
+              - cell "-1.13" [ref=e670]
+              - cell "808.14" [ref=e671]
+              - cell "461.34" [ref=e672]
+              - cell "-21.07" [ref=e673]
+              - cell "20" [ref=e674]
+              - cell "72" [ref=e675]
+              - cell "57.09" [ref=e676]
+              - cell "大族数控" [ref=e677]:
+                - link "大族数控" [ref=e678] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/301200/
+              - cell "215.51" [ref=e679]
+              - cell "6.74" [ref=e680]
+            - row "36 建筑材料 -1.13 1361.41 204.28 -14.88 21 52 15.01 上峰水泥 17.18 9.99" [ref=e681]:
+              - cell "36" [ref=e682]
+              - cell "建筑材料" [ref=e683]:
+                - link "建筑材料" [ref=e684] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881115/
+              - cell "-1.13" [ref=e685]
+              - cell "1361.41" [ref=e686]
+              - cell "204.28" [ref=e687]
+              - cell "-14.88" [ref=e688]
+              - cell "21" [ref=e689]
+              - cell "52" [ref=e690]
+              - cell "15.01" [ref=e691]
+              - cell "上峰水泥" [ref=e692]:
+                - link "上峰水泥" [ref=e693] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/000672/
+              - cell "17.18" [ref=e694]
+              - cell "9.99" [ref=e695]
+            - row "37 环境治理 -1.15 1544.77 142.85 -9.67 25 83 9.25 *ST国中 1.6 5.26" [ref=e696]:
+              - cell "37" [ref=e697]
+              - cell "环境治理" [ref=e698]:
+                - link "环境治理" [ref=e699] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881181/
+              - cell "-1.15" [ref=e700]
+              - cell "1544.77" [ref=e701]
+              - cell "142.85" [ref=e702]
+              - cell "-9.67" [ref=e703]
+              - cell "25" [ref=e704]
+              - cell "83" [ref=e705]
+              - cell "9.25" [ref=e706]
+              - cell "*ST国中" [ref=e707]:
+                - link "*ST国中" [ref=e708] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/600187/
+              - cell "1.6" [ref=e709]
+              - cell "5.26" [ref=e710]
+            - row "38 旅游及酒店 -1.16 279.54 25.48 -4.88 2 31 9.12 长白山 37.15 2.37" [ref=e711]:
+              - cell "38" [ref=e712]
+              - cell "旅游及酒店" [ref=e713]:
+                - link "旅游及酒店" [ref=e714] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881160/
+              - cell "-1.16" [ref=e715]
+              - cell "279.54" [ref=e716]
+              - cell "25.48" [ref=e717]
+              - cell "-4.88" [ref=e718]
+              - cell "2" [ref=e719]
+              - cell "31" [ref=e720]
+              - cell "9.12" [ref=e721]
+              - cell "长白山" [ref=e722]:
+                - link "长白山" [ref=e723] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/603099/
+              - cell "37.15" [ref=e724]
+              - cell "2.37" [ref=e725]
+            - row "39 小家电 -1.16 117.45 23.11 -5.38 4 21 19.68 利仁科技 45.45 9.99" [ref=e726]:
+              - cell "39" [ref=e727]
+              - cell "小家电" [ref=e728]:
+                - link "小家电" [ref=e729] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881173/
+              - cell "-1.16" [ref=e730]
+              - cell "117.45" [ref=e731]
+              - cell "23.11" [ref=e732]
+              - cell "-5.38" [ref=e733]
+              - cell "4" [ref=e734]
+              - cell "21" [ref=e735]
+              - cell "19.68" [ref=e736]
+              - cell "利仁科技" [ref=e737]:
+                - link "利仁科技" [ref=e738] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/001259/
+              - cell "45.45" [ref=e739]
+              - cell "9.99" [ref=e740]
+            - row "40 光学光电子 -1.18 3508.21 467.58 -14.47 25 79 13.33 光莆股份 28.19 12.71" [ref=e741]:
+              - cell "40" [ref=e742]
+              - cell "光学光电子" [ref=e743]:
+                - link "光学光电子" [ref=e744] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881122/
+              - cell "-1.18" [ref=e745]
+              - cell "3508.21" [ref=e746]
+              - cell "467.58" [ref=e747]
+              - cell "-14.47" [ref=e748]
+              - cell "25" [ref=e749]
+              - cell "79" [ref=e750]
+              - cell "13.33" [ref=e751]
+              - cell "光莆股份" [ref=e752]:
+                - link "光莆股份" [ref=e753] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300632/
+              - cell "28.19" [ref=e754]
+              - cell "12.71" [ref=e755]
+            - row "41 建筑装饰 -1.18 3937.62 276.48 -6.25 31 109 7.02 尤安设计 47.34 7.62" [ref=e756]:
+              - cell "41" [ref=e757]
+              - cell "建筑装饰" [ref=e758]:
+                - link "建筑装饰" [ref=e759] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881116/
+              - cell "-1.18" [ref=e760]
+              - cell "3937.62" [ref=e761]
+              - cell "276.48" [ref=e762]
+              - cell "-6.25" [ref=e763]
+              - cell "31" [ref=e764]
+              - cell "109" [ref=e765]
+              - cell "7.02" [ref=e766]
+              - cell "尤安设计" [ref=e767]:
+                - link "尤安设计" [ref=e768] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300983/
+              - cell "47.34" [ref=e769]
+              - cell "7.62" [ref=e770]
+            - row "42 厨卫电器 -1.18 49.75 7.57 -0.43 2 7 15.21 日出东方 8.76 1.86" [ref=e771]:
+              - cell "42" [ref=e772]
+              - cell "厨卫电器" [ref=e773]:
+                - link "厨卫电器" [ref=e774] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881174/
+              - cell "-1.18" [ref=e775]
+              - cell "49.75" [ref=e776]
+              - cell "7.57" [ref=e777]
+              - cell "-0.43" [ref=e778]
+              - cell "2" [ref=e779]
+              - cell "7" [ref=e780]
+              - cell "15.21" [ref=e781]
+              - cell "日出东方" [ref=e782]:
+                - link "日出东方" [ref=e783] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/603366/
+              - cell "8.76" [ref=e784]
+              - cell "1.86" [ref=e785]
+            - row "43 钢铁 -1.19 1924.50 101.87 -15.88 8 36 5.29 广东明珠 8.56 3.01" [ref=e786]:
+              - cell "43" [ref=e787]
+              - cell "钢铁" [ref=e788]:
+                - link "钢铁" [ref=e789] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881112/
+              - cell "-1.19" [ref=e790]
+              - cell "1924.50" [ref=e791]
+              - cell "101.87" [ref=e792]
+              - cell "-15.88" [ref=e793]
+              - cell "8" [ref=e794]
+              - cell "36" [ref=e795]
+              - cell "5.29" [ref=e796]
+              - cell "广东明珠" [ref=e797]:
+                - link "广东明珠" [ref=e798] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/600382/
+              - cell "8.56" [ref=e799]
+              - cell "3.01" [ref=e800]
+            - row "44 医药商业 -1.19 317.86 35.06 -2.49 5 26 11.03 重药控股 6.81 10.02" [ref=e801]:
+              - cell "44" [ref=e802]
+              - cell "医药商业" [ref=e803]:
+                - link "医药商业" [ref=e804] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881143/
+              - cell "-1.19" [ref=e805]
+              - cell "317.86" [ref=e806]
+              - cell "35.06" [ref=e807]
+              - cell "-2.49" [ref=e808]
+              - cell "5" [ref=e809]
+              - cell "26" [ref=e810]
+              - cell "11.03" [ref=e811]
+              - cell "重药控股" [ref=e812]:
+                - link "重药控股" [ref=e813] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/000950/
+              - cell "6.81" [ref=e814]
+              - cell "10.02" [ref=e815]
+            - row "45 其他电子 -1.21 729.05 248.54 -15.80 8 26 34.09 百邦科技 48.19 20.00" [ref=e816]:
+              - cell "45" [ref=e817]
+              - cell "其他电子" [ref=e818]:
+                - link "其他电子" [ref=e819] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881123/
+              - cell "-1.21" [ref=e820]
+              - cell "729.05" [ref=e821]
+              - cell "248.54" [ref=e822]
+              - cell "-15.80" [ref=e823]
+              - cell "8" [ref=e824]
+              - cell "26" [ref=e825]
+              - cell "34.09" [ref=e826]
+              - cell "百邦科技" [ref=e827]:
+                - link "百邦科技" [ref=e828] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300736/
+              - cell "48.19" [ref=e829]
+              - cell "20.00" [ref=e830]
+            - row "46 煤炭开采加工 -1.22 1043.40 84.40 -5.99 10 24 8.09 电投能源 31.67 1.44" [ref=e831]:
+              - cell "46" [ref=e832]
+              - cell "煤炭开采加工" [ref=e833]:
+                - link "煤炭开采加工" [ref=e834] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881105/
+              - cell "-1.22" [ref=e835]
+              - cell "1043.40" [ref=e836]
+              - cell "84.40" [ref=e837]
+              - cell "-5.99" [ref=e838]
+              - cell "10" [ref=e839]
+              - cell "24" [ref=e840]
+              - cell "8.09" [ref=e841]
+              - cell "电投能源" [ref=e842]:
+                - link "电投能源" [ref=e843] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/002128/
+              - cell "31.67" [ref=e844]
+              - cell "1.44" [ref=e845]
+            - row "47 汽车服务及其他 -1.23 138.16 20.44 -2.17 3 21 14.79 永安行 21.63 5.36" [ref=e846]:
+              - cell "47" [ref=e847]
+              - cell "汽车服务及其他" [ref=e848]:
+                - link "汽车服务及其他" [ref=e849] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881128/
+              - cell "-1.23" [ref=e850]
+              - cell "138.16" [ref=e851]
+              - cell "20.44" [ref=e852]
+              - cell "-2.17" [ref=e853]
+              - cell "3" [ref=e854]
+              - cell "21" [ref=e855]
+              - cell "14.79" [ref=e856]
+              - cell "永安行" [ref=e857]:
+                - link "永安行" [ref=e858] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/603776/
+              - cell "21.63" [ref=e859]
+              - cell "5.36" [ref=e860]
+            - row "48 文化传媒 -1.25 1647.52 222.40 -24.18 12 72 13.50 国旅联合 6.77 4.47" [ref=e861]:
+              - cell "48" [ref=e862]
+              - cell "文化传媒" [ref=e863]:
+                - link "文化传媒" [ref=e864] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881164/
+              - cell "-1.25" [ref=e865]
+              - cell "1647.52" [ref=e866]
+              - cell "222.40" [ref=e867]
+              - cell "-24.18" [ref=e868]
+              - cell "12" [ref=e869]
+              - cell "72" [ref=e870]
+              - cell "13.50" [ref=e871]
+              - cell "国旅联合" [ref=e872]:
+                - link "国旅联合" [ref=e873] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/600358/
+              - cell "6.77" [ref=e874]
+              - cell "4.47" [ref=e875]
+            - row "49 其他社会服务 -1.34 445.62 63.98 -4.70 7 32 14.36 电科院 9.36 5.88" [ref=e876]:
+              - cell "49" [ref=e877]
+              - cell "其他社会服务" [ref=e878]:
+                - link "其他社会服务" [ref=e879] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881179/
+              - cell "-1.34" [ref=e880]
+              - cell "445.62" [ref=e881]
+              - cell "63.98" [ref=e882]
+              - cell "-4.70" [ref=e883]
+              - cell "7" [ref=e884]
+              - cell "32" [ref=e885]
+              - cell "14.36" [ref=e886]
+              - cell "电科院" [ref=e887]:
+                - link "电科院" [ref=e888] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/300215/
+              - cell "9.36" [ref=e889]
+              - cell "5.88" [ref=e890]
+            - row "50 纺织制造 -1.34 338.54 40.42 -3.20 9 23 11.94 百隆东方 9.13 5.79" [ref=e891]:
+              - cell "50" [ref=e892]
+              - cell "纺织制造" [ref=e893]:
+                - link "纺织制造" [ref=e894] [cursor=pointer]:
+                  - /url: http://q.10jqka.com.cn/thshy/detail/code/881135/
+              - cell "-1.34" [ref=e895]
+              - cell "338.54" [ref=e896]
+              - cell "40.42" [ref=e897]
+              - cell "-3.20" [ref=e898]
+              - cell "9" [ref=e899]
+              - cell "23" [ref=e900]
+              - cell "11.94" [ref=e901]
+              - cell "百隆东方" [ref=e902]:
+                - link "百隆东方" [ref=e903] [cursor=pointer]:
+                  - /url: http://stockpage.10jqka.com.cn/601339/
+              - cell "9.13" [ref=e904]
+              - cell "5.79" [ref=e905]
+        - generic [ref=e906]:
+          - link "1" [ref=e907] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "2" [ref=e908] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - link "下一页" [ref=e909] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - link "尾页" [ref=e910] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - generic [ref=e911]: 1/2
+  - generic [ref=e913]:
+    - generic [ref=e914]:
+      - term [ref=e915]: 频道资讯
+      - definition:
+        - link "财经要闻" [ref=e916] [cursor=pointer]:
+          - /url: http://news.10jqka.com.cn/yaowen/
+      - definition:
+        - link "宏观经济" [ref=e917] [cursor=pointer]:
+          - /url: "http://news.10jqka.com.cn/cjzx_list/ "
+      - definition:
+        - link "股票必读" [ref=e918] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/bidu/
+      - definition:
+        - link "名家100" [ref=e919] [cursor=pointer]:
+          - /url: http://master.10jqka.com.cn/
+      - definition:
+        - link "公司频道" [ref=e920] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/company.shtml
+      - definition:
+        - link "市场频道" [ref=e921] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/market.shtml
+      - definition:
+        - link "股指期货" [ref=e922] [cursor=pointer]:
+          - /url: http://futures.10jqka.com.cn/
+      - definition:
+        - link "新股频道" [ref=e923] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/newstock/
+      - definition:
+        - link "国际财经" [ref=e924] [cursor=pointer]:
+          - /url: http://news.10jqka.com.cn/guojicj_list/
+      - definition:
+        - link "创业板" [ref=e925] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/chuangye/
+      - definition:
+        - link "新三板" [ref=e926] [cursor=pointer]:
+          - /url: http://xinsanban.10jqka.com.cn/
+      - definition:
+        - link "图解财经" [ref=e927] [cursor=pointer]:
+          - /url: http://news.10jqka.com.cn/bigdata.shtml
+    - generic [ref=e928]:
+      - term [ref=e929]: 投资热点
+      - definition:
+        - link "四大报刊" [ref=e930] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/bktt_list/
+      - definition:
+        - link "每日复盘" [ref=e931] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/fupan/
+      - definition:
+        - link "投资日历" [ref=e932] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/fincalendar.shtml
+      - definition:
+        - link "财报大全" [ref=e933] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/financial/yjyg/
+      - definition:
+        - link "早盘必读" [ref=e934] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/zaopan/
+      - definition:
+        - link "互动平台" [ref=e935] [cursor=pointer]:
+          - /url: http://news.10jqka.com.cn/hudong/
+      - definition:
+        - link "牛叉诊股" [ref=e936] [cursor=pointer]:
+          - /url: http://doctor.10jqka.com.cn/
+      - definition:
+        - link "交易提示" [ref=e937] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/tradetips/tfpts/
+      - definition:
+        - link "实时新闻" [ref=e938] [cursor=pointer]:
+          - /url: http://stock.10jqka.com.cn/thsgd/
+      - definition:
+        - link "限售解禁" [ref=e939] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/market/xsjj/
+      - definition:
+        - link "新股日历" [ref=e940] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/ipo/xgpt/
+      - definition:
+        - link "公告速递" [ref=e941] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/market/ggsd/
+    - generic [ref=e942]:
+      - term [ref=e943]: 数据精华
+      - definition:
+        - link "龙虎榜单" [ref=e944] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/market/longhu/
+      - definition:
+        - link "大宗交易" [ref=e945] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/market/dzjy/
+      - definition:
+        - link "融资融券" [ref=e946] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/market/rzrq/
+      - definition:
+        - link "业绩预告" [ref=e947] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/financial/yjyg/
+      - definition:
+        - link "个股资金" [ref=e948] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/funds/ggzjl/
+      - definition:
+        - link "沪港通" [ref=e949] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/hgt/hgtb/
+      - definition:
+        - link "行业资金" [ref=e950] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/funds/hyzjl/
+      - definition:
+        - link "新股预披" [ref=e951] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/ipo/xgyp/
+      - definition:
+        - link "个股市盈率" [ref=e952] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/market/ggsyl/
+      - definition:
+        - link "持续放量" [ref=e953] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/rank/cxfl/
+      - definition:
+        - link "向上突破" [ref=e954] [cursor=pointer]:
+          - /url: http://data.10jqka.com.cn/rank/xstp/
+  - generic [ref=e956]:
+    - paragraph [ref=e957]:
+      - link "投资者关系" [ref=e958] [cursor=pointer]:
+        - /url: http://news.10jqka.com.cn/tzz/
+      - text: "|"
+      - link "关于同花顺" [ref=e959] [cursor=pointer]:
+        - /url: http://news.10jqka.com.cn/20100105/c61833421.shtml
+      - text: "|"
+      - link "软件下载" [ref=e960] [cursor=pointer]:
+        - /url: http://download.10jqka.com.cn/
+      - text: "|"
+      - link "法律声明" [ref=e961] [cursor=pointer]:
+        - /url: http://www.10jqka.com.cn/ia/pass_buck.php
+      - text: "|"
+      - link "运营许可" [ref=e962] [cursor=pointer]:
+        - /url: http://www.10jqka.com.cn/hexin_license.htm
+      - text: "|"
+      - link "内容合作" [ref=e963] [cursor=pointer]:
+        - /url: http://www.10jqka.com.cn/modules.php?name=what&page=cooperate
+      - text: "|"
+      - link "联系我们" [ref=e964] [cursor=pointer]:
+        - /url: http://www.10jqka.com.cn/hexin_contact.htm
+      - text: "|"
+      - link "友情链接" [ref=e965] [cursor=pointer]:
+        - /url: http://news.10jqka.com.cn/link.shtml
+      - text: "|"
+      - link "招聘英才" [ref=e966] [cursor=pointer]:
+        - /url: http://job.10jqka.com.cn/
+      - text: "|"
+      - link "用户体验计划" [ref=e967] [cursor=pointer]:
+        - /url: http://vote.10jqka.com.cn/webvote/suggest.html
+    - paragraph [ref=e968]:
+      - text: 不良信息举报电话：(0571)88933003
+      - link "举报邮箱：jubao@myhexin.com" [ref=e969] [cursor=pointer]:
+        - /url: " mailto:jubao@myhexin.com"
+      - text: 增值电信业务经营许可证：B2-20080207
+    - paragraph [ref=e970]: CopyrightHithink RoyalFlush Information Network Co.,Ltd. All rights reserved. 浙江核新同花顺网络信息股份有限公司版权所有
+    - paragraph [ref=e971]:
+      - text: ICP证：
+      - link "浙ICP备09003598号" [ref=e972] [cursor=pointer]:
+        - /url: http://www.miitbeian.gov.cn/
+      - text: 证券投资咨询服务提供：浙江同花顺云软件有限公司 （中国证监会核发证书编号：ZX0050）

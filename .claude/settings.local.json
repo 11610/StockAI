@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m agent_runtime.daily_commander.orchestrator --date 2026-05-12)"
+    ]
+  }
+}

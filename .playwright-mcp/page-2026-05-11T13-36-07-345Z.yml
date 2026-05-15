@@ -1,0 +1,2181 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - list:
+        - listitem [ref=e6]:
+          - link "财经" [ref=e7] [cursor=pointer]:
+            - /url: http://finance.eastmoney.com/
+        - listitem [ref=e8]: "|"
+        - listitem [ref=e9]:
+          - link "焦点" [ref=e10] [cursor=pointer]:
+            - /url: http://finance.eastmoney.com/yaowen.html
+        - listitem [ref=e11]: "|"
+        - listitem [ref=e12]:
+          - link "股票" [ref=e13] [cursor=pointer]:
+            - /url: http://stock.eastmoney.com/
+        - listitem [ref=e14]: "|"
+        - listitem [ref=e15]:
+          - link "新股" [ref=e17] [cursor=pointer]:
+            - /url: http://stock.eastmoney.com/newstock.html
+        - listitem [ref=e18]: "|"
+        - listitem [ref=e19]:
+          - link "期指" [ref=e20] [cursor=pointer]:
+            - /url: http://stock.eastmoney.com/gzqh.html
+        - listitem [ref=e21]: "|"
+        - listitem [ref=e22]:
+          - link "期权" [ref=e23] [cursor=pointer]:
+            - /url: http://option.eastmoney.com/
+        - listitem [ref=e24]: "|"
+        - listitem [ref=e25]:
+          - link "行情" [ref=e27] [cursor=pointer]:
+            - /url: http://quote.eastmoney.com/flash/sz300059.html
+        - listitem [ref=e28]: "|"
+        - listitem [ref=e29]:
+          - link "数据" [ref=e30] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/
+        - listitem [ref=e31]: "|"
+        - listitem [ref=e32]:
+          - link "全球" [ref=e33] [cursor=pointer]:
+            - /url: http://stock.eastmoney.com/global.html
+        - listitem [ref=e34]: "|"
+        - listitem [ref=e35]:
+          - link "美股" [ref=e36] [cursor=pointer]:
+            - /url: http://stock.eastmoney.com/america.html
+        - listitem [ref=e37]: "|"
+        - listitem [ref=e38]:
+          - link "港股" [ref=e39] [cursor=pointer]:
+            - /url: http://hk.eastmoney.com/
+        - listitem [ref=e40]: "|"
+        - listitem [ref=e41]:
+          - link "期货" [ref=e42] [cursor=pointer]:
+            - /url: http://futures.eastmoney.com/
+        - listitem [ref=e43]: "|"
+        - listitem [ref=e44]:
+          - link "外汇" [ref=e45] [cursor=pointer]:
+            - /url: http://forex.eastmoney.com/
+        - listitem [ref=e46]: "|"
+        - listitem [ref=e47]:
+          - link "黄金" [ref=e48] [cursor=pointer]:
+            - /url: http://gold.eastmoney.com
+        - listitem [ref=e49]: "|"
+        - listitem [ref=e50]:
+          - link "银行" [ref=e51] [cursor=pointer]:
+            - /url: http://bank.eastmoney.com/
+        - listitem [ref=e52]: "|"
+        - listitem [ref=e53]:
+          - link "基金" [ref=e54] [cursor=pointer]:
+            - /url: http://www.1234567.com.cn/
+        - listitem [ref=e55]: "|"
+        - listitem [ref=e56]:
+          - link "理财" [ref=e57] [cursor=pointer]:
+            - /url: http://money.eastmoney.com/
+        - listitem [ref=e58]: "|"
+        - listitem [ref=e59]:
+          - link "保险" [ref=e60] [cursor=pointer]:
+            - /url: http://insurance.eastmoney.com/
+        - listitem [ref=e61]: "|"
+        - listitem [ref=e62]:
+          - link "债券" [ref=e63] [cursor=pointer]:
+            - /url: http://bond.eastmoney.com/
+        - listitem [ref=e64]: "|"
+        - listitem [ref=e65]:
+          - link "视频" [ref=e66] [cursor=pointer]:
+            - /url: http://video.eastmoney.com/
+        - listitem [ref=e67]: "|"
+        - listitem [ref=e68]:
+          - link "股吧" [ref=e70] [cursor=pointer]:
+            - /url: http://guba.eastmoney.com/
+        - listitem [ref=e71]: "|"
+        - listitem [ref=e72]:
+          - link "基金吧" [ref=e73] [cursor=pointer]:
+            - /url: http://fund2.eastmoney.com/
+        - listitem [ref=e74]: "|"
+        - listitem [ref=e75]:
+          - link "博客" [ref=e76] [cursor=pointer]:
+            - /url: http://blog.eastmoney.com/
+        - listitem [ref=e77]: "|"
+        - listitem [ref=e78]:
+          - link "财富号" [ref=e80] [cursor=pointer]:
+            - /url: http://caifuhao.eastmoney.com/
+        - listitem [ref=e81]: "|"
+        - listitem [ref=e82]:
+          - link "搜索" [ref=e83] [cursor=pointer]:
+            - /url: http://so.eastmoney.com/
+    - generic [ref=e84]:
+      - list:
+        - listitem [ref=e85]:
+          - iframe [ref=e86]:
+            - generic [ref=f1e2]:
+              - link [ref=f1e3] [cursor=pointer]:
+                - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=22&ci=1&or=47&l=12649&bg=12649&b=16030&u=https%3A%2F%2Facttg.eastmoney.com%2Fpub%2Fweb_app_hqy_1tz_01_01_01_0
+                - img [ref=f1e4]
+              - img [ref=f1e6]
+        - listitem [ref=e87]:
+          - iframe [ref=e88]:
+            - link [ref=f2e3] [cursor=pointer]:
+              - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=174&ci=1&or=47&l=11938&bg=11938&b=13462&u=http%3A%2F%2Ffundact.eastmoney.com%2Finformation%2F2017001%2F%3Fspm%3D001.m.027
+              - img [ref=f2e4]
+        - listitem [ref=e89]:
+          - iframe [ref=e90]:
+            - generic [ref=f3e2]:
+              - link [ref=f3e3] [cursor=pointer]:
+                - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=23&ci=1&or=47&l=11144&bg=11144&b=12449&u=http%3A%2F%2Facttg.eastmoney.com%2Fpub%2Fweb_jcb_hqsy_2ty1_01_01_01_0
+                - img [ref=f3e4]
+              - img [ref=f3e6]
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - link "东方财富网" [ref=e93] [cursor=pointer]:
+          - /url: http://www.eastmoney.com
+          - img "东方财富网" [ref=e94]
+        - link "行情中心" [ref=e95] [cursor=pointer]:
+          - /url: http://quote.eastmoney.com/center/
+          - img "行情中心" [ref=e96]
+      - generic [ref=e97]:
+        - link "全球财经快讯" [ref=e98] [cursor=pointer]:
+          - /url: http://kuaixun.eastmoney.com/
+        - link "数据中心" [ref=e99] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/center/
+        - link "手机站" [ref=e100] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_act_ggds_dhlsf_01_01_01_0
+        - link "客户端" [ref=e101] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_act_ggds_dhlsf_01_01_02_0
+        - link "Choice数据" [ref=e102] [cursor=pointer]:
+          - /url: https://choice.eastmoney.com?adid=web_choice_hqpd_website_01_01_01_0
+        - link "手机买基金 国内外市场轻松投" [ref=e103] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_act_ggds_dhlsf_01_01_04_0
+    - generic [ref=e104]:
+      - generic [ref=e105]:
+        - link "行情中心" [ref=e107] [cursor=pointer]:
+          - /url: http://quote.eastmoney.com/center/
+          - text: 行情中心
+        - list [ref=e109]:
+          - listitem [ref=e110]:
+            - link "指数" [ref=e111] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/hszs.html
+          - listitem [ref=e112]: "|"
+          - listitem [ref=e113]:
+            - link "期指" [ref=e114] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/gridlist.html#futures_cffex
+          - listitem [ref=e115]: "|"
+          - listitem [ref=e116]:
+            - link "期权" [ref=e117] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/qqsc.html
+          - listitem [ref=e118]: "|"
+          - listitem [ref=e119]:
+            - link "个股" [ref=e120] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/
+          - listitem [ref=e121]: "|"
+          - listitem [ref=e122]:
+            - link "板块" [ref=e123] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/hsbk.html
+          - listitem [ref=e124]: "|"
+          - listitem [ref=e125]:
+            - link "排行" [ref=e126] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/gridlist.html#hs_a_board
+          - listitem [ref=e127]: "|"
+          - listitem [ref=e128]:
+            - link "新股" [ref=e129] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/gridlist.html#newshares
+          - listitem [ref=e130]: "|"
+          - listitem [ref=e131]:
+            - link "基金" [ref=e132] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/jjsc.html
+          - listitem [ref=e133]: "|"
+          - listitem [ref=e134]:
+            - link "港股" [ref=e135] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/ggsc.html
+          - listitem [ref=e136]: "|"
+          - listitem [ref=e137]:
+            - link "美股" [ref=e138] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/mgsc.html
+          - listitem [ref=e139]: "|"
+          - listitem [ref=e140]:
+            - link "期货" [ref=e141] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/futures.html
+          - listitem [ref=e142]: "|"
+          - listitem [ref=e143]:
+            - link "外汇" [ref=e144] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/whsc.html
+          - listitem [ref=e145]: "|"
+          - listitem [ref=e146]:
+            - link "黄金" [ref=e147] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/hjsc.html
+          - listitem [ref=e148]: "|"
+          - listitem [ref=e149]:
+            - link "自选股" [ref=e150] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/zixuan/
+          - listitem [ref=e151]: "|"
+          - listitem [ref=e152]:
+            - link "自选基金" [ref=e153] [cursor=pointer]:
+              - /url: http://favor.fund.eastmoney.com/
+        - generic [ref=e155]:
+          - generic [ref=e156]: "0"
+          - textbox "输入股票代码、名称、简拼或关键字" [ref=e157]
+          - button "搜索" [ref=e158] [cursor=pointer]
+      - generic [ref=e159]:
+        - link "全球股市" [ref=e161] [cursor=pointer]:
+          - /url: http://quote.eastmoney.com/center/global.html#global_3
+          - text: 全球股市
+        - generic [ref=e164]:
+          - generic [ref=e165]:
+            - generic "上滚" [ref=e166] [cursor=pointer]
+            - generic "下滚" [ref=e167] [cursor=pointer]
+          - generic [ref=e169]:
+            - link "上证" [ref=e170] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - strong [ref=e171]: 上证
+            - text: ：
+            - generic [ref=e172]: 4225.02 ↑45.07 1.08% 1.584万亿
+            - text: "元(涨:"
+            - link "1363" [ref=e173] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sortType=C&sortRule=-1#sh_a_board
+            - text: "平:61 跌:"
+            - link "916" [ref=e174] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sr=1&sortType=C&sortRule=1#sh_a_board
+            - text: )
+            - link "深证" [ref=e175] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - strong [ref=e176]: 深证
+            - text: ：
+            - generic [ref=e177]: 15899.30 ↑335.50 2.16% 1.954万亿
+            - text: "元(涨:"
+            - link "1701" [ref=e178] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sortType=C&sortRule=-1#sz_a_board
+            - text: "平:79 跌:"
+            - link "1138" [ref=e179] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sr=1&sortType=C&sortRule=1#sz_a_board
+            - text: )
+      - generic [ref=e180]:
+        - link "数据中心" [ref=e182] [cursor=pointer]:
+          - /url: http://js1.eastmoney.com/tg.aspx?ID=517
+          - text: 数据中心
+        - generic [ref=e184]:
+          - link "新股申购" [ref=e185] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=520
+          - link "新股日历" [ref=e186] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=522
+          - link "资金流向" [ref=e187] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=525
+          - link "AH股比价" [ref=e188] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/center/gridlist.html#ah_comparison
+          - link "主力排名" [ref=e189] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=540
+          - link "板块资金" [ref=e190] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=615
+          - link "个股研报" [ref=e191] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/report/stock.jshtml
+          - link "行业研报" [ref=e192] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/report/industry.jshtml
+          - link "盈利预测" [ref=e193] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/report/profitforecast.jshtml
+          - link "千股千评" [ref=e194] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/stockcomment/
+          - link "年报季报" [ref=e195] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/bbsj/
+          - link "龙虎榜单" [ref=e196] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=693
+          - link "限售解禁" [ref=e197] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=695
+          - link "大宗交易" [ref=e198] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=731
+          - link "期指持仓" [ref=e199] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=748
+          - link "融资融券" [ref=e200] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=609
+      - generic [ref=e201]:
+        - link "沪深港通" [ref=e203] [cursor=pointer]:
+          - /url: http://quote.eastmoney.com/center/hgtstock.html#_12
+          - text: 沪深港通
+        - table [ref=e207]:
+          - rowgroup [ref=e208]:
+            - row "沪股通 收盘当日额度充足 深股通 收盘当日额度充足 港股通(沪) 收盘净买额35.25亿 港股通(深) 收盘净买额-34.54亿" [ref=e209]:
+              - cell "沪股通 收盘当日额度充足" [ref=e210]:
+                - link "沪股通" [ref=e211] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sh_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e213] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "深股通 收盘当日额度充足" [ref=e214]:
+                - link "深股通" [ref=e215] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sz_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e217] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(沪) 收盘净买额35.25亿" [ref=e218]:
+                - link "港股通(沪)" [ref=e219] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sh_stocks
+                - text: 收盘
+                - link "净买额" [ref=e221] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "35.25亿" [ref=e222] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(深) 收盘净买额-34.54亿" [ref=e223]:
+                - link "港股通(深)" [ref=e224] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sz_stocks
+                - text: 收盘
+                - link "净买额" [ref=e226] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "-34.54亿" [ref=e227] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+    - generic [ref=e228]:
+      - generic [ref=e230]:
+        - text: 最近访问：
+        - link "沪深300" [ref=e231] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/r/1.000300
+          - generic [ref=e232]: 沪深300
+      - generic [ref=e234]:
+        - generic [ref=e236]:
+          - link "投资组合：" [ref=e237] [cursor=pointer]:
+            - /url: //group.eastmoney.com/index.html
+          - list [ref=e238]:
+            - listitem [ref=e239]:
+              - link "高手日收益达38.98%" [ref=e240] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+            - listitem [ref=e241]:
+              - link "高手周收益达129.81%" [ref=e242] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+            - listitem [ref=e243]:
+              - link "高手月收益达282.29%" [ref=e244] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+            - listitem [ref=e245]:
+              - link "高手年收益达1531.07%" [ref=e246] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+            - listitem [ref=e247]:
+              - link "高手日收益达38.98%" [ref=e248] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+            - listitem [ref=e249]:
+              - link "高手周收益达129.81%" [ref=e250] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+            - listitem [ref=e251]:
+              - link "高手月收益达282.29%" [ref=e252] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+            - listitem [ref=e253]:
+              - link "高手年收益达1531.07%" [ref=e254] [cursor=pointer]:
+                - /url: //group.eastmoney.com/index.html
+        - generic [ref=e256]:
+          - link "头条：" [ref=e257] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=3979
+          - link "特朗普将对中国进行国事访问" [ref=e259] [cursor=pointer]:
+            - /url: http://js1.eastmoney.com/tg.aspx?ID=3979
+    - generic [ref=e261]:
+      - generic "-" [ref=e262]
+      - text: "-"
+      - generic [ref=e263]: "-"
+      - text: "-"
+    - generic [ref=e264]:
+      - generic [ref=e266]:
+        - generic [ref=e267]: "-"
+        - generic [ref=e268]: "--"
+      - generic [ref=e269]:
+        - list [ref=e271]:
+          - listitem [ref=e272]: "今开: -"
+          - listitem [ref=e273]: "最高: -"
+          - listitem [ref=e274]: "涨跌幅: -"
+          - listitem [ref=e275]: "换手: -"
+          - listitem [ref=e276]: "成交量: -"
+          - listitem [ref=e277]: "昨收: -"
+          - listitem [ref=e278]: "最低: -"
+          - listitem [ref=e279]: "涨跌额: -"
+          - listitem [ref=e280]: "振幅: -"
+          - listitem [ref=e281]: "成交额: -"
+        - generic [ref=e282]:
+          - generic:
+            - generic [ref=e283]: 多空调查
+            - generic [ref=e284]:
+              - generic [ref=e285]:
+                - radio "看涨 190" [checked] [ref=e286]
+                - generic [ref=e287]: 看涨
+                - text: "190"
+              - generic [ref=e289]:
+                - radio "看跌 94" [ref=e290]
+                - generic [ref=e291]: 看跌
+                - text: "94"
+              - generic [ref=e293]:
+                - radio "盘整 10" [ref=e294]
+                - generic [ref=e295]: 盘整
+                - text: "10"
+            - generic [ref=e297]:
+              - link "投票" [ref=e299] [cursor=pointer]:
+                - /url: "#"
+              - link "查看" [ref=e301] [cursor=pointer]:
+                - /url: https://vote.eastmoney.com/
+    - generic [ref=e304]:
+      - list:
+        - listitem [ref=e305]: 股市备忘
+        - listitem [ref=e306]:
+          - link "公告大全" [ref=e307] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/notice/
+        - listitem [ref=e308]:
+          - link "停牌概览" [ref=e309] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/tfpxx/
+        - listitem [ref=e310]:
+          - link "报刊头条" [ref=e311] [cursor=pointer]:
+            - /url: http://stock.eastmoney.com/news/cbktt.html
+        - listitem [ref=e312]:
+          - link "晚间快讯" [ref=e313] [cursor=pointer]:
+            - /url: http://stock.eastmoney.com/news/cwjkx.html
+        - listitem [ref=e314]:
+          - link "盈利预测" [ref=e315] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/report/ylyc.html
+        - listitem [ref=e316]:
+          - link "股票账户" [ref=e317] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/cjsj/yzgptjnew.html
+        - listitem [ref=e318]:
+          - link "股东人数" [ref=e319] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/cmjzd/
+        - listitem [ref=e320]:
+          - link "券商晨会" [ref=e321] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/report/qsch.html
+        - listitem [ref=e322]:
+          - link "基金持仓" [ref=e323] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/zlsj/jj.html
+        - listitem [ref=e324]:
+          - link "社保持仓" [ref=e325] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/zlsj/sb.html
+    - generic [ref=e326]:
+      - generic [ref=e327]:
+        - generic [ref=e328]:
+          - generic [ref=e329]:
+            - link "两市资金流入流出图" [ref=e331] [cursor=pointer]:
+              - /url: //data.eastmoney.com/zjlx/
+            - link "更多" [ref=e333] [cursor=pointer]:
+              - /url: //data.eastmoney.com/zjlx/
+          - link [ref=e336] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/
+        - generic [ref=e337]:
+          - generic [ref=e338]:
+            - link "我的自选" [ref=e340] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/zixuan/
+            - link "更多" [ref=e342] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/zixuan/
+          - generic [ref=e343]:
+            - table [ref=e345]:
+              - rowgroup [ref=e346]:
+                - row "名称 最新价 涨跌幅" [ref=e347]:
+                  - columnheader "名称" [ref=e348]
+                  - columnheader "最新价" [ref=e349]
+                  - columnheader "涨跌幅" [ref=e350]
+              - rowgroup [ref=e351]:
+                - row "- - -" [ref=e352]:
+                  - cell "-" [ref=e353]
+                  - cell "-" [ref=e354]
+                  - cell "-" [ref=e355]
+                - row "- - -" [ref=e356]:
+                  - cell "-" [ref=e357]
+                  - cell "-" [ref=e358]
+                  - cell "-" [ref=e359]
+                - row "- - -" [ref=e360]:
+                  - cell "-" [ref=e361]
+                  - cell "-" [ref=e362]
+                  - cell "-" [ref=e363]
+                - row "- - -" [ref=e364]:
+                  - cell "-" [ref=e365]
+                  - cell "-" [ref=e366]
+                  - cell "-" [ref=e367]
+                - row "- - -" [ref=e368]:
+                  - cell "-" [ref=e369]
+                  - cell "-" [ref=e370]
+                  - cell "-" [ref=e371]
+                - row "- - -" [ref=e372]:
+                  - cell "-" [ref=e373]
+                  - cell "-" [ref=e374]
+                  - cell "-" [ref=e375]
+            - link "点击进入我的自选股>>>" [ref=e377] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/zixuan/
+        - generic [ref=e378]:
+          - generic [ref=e379]:
+            - link "重要指数" [ref=e381] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/hszs.html
+            - link "更多" [ref=e383] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/hszs.html
+          - table [ref=e386]:
+            - rowgroup [ref=e387]:
+              - row "名称 最新价 涨跌幅" [ref=e388]:
+                - columnheader "名称" [ref=e389]
+                - columnheader "最新价" [ref=e390]
+                - columnheader "涨跌幅" [ref=e391]
+            - rowgroup [ref=e392]:
+              - row "上证指数 4225.02 1.08%" [ref=e393]:
+                - cell "上证指数" [ref=e394]:
+                  - link "上证指数" [ref=e395] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/1.000001
+                - cell "4225.02" [ref=e396]
+                - cell "1.08%" [ref=e397]
+              - row "深证成指 15899.30 2.16%" [ref=e398]:
+                - cell "深证成指" [ref=e399]:
+                  - link "深证成指" [ref=e400] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.399001
+                - cell "15899.30" [ref=e401]
+                - cell "2.16%" [ref=e402]
+              - row "中小100 9823.94 1.80%" [ref=e403]:
+                - cell "中小100" [ref=e404]:
+                  - link "中小100" [ref=e405] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.399005
+                - cell "9823.94" [ref=e406]
+                - cell "1.80%" [ref=e407]
+              - row "创业板指 3928.97 3.50%" [ref=e408]:
+                - cell "创业板指" [ref=e409]:
+                  - link "创业板指" [ref=e410] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/0.399006
+                - cell "3928.97" [ref=e411]
+                - cell "3.50%" [ref=e412]
+              - row "恒生指数 26406.84 0.05%" [ref=e413]:
+                - cell "恒生指数" [ref=e414]:
+                  - link "恒生指数" [ref=e415] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/100.HSI
+                - cell "26406.84" [ref=e416]
+                - cell "0.05%" [ref=e417]
+        - generic [ref=e418]:
+          - generic [ref=e419]:
+            - link "股指期货" [ref=e421] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html#futures_cffex
+            - link "更多" [ref=e423] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html#futures_cffex
+          - table [ref=e426]:
+            - rowgroup [ref=e427]:
+              - row "名称 最新价 涨跌幅" [ref=e428]:
+                - columnheader "名称" [ref=e429]
+                - columnheader "最新价" [ref=e430]
+                - columnheader "涨跌幅" [ref=e431]
+            - rowgroup [ref=e432]:
+              - row "沪深当月连续 4940.4 1.57%" [ref=e433]:
+                - cell "沪深当月连续" [ref=e434]:
+                  - link "沪深当月连续" [ref=e435] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/220.IFM0
+                - cell "4940.4" [ref=e436]
+                - cell "1.57%" [ref=e437]
+              - row "沪深下月连续 4912.6 1.65%" [ref=e438]:
+                - cell "沪深下月连续" [ref=e439]:
+                  - link "沪深下月连续" [ref=e440] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/220.IFM1
+                - cell "4912.6" [ref=e441]
+                - cell "1.65%" [ref=e442]
+              - row "中证500股指当月连续 8813.4 1.49%" [ref=e443]:
+                - cell "中证500股指当月连续" [ref=e444]:
+                  - link "中证500股指当月连续" [ref=e445] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/220.ICM0
+                - cell "8813.4" [ref=e446]
+                - cell "1.49%" [ref=e447]
+              - row "中证500股指下月连续 8738.6 1.39%" [ref=e448]:
+                - cell "中证500股指下月连续" [ref=e449]:
+                  - link "中证500股指下月连续" [ref=e450] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/220.ICM1
+                - cell "8738.6" [ref=e451]
+                - cell "1.39%" [ref=e452]
+              - row "上证当月连续 3037.2 1.35%" [ref=e453]:
+                - cell "上证当月连续" [ref=e454]:
+                  - link "上证当月连续" [ref=e455] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/220.IHM0
+                - cell "3037.2" [ref=e456]
+                - cell "1.35%" [ref=e457]
+              - row "上证下月连续 3022.8 1.39%" [ref=e458]:
+                - cell "上证下月连续" [ref=e459]:
+                  - link "上证下月连续" [ref=e460] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/220.IHM1
+                - cell "3022.8" [ref=e461]
+                - cell "1.39%" [ref=e462]
+        - generic [ref=e463]:
+          - list [ref=e465]:
+            - listitem [ref=e466]:
+              - link "行业涨幅榜" [ref=e467] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/center/boardlist.html?st=ChangePercent&sortRule=0#industry_board
+            - listitem [ref=e468]:
+              - link "行业跌幅榜" [ref=e469] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/center/boardlist.html?st=ChangePercent&sr=1#industry_board
+          - table [ref=e472]:
+            - rowgroup [ref=e473]:
+              - row "名称 涨跌幅 领涨股" [ref=e474]:
+                - columnheader "名称" [ref=e475]
+                - columnheader "涨跌幅" [ref=e476]
+                - columnheader "领涨股" [ref=e477]
+            - rowgroup [ref=e478]:
+              - row "- - -" [ref=e479]:
+                - cell "-" [ref=e480]
+                - cell "-" [ref=e481]
+                - cell "-" [ref=e482]
+              - row "- - -" [ref=e483]:
+                - cell "-" [ref=e484]
+                - cell "-" [ref=e485]
+                - cell "-" [ref=e486]
+              - row "- - -" [ref=e487]:
+                - cell "-" [ref=e488]
+                - cell "-" [ref=e489]
+                - cell "-" [ref=e490]
+              - row "- - -" [ref=e491]:
+                - cell "-" [ref=e492]
+                - cell "-" [ref=e493]
+                - cell "-" [ref=e494]
+              - row "- - -" [ref=e495]:
+                - cell "-" [ref=e496]
+                - cell "-" [ref=e497]
+                - cell "-" [ref=e498]
+        - generic [ref=e499]:
+          - list [ref=e501]:
+            - listitem [ref=e502]:
+              - link "概念涨幅榜" [ref=e503] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/center/boardlist.html?st=ChangePercent&sortRule=0#concept_board
+            - listitem [ref=e504]:
+              - link "概念跌幅榜" [ref=e505] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/center/boardlist.html?st=ChangePercent&sr=1#concept_board
+          - table [ref=e508]:
+            - rowgroup [ref=e509]:
+              - row "名称 涨跌幅 领涨股" [ref=e510]:
+                - columnheader "名称" [ref=e511]
+                - columnheader "涨跌幅" [ref=e512]
+                - columnheader "领涨股" [ref=e513]
+            - rowgroup [ref=e514]:
+              - row "- - -" [ref=e515]:
+                - cell "-" [ref=e516]
+                - cell "-" [ref=e517]
+                - cell "-" [ref=e518]
+              - row "- - -" [ref=e519]:
+                - cell "-" [ref=e520]
+                - cell "-" [ref=e521]
+                - cell "-" [ref=e522]
+              - row "- - -" [ref=e523]:
+                - cell "-" [ref=e524]
+                - cell "-" [ref=e525]
+                - cell "-" [ref=e526]
+              - row "- - -" [ref=e527]:
+                - cell "-" [ref=e528]
+                - cell "-" [ref=e529]
+                - cell "-" [ref=e530]
+              - row "- - -" [ref=e531]:
+                - cell "-" [ref=e532]
+                - cell "-" [ref=e533]
+                - cell "-" [ref=e534]
+      - generic [ref=e535]:
+        - generic [ref=e536]:
+          - link "ST新华锦-治理赋能 价值共赢--2026年青岛辖区上市公司投资者网上集体接待日暨2025年度业绩说明会【全景路演】 财经早知道：科技股继续狂欢，半江瑟瑟半江红 股海巡航：市场解读，行业动态，知识学习 央企红利类资产，投资价值分析" [ref=e537] [cursor=pointer]:
+            - /url: https://roadshow.eastmoney.com/luyan/5242362
+            - img [ref=e538]
+            - list [ref=e540]:
+              - listitem [ref=e541]: ST新华锦-治理赋能 价值共赢--2026年青岛辖区上市公司投资者网上集体接待日暨2025年度业绩说明会【全景路演】
+              - listitem [ref=e542]: 财经早知道：科技股继续狂欢，半江瑟瑟半江红
+              - listitem [ref=e543]: 股海巡航：市场解读，行业动态，知识学习
+              - listitem [ref=e544]: 央企红利类资产，投资价值分析
+          - link [ref=e545] [cursor=pointer]:
+            - /url: "#"
+          - link [ref=e546] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e547]:
+          - generic [ref=e548]:
+            - link "全球直播" [ref=e550] [cursor=pointer]:
+              - /url: http://kuaixun.eastmoney.com/zhibo.html
+            - link "惠泰医疗：拟5000万元—1亿元回购股份" [ref=e552] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733372636.html
+            - generic [ref=e553]: 21:20
+          - listitem [ref=e555]:
+            - link "特朗普将对中国进行国事访问" [ref=e556] [cursor=pointer]:
+              - /url: https://finance.eastmoney.com/a/202605113732533734.html
+        - generic [ref=e557]:
+          - link "沪深300吧" [ref=e558] [cursor=pointer]:
+            - /url: http://guba.eastmoney.com/list,zssh000300.html
+            - generic "沪深300吧" [ref=e559]
+          - link "沪深300资讯" [ref=e560] [cursor=pointer]:
+            - /url: //so.eastmoney.com/news/s?keyword=%E6%B2%AA%E6%B7%B1300
+            - generic "沪深300资讯" [ref=e561]
+          - link "多空每天查" [ref=e562] [cursor=pointer]:
+            - /url: https://acttg.eastmoney.com/pub/web_act_ggds_zshqtsf_01_01_01_0
+          - link "重要股东股权质押数据全览" [ref=e564] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/gpzy/
+          - link "查看最新" [ref=e566] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e567]:
+          - generic [ref=e568]:
+            - list [ref=e569]:
+              - listitem [ref=e570]:
+                - link "一天" [ref=e571] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e572]:
+                - link "二天" [ref=e573] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e574]:
+                - link "三天" [ref=e575] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e576]:
+                - link "四天" [ref=e577] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e578]:
+                - link "五天" [ref=e579] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=e580]:
+              - list [ref=e581]:
+                - listitem [ref=e582]:
+                  - link "图片版" [ref=e583] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e584]:
+                  - link "动图版" [ref=e585] [cursor=pointer]:
+                    - /url: "#"
+              - link "全屏" [ref=e587] [cursor=pointer]:
+                - /url: "#"
+          - link [ref=e589] [cursor=pointer]:
+            - /url: "#fullScreenChart"
+          - generic [ref=e600]:
+            - list [ref=e601]:
+              - listitem [ref=e602]:
+                - link "日K" [ref=e603] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e604]:
+                - link "周K" [ref=e605] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e606]:
+                - link "月K" [ref=e607] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e608]:
+                - link "5分钟" [ref=e609] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e610]:
+                - link "15分钟" [ref=e611] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e612]:
+                - link "30分钟" [ref=e613] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e614]:
+                - link "60分钟" [ref=e615] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=e616]:
+              - link "拉长K线" [ref=e617] [cursor=pointer]:
+                - /url: "#"
+              - link "缩短K线" [ref=e618] [cursor=pointer]:
+                - /url: "#"
+            - link "全屏" [ref=e620] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e624] [cursor=pointer]:
+            - generic [ref=e626]:
+              - generic [ref=e627]: 主图指标
+              - generic [ref=e630]: 无
+              - generic [ref=e634]: 均线
+              - generic [ref=e637]: EXPMA
+              - generic [ref=e640]: SAR
+              - generic [ref=e643]: BOLL
+              - generic [ref=e646]: BBI
+            - list [ref=e647]:
+              - listitem [ref=e648]: RSI
+              - listitem [ref=e649]: KDJ
+              - listitem [ref=e650]: MACD
+              - listitem [ref=e651]: W%R
+              - listitem [ref=e652]: DMI
+              - listitem [ref=e653]: BIAS
+              - listitem [ref=e654]: OBV
+              - listitem [ref=e655]: CCI
+              - listitem [ref=e656]: ROC
+        - generic [ref=e670]:
+          - list:
+            - listitem [ref=e671]:
+              - link "最新基金重仓股" [ref=e672] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=961
+            - listitem [ref=e673]:
+              - link "龙虎榜数据全览" [ref=e674] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=468
+            - listitem [ref=e675]:
+              - link "高管增减持股明细" [ref=e676] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=383
+            - listitem [ref=e677]:
+              - link "万2.5极速开户" [ref=e678] [cursor=pointer]:
+                - /url: https://acttg.eastmoney.com/pub/webtg_hskh_act_hqtxfwzl1_01_01_01_0
+            - listitem [ref=e679]:
+              - link "主力异动提前看" [ref=e680] [cursor=pointer]:
+                - /url: https://acttg.eastmoney.com/pub/webtg_hskh_act_hqywzl2_01_01_01_0
+            - listitem [ref=e681]:
+              - link "个股资金流向" [ref=e682] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=967
+        - generic [ref=e684]:
+          - generic [ref=e685]:
+            - link "股市直播" [ref=e687] [cursor=pointer]:
+              - /url: //kuaixun.eastmoney.com/zhibo.html
+            - generic [ref=e688]:
+              - link "大字+" [ref=e689] [cursor=pointer]:
+                - /url: "#"
+              - link "60秒后刷新" [ref=e690] [cursor=pointer]:
+                - /url: "#"
+              - link "刷新" [ref=e691] [cursor=pointer]:
+                - /url: "#"
+                - text: 刷新
+              - link "更多>>" [ref=e693] [cursor=pointer]:
+                - /url: //kuaixun.eastmoney.com/zhibo.html
+          - generic [ref=e696]:
+            - generic [ref=e697]:
+              - text: 21:31:04|
+              - link "业绩亏损、代理品牌大规模收缩，奥康国际的2025年并不轻松。近日，奥康国际发布了2025年财报，营收下滑，继续亏损……对于奥康国际而言，如何通过主业转型翻盘成为第一要务。尤其是随着代理品牌斯凯奇、彪马的战略收缩，能否依靠多年经营的传统皮鞋业务推动企业走向盈利，是奥康国际要解决的问题。 [点击查看全文]" [ref=e698] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733374467.html
+            - generic [ref=e699]:
+              - text: 21:30:27|
+              - link "北京商报讯（记者刘四红）5月11日，北京商报记者体验发现，微信支付近期上线“组合支付”功能，用户在进行转账时可在收银台任选“零钱、零钱通、经营账户、借记卡”等的任意两种方式进行组合，完成支付。北京商报记者注意到，微信支付“组合支付”主要为方便用户在大额支付场景下灵活选择支付方式，“组合支付”能力优先支持“转账”场景，其它场景将在后续逐步放开。 [点击查看全文]" [ref=e700] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733373875.html
+            - generic [ref=e701]:
+              - text: 21:29:10|
+              - link "【ST文峰：控股股东终止筹划控制权变更事项 股票复牌】ST文峰(601010.SH)公告称，公司控股股东江苏文峰集团有限公司终止筹划控制权变更事项。停牌期间，文峰集团与意向受让方就控制权转让事宜进行了充分沟通，但因所涉事项较多，相关交易方经慎重考虑后终止筹划。目前，公司各项业务经营情况正常，终止筹划本次控制权变更事项不会对公司经营业绩和财务状况产生重大不利影响。公司股票将于2026年5月12日（星期二）开市起复牌。 [点击查看全文]" [ref=e702] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733372469.html
+            - generic [ref=e703]:
+              - text: 21:27:36|
+              - link "财联社5月11日讯（记者朱万平）在今日举行的贵州茅台（600519.SH）召开2025年度及2026年一季度业绩说明会上，公司管理层回应了投资者关心的去年业绩下滑、代售模式、渠道改革、分红回报、股东购酒等问题。针对2025年业绩表现，公司管理层在业绩会上表示，受市场环境变化等因素的影响，去年白酒行业面临较大挑战，公司为保全渠道韧性主动战略性收缩。 [点击查看全文]" [ref=e704] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733374238.html
+            - generic [ref=e705]:
+              - text: 21:27:00|
+              - link "5月11日，翼菲科技（6871.HK）处于招股期，招股时间持续至5月13日；上周完成英派药业-B、剂泰科技-P将在5月12日（周二）进入暗盘阶段，预计于5月13日挂牌上市。今日挂牌上市的乐动机器人（1236.HK）盘中一度涨超150%，截至收盘，全日涨幅达127.62%。5月10日，共有两家公司通过港交所上市聆讯。 [点击查看全文]" [ref=e706] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733373966.html
+            - generic [ref=e707]:
+              - text: 21:26:44|
+              - link "记者注意到，今年一季度，沪市主要港口公司吞吐量、营业收入、净利润等重要指标释放积极信号。沪市港口类公司实现营业收入383.55亿元，同比增长4.42%；归母净利润85.23亿元，同比增长4.02%。其中，上港集团、宁波港、唐山港均贡献了积极的经营数据。上海港集装箱吞吐量稳步攀升，1月以506.3万标箱刷新月度历史纪录。 [点击查看全文]" [ref=e708] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733372388.html
+            - generic [ref=e709]:
+              - text: 21:25:00|
+              - link "南财智讯5月11日电，钧达股份（002865）公告，公司A股股票连续3个交易日内（5月7日、5月8日、5月11日）收盘价格涨幅累计偏离值达到20%，根据《深圳证券交易所交易规则》相关规定，属于股票交易异常波动。 [点击查看全文]" [ref=e710] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733373165.html
+            - generic [ref=e711]:
+              - text: 21:24:06|
+              - link "手握23亿元现金但主业承压，江苏有线拟最高9亿元跨界战略投资常熟银行，标的2025年股息率为3.84% [点击查看全文]" [ref=e712] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371652.html
+            - generic [ref=e713]:
+              - text: 21:24:00|
+              - link "南财智讯5月11日电，玲珑轮胎公告，公司拟以集中竞价交易方式回购股份，回购资金总额不低于人民币20000万元（含），不超过人民币30000万元（含），资金来源为自有资金和自筹资金（包含股票回购专项贷款）；回购股份将部分用于实施员工持股计划或股权激励，部分用于注销并减少公司注册资本；回购价格不超过20.77元/股；回购期限自股东会审议通过之日起12个月内。 [点击查看全文]" [ref=e714] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733372720.html
+            - generic [ref=e715]:
+              - text: 21:23:53|
+              - link "【布鲁克菲尔德注资5亿美元，支持OpenAI及其合作伙伴成立AI部署平台】布鲁克菲尔德5月11日宣布，已同意向OpenAIDeploymentCompany投资5亿美元。OpenAIDeploymentCompany是一家新成立的人工智能部署平台，由布鲁克菲尔德与OpenAI以及一群投资者联合创办。 [点击查看全文]" [ref=e716] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733370827.html
+            - generic [ref=e717]:
+              - text: 21:23:52|
+              - link "惠泰医疗5月11日公告，公司近日收到公司董事长赵宇翔的通知，拟自2026年5月11日至2026年5月31日期间，使用其自有资金，通过上海证券交易所交易系统集中竞价交易的方式增持公司股份，本次拟增持金额不低于人民币200万元（含）且不超过人民币300万元（含）。本次增持股份计划不设价格区间，将根据公司股票的价格波动情况及资本市场整体态势择机实施增持计划。 [点击查看全文]" [ref=e718] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733373228.html
+            - generic [ref=e719]:
+              - text: 21:23:11|
+              - link "5月8日，证监会对清越科技财务造假案件作出行政处罚事先告知。经查，清越科技2021年、2022年和2023年半年报虚增利润，涉嫌欺诈发行、定期报告信息披露违法违规等，引发市场关注。同时，清越科技涉嫌触及重大违法强制退市情形，9日公司A股简称已变更为ST清越（688496.SH）。事发后中介机构快速介入，投资者保护工作已第一时间启动。 [点击查看全文]" [ref=e720] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371151.html
+            - generic [ref=e721]:
+              - text: 21:23:00|
+              - link "5月11日，万通智控、广信科技、福莱蒽特、视声智能等上市公司披露使用闲置资金购买理财产品相关公告。Wind数据统计，截至5月11日，今年以来，A股上市公司认购理财产品金额约为2528.78亿元，有近600家上市公司参与其中。与去年同期相比，上市公司认购理财产品金额下降约50%，参与企业数量与认购产品数量也同步下降。 [点击查看全文]" [ref=e722] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733373346.html
+            - generic [ref=e723]:
+              - text: 21:23:00|
+              - link "芯片股再度爆发。5月11日，长川科技高开高走，“20CM”涨停，股价收报218.41元/股，创历史新高，总市值为1386亿元。以11日收盘价对比2024年低点计算，长川科技累计涨幅达1004.52%，10倍股再增一只。图片来源：Wind长川科技主要从事集成电路专用设备的研发、生产和销售。今年以来，公司股价累计上涨115.59%。 [点击查看全文]" [ref=e724] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733372570.html
+            - generic [ref=e725]:
+              - text: 21:22:02|
+              - link "据媒体消息，三星电子与韩国工会周一未能达成协议，双方将于周二继续谈判。 [点击查看全文]" [ref=e726] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733370631.html
+            - generic [ref=e727]:
+              - text: 21:21:00|
+              - link "近期，北交所公司业绩说明会密集召开，多家上市公司回应了投资者关注的热点。电池概念股一度成为A股市场的热门板块。在业绩说明会上，多家北交所公司回应了固态电池布局方面的问题。北交所锂离子电池正、负材料龙头贝特瑞，被问到“公司的固态电池方面的新产品导入情况是否顺利”。 [点击查看全文]" [ref=e728] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371914.html
+            - generic [ref=e729]:
+              - text: 21:20:00|
+              - link "人民财讯5月11日电，惠泰医疗(688617)5月11日公告，公司拟以5000万元—1亿元回购股份，在未来适宜时机用于员工持股计划或股权激励。回购价格不超过315元/股。 [点击查看全文]" [ref=e730] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733372636.html
+            - generic [ref=e731]:
+              - text: 21:19:52|
+              - link "玲珑轮胎5月11日公告，拟以集中竞价交易方式回购公司股份，回购总金额不低于2亿元且不超过3亿元。回购价格不超过20.77元/股。回购股份将部分用于员工持股计划或股权激励，部分用于注销并减少注册资本。回购期限为自股东会审议通过回购股份方案之日起12个月内。 [点击查看全文]" [ref=e732] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733373095.html
+            - generic [ref=e733]:
+              - text: 21:19:00|
+              - link "人民财讯5月11日电，国芯科技(688262)5月11日公告，持股1.37%的股东国家集成电路产业投资基金股份有限公司，因基金退出需要，计划3个交易日后的3个月内通过集中竞价交易、大宗交易的方式减持不超过460.47万股公司股份，占公司总股本比例不超过1.37%。 [点击查看全文]" [ref=e734] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733372918.html
+            - generic [ref=e735]:
+              - text: 21:18:47|
+              - link "国芯科技公告，股东国家集成电路产业投资基金股份有限公司因基金退出需要，计划通过集中竞价交易、大宗交易的方式减持不超过4604652股公司股份，占公司总股本比例不超过1.37%，减持价格按照市场价格确定，减持期间为自本公告披露之日起3个交易日后的3个月内。 [点击查看全文]" [ref=e736] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733372895.html
+            - generic [ref=e737]:
+              - text: 21:16:26|
+              - link "高通美股盘前涨超10% [点击查看全文]" [ref=e738] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371057.html
+            - generic [ref=e739]:
+              - text: 21:15:21|
+              - link "5月11日，大麦娱乐旗下虎鲸文娱发布2026年度内容片单，包含《藏海传2》《狩谎》《新生2》《清明上河图密码系列》《海盗船》《镖人》《沧元图3》《这是我的西游2》《圆桌拾年》等多部续作及头部作品，涵盖剧集、综艺、动漫、人文、影演等领域，总量超200部。平台表示，将重点推进头部项目的系列化开发，加强影剧联动、剧漫联动，并进一步融合线上内容与线下演出，拓展全场景娱乐服务。 [点击查看全文]" [ref=e740] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733370158.html
+            - generic [ref=e741]:
+              - text: 21:15:14|
+              - link "上证报中国证券网讯（记者丁鹏）“高科技不是堆钱堆人堆生意能堆出来的，而是靠产品实打实打出来的。”日前，达梦数据董事长冯裕才在公司2025年年度股东会上与投资者交流时表示，达梦的战略定位是全栈数据库产品，坚持做原始创新，是公司面对竞争最大的底气。2025年，达梦数据交出了一份成绩不错的答卷。 [点击查看全文]" [ref=e742] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733367648.html
+            - generic [ref=e743]:
+              - text: 21:15:13|
+              - link "上证报中国证券网讯（记者刘逸鹏）“茅台已进入由高速增长向高质量发展的换挡期”“市场化转型将根据市场反馈动态调整和优化”。5月11日，贵州茅台2025年度及2026年第一季度业绩说明会如期举行。管理层就行业周期判断、一季度利润增速放缓、渠道关系转型等核心关切，一一作出正面回应。 [点击查看全文]" [ref=e744] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733367530.html
+            - generic [ref=e745]:
+              - text: 21:15:01|
+              - link "5月11日，国内软磁铁氧体龙头企业春光集团登陆深交所创业板。上市首日交易中，春光集团大幅高开，开盘价85.55元/股，较发行价大涨543.23%；盘中股价强势冲高，最高触及107.98元/股，涨幅一度超700%。截至当日收盘，公司股价收于97.5元/股，涨幅达633.08%，市值为214.2亿元。 [点击查看全文]" [ref=e746] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733370044.html
+            - generic [ref=e747]:
+              - text: 21:15:00|
+              - link "5月11日，菏泽市中级人民法院一审公开宣判中国农业银行原首席专家兼深圳市分行原党委书记、行长许锡龙受贿、利用影响力受贿一案，对被告人许锡龙以受贿罪，判处有期徒刑十三年六个月，并处罚金人民币三百五十万元；以利用影响力受贿罪，判处有期徒刑五年六个月，并处罚金人民币五十万元，决定执行有期徒刑十五年六个月，并处罚金人民币四百万元。扣押在案的犯罪所得依法没收，上缴国库。 [点击查看全文]" [ref=e748] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371796.html
+            - generic [ref=e749]:
+              - text: 21:15:00|
+              - link "白酒行业的周期性调整还在持续，酒企是否会在未来更改业绩确认标准，成为投资者和市场关注的焦点。5月11日下午，贵州茅台（600519）的2025年度业绩说明会上，公司党委委员、财务总监、代董事会秘书余思明对此表示，公司严格按照相关规定，在客户取得相关商品控制权时确认收入。其中，自营渠道（含i茅台）以客户确认收货为准，社会经销渠道以经销商签收货物为准。 [点击查看全文]" [ref=e750] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371558.html
+            - generic [ref=e751]:
+              - text: 21:15:00|
+              - link "存储的故事可能远未结束！刚刚，半导体股在美股今日的盘前交易中多数上涨，英特尔盘前一度涨超6%，美光科技涨超4%，AMD涨超2%。高通股价盘前上涨9%，此前一周已累计飙升23.8%。受近日美股存储芯片连续大涨刺激，亚太区芯片及存储芯片股今日大幅上涨。日本存储芯片股——铠侠大涨3.3%，报45940日元/股，按照今日最高价计算，该股过去一年暴涨约24倍。 [点击查看全文]" [ref=e752] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371493.html
+            - generic [ref=e753]:
+              - text: 21:15:00|
+              - link "宏观动态国家发展改革委发布关于核定南水北调中线干线工程供水价格的通知国家发展改革委发布关于核定南水北调中线干线工程供水价格的通知，通知如下：一、中线工程水价继续分区段制定。二、中线工程继续实行两部制水价，基本水费按基本水价乘以规划分配的分水口门净水量计算，计量水费按计量水价乘以实际口门用水量计算。三、各供用水单位要严格执行国家规定的供水价格政策。 [点击查看全文]" [ref=e754] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733371210.html
+            - generic [ref=e755]:
+              - text: 21:15:00|
+              - link "在汽车行业“智能化淘汰赛”加速的当下，一家国有车企与一家民营科技公司开启了一场“自救式”的联姻。5月9日，有消息称，吉利控股的千里科技正筹划与北汽集团成立合资公司，预计2026年内正式落地。对于该消息，截至发稿，千里科技方面暂无回应，但据《国际金融报》记者了解，此前在一次小范围会议上，吉利系高管确认过这一消息。 [点击查看全文]" [ref=e756] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733370977.html
+            - generic [ref=e757]:
+              - text: 21:14:59|
+              - link "上证报中国证券网讯5月11日晚，京运通公告披露，公司将于5月19日上午10:00-11:00举行2025年度暨2026年第一季度业绩暨现金分红说明会，就投资者关心的问题进行交流。 [点击查看全文]" [ref=e758] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733367237.html
+            - generic [ref=e759]:
+              - text: 21:14:53|
+              - link "上证报中国证券网讯5月11日晚，冀中能源公告披露，公司将于5月18日15:30-16:30举行2025年年度业绩说明会。本次业绩说明会将通过网络图文展示以及文字互动方式召开，投资者可以登录深圳证券交易所“互动易”平台“云访谈”栏目参与本次年度业绩说明会。 [点击查看全文]" [ref=e760] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733367397.html
+            - generic [ref=e761]:
+              - text: 21:14:47|
+              - link "上证报中国证券网讯5月11日晚，晶澳科技公告披露，公司与上海申能诚毅私募基金管理有限公司于2026年5月9日签署《基金合作框架协议》，探索合作设立未来能源创投基金。基金认缴规模不超过10亿元，存续期限不超过12年。公司作为有限合伙人认缴金额不超过3亿元。 [点击查看全文]" [ref=e762] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733368416.html
+            - generic [ref=e763]:
+              - text: 21:14:41|
+              - link "5月11日，保利发展披露4月销售简报。简报显示，4月保利发展实现签约面积113.04万平方米，同比减少7.88%；签约金额259.31亿元，同比增加5.32%。 [点击查看全文]" [ref=e764] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733366661.html
+            - generic [ref=e765]:
+              - text: 21:14:38|
+              - link "上证报中国证券网讯（记者高志刚）5月11日晚间，口子窖发布《2025年年度股东会会议资料》公告并提出多项议案，其中在销售预算板块，公司提到，2026年预算营收43.1亿元，同比增长8%。此外，2026年度计划资本支出总额2亿元。 [点击查看全文]" [ref=e766] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733367437.html
+            - generic [ref=e767]:
+              - text: 21:14:33|
+              - link "5月11日，中国金茂披露4月销售简报。简报显示，4月中国金茂及其附属公司签约销售金额为88.06亿元，签约销售建筑面积约35.15万平方米。 [点击查看全文]" [ref=e768] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733366940.html
+            - generic [ref=e769]:
+              - text: 21:14:33|
+              - link "5月11日，龙湖集团披露4月未经审核经营简报。简报显示，4月龙湖集团连同其附属公司合同销售金额28.9亿元，合同销售面积31.1万平方米。 [点击查看全文]" [ref=e770] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733366560.html
+            - generic [ref=e771]:
+              - text: 21:14:06|
+              - link "国芯科技5月11日公告，公司持股5%以下股东国家集成电路产业投资基金股份有限公司计划自2026年5月15日起至2026年8月14日止，通过集中竞价交易、大宗交易方式减持不超过460.47万股公司股份，占公司总股本的1.37%。减持价格将按照市场价格确定，减持原因为基金退出需要。 [点击查看全文]" [ref=e772] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733369919.html
+            - generic [ref=e773]:
+              - text: 21:13:49|
+              - link "上证报中国证券网讯（记者胡嘉树）5月9日，浙江证监局披露了三份行政处罚决定书，涉及张亚静、严晓星、方焰飞三名自然人。具体来看，三人因在内幕信息敏感期内交易华康股份股票，被认定为内幕交易，合计罚没金额超过1000万元。处罚决定书显示，2024年10月25日盘后，华康股份公告筹划发行股份及支付现金购买资产并停牌。 [点击查看全文]" [ref=e774] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733367761.html
+            - generic [ref=e775]:
+              - text: 21:13:33|
+              - link "5月11日，韩国综合指数再创历史新高。截至收盘，韩国综指涨4.32%即324.24点，报7822.24点，年内累涨达85.62%，继续牛冠全球。韩国综指再创新高，背后离不开两大权重股——三星电子和SK海力士的强力拉动。当天，SK海力士和三星电子股价分别涨11.5%和6.33%，均再创历史新高，年内累计涨幅达到188%和137%。 [点击查看全文]" [ref=e776] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733369237.html
+            - generic [ref=e777]:
+              - text: 21:13:08|
+              - link "银行分红即将进入落地期，工商银行、农业银行、瑞丰银行将在本周进行A股派息，总额接近900亿元。其中，工行、农行派息日较上年提前了两个多月。根据年报中披露的分红方案，A股42家上市银行除郑州银行再次不分红外，其余41家银行2025年度累计分红金额接近6500亿元。其中，14家分红率在30%以上，沪农商行以34.07%分红率居首。 [点击查看全文]" [ref=e778] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733368547.html
+            - generic [ref=e779]:
+              - text: 21:13:03|
+              - link "5月11日晚间，A股无纺行业首家上市公司——欣龙控股（000955）公告，近日，公司通过中国证券登记结算有限责任公司查询获悉：公司控股股东嘉兴硅谷天堂鑫海企业管理有限公司（以下简称嘉兴硅谷天堂鑫海）所持3195万股被法院司法冻结，占其所持股份比例的57.95%及公司总股本的5.94%。 [点击查看全文]" [ref=e780] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733370425.html
+            - generic [ref=e781]:
+              - text: 21:12:59|
+              - link "业内人士认为，“市场底”正加速到来。五一假期前，广州和深圳推出新政给楼市助力，市场反应备受关注。记者采访发现，楼市新政落地效果持续显现，市场成交量继续维持高位。在业内人士看来，这一轮政策并非各自为政，而是自上而下统一响应——高层定方向，地方快速落地，“市场底”正加速到来。“日光”与热销对于新房市场，广深市场都传来“日光”和热销的消息。 [点击查看全文]" [ref=e782] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733364986.html
+            - generic [ref=e783]:
+              - text: 21:12:50|
+              - link "“AI很可能不会取代你，但比你更会使用AI的人，可能会取代你。”在当地时间5月10日面向2026届卡内基梅隆大学毕业生的演讲中，英伟达CEO黄仁勋表示。他在演讲中回忆了英伟达的艰难发展历程，鼓励毕业生抓住AI时代的机遇并保持乐观态度。黄仁勋回忆，一开始他和其他创始人并不知道如何运营一家公司，公司推出的第一个技术甚至无法使用。 [点击查看全文]" [ref=e784] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733370270.html
+            - generic [ref=e785]:
+              - text: 21:12:06|
+              - link "*ST绿康5月11日公告，公司股票将于2026年5月12日停牌一天，并于2026年5月13日开市起复牌。公司股票交易自2026年5月13日开市起撤销退市风险警示及其他风险警示，股票简称由“*ST绿康”变更为“绿康生化”，股票代码仍为“002868”。撤销退市风险警示及其他风险警示后，公司股票交易价格日涨跌幅限制变更为10%。 [点击查看全文]" [ref=e786] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733369819.html
+            - generic [ref=e787]:
+              - text: 21:11:03|
+              - link "财联社5月11日讯（记者张校毓）今日，上交所官网显示，中芯国际（688981.SH）发行股份购买资产获重组委会议通过。在此次百亿收购过会背后，一个值得关注的点是：交易采用市场法及资产基础法对标的资产进行评估，未基于未来收益预期的方法，估值最终采用市场法评估结果。企业价值评估的基本方法主要有收益法、市场法和资产基础法。 [点击查看全文]" [ref=e788] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733364010.html
+            - generic [ref=e789]:
+              - text: 21:11:00|
+              - link "随着蜜雪冰城、霸王茶姬、古茗等现制茶饮品牌崛起，国内主要的冲泡奶茶经营企业香飘飘（603711.SH），业绩增长面临挑战。据香飘飘近日披露的2025年年报，公司实现营收29.26亿元，同比下降11%，归母净利润9524.16万元，同比下降62.38%。这是公司自2017年上市以来，首次出现营收和净利润两个指标双位数下滑的情形。 [点击查看全文]" [ref=e790] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733368167.html
+            - generic [ref=e791]:
+              - text: 21:11:00|
+              - link "南财智讯5月11日电，华西证券股份有限公司公告，联合资信评估股份有限公司维持公司“26华股03”评级在AAA。 [点击查看全文]" [ref=e792] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733365856.html
+            - generic [ref=e793]:
+              - text: 21:11:00|
+              - link "*ST绿康：5月13日开市起股票复牌 [点击查看全文]" [ref=e794] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733365658.html
+            - generic [ref=e795]:
+              - text: 21:11:00|
+              - link "南财智讯5月11日电，中海石油化学（03983.HK）公告，公司执行董事贺群慧女士因其他工作安排，自2026年5月11日起辞任执行董事职务。贺女士确认与董事会无任何分歧，亦无其他需提请股东关注事项。董事会对其任职期间的贡献表示衷心感谢。 [点击查看全文]" [ref=e796] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605113733365524.html
+      - generic [ref=e797]:
+        - generic [ref=e798]:
+          - list [ref=e800]:
+            - listitem [ref=e801]:
+              - link "沪市资金流" [ref=e802] [cursor=pointer]:
+                - /url: //data.eastmoney.com/zjlx/zs000001.html
+            - listitem [ref=e803]:
+              - generic [ref=e804]: 分笔
+          - generic [ref=e806]:
+            - table [ref=e807]:
+              - rowgroup [ref=e808]:
+                - row "主力流入 -" [ref=e809]:
+                  - cell "主力流入" [ref=e810]
+                  - cell "-" [ref=e811]
+                - row "主力流出 -" [ref=e812]:
+                  - cell "主力流出" [ref=e813]
+                  - cell "-" [ref=e814]
+                - row "主力净流入 -" [ref=e815]:
+                  - cell "主力净流入" [ref=e816]
+                  - cell "-" [ref=e817]
+            - table [ref=e818]:
+              - rowgroup [ref=e819]:
+                - row "(元) 流入 流出" [ref=e820]:
+                  - columnheader "(元)" [ref=e821]
+                  - columnheader "流入" [ref=e822]
+                  - columnheader "流出" [ref=e823]
+              - rowgroup [ref=e824]:
+                - row "超大单 - -" [ref=e825]:
+                  - cell "超大单" [ref=e826]
+                  - cell "-" [ref=e827]
+                  - cell "-" [ref=e828]
+                - row "大单 - -" [ref=e829]:
+                  - cell "大单" [ref=e830]
+                  - cell "-" [ref=e831]
+                  - cell "-" [ref=e832]
+                - row "中单 - -" [ref=e833]:
+                  - cell "中单" [ref=e834]
+                  - cell "-" [ref=e835]
+                  - cell "-" [ref=e836]
+                - row "小单 - -" [ref=e837]:
+                  - cell "小单" [ref=e838]
+                  - cell "-" [ref=e839]
+                  - cell "-" [ref=e840]
+            - table [ref=e842]:
+              - rowgroup [ref=e843]:
+                - row "- - - -" [ref=e844]:
+                  - cell "-" [ref=e845]:
+                    - generic [ref=e846]: "-"
+                  - cell "-" [ref=e847]:
+                    - generic [ref=e848]: "-"
+                  - cell "-" [ref=e849]:
+                    - generic [ref=e850]: "-"
+                  - cell "-" [ref=e851]:
+                    - generic [ref=e852]: "-"
+                - row "- - - -" [ref=e853]:
+                  - cell "-" [ref=e854]:
+                    - generic [ref=e855]: "-"
+                  - cell "-" [ref=e856]:
+                    - generic [ref=e857]: "-"
+                  - cell "-" [ref=e858]:
+                    - generic [ref=e859]: "-"
+                  - cell "-" [ref=e860]:
+                    - generic [ref=e861]: "-"
+                - row "净超大 净大单 净中单 净小单" [ref=e862]:
+                  - cell "净超大" [ref=e863]
+                  - cell "净大单" [ref=e864]
+                  - cell "净中单" [ref=e865]
+                  - cell "净小单" [ref=e866]
+        - generic [ref=e867]:
+          - table [ref=e868]:
+            - rowgroup [ref=e869]:
+              - row "最新：- 开盘：-" [ref=e870]:
+                - cell "最新：-" [ref=e871]
+                - cell "开盘：-" [ref=e872]
+              - row "最高：- 最低：-" [ref=e873]:
+                - cell "最高：-" [ref=e874]
+                - cell "最低：-" [ref=e875]
+              - row "涨幅：- 涨跌：-" [ref=e876]:
+                - cell "涨幅：-" [ref=e877]
+                - cell "涨跌：-" [ref=e878]
+              - row "总量：- 总额：-" [ref=e879]:
+                - cell "总量：-" [ref=e880]
+                - cell "总额：-" [ref=e881]
+              - row "换手：- 流值：-" [ref=e882]:
+                - cell "换手：-" [ref=e883]
+                - cell "流值：-" [ref=e884]
+              - row "内盘：- 外盘：-" [ref=e885]:
+                - cell "内盘：-" [ref=e886]
+                - cell "外盘：-" [ref=e887]
+              - row "振幅：- 涨家数：-" [ref=e888]:
+                - cell "振幅：-" [ref=e889]
+                - cell "涨家数：-" [ref=e890]
+              - row "跌家数：- 平家数：-" [ref=e891]:
+                - cell "跌家数：-" [ref=e892]
+                - cell "平家数：-" [ref=e893]
+          - table [ref=e894]:
+            - rowgroup [ref=e895]:
+              - row "阶段涨幅" [ref=e896]:
+                - cell "阶段涨幅" [ref=e897]
+              - row "5日：- 20日：-" [ref=e898]:
+                - cell "5日：-" [ref=e899]
+                - cell "20日：-" [ref=e900]
+              - row "60日：- 今年：-" [ref=e901]:
+                - cell "60日：-" [ref=e902]
+                - cell "今年：-" [ref=e903]
+        - generic [ref=e904]:
+          - generic [ref=e905]:
+            - link "沪深300成分股排行" [ref=e907] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/list.html#28003500_0_2
+            - link "更多" [ref=e909] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/list.html#28003500_0_2
+          - table [ref=e912]:
+            - rowgroup [ref=e913]:
+              - row "名称 最新价 涨跌幅" [ref=e914]:
+                - columnheader "名称" [ref=e915]
+                - columnheader "最新价" [ref=e916]
+                - columnheader "涨跌幅" [ref=e917]
+            - rowgroup [ref=e918]:
+              - row "- - -" [ref=e919]:
+                - cell "-" [ref=e920]
+                - cell "-" [ref=e921]
+                - cell "-" [ref=e922]
+              - row "- - -" [ref=e923]:
+                - cell "-" [ref=e924]
+                - cell "-" [ref=e925]
+                - cell "-" [ref=e926]
+              - row "- - -" [ref=e927]:
+                - cell "-" [ref=e928]
+                - cell "-" [ref=e929]
+                - cell "-" [ref=e930]
+              - row "- - -" [ref=e931]:
+                - cell "-" [ref=e932]
+                - cell "-" [ref=e933]
+                - cell "-" [ref=e934]
+              - row "- - -" [ref=e935]:
+                - cell "-" [ref=e936]
+                - cell "-" [ref=e937]
+                - cell "-" [ref=e938]
+              - row "- - -" [ref=e939]:
+                - cell "-" [ref=e940]
+                - cell "-" [ref=e941]
+                - cell "-" [ref=e942]
+              - row "- - -" [ref=e943]:
+                - cell "-" [ref=e944]
+                - cell "-" [ref=e945]
+                - cell "-" [ref=e946]
+              - row "- - -" [ref=e947]:
+                - cell "-" [ref=e948]
+                - cell "-" [ref=e949]
+                - cell "-" [ref=e950]
+              - row "- - -" [ref=e951]:
+                - cell "-" [ref=e952]
+                - cell "-" [ref=e953]
+                - cell "-" [ref=e954]
+              - row "- - -" [ref=e955]:
+                - cell "-" [ref=e956]
+                - cell "-" [ref=e957]
+                - cell "-" [ref=e958]
+              - row "- - -" [ref=e959]:
+                - cell "-" [ref=e960]
+                - cell "-" [ref=e961]
+                - cell "-" [ref=e962]
+              - row "- - -" [ref=e963]:
+                - cell "-" [ref=e964]
+                - cell "-" [ref=e965]
+                - cell "-" [ref=e966]
+              - row "- - -" [ref=e967]:
+                - cell "-" [ref=e968]
+                - cell "-" [ref=e969]
+                - cell "-" [ref=e970]
+              - row "- - -" [ref=e971]:
+                - cell "-" [ref=e972]
+                - cell "-" [ref=e973]
+                - cell "-" [ref=e974]
+              - row "- - -" [ref=e975]:
+                - cell "-" [ref=e976]
+                - cell "-" [ref=e977]
+                - cell "-" [ref=e978]
+        - iframe [ref=e979]:
+          - generic [ref=f4e2]:
+            - link [ref=f4e3] [cursor=pointer]:
+              - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=175&ci=1&or=3841&l=16135&bg=16135&b=18460&u=https%3A%2F%2Facttg.eastmoney.com%2Fpub%2Fpctg_hskh_act_gfcgrj_01_01_01_0
+              - img [ref=f4e4]
+            - img [ref=f4e6]
+    - generic [ref=e980]:
+      - generic [ref=e982]:
+        - generic [ref=e983]:
+          - link "行业资金流排行" [ref=e985] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bkzj/hy.html
+          - link "更多" [ref=e987] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bkzj/hy.html
+        - table [ref=e990]:
+          - rowgroup [ref=e991]:
+            - row "名称 净流入 流入最大股" [ref=e992]:
+              - columnheader "名称" [ref=e993]
+              - columnheader "净流入" [ref=e994]
+              - columnheader "流入最大股" [ref=e995]
+          - rowgroup [ref=e996]:
+            - row "- - -" [ref=e997]:
+              - cell "-" [ref=e998]
+              - cell "-" [ref=e999]
+              - cell "-" [ref=e1000]
+            - row "- - -" [ref=e1001]:
+              - cell "-" [ref=e1002]
+              - cell "-" [ref=e1003]
+              - cell "-" [ref=e1004]
+            - row "- - -" [ref=e1005]:
+              - cell "-" [ref=e1006]
+              - cell "-" [ref=e1007]
+              - cell "-" [ref=e1008]
+            - row "- - -" [ref=e1009]:
+              - cell "-" [ref=e1010]
+              - cell "-" [ref=e1011]
+              - cell "-" [ref=e1012]
+            - row "- - -" [ref=e1013]:
+              - cell "-" [ref=e1014]
+              - cell "-" [ref=e1015]
+              - cell "-" [ref=e1016]
+      - generic [ref=e1018]:
+        - generic [ref=e1019]:
+          - link "证券聚焦" [ref=e1021] [cursor=pointer]:
+            - /url: //finance.eastmoney.com/yaowen_czqyw.html
+          - link "更多" [ref=e1023] [cursor=pointer]:
+            - /url: //finance.eastmoney.com/yaowen_czqyw.html
+        - list [ref=e1026]:
+          - listitem [ref=e1027]:
+            - link "美国总统特朗普将于5月13日至15日对中国进行国事访问" [ref=e1028] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113732533734.html
+            - generic [ref=e1029]: 05-11
+          - listitem [ref=e1030]:
+            - link "央行发布一季度货币政策执行报告：继续实施好适度宽松的货币政策" [ref=e1031] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733252429.html
+            - generic [ref=e1032]: 05-11
+          - listitem [ref=e1033]:
+            - link "沪指突破4200点 创业板指大涨3.5% 成交额超3.5万亿" [ref=e1034] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113732998116.html
+            - generic [ref=e1035]: 05-11
+          - listitem [ref=e1036]:
+            - link "5月11日晚间上市公司利好消息一览(附名单)" [ref=e1037] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733339448.html
+            - generic [ref=e1038]: 05-11
+          - listitem [ref=e1039]:
+            - link "傅鹏博、谢治宇……扎堆调研这些热门股" [ref=e1040] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733319244.html
+            - generic [ref=e1041]: 05-11
+      - generic [ref=e1043]:
+        - generic [ref=e1044]:
+          - list [ref=e1045]:
+            - listitem [ref=e1046]:
+              - link "大盘分析" [ref=e1047] [cursor=pointer]:
+                - /url: //stock.eastmoney.com/news/cdpfx.html
+            - listitem [ref=e1048]:
+              - link "名博论市" [ref=e1049] [cursor=pointer]:
+                - /url: //blog.eastmoney.com/
+          - link "更多" [ref=e1051] [cursor=pointer]:
+            - /url: //stock.eastmoney.com/news/cdpfx.html
+        - list [ref=e1054]:
+          - listitem [ref=e1055]:
+            - link "沪指突破4200点 创业板指大涨3.5% 成交额超3.5万亿" [ref=e1056] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113732998116.html
+            - generic [ref=e1057]: 05-11
+          - listitem [ref=e1058]:
+            - link "涨停刷屏！A股彻底爆发！外资巨头集体发声！" [ref=e1059] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113732950963.html
+            - generic [ref=e1060]: 05-11
+          - listitem [ref=e1061]:
+            - link "一图看懂：A股连续4天3万亿+！融资客近1个月加仓2200亿 电子板块“独吞”4成比例" [ref=e1062] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733080595.html
+            - generic [ref=e1063]: 05-11
+          - listitem [ref=e1064]:
+            - link "全球半导体彻底爆发！沪指站上4200点 存储芯片板块集体走强" [ref=e1065] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733076214.html
+            - generic [ref=e1066]: 05-11
+          - listitem [ref=e1067]:
+            - link "5月11日龙虎榜复盘：长川科技净买额居首" [ref=e1068] [cursor=pointer]:
+              - /url: http://stock.eastmoney.com/a/202605113733199910.html
+            - generic [ref=e1069]: 05-11
+    - generic [ref=e1070]:
+      - generic [ref=e1072]:
+        - generic [ref=e1073]:
+          - link "概念资金流排行" [ref=e1075] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bkzj/gn.html
+          - link "更多" [ref=e1077] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bkzj/gn.html
+        - table [ref=e1080]:
+          - rowgroup [ref=e1081]:
+            - row "名称 净流入 流入最大股" [ref=e1082]:
+              - columnheader "名称" [ref=e1083]
+              - columnheader "净流入" [ref=e1084]
+              - columnheader "流入最大股" [ref=e1085]
+          - rowgroup [ref=e1086]:
+            - row "- - -" [ref=e1087]:
+              - cell "-" [ref=e1088]
+              - cell "-" [ref=e1089]
+              - cell "-" [ref=e1090]
+            - row "- - -" [ref=e1091]:
+              - cell "-" [ref=e1092]
+              - cell "-" [ref=e1093]
+              - cell "-" [ref=e1094]
+            - row "- - -" [ref=e1095]:
+              - cell "-" [ref=e1096]
+              - cell "-" [ref=e1097]
+              - cell "-" [ref=e1098]
+            - row "- - -" [ref=e1099]:
+              - cell "-" [ref=e1100]
+              - cell "-" [ref=e1101]
+              - cell "-" [ref=e1102]
+            - row "- - -" [ref=e1103]:
+              - cell "-" [ref=e1104]
+              - cell "-" [ref=e1105]
+              - cell "-" [ref=e1106]
+      - generic [ref=e1108]:
+        - generic [ref=e1109]:
+          - link "公司快讯" [ref=e1111] [cursor=pointer]:
+            - /url: //finance.eastmoney.com/news/cssgs.html
+          - link "更多" [ref=e1113] [cursor=pointer]:
+            - /url: //finance.eastmoney.com/news/cssgs.html
+        - list [ref=e1116]:
+          - listitem [ref=e1117]:
+            - link "持续亏损 奥康国际聚焦主业求翻盘" [ref=e1118] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733374467.html
+            - generic [ref=e1119]: 05-11
+          - listitem [ref=e1120]:
+            - link "香飘飘：当前在杭州开设了四家茶饮店" [ref=e1121] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733375851.html
+            - generic [ref=e1122]: 05-11
+          - listitem [ref=e1123]:
+            - link "瑞迪智驱：公司相关产品在人形机器人灵巧手领域尚处于技术储备及应用探索阶段，尚未形成相关业务收入" [ref=e1124] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733378927.html
+            - generic [ref=e1125]: 05-11
+          - listitem [ref=e1126]:
+            - link "ST文峰：控股股东终止筹划控制权变更事项 股票复牌" [ref=e1127] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733372469.html
+            - generic [ref=e1128]: 05-11
+          - listitem [ref=e1129]:
+            - link "容大感光：濮阳惠成是公司原材料供应商之一，主要为公司供应四氢苯酐，该材料为公司生产所用基础原料之一" [ref=e1130] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/a/202605113733376524.html
+            - generic [ref=e1131]: 05-11
+      - generic [ref=e1133]:
+        - generic [ref=e1134]:
+          - link "研究报告" [ref=e1136] [cursor=pointer]:
+            - /url: //data.eastmoney.com/report/industry.jshtml
+          - link "更多" [ref=e1138] [cursor=pointer]:
+            - /url: //data.eastmoney.com/report/industry.jshtml
+        - table [ref=e1140]:
+          - rowgroup [ref=e1141]:
+            - row "机构 评级 研报" [ref=e1142]:
+              - columnheader "机构" [ref=e1143]
+              - columnheader "评级" [ref=e1144]
+              - columnheader "研报" [ref=e1145]
+              - columnheader [ref=e1146]
+          - rowgroup [ref=e1147]:
+            - row "华龙证券 增持 传媒行业周报：AI商业化路径持续探索，五一档内容多元修复 05-11" [ref=e1148]:
+              - cell "华龙证券" [ref=e1149]:
+                - link "华龙证券" [ref=e1150] [cursor=pointer]:
+                  - /url: //data.eastmoney.com/report/orgpublish.jshtml?orgcode=80000156
+                  - generic "华龙证券" [ref=e1151]
+              - cell "增持" [ref=e1152]
+              - cell "传媒行业周报：AI商业化路径持续探索，五一档内容多元修复" [ref=e1153]:
+                - link "传媒行业周报：AI商业化路径持续探索，五一档内容多元修复" [ref=e1154] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=GxboAqS/kCL8rn2DaeAC6erYYccsyL5LTl5BNv8FY6w=
+                  - generic "传媒行业周报：AI商业化路径持续探索，五一档内容多元修复" [ref=e1155]
+              - cell "05-11" [ref=e1156]
+            - row "五矿证券 增持 2026Q1锂电财报点评：涨价扩散，逐级而上，关注钠电产业 05-11" [ref=e1157]:
+              - cell "五矿证券" [ref=e1158]:
+                - link "五矿证券" [ref=e1159] [cursor=pointer]:
+                  - /url: //data.eastmoney.com/report/orgpublish.jshtml?orgcode=80000133
+                  - generic "五矿证券" [ref=e1160]
+              - cell "增持" [ref=e1161]
+              - cell "2026Q1锂电财报点评：涨价扩散，逐级而上，关注钠电产业" [ref=e1162]:
+                - link "2026Q1锂电财报点评：涨价扩散，逐级而上，关注钠电产业" [ref=e1163] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=GxboAqS/kCL8rn2DaeAC6UN/sNpFMrBjwtoBeZO+BH0=
+                  - generic "2026Q1锂电财报点评：涨价扩散，逐级而上，关注钠电产业" [ref=e1164]
+              - cell "05-11" [ref=e1165]
+            - row "头豹研究院 2026年AI视频生成行业报告：国产爆款频出，行业加速步入“工业化商用”阶段（精华版） 05-11" [ref=e1166]:
+              - cell "头豹研究院" [ref=e1167]:
+                - link "头豹研究院" [ref=e1168] [cursor=pointer]:
+                  - /url: //data.eastmoney.com/report/orgpublish.jshtml?orgcode=81084604
+                  - generic "头豹研究院" [ref=e1169]
+              - cell [ref=e1170]
+              - cell "2026年AI视频生成行业报告：国产爆款频出，行业加速步入“工业化商用”阶段（精华版）" [ref=e1171]:
+                - link "2026年AI视频生成行业报告：国产爆款频出，行业加速步入“工业化商用”阶段（精华版）" [ref=e1172] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=GxboAqS/kCL8rn2DaeAC6bHn6HT3Mp2thhaeTaYq+Iw=
+                  - generic "2026年AI视频生成行业报告：国产爆款频出，行业加速步入“工业化商用”阶段（精华版）" [ref=e1173]
+              - cell "05-11" [ref=e1174]
+            - row "头豹研究院 中国半导体材料行业总览：高端材料国产化持续推进 05-11" [ref=e1175]:
+              - cell "头豹研究院" [ref=e1176]:
+                - link "头豹研究院" [ref=e1177] [cursor=pointer]:
+                  - /url: //data.eastmoney.com/report/orgpublish.jshtml?orgcode=81084604
+                  - generic "头豹研究院" [ref=e1178]
+              - cell [ref=e1179]
+              - cell "中国半导体材料行业总览：高端材料国产化持续推进" [ref=e1180]:
+                - link "中国半导体材料行业总览：高端材料国产化持续推进" [ref=e1181] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=GxboAqS/kCL8rn2DaeAC6ZU9gkfmHin7RjTUUqKyaNQ=
+                  - generic "中国半导体材料行业总览：高端材料国产化持续推进" [ref=e1182]
+              - cell "05-11" [ref=e1183]
+            - row "头豹研究院 中国生物信息测序行业概览：中国制造引领第4代测序技术面世，业务模式变革成当下热门趋势 05-11" [ref=e1184]:
+              - cell "头豹研究院" [ref=e1185]:
+                - link "头豹研究院" [ref=e1186] [cursor=pointer]:
+                  - /url: //data.eastmoney.com/report/orgpublish.jshtml?orgcode=81084604
+                  - generic "头豹研究院" [ref=e1187]
+              - cell [ref=e1188]
+              - cell "中国生物信息测序行业概览：中国制造引领第4代测序技术面世，业务模式变革成当下热门趋势" [ref=e1189]:
+                - link "中国生物信息测序行业概览：中国制造引领第4代测序技术面世，业务模式变革成当下热门趋势" [ref=e1190] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=GxboAqS/kCL8rn2DaeAC6TGc0AsRznvOrBDjglsq5dM=
+                  - generic "中国生物信息测序行业概览：中国制造引领第4代测序技术面世，业务模式变革成当下热门趋势" [ref=e1191]
+              - cell "05-11" [ref=e1192]
+    - generic [ref=e1193]:
+      - link "沪深300吧" [ref=e1195] [cursor=pointer]:
+        - /url: //guba.eastmoney.com/list,zssh000300.html
+        - generic "沪深300吧" [ref=e1196]
+      - generic [ref=e1197]:
+        - link "股吧首页" [ref=e1198] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+          - text: 股吧首页
+        - text: "|"
+        - link "热门个股吧" [ref=e1200] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/remenba.aspx?type=1
+        - text: "|"
+        - link "热门主题吧" [ref=e1201] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/remenba.aspx?type=2
+        - text: "|"
+        - link "更多" [ref=e1202] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/list,zssh000300.html
+    - generic [ref=e1203]:
+      - generic [ref=e1204]:
+        - generic [ref=e1205]:
+          - iframe [ref=e1206]:
+            - generic [ref=f8e3]:
+              - generic [ref=f8e4]:
+                - generic [ref=f8e7] [cursor=pointer]: 评论时间
+                - generic [ref=f8e8]: 排序方式：
+                - list [ref=f8e9]:
+                  - listitem [ref=f8e10] [cursor=pointer]:
+                    - heading "全部" [level=3] [ref=f8e11]:
+                      - link "全部" [ref=f8e12]:
+                        - /url: http://guba.eastmoney.com/list,zssh000300.html
+                  - listitem [ref=f8e13] [cursor=pointer]:
+                    - heading "热门" [level=3] [ref=f8e14]:
+                      - link "热门" [ref=f8e15]:
+                        - /url: http://guba.eastmoney.com/list,zssh000300,99.html
+              - table [ref=f8e17]:
+                - rowgroup [ref=f8e18]:
+                  - row "阅读 评论 标题 作者 最后更新" [ref=f8e19]:
+                    - cell "阅读" [ref=f8e20]
+                    - cell "评论" [ref=f8e21]
+                    - cell "标题" [ref=f8e22]
+                    - cell "作者" [ref=f8e23]
+                    - cell "最后更新" [ref=f8e24]
+                - rowgroup [ref=f8e25]:
+                  - row "4665 9 凡是趋势，皆为抱团！A股“抓主线”的终极奥义 iGeek异行妄想 建筑工程研究达人 05-11 18:51" [ref=f8e26]:
+                    - cell "4665" [ref=f8e27]
+                    - cell "9" [ref=f8e28]
+                    - cell "凡是趋势，皆为抱团！A股“抓主线”的终极奥义" [ref=f8e29]:
+                      - generic [ref=f8e30]:
+                        - emphasis
+                        - emphasis [ref=f8e31]
+                        - link "凡是趋势，皆为抱团！A股“抓主线”的终极奥义" [ref=f8e32] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260511003331566650490
+                    - cell "iGeek异行妄想 建筑工程研究达人" [ref=f8e33]:
+                      - link "iGeek异行妄想" [ref=f8e34] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3841385722276198
+                      - link "建筑工程研究达人" [ref=f8e35] [cursor=pointer]:
+                        - /url: //accreditation2.eastmoney.com/
+                        - img "建筑工程研究达人" [ref=f8e36]
+                    - cell "05-11 18:51" [ref=f8e37]
+                  - row "2817 8 科技成长基金赚翻了，要不要退出？先问自己三个问题 懒人养基 05-11 18:51" [ref=f8e38]:
+                    - cell "2817" [ref=f8e39]
+                    - cell "8" [ref=f8e40]
+                    - cell "科技成长基金赚翻了，要不要退出？先问自己三个问题" [ref=f8e41]:
+                      - generic [ref=f8e42]:
+                        - emphasis
+                        - emphasis [ref=f8e43]
+                        - link "科技成长基金赚翻了，要不要退出？先问自己三个问题" [ref=f8e44] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260510213302144694280
+                    - cell "懒人养基" [ref=f8e45]:
+                      - link "懒人养基" [ref=f8e46] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2970365964655238
+                    - cell "05-11 18:51" [ref=f8e47]
+                  - row "32 0 重磅消息，特朗普本周三访华，高盛把沪深300目标 暗中乞讨 05-11 18:44" [ref=f8e48]:
+                    - cell "32" [ref=f8e49]
+                    - cell "0" [ref=f8e50]
+                    - cell "重磅消息，特朗普本周三访华，高盛把沪深300目标" [ref=f8e51]:
+                      - generic [ref=f8e52]:
+                        - emphasis
+                        - emphasis
+                        - link "重磅消息，特朗普本周三访华，高盛把沪深300目标" [ref=f8e53] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705814600.html
+                    - cell "暗中乞讨" [ref=f8e54]:
+                      - link "暗中乞讨" [ref=f8e55] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5227167730705574
+                    - cell "05-11 18:44" [ref=f8e56]
+                  - row "48 1 本波牛市专涨高价股，股价最低50元起步，小散只有 股友RHa2Nj 05-11 18:11" [ref=f8e57]:
+                    - cell "48" [ref=f8e58]
+                    - cell "1" [ref=f8e59]
+                    - cell "本波牛市专涨高价股，股价最低50元起步，小散只有" [ref=f8e60]:
+                      - generic [ref=f8e61]:
+                        - emphasis
+                        - emphasis
+                        - link "本波牛市专涨高价股，股价最低50元起步，小散只有" [ref=f8e62] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705524761.html
+                    - cell "股友RHa2Nj" [ref=f8e63]:
+                      - link "股友RHa2Nj" [ref=f8e64] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2203325822716306
+                    - cell "05-11 18:11" [ref=f8e65]
+                  - row "523 4 4200点之后，A股真正的考验或许明天才开始 短线波段小当家 05-11 17:41" [ref=f8e66]:
+                    - cell "523" [ref=f8e67]
+                    - cell "4" [ref=f8e68]
+                    - cell "4200点之后，A股真正的考验或许明天才开始" [ref=f8e69]:
+                      - generic [ref=f8e70]:
+                        - emphasis
+                        - emphasis [ref=f8e71]
+                        - link "4200点之后，A股真正的考验或许明天才开始" [ref=f8e72] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260511150825301396570
+                    - cell "短线波段小当家" [ref=f8e73]:
+                      - link "短线波段小当家" [ref=f8e74] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4522093950584448
+                    - cell "05-11 17:41" [ref=f8e75]
+                  - row "26 0 突破前高，账户钱少了一半 勇敢坚毅的远岫 05-11 15:07" [ref=f8e76]:
+                    - cell "26" [ref=f8e77]
+                    - cell "0" [ref=f8e78]
+                    - cell "突破前高，账户钱少了一半" [ref=f8e79]:
+                      - generic [ref=f8e80]:
+                        - emphasis
+                        - emphasis
+                        - link "突破前高，账户钱少了一半" [ref=f8e81] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705739578.html
+                    - cell "勇敢坚毅的远岫" [ref=f8e82]:
+                      - link "勇敢坚毅的远岫" [ref=f8e83] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1666057283749892
+                    - cell "05-11 15:07" [ref=f8e84]
+                  - row "164 12 2026年4月30日，大A调整！早上基金没交易， 换谁都是三万点 05-11 14:55" [ref=f8e85]:
+                    - cell "164" [ref=f8e86]
+                    - cell "12" [ref=f8e87]
+                    - cell "2026年4月30日，大A调整！早上基金没交易，" [ref=f8e88]:
+                      - generic [ref=f8e89]:
+                        - emphasis
+                        - emphasis
+                        - link "2026年4月30日，大A调整！早上基金没交易，" [ref=f8e90] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1702170971.html
+                    - cell "换谁都是三万点" [ref=f8e91]:
+                      - link "换谁都是三万点" [ref=f8e92] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4078024941560648
+                    - cell "05-11 14:55" [ref=f8e93]
+                  - row "32823 13 震有科技（688418.SH）：卫星互联网核心网 鹏哥投研 金融从业者 05-11 14:06" [ref=f8e94]:
+                    - cell "32823" [ref=f8e95]
+                    - cell "13" [ref=f8e96]
+                    - cell "震有科技（688418.SH）：卫星互联网核心网" [ref=f8e97]:
+                      - generic [ref=f8e98]:
+                        - emphasis
+                        - emphasis [ref=f8e99]
+                        - link "震有科技（688418.SH）：卫星互联网核心网" [ref=f8e100] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260511094125914416430
+                    - cell "鹏哥投研 金融从业者" [ref=f8e101]:
+                      - link "鹏哥投研" [ref=f8e102] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2498094596062616
+                      - link "金融从业者" [ref=f8e103] [cursor=pointer]:
+                        - /url: //accreditation2.eastmoney.com/
+                        - img "金融从业者" [ref=f8e104]
+                    - cell "05-11 14:06" [ref=f8e105]
+                  - row "26 0 买天孚通位，反包 股友dgqzE... 05-11 13:21" [ref=f8e106]:
+                    - cell "26" [ref=f8e107]
+                    - cell "0" [ref=f8e108]
+                    - cell "买天孚通位，反包" [ref=f8e109]:
+                      - generic [ref=f8e110]:
+                        - emphasis
+                        - emphasis
+                        - link "买天孚通位，反包" [ref=f8e111] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705575862.html
+                    - cell "股友dgqzE..." [ref=f8e112]:
+                      - link "股友dgqzE..." [ref=f8e113] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3764065416551384
+                    - cell "05-11 13:21" [ref=f8e114]
+                  - row "282 2 我是一个坚守价值投资多年的普通小散，从好几年前就 股友6U700... 05-11 12:55" [ref=f8e115]:
+                    - cell "282" [ref=f8e116]
+                    - cell "2" [ref=f8e117]
+                    - cell "我是一个坚守价值投资多年的普通小散，从好几年前就" [ref=f8e118]:
+                      - generic [ref=f8e119]:
+                        - emphasis
+                        - emphasis
+                        - link "我是一个坚守价值投资多年的普通小散，从好几年前就" [ref=f8e120] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260511000553778771550
+                    - cell "股友6U700..." [ref=f8e121]:
+                      - link "股友6U700..." [ref=f8e122] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3576047209534694
+                    - cell "05-11 12:55" [ref=f8e123]
+                  - row "25 0 下午十米高台跳水 股友5r2h6... 05-11 11:48" [ref=f8e124]:
+                    - cell "25" [ref=f8e125]
+                    - cell "0" [ref=f8e126]
+                    - cell "下午十米高台跳水" [ref=f8e127]:
+                      - generic [ref=f8e128]:
+                        - emphasis
+                        - emphasis
+                        - link "下午十米高台跳水" [ref=f8e129] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705509453.html
+                    - cell "股友5r2h6..." [ref=f8e130]:
+                      - link "股友5r2h6..." [ref=f8e131] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6539456682458224
+                    - cell "05-11 11:48" [ref=f8e132]
+                  - row "36 0 何时创十年新高？ 纟纟 05-11 11:38" [ref=f8e133]:
+                    - cell "36" [ref=f8e134]
+                    - cell "0" [ref=f8e135]
+                    - cell "何时创十年新高？" [ref=f8e136]:
+                      - generic [ref=f8e137]:
+                        - emphasis
+                        - emphasis
+                        - link "何时创十年新高？" [ref=f8e138] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705503768.html
+                    - cell "纟纟" [ref=f8e139]:
+                      - link "纟纟" [ref=f8e140] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1448094357601852
+                    - cell "05-11 11:38" [ref=f8e141]
+                  - row "23 0 不服不行 股友0N256... 05-11 11:18" [ref=f8e142]:
+                    - cell "23" [ref=f8e143]
+                    - cell "0" [ref=f8e144]
+                    - cell "不服不行" [ref=f8e145]:
+                      - generic [ref=f8e146]:
+                        - emphasis
+                        - emphasis
+                        - link "不服不行" [ref=f8e147] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705479367.html
+                    - cell "股友0N256..." [ref=f8e148]:
+                      - link "股友0N256..." [ref=f8e149] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2213396195113112
+                    - cell "05-11 11:18" [ref=f8e150]
+                  - row "28 0 白酒光伏真厉害 宏图满斗得雪舞 05-11 11:00" [ref=f8e151]:
+                    - cell "28" [ref=f8e152]
+                    - cell "0" [ref=f8e153]
+                    - cell "白酒光伏真厉害" [ref=f8e154]:
+                      - generic [ref=f8e155]:
+                        - emphasis
+                        - emphasis
+                        - link "白酒光伏真厉害" [ref=f8e156] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705447846.html
+                    - cell "宏图满斗得雪舞" [ref=f8e157]:
+                      - link "宏图满斗得雪舞" [ref=f8e158] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2580386194919548
+                    - cell "05-11 11:00" [ref=f8e159]
+                  - row "144 4 股市赢利的最佳策略是寻找被市场严重低估的潜力冷门 游击食肉 05-11 08:37" [ref=f8e160]:
+                    - cell "144" [ref=f8e161]
+                    - cell "4" [ref=f8e162]
+                    - cell "股市赢利的最佳策略是寻找被市场严重低估的潜力冷门" [ref=f8e163]:
+                      - generic [ref=f8e164]:
+                        - emphasis
+                        - emphasis
+                        - link "股市赢利的最佳策略是寻找被市场严重低估的潜力冷门" [ref=f8e165] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260505112337029957710
+                    - cell "游击食肉" [ref=f8e166]:
+                      - link "游击食肉" [ref=f8e167] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2563023886655336
+                    - cell "05-11 08:37" [ref=f8e168]
+                  - row "119 0 【 基金购买 葱白甜版 | 敲黑板了】 股友__是你吗 05-11 03:40" [ref=f8e169]:
+                    - cell "119" [ref=f8e170]
+                    - cell "0" [ref=f8e171]
+                    - cell "【 基金购买 葱白甜版 | 敲黑板了】" [ref=f8e172]:
+                      - generic [ref=f8e173]:
+                        - emphasis
+                        - emphasis
+                        - link "【 基金购买 葱白甜版 | 敲黑板了】" [ref=f8e174] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260511034021686895040
+                    - cell "股友__是你吗" [ref=f8e175]:
+                      - link "股友__是你吗" [ref=f8e176] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3248027783721880
+                    - cell "05-11 03:40" [ref=f8e177]
+                  - row "112 0 别再盲目定投基金了！当下买沪深300其实是在碰运 文森的存股慢富笔记 05-10 23:16" [ref=f8e178]:
+                    - cell "112" [ref=f8e179]
+                    - cell "0" [ref=f8e180]
+                    - cell "别再盲目定投基金了！当下买沪深300其实是在碰运" [ref=f8e181]:
+                      - generic [ref=f8e182]:
+                        - emphasis
+                        - emphasis [ref=f8e183]
+                        - link "别再盲目定投基金了！当下买沪深300其实是在碰运" [ref=f8e184] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260510231636014654850
+                    - cell "文森的存股慢富笔记" [ref=f8e185]:
+                      - link "文森的存股慢富笔记" [ref=f8e186] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2119365593744350
+                    - cell "05-10 23:16" [ref=f8e187]
+                  - row "60 1 下周所有大盘中阴线 股友RHa2Nj 05-10 14:32" [ref=f8e188]:
+                    - cell "60" [ref=f8e189]
+                    - cell "1" [ref=f8e190]
+                    - cell "下周所有大盘中阴线" [ref=f8e191]:
+                      - generic [ref=f8e192]:
+                        - emphasis
+                        - emphasis
+                        - link "下周所有大盘中阴线" [ref=f8e193] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1704537209.html
+                    - cell "股友RHa2Nj" [ref=f8e194]:
+                      - link "股友RHa2Nj" [ref=f8e195] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2203325822716306
+                    - cell "05-10 14:32" [ref=f8e196]
+                  - row "56 0 他说：“少爷是不担心变化的，因为你已经不是生活在 七会树 05-10 13:44" [ref=f8e197]:
+                    - cell "56" [ref=f8e198]
+                    - cell "0" [ref=f8e199]
+                    - cell "他说：“少爷是不担心变化的，因为你已经不是生活在" [ref=f8e200]:
+                      - generic [ref=f8e201]:
+                        - emphasis
+                        - emphasis
+                        - link "他说：“少爷是不担心变化的，因为你已经不是生活在" [ref=f8e202] [cursor=pointer]:
+                          - /url: http://guba.eastmoney.com/news,zssh000300,1705103761.html
+                    - cell "七会树" [ref=f8e203]:
+                      - link "七会树" [ref=f8e204] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9590615257499988
+                    - cell "05-10 13:44" [ref=f8e205]
+                  - row "93143 255 高盛哭了，股价低至2元，高盛刚刚新进，股价直接跌 鹏哥投研 金融从业者 05-10 12:48" [ref=f8e206]:
+                    - cell "93143" [ref=f8e207]
+                    - cell "255" [ref=f8e208]
+                    - cell "高盛哭了，股价低至2元，高盛刚刚新进，股价直接跌" [ref=f8e209]:
+                      - generic [ref=f8e210]:
+                        - emphasis
+                        - emphasis [ref=f8e211]
+                        - link "高盛哭了，股价低至2元，高盛刚刚新进，股价直接跌" [ref=f8e212] [cursor=pointer]:
+                          - /url: //caifuhao.eastmoney.com/news/20260403132212611910930
+                    - cell "鹏哥投研 金融从业者" [ref=f8e213]:
+                      - link "鹏哥投研" [ref=f8e214] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2498094596062616
+                      - link "金融从业者" [ref=f8e215] [cursor=pointer]:
+                        - /url: //accreditation2.eastmoney.com/
+                        - img "金融从业者" [ref=f8e216]
+                    - cell "05-10 12:48" [ref=f8e217]
+              - link "点击查看更多沪深300热帖>>" [ref=f8e219] [cursor=pointer]:
+                - /url: http://guba.eastmoney.com/list,zssh000300.html
+          - generic [ref=e1208]:
+            - generic [ref=e1209]:
+              - generic [ref=e1210]:
+                - generic [ref=e1211]: 发新帖
+                - generic [ref=e1213]:
+                  - text: 请在登录后，发表评论！
+                  - generic [ref=e1214]:
+                    - link "登录" [ref=e1215] [cursor=pointer]:
+                      - /url: https://passport2.eastmoney.com/pub/login?backurl=
+                    - text: "|"
+                    - link "5秒注册" [ref=e1216] [cursor=pointer]:
+                      - /url: https://passport2.eastmoney.com/pub/reg
+              - textbox [ref=e1218]
+              - generic [ref=e1219]:
+                - generic [ref=e1220]:
+                  - generic [ref=e1221] [cursor=pointer]:
+                    - emphasis [ref=e1222]
+                    - text: 表情
+                  - generic [ref=e1223] [cursor=pointer]:
+                    - emphasis [ref=e1224]
+                    - text: 添加图片
+                - generic [ref=e1226]:
+                  - button "发布" [ref=e1227] [cursor=pointer]
+                  - button "清空" [ref=e1228] [cursor=pointer]
+            - generic [ref=e1229]:
+              - text: 1.根据《证券法》规定，禁止编造、传播虚假信息或者误导性信息，扰乱证券市场；2.用户在本社区发表的所有资料、言论等仅代表个人观点，与本网站立场无关，不对您构成任何投资建议。用户应基于自己的独立判断，自行决定证券投资并承担相应风险。
+              - link "《东方财富社区管理规定》" [ref=e1230] [cursor=pointer]:
+                - /url: //guba.eastmoney.com/gltl.aspx
+            - list
+        - iframe [ref=e1231]:
+          - generic [ref=f5e2]:
+            - link [ref=f5e3] [cursor=pointer]:
+              - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=638&ci=1&or=3841&l=16134&bg=16134&b=18458&u=https%3A%2F%2Femdesk.eastmoney.com%2Fpc_activity%2FPages%2FVIPTrade%2Fpages%2Findex.html
+              - img [ref=f5e4]
+            - img [ref=f5e6]
+      - generic [ref=e1232]:
+        - generic [ref=e1233]:
+          - generic [ref=e1234]:
+            - generic [ref=e1235]: 调查
+            - list [ref=e1236]:
+              - listitem [ref=e1237]:
+                - generic [ref=e1238]: 多空
+              - listitem [ref=e1239]:
+                - generic [ref=e1240]: 持仓
+              - listitem [ref=e1241]:
+                - generic [ref=e1242]: 机构
+          - generic [ref=e1244]:
+            - list [ref=e1248]:
+              - listitem [ref=e1249]:
+                - generic [ref=e1250]:
+                  - radio "上涨" [checked] [ref=e1251]
+                  - text: 上涨
+              - listitem [ref=e1252]:
+                - generic [ref=e1253]:
+                  - radio "盘整" [ref=e1254]
+                  - text: 盘整
+              - listitem [ref=e1255]:
+                - generic [ref=e1256]:
+                  - radio "下跌" [ref=e1257]
+                  - text: 下跌
+            - generic [ref=e1258]:
+              - generic [ref=e1259]: 上涨
+              - generic [ref=e1261]: 盘整
+              - generic [ref=e1263]: 下跌
+            - generic [ref=e1265]:
+              - link "投票" [ref=e1267] [cursor=pointer]:
+                - /url: "#"
+              - link "查看" [ref=e1268] [cursor=pointer]:
+                - /url: //vote.eastmoney.com/
+        - generic [ref=e1269]:
+          - link "热门股吧" [ref=e1272] [cursor=pointer]:
+            - /url: //guba.eastmoney.com/remenba.aspx?type=1
+          - table [ref=e1275]:
+            - rowgroup [ref=e1276]:
+              - row "名称 最新价 涨跌幅" [ref=e1277]:
+                - columnheader "名称" [ref=e1278]
+                - columnheader "最新价" [ref=e1279]
+                - columnheader "涨跌幅" [ref=e1280]
+            - rowgroup [ref=e1281]:
+              - row "大唐发电 6.09 9.93%" [ref=e1282]:
+                - cell "大唐发电" [ref=e1283]:
+                  - link "大唐发电" [ref=e1284] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=1.601991
+                - cell "6.09" [ref=e1285]
+                - cell "9.93%" [ref=e1286]
+              - row "长电科技 55.83 10.01%" [ref=e1287]:
+                - cell "长电科技" [ref=e1288]:
+                  - link "长电科技" [ref=e1289] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=1.600584
+                - cell "55.83" [ref=e1290]
+                - cell "10.01%" [ref=e1291]
+              - row "金 螳 螂 7.25 6.62%" [ref=e1292]:
+                - cell "金 螳 螂" [ref=e1293]:
+                  - link "金 螳 螂" [ref=e1294] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=0.002081
+                - cell "7.25" [ref=e1295]
+                - cell "6.62%" [ref=e1296]
+              - row "中天科技 43.86 7.24%" [ref=e1297]:
+                - cell "中天科技" [ref=e1298]:
+                  - link "中天科技" [ref=e1299] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=1.600522
+                - cell "43.86" [ref=e1300]
+                - cell "7.24%" [ref=e1301]
+              - row "华电辽能 13.68 9.97%" [ref=e1302]:
+                - cell "华电辽能" [ref=e1303]:
+                  - link "华电辽能" [ref=e1304] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=1.600396
+                - cell "13.68" [ref=e1305]
+                - cell "9.97%" [ref=e1306]
+              - row "光迅科技 198.79 10.00%" [ref=e1307]:
+                - cell "光迅科技" [ref=e1308]:
+                  - link "光迅科技" [ref=e1309] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=0.002281
+                - cell "198.79" [ref=e1310]
+                - cell "10.00%" [ref=e1311]
+              - row "航天发展 28.81 4.42%" [ref=e1312]:
+                - cell "航天发展" [ref=e1313]:
+                  - link "航天发展" [ref=e1314] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=0.000547
+                - cell "28.81" [ref=e1315]
+                - cell "4.42%" [ref=e1316]
+              - row "中国长城 23.40 1.34%" [ref=e1317]:
+                - cell "中国长城" [ref=e1318]:
+                  - link "中国长城" [ref=e1319] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=0.000066
+                - cell "23.40" [ref=e1320]
+                - cell "1.34%" [ref=e1321]
+              - row "通富微电 61.22 7.10%" [ref=e1322]:
+                - cell "通富微电" [ref=e1323]:
+                  - link "通富微电" [ref=e1324] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=0.002156
+                - cell "61.22" [ref=e1325]
+                - cell "7.10%" [ref=e1326]
+              - row "通鼎互联 22.73 10.02%" [ref=e1327]:
+                - cell "通鼎互联" [ref=e1328]:
+                  - link "通鼎互联" [ref=e1329] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/interface/GetList.aspx?code=0.002491
+                - cell "22.73" [ref=e1330]
+                - cell "10.02%" [ref=e1331]
+        - iframe [ref=e1332]:
+          - generic [ref=f6e2]:
+            - link [ref=f6e3] [cursor=pointer]:
+              - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=1422&ci=1&or=3958&l=16190&bg=16190&b=18579&u=http%3A%2F%2Facttg.eastmoney.com%2Fpub%2Fweb_nr_whpd_ppzq2_01_01_01_0
+              - img [ref=f6e4]
+            - img [ref=f6e6]
+        - iframe [ref=e1333]:
+          - generic [ref=f7e2]:
+            - link [ref=f7e3] [cursor=pointer]:
+              - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=1423&ci=1&or=47&l=14012&bg=14012&b=15926&u=http%3A%2F%2Facttg.eastmoney.com%2Fpub%2Fweb_nr_yhpd_2pyan_01_01_01_0
+              - img [ref=f7e4]
+            - img [ref=f7e6]
+    - generic [ref=e1334]:
+      - generic [ref=e1336]:
+        - generic [ref=e1337]:
+          - generic [ref=e1338]: 市场总貌
+          - generic [ref=e1340]: 更新时间：2026年05月11日
+        - table [ref=e1343]:
+          - rowgroup [ref=e1344]:
+            - row "类别 成交量(万股) 成交金额(亿元) 总市值(亿元) 流通市值(亿元) 上市公司(家) 平均市盈率" [ref=e1345]:
+              - columnheader "类别" [ref=e1346]
+              - columnheader "成交量(万股)" [ref=e1347]
+              - columnheader "成交金额(亿元)" [ref=e1348]
+              - columnheader "总市值(亿元)" [ref=e1349]
+              - columnheader "流通市值(亿元)" [ref=e1350]
+              - columnheader "上市公司(家)" [ref=e1351]
+              - columnheader "平均市盈率" [ref=e1352]
+            - row "沪市 7630200.00 15850.87 702603.50 654236.98 2316 17.17" [ref=e1353]:
+              - cell "沪市" [ref=e1354]
+              - cell "7630200.00" [ref=e1355]
+              - cell "15850.87" [ref=e1356]
+              - cell "702603.50" [ref=e1357]
+              - cell "654236.98" [ref=e1358]
+              - cell "2316" [ref=e1359]
+              - cell "17.17" [ref=e1360]
+            - row "深市 10472931.10 19554.75 507681.34 434936.42 2894 34.82" [ref=e1361]:
+              - cell "深市" [ref=e1362]
+              - cell "10472931.10" [ref=e1363]
+              - cell "19554.75" [ref=e1364]
+              - cell "507681.34" [ref=e1365]
+              - cell "434936.42" [ref=e1366]
+              - cell "2894" [ref=e1367]
+              - cell "34.82" [ref=e1368]
+            - row "创业板 2794801.86 9322.56 216035.86 174651.09 1398 52.01" [ref=e1369]:
+              - cell "创业板" [ref=e1370]
+              - cell "2794801.86" [ref=e1371]
+              - cell "9322.56" [ref=e1372]
+              - cell "216035.86" [ref=e1373]
+              - cell "174651.09" [ref=e1374]
+              - cell "1398" [ref=e1375]
+              - cell "52.01" [ref=e1376]
+      - generic [ref=e1379]:
+        - link "领涨板块" [ref=e1381] [cursor=pointer]:
+          - /url: https://quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sortRule=0#industry_board
+        - link "更多" [ref=e1383] [cursor=pointer]:
+          - /url: https://quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sortRule=0#industry_board
+    - generic [ref=e1386]:
+      - generic [ref=e1387]:
+        - link "2026年05月08日融资融券交易总量" [ref=e1389] [cursor=pointer]:
+          - /url: //data.eastmoney.com/rzrq/sh.html
+        - generic [ref=e1391]:
+          - textbox "输代码、名称或拼音" [ref=e1392]
+          - button "查询" [ref=e1393] [cursor=pointer]
+      - table [ref=e1396]:
+        - rowgroup [ref=e1397]:
+          - row "交易日期 市场类别 本日融资余额(元) 本日融资买入额(元) 本日融券余量(元) 本日融资融券余额(元)" [ref=e1398]:
+            - columnheader "交易日期" [ref=e1399]
+            - columnheader "市场类别" [ref=e1400]
+            - columnheader "本日融资余额(元)" [ref=e1401]
+            - columnheader "本日融资买入额(元)" [ref=e1402]
+            - columnheader "本日融券余量(元)" [ref=e1403]
+            - columnheader "本日融资融券余额(元)" [ref=e1404]
+          - row "2026-05-08 沪市 1.42万亿 1442.07亿 132.27亿 1.43万亿" [ref=e1405]:
+            - cell "2026-05-08" [ref=e1406]
+            - cell "沪市" [ref=e1407]
+            - cell "1.42万亿" [ref=e1408]
+            - cell "1442.07亿" [ref=e1409]
+            - cell "132.27亿" [ref=e1410]
+            - cell "1.43万亿" [ref=e1411]
+          - row "深市 1.36万亿 1621.72亿 69.52亿 1.36万亿" [ref=e1412]:
+            - cell "深市" [ref=e1413]
+            - cell "1.36万亿" [ref=e1414]
+            - cell "1621.72亿" [ref=e1415]
+            - cell "69.52亿" [ref=e1416]
+            - cell "1.36万亿" [ref=e1417]
+          - row "京市 87.94亿 12.59亿 63.63万 87.95亿" [ref=e1418]:
+            - cell "京市" [ref=e1419]
+            - cell "87.94亿" [ref=e1420]
+            - cell "12.59亿" [ref=e1421]
+            - cell "63.63万" [ref=e1422]
+            - cell "87.95亿" [ref=e1423]
+          - row "三市 2.78万亿 3076.38亿 201.79亿 2.80万亿" [ref=e1424]:
+            - cell "三市" [ref=e1425]
+            - cell "2.78万亿" [ref=e1426]
+            - cell "3076.38亿" [ref=e1427]
+            - cell "201.79亿" [ref=e1428]
+            - cell "2.80万亿" [ref=e1429]
+          - row "点击查看历史数据>>" [ref=e1430]:
+            - cell "点击查看历史数据>>" [ref=e1431]:
+              - link "点击查看历史数据>>" [ref=e1432] [cursor=pointer]:
+                - /url: //data.eastmoney.com/rzrq/sh.html
+    - generic [ref=e1435]:
+      - link "行业资金流向" [ref=e1437] [cursor=pointer]:
+        - /url: //data.eastmoney.com/bkzj/hy.html
+      - link "更多" [ref=e1439] [cursor=pointer]:
+        - /url: //data.eastmoney.com/bkzj/hy.html
+    - generic [ref=e1441]: 郑重声明：本网站所刊载的所有资料及图表仅供参考使用。投资者依据本网站提供的信息、资料及图表进行金融、证券等投资所造成的盈亏与本网站无关。本网站如因系统维护或升级而需暂停服务，或因线路及超出本公司控制范围的硬件故障或其它不可抗力而导致暂停服务，于暂停服务期间造成的一切不便与损失，本网站不负任何责任。
+  - generic [ref=e1443]:
+    - generic [ref=e1444]:
+      - generic [ref=e1445]:
+        - link "东方财富" [ref=e1447] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+        - link [ref=e1448] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+          - emphasis [ref=e1449]
+        - text: 扫一扫下载APP
+      - generic [ref=e1450]:
+        - generic [ref=e1451]: 东方财富产品
+        - list [ref=e1452]:
+          - listitem [ref=e1453]:
+            - link "东方财富免费版" [ref=e1454] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+          - listitem [ref=e1455]:
+            - link "东方财富Level-2" [ref=e1456] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+          - listitem [ref=e1457]:
+            - link "东方财富策略版" [ref=e1458] [cursor=pointer]:
+              - /url: https://www.dfcfw.com/CLB/
+          - listitem [ref=e1459]:
+            - link "妙想投研助理" [ref=e1460] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+          - listitem [ref=e1461]:
+            - link "Choice金融终端" [ref=e1462] [cursor=pointer]:
+              - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+      - generic [ref=e1463]:
+        - generic [ref=e1464]: 证券交易
+        - list [ref=e1465]:
+          - listitem [ref=e1466]:
+            - link "东方财富证券开户" [ref=e1467] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+          - listitem [ref=e1468]:
+            - link "东方财富在线交易" [ref=e1469] [cursor=pointer]:
+              - /url: https://jywg.18.cn/Trade/Buy
+          - listitem [ref=e1470]:
+            - link "东方财富证券交易" [ref=e1471] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+      - generic [ref=e1472]:
+        - generic [ref=e1473]: 关注东方财富
+        - list [ref=e1474]:
+          - listitem [ref=e1475]:
+            - link "东方财富网微博" [ref=e1476] [cursor=pointer]:
+              - /url: http://weibo.com/dfcfw
+              - emphasis [ref=e1477]
+              - text: 东方财富网微博
+          - listitem [ref=e1478]:
+            - link "东方财富网微信" [ref=e1479] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e1480]
+              - text: 东方财富网微信
+          - listitem [ref=e1481]:
+            - link "意见与建议" [ref=e1482] [cursor=pointer]:
+              - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+              - emphasis [ref=e1483]
+              - text: 意见与建议
+      - generic [ref=e1484]:
+        - link "天天基金" [ref=e1486] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+        - link [ref=e1487] [cursor=pointer]:
+          - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+          - emphasis [ref=e1488]
+        - text: 扫一扫下载APP
+      - generic [ref=e1489]:
+        - generic [ref=e1490]: 基金交易
+        - list [ref=e1491]:
+          - listitem [ref=e1492]:
+            - link "基金开户" [ref=e1493] [cursor=pointer]:
+              - /url: https://trade6.1234567.com.cn/reg/step1
+          - listitem [ref=e1494]:
+            - link "基金交易" [ref=e1495] [cursor=pointer]:
+              - /url: https://trade.1234567.com.cn/login
+          - listitem [ref=e1496]:
+            - link "活期宝" [ref=e1497] [cursor=pointer]:
+              - /url: http://huoqibao.1234567.com.cn/
+          - listitem [ref=e1498]:
+            - link "基金产品" [ref=e1499] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/trade/default.html
+          - listitem [ref=e1500]:
+            - link "稳健理财" [ref=e1501] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/gslc/
+      - generic [ref=e1502]:
+        - generic [ref=e1503]: 关注天天基金
+        - list [ref=e1504]:
+          - listitem [ref=e1505]:
+            - link "天天基金网微博" [ref=e1506] [cursor=pointer]:
+              - /url: http://weibo.com/ttfund
+              - emphasis [ref=e1507]
+              - text: 天天基金网微博
+          - listitem [ref=e1508]:
+            - link "天天基金网微信" [ref=e1509] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e1510]
+              - text: 天天基金网微信
+      - generic [ref=e1511]:
+        - link "东方财富期货" [ref=e1513] [cursor=pointer]:
+          - /url: https://qs.dfcfw.com/1605
+        - link [ref=e1514] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+          - emphasis [ref=e1515]
+        - text: 扫一扫下载APP
+      - generic [ref=e1516]:
+        - generic [ref=e1517]: 期货交易
+        - list [ref=e1518]:
+          - listitem [ref=e1519]:
+            - link "期货手机开户" [ref=e1520] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1606
+          - listitem [ref=e1521]:
+            - link "期货电脑开户" [ref=e1522] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1607
+          - listitem [ref=e1523]:
+            - link "期货官方网站" [ref=e1524] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1608
+    - generic [ref=e1525]:
+      - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+      - link "jubao@eastmoney.com" [ref=e1526] [cursor=pointer]:
+        - /url: mailto:jubao@eastmoney.com
+    - generic [ref=e1527]:
+      - emphasis [ref=e1528]
+      - text: 沪ICP证:沪B2-20070217
+      - link "网站备案号:沪ICP备05006054号-11" [ref=e1529] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+      - link "沪公网安备 31010402000120号" [ref=e1530] [cursor=pointer]:
+        - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+        - emphasis [ref=e1531]
+        - text: 沪公网安备 31010402000120号
+      - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+    - generic [ref=e1532]:
+      - link "关于我们" [ref=e1533] [cursor=pointer]:
+        - /url: http://about.eastmoney.com
+      - link "可持续发展" [ref=e1534] [cursor=pointer]:
+        - /url: https://about.eastmoney.com/about/sdindex
+      - link "广告服务" [ref=e1535] [cursor=pointer]:
+        - /url: http://emhd2.eastmoney.com/market
+      - link "供应商平台" [ref=e1536] [cursor=pointer]:
+        - /url: https://srm.eastmoney.com/official-site/
+      - link "联系我们" [ref=e1537] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/contact
+      - link "诚聘英才" [ref=e1538] [cursor=pointer]:
+        - /url: https://zhaopin.eastmoney.com/
+      - link "法律声明" [ref=e1539] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/legal
+      - link "隐私保护" [ref=e1540] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/conceal
+      - link "征稿启事" [ref=e1541] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/parper
+      - link "友情链接" [ref=e1542] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/links
+    - generic [ref=e1543]:
+      - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e1544]
+      - generic "上海网警网络110" [ref=e1545]
+      - generic "网络社会征信网" [ref=e1546]
+      - link "上海违法和违规信息举报中心" [ref=e1547] [cursor=pointer]:
+        - /url: http://www.shjbzx.cn/
+      - link "中国互联网违法和不良信息举报中心" [ref=e1548] [cursor=pointer]:
+        - /url: http://www.12377.cn
+  - generic [ref=e1549]:
+    - generic:
+      - generic [ref=e1550]:
+        - link "网站首页" [ref=e1551] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e1552] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e1554] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e1556] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e1558] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e1560] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e1562] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e1564] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e1566] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e1568] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e1569]:
+        - link "登录" [ref=e1571] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//quote.eastmoney.com/zs000300.html
+        - link "我的菜单" [ref=e1573] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e1575] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e1577] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e1578]:
+    - list [ref=e1579]:
+      - listitem [ref=e1580]: 动态
+      - listitem [ref=e1583]: 个人
+      - listitem [ref=e1586]: 自选
+      - listitem [ref=e1589]: 消息
+      - listitem [ref=e1592]: 搜索
+    - list [ref=e1595]:
+      - listitem "设置" [ref=e1596]
+      - listitem [ref=e1598]:
+        - link "涉企 举报" [ref=e1599] [cursor=pointer]:
+          - /url: https://help.eastmoney.com/more_info.html?pagetype=9
+          - text: 涉企
+          - text: 举报
+      - listitem [ref=e1600]:
+        - link "意见 反馈" [ref=e1601] [cursor=pointer]:
+          - /url: http://corp.eastmoney.com/liuyan.html
+          - text: 意见
+          - text: 反馈
+      - listitem [ref=e1602]
+      - listitem [ref=e1604]:
+        - generic [ref=e1605]:
+          - text: 回到
+          - text: 顶部
+  - iframe [ref=e1608]:
+    - generic [ref=f9e4]:
+      - generic [ref=f9e6]: 拖动下方滑块完成拼图
+      - generic [ref=f9e15]: 拖动左边滑块完成上方拼图

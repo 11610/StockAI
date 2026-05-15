@@ -1,0 +1,42 @@
+version: 1
+agent:
+  name: stock-daily-router
+  description: "每日A股行情分析总指挥。通过Shell启动5个独立Kimi CLI进程（宏观/板块/个股/审核/回测修正），亲自读取产物并深度汇总。触发词：每日分析、行情分析、今天买什么、今日股市、每日复盘、daily stock analysis。"
+  extend: default
+  system_prompt_path: ../prompts/stock-daily-router.md
+  tools:
+    - "kimi_cli.tools.todo:SetTodoList"
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:StrReplaceFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"
+    - "kimi_cli.tools.ask_user:AskUserQuestion"
+    - "kimi_cli.tools.plan.enter:EnterPlanMode"
+    - "kimi_cli.tools.plan:ExitPlanMode"
+    - "kimi_cli.tools.background:TaskList"
+    - "kimi_cli.tools.background:TaskOutput"
+  # 注意：subagents 块仅作为文档索引，不再通过 Agent 工具派遣。
+  # 实际调度方式见 system_prompt 中的「独立CLI进程启动规范」。
+  subagents:
+    macro_analyst:
+      path: ./stock-macro-analyst.yaml
+      description: "[独立CLI进程] A股宏观分析师：分析PPI/CPI/PMI/社融/M2/美联储/两融，输出宏观评级、仓位系数和牛熊概率"
+    sector_scout:
+      path: ./stock-sector-scout.yaml
+      description: "[独立CLI进程] A股板块行情侦察员：扫描强势板块，评估持续性，过滤过热和接盘风险"
+    stock_picker:
+      path: ./stock-picker.yaml
+      description: "[独立CLI进程] A股个股寻找专家：A/B轨候选分桶，技术面+基本面+估值锚测算"
+    stock_reviewer:
+      path: ./stock-reviewer.yaml
+      description: "[独立CLI进程] A股个股审核专家：逐只审核新闻/两融/跌停/量价背离，输出通过/降级/淘汰"
+    backtest_feedback:
+      path: ./backtest-feedback.yaml
+      description: "[独立CLI进程] 回测修正Agent：跟踪推荐表现，输出修正参数"
+    math_model_expert:
+      path: ./stock-math-model-expert.yaml
+      description: "[独立CLI进程] 数学建模专家：审核模型/参数/权重/统计检验/机器学习扩展"

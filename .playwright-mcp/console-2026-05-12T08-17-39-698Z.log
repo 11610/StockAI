@@ -1,0 +1,35 @@
+[     484ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1475ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1478ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1512ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000001&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778573861209_94cu3y0z7bt @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1564ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1565ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000001, view_more_url: http://guba.eastmoney.com/list,zssh000001.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000001,f.html, view_more_ba_name: 上证指数} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1566ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1567ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1568ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1568ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1568ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1568ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] post_title:还是机构抱团。。。。还在拉那些业绩平平的股。。。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] post_title:拉尾盘，基本确认是主力短期出货 reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] post_title:2026年5月12号复盘及个股走势预测 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] post_title:认真考虑又怎样？你要是真能打明白你还能谈？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] post_title:2026.5.12复盘：今天指数不是变盘，还不够 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] post_title:主力明牌喊话｜广汇能源 直接摊牌，敞开做多！ reply:19 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1569ms] [LOG] post_title:如果今天下午重仓100万元中际旭创，一直持有三年 reply:22 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:资金大量流出，4180以下介入。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:20260512~卧龙午盘小憩 -预料中的调整了 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:一杯浓香分天下，双雄逐鹿定王位 reply:20 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:恕我直言，很多人根本不适合炒股，可能也包括你 reply:54 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:这是今天的全A中位指数，比那些指数真实多了，这个 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:开始日期：26年1月1日；初始资金：80万；今日 reply:78 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:大盘现在长的很多了不安全，我们的gj要开始限制了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:建仓亚光果子入场 reply:9 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:华谊兄弟退市后，最大得益者是实控人王氏兄弟，其通 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:现在股市咋这样了呢，无论指数咋涨跌，手里股票就是 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:白天打，晚上和，反复收割 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:纳指29232多单，开始抓住1手305美金=20 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1570ms] [LOG] post_title:删除老贴，必须重新评估中国电建 reply:30 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

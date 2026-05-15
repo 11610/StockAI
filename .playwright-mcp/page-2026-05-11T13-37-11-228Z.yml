@@ -1,0 +1,852 @@
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "雪球 首页" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img "雪球" [ref=e11]
+          - generic [ref=e12]: 首页
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - textbox "搜索" [ref=e15]
+          - button "" [ref=e17] [cursor=pointer]
+        - list [ref=e18]:
+          - listitem [ref=e19]:
+            - link "" [ref=e20] [cursor=pointer]:
+              - /url: /snb/web/cs?from=xq
+          - listitem [ref=e21]:
+            - link "下载App" [ref=e22] [cursor=pointer]:
+              - /url: "javascript:"
+          - listitem [ref=e23]:
+            - generic [ref=e24] [cursor=pointer]: 登录
+  - generic [ref=e25]:
+    - generic [ref=e26]:
+      - strong [ref=e27]: 指数概况
+      - list [ref=e28]:
+        - listitem [ref=e29]:
+          - link "编制方案" [ref=e30] [cursor=pointer]:
+            - /url: http://www.csindex.com.cn/sseportal/upload/files/upload/932000hbook.pdf
+      - strong [ref=e31]: APP专享
+      - list [ref=e32]:
+        - listitem [ref=e33] [cursor=pointer]: 大盘异动
+        - listitem [ref=e34] [cursor=pointer]: 股价提醒
+        - listitem [ref=e35] [cursor=pointer]: 购买指数
+        - listitem [ref=e36] [cursor=pointer]: 相关ETF
+    - generic [ref=e37]:
+      - heading "中证2000(CSI:932000)" [level=1] [ref=e38]
+      - generic [ref=e39]:
+        - img "微信分享" [ref=e42] [cursor=pointer]
+        - link "加自选" [ref=e43] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - strong [ref=e49]: "3731.61"
+            - generic [ref=e50]: +42.06 +1.14%
+          - generic [ref=e51]:
+            - generic [ref=e52]: 2.46 万球友关注
+            - generic [ref=e53]: 已收盘 05-11 16:29:57 北京时间
+        - table [ref=e54]:
+          - rowgroup [ref=e55]:
+            - row "最高：3734.55 今开：3716.62 成交量：396.75亿股 52周最高：3734.55" [ref=e56]:
+              - cell "最高：3734.55" [ref=e57]
+              - cell "今开：3716.62" [ref=e58]
+              - cell "成交量：396.75亿股" [ref=e59]
+              - cell "52周最高：3734.55" [ref=e60]
+            - row "最低：3695.97 昨收：3689.55 成交额：7302.57亿 52周最低：1503.44" [ref=e61]:
+              - cell "最低：3695.97" [ref=e62]
+              - cell "昨收：3689.55" [ref=e63]
+              - cell "成交额：7302.57亿" [ref=e64]
+              - cell "52周最低：1503.44" [ref=e65]
+            - row "振幅：1.05%" [ref=e66]:
+              - cell "振幅：1.05%" [ref=e67]
+      - generic [ref=e70] [cursor=pointer]:
+        - generic [ref=e71]:
+          - generic [ref=e72]: 分时
+          - generic [ref=e73]: 五日
+          - generic [ref=e74]: 日K
+          - generic [ref=e75]: 周K
+          - generic [ref=e76]: 月K
+          - generic [ref=e77]: 季K
+          - generic [ref=e78]: 年K
+          - generic [ref=e79]: 120分
+          - generic [ref=e80]: 60分
+          - generic [ref=e81]: 30分
+          - generic [ref=e82]: 15分
+          - generic [ref=e83]: 5分
+          - generic [ref=e84]: 1分
+        - list [ref=e85]:
+          - listitem [ref=e86]: 区间统计
+          - listitem [ref=e87]: 全屏显示
+      - generic [ref=e91]:
+        - img [ref=e92]
+        - generic [ref=e93]:
+          - generic [ref=e95]: $中证2000(CSI932000)$
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - link "" [ref=e99] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e100]: 
+              - link "" [ref=e101] [cursor=pointer]:
+                - /url: javascript:;
+                - generic [ref=e102]: 
+              - link "" [ref=e103] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e104]: 
+              - link "" [ref=e105] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e106]: 
+              - link "" [ref=e107] [cursor=pointer]:
+                - /url: ""
+                - generic [ref=e108]: 
+              - link " 长文" [ref=e110] [cursor=pointer]:
+                - /url: https://mp.xueqiu.com/write/?position=pc_stock_post
+                - generic [ref=e111]: 
+                - text: 长文
+            - link "发布" [ref=e113]:
+              - /url: ""
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - link "全部" [ref=e116] [cursor=pointer]:
+            - /url: ""
+          - link "讨论" [ref=e117] [cursor=pointer]:
+            - /url: ""
+          - link "交易" [ref=e118] [cursor=pointer]:
+            - /url: ""
+          - link "资讯" [ref=e119] [cursor=pointer]:
+            - /url: ""
+          - link "公告" [ref=e120] [cursor=pointer]:
+            - /url: ""
+        - generic [ref=e121]:
+          - generic [ref=e123]:
+            - link "新帖" [ref=e124] [cursor=pointer]:
+              - /url: ""
+            - link "热帖" [ref=e125] [cursor=pointer]:
+              - /url: ""
+          - generic [ref=e127]:
+            - textbox "搜索该股票相关信息" [ref=e128]
+            - generic [ref=e129]: 
+        - generic [ref=e130]:
+          - article [ref=e131]:
+            - link [ref=e132] [cursor=pointer]:
+              - /url: /6882651266
+              - img [ref=e133]
+            - generic [ref=e134]:
+              - generic [ref=e136]:
+                - link "章鱼哥的夏天666" [ref=e137] [cursor=pointer]:
+                  - /url: /6882651266
+                - link "2小时前· 来自iPhone" [ref=e138] [cursor=pointer]:
+                  - /url: /6882651266/388224386
+              - generic [ref=e139]:
+                - generic [ref=e141]:
+                  - generic [ref=e142]:
+                    - text: 回复
+                    - link "@二哥的财富江湖" [ref=e143] [cursor=pointer]:
+                      - /url: https://xueqiu.com/n/二哥的财富江湖
+                    - text: ": 你去看看中证2000都230倍市盈率了，这可是2000只股票，你用脑袋好好想想可能整体中位数是31倍吗，中证1000都57倍了//"
+                    - link "@二哥的财富江湖" [ref=e144] [cursor=pointer]:
+                      - /url: https://xueqiu.com/n/二哥的财富江湖
+                    - text: :回复
+                    - link "@汤诗语" [ref=e145] [cursor=pointer]:
+                      - /url: https://xueqiu.com/n/汤诗语
+                    - text: :我查询了 wind 金融终端，楼主那个图有误，还不能质疑？？？
+                    - text: 您动动小手，按照市盈率排序，无论你用静态还是 ttm，中位数...
+                  - link "展开" [ref=e146] [cursor=pointer]:
+                    - /url: ""
+                - blockquote [ref=e147] [cursor=pointer]:
+                  - link "@汤诗语 荣誉认证 身份认证 ：" [ref=e149]:
+                    - /url: /shiyutang
+                    - generic [ref=e150]: "@汤诗语"
+                    - img "荣誉认证" [ref=e151]
+                    - img "身份认证" [ref=e152]
+                    - generic [ref=e153]: ：
+                  - generic [ref=e155]:
+                    - text: 截至上周五（20260508）全体A股市盈率中位数突破89倍。按这涨速，搞不好本周我们就能见证市盈率中位数破百的历史性成就。
+                    - link "展开" [ref=e156]:
+                      - /url: ""
+                  - img [ref=e158]
+                  - generic [ref=e159]:
+                    - text: 7小时前 · 转发 23
+                    - link "· 讨论 227" [ref=e160]:
+                      - /url: /5519392453/388160452#comment
+                    - text: · 赞 283
+              - generic [ref=e161]:
+                - link " 转发" [ref=e162] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e163]: 
+                  - generic [ref=e164]: 转发
+                - link " 讨论" [ref=e165] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e166]: 
+                  - generic [ref=e167]: 讨论
+                - link " 赞" [ref=e168] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e169]: 
+                  - generic [ref=e170]: 赞
+                - link " 收藏" [ref=e171] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e172]: 
+                  - generic [ref=e173]: 收藏
+          - article [ref=e174]:
+            - link [ref=e175] [cursor=pointer]:
+              - /url: /6405484791
+              - img [ref=e176]
+            - generic [ref=e177]:
+              - generic [ref=e179]:
+                - link "科技股爱好者" [ref=e180] [cursor=pointer]:
+                  - /url: /6405484791
+                - link "7小时前· 来自雪球" [ref=e181] [cursor=pointer]:
+                  - /url: /6405484791/388172596
+              - generic [ref=e185]:
+                - link "$中证2000(CSI932000)$" [ref=e186] [cursor=pointer]:
+                  - /url: https://xueqiu.com/S/CSI932000
+                - text: 核心资产的牛市！买入就是躺赚！
+              - generic [ref=e187]:
+                - link " 转发" [ref=e188] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e189]: 
+                  - generic [ref=e190]: 转发
+                - link " 讨论" [ref=e191] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e192]: 
+                  - generic [ref=e193]: 讨论
+                - link " 赞" [ref=e194] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e195]: 
+                  - generic [ref=e196]: 赞
+                - link " 收藏" [ref=e197] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e198]: 
+                  - generic [ref=e199]: 收藏
+          - article [ref=e200]:
+            - link [ref=e201] [cursor=pointer]:
+              - /url: /5337320774
+              - img [ref=e202]
+            - generic [ref=e203]:
+              - generic [ref=e205]:
+                - link "A市在逃投资者" [ref=e206] [cursor=pointer]:
+                  - /url: /5337320774
+                - link "10小时前· 来自雪球" [ref=e207] [cursor=pointer]:
+                  - /url: /5337320774/388130946
+              - generic [ref=e209] [cursor=pointer]:
+                - heading "专栏丨 换个角度看市场，衍生品即将被激活。" [level=3] [ref=e210]:
+                  - strong [ref=e211]: 专栏丨
+                  - text: 换个角度看市场，衍生品即将被激活。
+                - generic [ref=e212]: A股至五一节后，半导体高歌猛进，同样，部分细分指数也被带入了多头突破的形态当中，最具代表性的就是中证1000和中证2000指数，那既然进入到了新一轮的多头形态当中，接下来在技术上去看它的阻力位的话，中证2000的下一个阻力位，恰恰是2015年的那个高点区域，注意是区域，不是某个点，而中证1000...
+              - generic [ref=e213]:
+                - link " 转发" [ref=e214] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e215]: 
+                  - generic [ref=e216]: 转发
+                - link " 讨论" [ref=e217] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e218]: 
+                  - generic [ref=e219]: 讨论
+                - link " 赞" [ref=e220] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e221]: 
+                  - generic [ref=e222]: 赞
+                - link " 收藏" [ref=e223] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e224]: 
+                  - generic [ref=e225]: 收藏
+          - article [ref=e226]:
+            - link [ref=e227] [cursor=pointer]:
+              - /url: /3783370694
+              - img [ref=e228]
+            - generic [ref=e229]:
+              - generic [ref=e231]:
+                - link "马里乌波尔" [ref=e232] [cursor=pointer]:
+                  - /url: /3783370694
+                - link "10小时前· 来自Android" [ref=e233] [cursor=pointer]:
+                  - /url: /3783370694/388121990
+              - generic [ref=e237]:
+                - link "$中证2000(CSI932000)$" [ref=e238] [cursor=pointer]:
+                  - /url: https://xueqiu.com/S/CSI932000
+                - text: 还有谁
+                - img "[祝涨]" [ref=e239]
+                - img "[祝涨]" [ref=e240]
+                - img "[祝涨]" [ref=e241]
+                - text: 大牛市
+              - generic [ref=e242]:
+                - link " 转发" [ref=e243] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e244]: 
+                  - generic [ref=e245]: 转发
+                - link " 3" [ref=e246] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e247]: 
+                  - generic [ref=e248]: "3"
+                - link " 赞" [ref=e249] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e250]: 
+                  - generic [ref=e251]: 赞
+                - link " 收藏" [ref=e252] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e253]: 
+                  - generic [ref=e254]: 收藏
+          - article [ref=e255]:
+            - link [ref=e256] [cursor=pointer]:
+              - /url: /6405484791
+              - img [ref=e257]
+            - generic [ref=e258]:
+              - generic [ref=e260]:
+                - link "科技股爱好者" [ref=e261] [cursor=pointer]:
+                  - /url: /6405484791
+                - link "10小时前· 来自Android" [ref=e262] [cursor=pointer]:
+                  - /url: /6405484791/388116869
+              - generic [ref=e266]:
+                - link "$中证2000(CSI932000)$" [ref=e267] [cursor=pointer]:
+                  - /url: https://xueqiu.com/S/CSI932000
+                - text: 爽翻了！向上空间已经彻底被打开！
+              - generic [ref=e268]:
+                - link " 转发" [ref=e269] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e270]: 
+                  - generic [ref=e271]: 转发
+                - link " 讨论" [ref=e272] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e273]: 
+                  - generic [ref=e274]: 讨论
+                - link " 赞" [ref=e275] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e276]: 
+                  - generic [ref=e277]: 赞
+                - link " 收藏" [ref=e278] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e279]: 
+                  - generic [ref=e280]: 收藏
+          - article [ref=e281]:
+            - link [ref=e282] [cursor=pointer]:
+              - /url: /manniutouzi
+              - img [ref=e283]
+            - generic [ref=e284]:
+              - generic [ref=e286]:
+                - link "胡博士2020" [ref=e287] [cursor=pointer]:
+                  - /url: /manniutouzi
+                - img "荣誉认证" [ref=e288]
+                - link "10小时前· 来自Android" [ref=e289] [cursor=pointer]:
+                  - /url: /9334608303/388116545
+              - generic [ref=e293]:
+                - text: 成长幻觉完爆价值常识，现阶段市场只认想象空间不认真金白银。226倍市盈率的中证2000，连续3年业绩负增长，股价又继续新高。十多倍出头的低估值高股息的老登继续新低，就问你服不服？
+                - link "$上证指数(SH000001)$" [ref=e294] [cursor=pointer]:
+                  - /url: https://xueqiu.com/S/SH000001
+                - link "$恒生指数(HKHSI)$" [ref=e295] [cursor=pointer]:
+                  - /url: https://xueqiu.com/S/HKHSI
+              - generic [ref=e296]:
+                - link " 转发" [ref=e297] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e298]: 
+                  - generic [ref=e299]: 转发
+                - link " 16" [ref=e300] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e301]: 
+                  - generic [ref=e302]: "16"
+                - link " 23" [ref=e303] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e304]: 
+                  - generic [ref=e305]: "23"
+                - link " 收藏" [ref=e306] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e307]: 
+                  - generic [ref=e308]: 收藏
+          - article [ref=e309]:
+            - link [ref=e310] [cursor=pointer]:
+              - /url: /6045923137
+              - img [ref=e311]
+            - generic [ref=e312]:
+              - generic [ref=e314]:
+                - link "纯情小火鸡_" [ref=e315] [cursor=pointer]:
+                  - /url: /6045923137
+                - link "12小时前· 来自Android" [ref=e316] [cursor=pointer]:
+                  - /url: /6045923137/388080878
+              - generic [ref=e317]:
+                - generic [ref=e319]: 你不是说中证2000熊市了吗
+                - blockquote [ref=e320] [cursor=pointer]:
+                  - link "@metalslime ：" [ref=e322]:
+                    - /url: /2292705444
+                    - generic [ref=e323]: "@metalslime"
+                    - generic [ref=e324]: ：
+                  - generic [ref=e326]: 说实话都跌了一点点之后我感觉光跟国产区比锂矿更适合抄底啊。
+                  - generic [ref=e327]:
+                    - text: 12小时前
+                    - link "· 讨论 107" [ref=e328]:
+                      - /url: /2292705444/388070180#comment
+                    - text: · 赞 359
+              - generic [ref=e329]:
+                - link " 转发" [ref=e330] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e331]: 
+                  - generic [ref=e332]: 转发
+                - link " 3" [ref=e333] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e334]: 
+                  - generic [ref=e335]: "3"
+                - link " 6" [ref=e336] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e337]: 
+                  - generic [ref=e338]: "6"
+                - link " 收藏" [ref=e339] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e340]: 
+                  - generic [ref=e341]: 收藏
+          - article [ref=e342]:
+            - link [ref=e343] [cursor=pointer]:
+              - /url: /6405484791
+              - img [ref=e344]
+            - generic [ref=e345]:
+              - generic [ref=e347]:
+                - link "科技股爱好者" [ref=e348] [cursor=pointer]:
+                  - /url: /6405484791
+                - link "13小时前· 来自Android" [ref=e349] [cursor=pointer]:
+                  - /url: /6405484791/388067834
+              - generic [ref=e353]:
+                - link "$中证2000(CSI932000)$" [ref=e354] [cursor=pointer]:
+                  - /url: https://xueqiu.com/S/CSI932000
+                - text: 今天继续新高！科技叙事重构资本市场底色！yeah!
+              - generic [ref=e355]:
+                - link " 转发" [ref=e356] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e357]: 
+                  - generic [ref=e358]: 转发
+                - link " 讨论" [ref=e359] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e360]: 
+                  - generic [ref=e361]: 讨论
+                - link " 赞" [ref=e362] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e363]: 
+                  - generic [ref=e364]: 赞
+                - link " 收藏" [ref=e365] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e366]: 
+                  - generic [ref=e367]: 收藏
+          - article [ref=e368]:
+            - link [ref=e369] [cursor=pointer]:
+              - /url: /3616204477
+              - img [ref=e370]
+            - generic [ref=e371]:
+              - generic [ref=e373]:
+                - link "最后遇到你" [ref=e374] [cursor=pointer]:
+                  - /url: /3616204477
+                - link "修改于10小时前· 来自Android" [ref=e375] [cursor=pointer]:
+                  - /url: /3616204477/388052560
+              - generic [ref=e378]:
+                - generic [ref=e379]:
+                  - link "$银河战舰(ZH009564)$" [ref=e380] [cursor=pointer]:
+                    - /url: https://xueqiu.com/P/ZH009564
+                  - text: 【即将吹响集结号】
+                  - text: 代表科技股的科创50，代表小盘成长股的中证2000皆处于历史高位。
+                  - text: 科创50最近三周，份额减少了85.6亿份。
+                  - text: 2025 年到现在，科技股大股东，已经净减持314亿。
+                  - text: 北向资金最近10个交易日，净卖出24亿。
+                  - text: 与此同时，两融余额突破2.67万亿...
+                - link "展开" [ref=e381] [cursor=pointer]:
+                  - /url: ""
+                - blockquote [ref=e382]:
+                  - list [ref=e384]:
+                    - listitem [ref=e385]:
+                      - link [ref=e386]:
+                        - /url: javascript:;
+                        - img [ref=e387]
+                    - listitem [ref=e388]:
+                      - link [ref=e389]:
+                        - /url: javascript:;
+                        - img [ref=e390]
+                    - listitem [ref=e391]:
+                      - link [ref=e392]:
+                        - /url: javascript:;
+                        - img [ref=e393]
+                    - listitem [ref=e394]:
+                      - link [ref=e395]:
+                        - /url: javascript:;
+                        - img [ref=e396]
+              - generic [ref=e397]:
+                - link " 转发" [ref=e398] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e399]: 
+                  - generic [ref=e400]: 转发
+                - link " 8" [ref=e401] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e402]: 
+                  - generic [ref=e403]: "8"
+                - link " 2" [ref=e404] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e405]: 
+                  - generic [ref=e406]: "2"
+                - link " 收藏" [ref=e407] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e408]: 
+                  - generic [ref=e409]: 收藏
+          - article [ref=e410]:
+            - link [ref=e411] [cursor=pointer]:
+              - /url: /wycps
+              - img [ref=e412]
+            - generic [ref=e413]:
+              - generic [ref=e415]:
+                - link "无忧操盘手" [ref=e416] [cursor=pointer]:
+                  - /url: /wycps
+                - link "昨天 22:33· 来自雪球" [ref=e417] [cursor=pointer]:
+                  - /url: /7554067130/388048986
+              - generic [ref=e419] [cursor=pointer]:
+                - heading "专栏丨 牛来，速归，沪深300指数难道还要再涨1000点？当年抱团白酒的那批资金，这次又在光通信会师了" [level=3] [ref=e420]:
+                  - strong [ref=e421]: 专栏丨
+                  - text: 牛来，速归，沪深300指数难道还要再涨1000点？当年抱团白酒的那批资金，这次又在光通信会师了
+                - generic [ref=e423]:
+                  - text: 无忧操盘手
+                  - text: 嗨，大家好，欢迎来到无忧操盘手。
+                  - text: 股市如同大海，时而风平浪静，时而波涛汹涌，而我们要学会在风浪中前行，在波动中寻找平衡，一起追逐财富自由之路。
+                  - text: 周末先交代一下指数的问题，我们还是以沪深300指数为例，目前指数在周线级别上仍然是发散向上的趋势，尤其是最近两周由...
+                - img [ref=e426]
+              - generic [ref=e427]:
+                - link " 转发" [ref=e428] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e429]: 
+                  - generic [ref=e430]: 转发
+                - link " 讨论" [ref=e431] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e432]: 
+                  - generic [ref=e433]: 讨论
+                - link " 赞" [ref=e434] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e435]: 
+                  - generic [ref=e436]: 赞
+                - link " 收藏" [ref=e437] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e438]: 
+                  - generic [ref=e439]: 收藏
+        - generic [ref=e440]:
+          - link "1" [ref=e441] [cursor=pointer]:
+            - /url: ""
+          - link "2" [ref=e442] [cursor=pointer]:
+            - /url: ""
+          - link "3" [ref=e443] [cursor=pointer]:
+            - /url: ""
+          - link "4" [ref=e444] [cursor=pointer]:
+            - /url: ""
+          - link "5" [ref=e445] [cursor=pointer]:
+            - /url: ""
+          - text: ...
+          - link "100" [ref=e446] [cursor=pointer]:
+            - /url: ""
+          - link "下一页" [ref=e447] [cursor=pointer]:
+            - /url: ""
+          - textbox [ref=e448]
+    - generic [ref=e449]:
+      - generic [ref=e450]:
+        - generic [ref=e452]: 24555人关注了该股票
+        - list [ref=e454]:
+          - listitem [ref=e455]:
+            - link [ref=e456] [cursor=pointer]:
+              - /url: /1531695753
+              - img [ref=e457]
+          - listitem [ref=e458]:
+            - link [ref=e459] [cursor=pointer]:
+              - /url: /1257186170
+              - img [ref=e460]
+          - listitem [ref=e461]:
+            - link [ref=e462] [cursor=pointer]:
+              - /url: /7512826318
+              - img [ref=e463]
+          - listitem [ref=e464]:
+            - link [ref=e465] [cursor=pointer]:
+              - /url: /2640346731
+              - img [ref=e466]
+          - listitem [ref=e467]:
+            - link [ref=e468] [cursor=pointer]:
+              - /url: /1693616879
+              - img [ref=e469]
+          - listitem [ref=e470]:
+            - link [ref=e471] [cursor=pointer]:
+              - /url: /6626904403
+              - img [ref=e472]
+          - listitem [ref=e473]:
+            - link [ref=e474] [cursor=pointer]:
+              - /url: /9254636105
+              - img [ref=e475]
+          - listitem [ref=e476]:
+            - link [ref=e477] [cursor=pointer]:
+              - /url: /8889608826
+              - img [ref=e478]
+          - listitem [ref=e479]:
+            - link [ref=e480] [cursor=pointer]:
+              - /url: /4258888410
+              - img [ref=e481]
+          - listitem [ref=e482]:
+            - link [ref=e483] [cursor=pointer]:
+              - /url: /2719583492
+              - img [ref=e484]
+          - listitem [ref=e485]:
+            - link [ref=e486] [cursor=pointer]:
+              - /url: /9253814206
+              - img [ref=e487]
+          - listitem [ref=e488]:
+            - link [ref=e489] [cursor=pointer]:
+              - /url: /6282128818
+              - img [ref=e490]
+          - listitem [ref=e491]:
+            - link [ref=e492] [cursor=pointer]:
+              - /url: /9894687677
+              - img [ref=e493]
+          - listitem [ref=e494]:
+            - link [ref=e495] [cursor=pointer]:
+              - /url: /4081114144
+              - img [ref=e496]
+      - generic [ref=e497]:
+        - generic [ref=e499]: 相关股票
+        - list [ref=e501]:
+          - generic [ref=e502]:
+            - generic [ref=e503]:
+              - link "美光科技" [ref=e504] [cursor=pointer]:
+                - /url: /S/MU
+              - generic [ref=e505]: MU
+            - generic [ref=e506]:
+              - generic [ref=e507]: "798.97"
+              - generic [ref=e508]: +6.98%
+          - generic [ref=e509]:
+            - generic [ref=e510]:
+              - link "英特尔" [ref=e511] [cursor=pointer]:
+                - /url: /S/INTC
+              - generic [ref=e512]: INTC
+            - generic [ref=e513]:
+              - generic [ref=e514]: "128.54"
+              - generic [ref=e515]: +2.90%
+          - generic [ref=e516]:
+            - generic [ref=e517]:
+              - link "东山精密" [ref=e518] [cursor=pointer]:
+                - /url: /S/SZ002384
+              - generic [ref=e519]: SZ002384
+            - generic [ref=e520]:
+              - generic [ref=e521]: "218.30"
+              - generic [ref=e522]: +3.27%
+          - generic [ref=e523]:
+            - generic [ref=e524]:
+              - link "胜宏科技" [ref=e525] [cursor=pointer]:
+                - /url: /S/SZ300476
+              - generic [ref=e526]: SZ300476
+            - generic [ref=e527]:
+              - generic [ref=e528]: "378.24"
+              - generic [ref=e529]: +5.46%
+  - contentinfo [ref=e530]:
+    - generic [ref=e531]:
+      - generic [ref=e532]:
+        - link "微信" [ref=e533] [cursor=pointer]:
+          - /url: javascript:;
+          - img "微信" [ref=e534]
+        - link "微博" [ref=e535] [cursor=pointer]:
+          - /url: https://weibo.com/xueqiucom
+          - img "微博" [ref=e536]
+        - link "邮箱" [ref=e537] [cursor=pointer]:
+          - /url: mailto:snowball@xueqiu.com
+          - img "邮箱" [ref=e538]
+      - generic [ref=e539]:
+        - link "A股开户｜" [ref=e540] [cursor=pointer]:
+          - /url: https://broker.xueqiu.com/open/pingan
+        - link "雪球基金｜" [ref=e541] [cursor=pointer]:
+          - /url: https://danjuanfunds.com/
+        - link "投资者教育｜" [ref=e542] [cursor=pointer]:
+          - /url: https://xueqiu.com/edu/invest-edu
+        - link "风险提示" [ref=e543] [cursor=pointer]:
+          - /url: https://xueqiu.com/about/faq#6_0
+      - generic [ref=e544]: 风险提示：雪球里任何用户或者嘉宾的发言，都有其特定立场，投资决策需要建立在独立思考之上
+      - generic [ref=e545]:
+        - generic [ref=e546]:
+          - text: 其他建议反馈欢迎点击
+          - link "#我给雪球提建议#" [ref=e548] [cursor=pointer]:
+            - /url: https://xueqiu.com/hashtag/I-aIkee7membqueQg-aPkOW7uuiuriM=
+          - text: 如受到欺诈信息骚扰请至
+          - link "#防诈骗举报专区#" [ref=e550] [cursor=pointer]:
+            - /url: https://xueqiu.com/hashtag/I-mYsuiviOmql-S4vuaKpeS4k-WMuiM=
+        - generic [ref=e551]:
+          - text: 互联网违法和不良信息投诉：01061840634 / tousu@xueqiu.com
+          - generic [ref=e552]: 举报中心
+          - link "侵权投诉指引" [ref=e553] [cursor=pointer]:
+            - /url: https://xueqiu.com/law/tortreport
+          - link "雪球服务协议" [ref=e554] [cursor=pointer]:
+            - /url: https://xueqiu.com/about/terms
+          - link "雪球隐私政策" [ref=e555] [cursor=pointer]:
+            - /url: https://xueqiu.com/law/privacy
+          - text: © 2026 XUEQIU.COM 北京雪球信息科技有限公司
+          - link "京公网安备 11010502040379号" [ref=e556] [cursor=pointer]:
+            - /url: https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010502040379
+          - link "京ICP证100666号" [ref=e557] [cursor=pointer]:
+            - /url: https://xqdoc.imedao.com/198bc1b4fb41d6523feaace4.jpg
+          - link "京ICP备10040543" [ref=e558] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - link "京金信备〔2022〕3号" [ref=e559] [cursor=pointer]:
+            - /url: https://fisbaobei.ifcert.cn/Home/homeIindex
+          - link "营业执照" [ref=e560] [cursor=pointer]:
+            - /url: https://xqimg.imedao.com/1798dc30dead0453fd6075d8.png
+          - generic [ref=e561]:
+            - link "证券业协会会员单位（代码817027）" [ref=e562] [cursor=pointer]:
+              - /url: https://xqimg.imedao.com/14d52aefd15e8f3fc0ce1fbd.png
+            - 'link "广播电视节目制作经营许可证: (京)字第08638号" [ref=e563] [cursor=pointer]':
+              - /url: https://xqdoc.imedao.com/198c1a776442061d3fe4efd5.pdf
+            - link "出版物经营许可证" [ref=e564] [cursor=pointer]:
+              - /url: https://xqimg.imedao.com/181b337b7742caf83fee6640.png
+          - link "人工智能服务登记编号：Beijing-XueQiuHuiJian-2S0033" [ref=e566]:
+            - /url: javascript:;
+      - generic [ref=e567]:
+        - link "常见问题｜" [ref=e568] [cursor=pointer]:
+          - /url: https://xueqiu.com/about/faq
+        - link "加入我们｜" [ref=e569] [cursor=pointer]:
+          - /url: https://xueqiu.com/about/jobs
+        - link "关于雪球" [ref=e570] [cursor=pointer]:
+          - /url: https://xueqiu.com/about/what-is-xueqiu
+  - generic [ref=e574]:
+    - link "跳过" [ref=e575] [cursor=pointer]:
+      - /url: ""
+    - generic [ref=e578]:
+      - generic [ref=e579]:
+        - generic [ref=e580]:
+          - link "验证码登录" [ref=e581] [cursor=pointer]:
+            - /url: ""
+          - link "账号密码登录" [ref=e582] [cursor=pointer]:
+            - /url: ""
+          - link "二维码登录" [ref=e583] [cursor=pointer]:
+            - /url: ""
+        - generic [ref=e588]:
+          - generic [ref=e589]:
+            - generic [ref=e590]:
+              - generic [ref=e591] [cursor=pointer]: "+86"
+              - combobox [ref=e592] [cursor=pointer]:
+                - option "中国 +86" [selected]
+                - option "美国 +1"
+                - option "加拿大 +1"
+                - option "中国香港 +852"
+                - option "新加坡 +65"
+                - option "澳大利亚 +61"
+                - option "中国台湾 +886"
+                - option "英国 +44"
+                - option "日本 +81"
+                - option "中国澳门 +853"
+                - option "马来西亚 +60"
+                - option "德国 +49"
+                - option "法国 +33"
+                - option "韩国 +82"
+                - option "新西兰 +64"
+                - option "意大利 +39"
+                - option "泰国 +66"
+                - option "阿拉伯联合酋长国 +971"
+                - option "西班牙 +34"
+                - option "俄罗斯 +7"
+                - option "瑞典 +46"
+                - option "荷兰 +31"
+                - option "印度尼西亚 +62"
+                - option "菲律宾 +63"
+                - option "爱尔兰 +353"
+                - option "越南 +84"
+                - option "沙特阿拉伯 +966"
+                - option "柬埔寨 +855"
+                - option "尼日利亚 +234"
+                - option "安哥拉 +244"
+                - option "瑞士 +41"
+                - option "肯尼亚 +254"
+                - option "墨西哥 +52"
+                - option "南非 +27"
+                - option "委内瑞拉 +58"
+                - option "坦桑尼亚 +255"
+                - option "巴基斯坦 +92"
+                - option "挪威 +47"
+                - option "比利时 +32"
+                - option "巴西 +55"
+                - option "葡萄牙 +351"
+                - option "乌克兰 +380"
+                - option "阿曼 +968"
+                - option "芬兰 +358"
+                - option "埃及 +20"
+                - option "白俄罗斯 +375"
+                - option "印度 +91"
+                - option "科威特 +965"
+                - option "斯里兰卡 +94"
+                - option "埃塞俄比亚 +251"
+                - option "土耳其 +90"
+                - option "赞比亚 +260"
+                - option "刚果民主共和国 +243"
+                - option "罗马尼亚 +40"
+                - option "博茨瓦纳 +267"
+                - option "丹麦 +45"
+                - option "以色列 +972"
+                - option "塔吉克斯坦 +992"
+                - option "巴拿马 +507"
+                - option "卡塔尔 +974"
+                - option "匈牙利 +36"
+                - option "孟加拉国 +880"
+                - option "莫桑比克 +258"
+                - option "阿尔及利亚 +213"
+                - option "喀麦隆 +237"
+                - option "圣马力诺 +223"
+                - option "伊朗 +98"
+                - option "塞尔维亚 +381"
+                - option "苏丹 +249"
+                - option "斯洛伐克 +421"
+                - option "莱索托 +266"
+                - option "加纳 +233"
+                - option "保加利亚 +359"
+                - option "哥伦比亚 +57"
+                - option "阿塞拜疆 +994"
+                - option "纳米比亚 +264"
+                - option "奥地利 +43"
+                - option "西撒哈拉 +212"
+                - option "蒙古 +976"
+                - option "刚果 +242"
+                - option "波兰 +48"
+                - option "尼日尔 +227"
+                - option "卢森堡 +352"
+                - option "吉尔吉斯斯坦 +996"
+                - option "卢旺达 +250"
+                - option "乍得 +235"
+                - option "苏里南 +597"
+                - option "尼泊尔 +977"
+                - option "约旦 +962"
+                - option "多哥 +228"
+                - option "特里尼达及多巴哥 +1868"
+                - option "阿根廷 +54"
+                - option "马达加斯加 +261"
+                - option "危地马拉 +502"
+                - option "伊拉克 +964"
+                - option "利比里亚 +231"
+                - option "牙买加 +1876"
+                - option "赤道几内亚 +240"
+                - option "几内亚 +224"
+                - option "马约特 +262"
+                - option "希腊 +30"
+                - option "乌干达 +256"
+                - option "阿富汗 +93"
+                - option "加蓬 +241"
+                - option "马其顿 +389"
+                - option "科特迪瓦 +225"
+                - option "秘鲁 +51"
+                - option "关岛 +1671"
+            - textbox "请输入手机号" [ref=e593]
+          - generic [ref=e594]:
+            - textbox "请输入验证码" [ref=e595]
+            - link "发送验证码" [ref=e597]:
+              - /url: ""
+      - generic [ref=e598]:
+        - generic [ref=e599]:
+          - generic [ref=e600]:
+            - checkbox "下次自动登录" [checked] [ref=e601]
+            - text: 下次自动登录
+          - link "邮箱验证码登录" [ref=e603] [cursor=pointer]:
+            - /url: ""
+        - generic [ref=e604] [cursor=pointer]: 登 录
+        - generic [ref=e606]:
+          - generic [ref=e607] [cursor=pointer]: 
+          - generic [ref=e608]: 阅读并同意
+          - link "服务协议、" [ref=e609] [cursor=pointer]:
+            - /url: /about/terms
+          - link "隐私政策" [ref=e610] [cursor=pointer]:
+            - /url: /law/privacy
+        - generic [ref=e611]:
+          - link "" [ref=e612] [cursor=pointer]:
+            - /url: ""
+            - generic [ref=e613]: 
+          - emphasis [ref=e614] [cursor=pointer]: 微信登录
+  - generic [ref=e616]:
+    - img [ref=e617]
+    - link "" [ref=e618] [cursor=pointer]:
+      - /url: ""
+    - generic [ref=e620] [cursor=pointer]: 立即登录/注册

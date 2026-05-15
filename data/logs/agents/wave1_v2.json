@@ -1,0 +1,14 @@
+{
+    "sector":  {
+                   "err":  "data/logs/agents/sector_2026-05-11.err",
+                   "pid":  29224,
+                   "log":  "data/logs/agents/sector_2026-05-11.log"
+               },
+    "start":  "20:11:58",
+    "macro":  {
+                  "err":  "data/logs/agents/macro_2026-05-11.err",
+                  "pid":  22312,
+                  "log":  "data/logs/agents/macro_2026-05-11.log"
+              },
+    "wave":  1
+}

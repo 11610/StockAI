@@ -1,0 +1,15 @@
+{
+  "data": {
+    "sealed_zt_count": 58,
+    "sealed_dt_count": 7,
+    "trade_date": "2026-05-12"
+  },
+  "meta": {
+    "source": "eastmoney_topic_pool",
+    "is_realtime": false,
+    "fetched_at": "2026-05-12T16:43:00.093684",
+    "run_id": "macro_analyst_164300_e8a3",
+    "task_name": "macro_analyst",
+    "data_hash": "f166d61b8e8a7d98"
+  }
+}

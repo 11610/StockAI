@@ -1,0 +1,69 @@
+[     126ms] [INFO] sse connect error: //58.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-7&secid=1.688017&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/concept.js:0
+[     495ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1005ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1009ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1024ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=688017&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778347953060_cbb56a9efoo @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1150ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1152ms] [LOG] tempData {data: Array(18), stockbar_code: 688017, view_more_url: http://guba.eastmoney.com/list,688017.html, view_more_url_f: http://guba.eastmoney.com/list,688017,f.html, view_more_ba_name: 绿的谐波} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1152ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1156ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1157ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1157ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1158ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1158ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1159ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1159ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1160ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1160ms] [LOG] post_title:两台Figure AI人形机器人大秀新技能：不到 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:我赚钱了见好就收周一开盘我就清仓 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:机器关节在开派对？绿的谐波靠"具身智能"一年狂赚 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:三部门联合印发《智能体规范应用与创新发展实施意见 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:埋伏一个月，终于等到大阳。 reply:10 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:7.5万亿“终极蓝海”！中国机器人赛道或复刻“电 reply:522 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:周五卖了，买入601696，周一来看是不是操作错 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:怎么样，我说这是好股吧！快创新高了，具身智能除了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1161ms] [LOG] post_title:好文分享。 reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:全球人形机器人出货量排名第一 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:绿的谐波止盈止损建议现价262.99元以上为技术 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:机器人真正具有投资价值的还是绿的谐波，他是唯一不 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:机器人赛道你上车了吗？ reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:绿的谐波下周逢调整建议低吸，但不要一单子就满仓赌 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:今天转爽文！ reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:对标绿的谐波估值：昊志机电ABB+蓝箭加持，3个 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:减速器爆发投资逻辑是什么？相关概念股一网打尽 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1162ms] [LOG] post_title:周末复盘绿的谐波：周五回顾与下周一展望周五回顾： reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  721289ms] [INFO] sse connect error: //50.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=1.688017&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/kcb.js:0
+[  721289ms] [INFO] sse connect error: //50.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f301,f60,f170,f152,f177,f111,f46,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f748,f747,f803&mpi=1000&invt=2&fltt=1&secid=1.688017&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/kcb.js:0
+[  721521ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[  722013ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722016ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722072ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=688017&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778348674108_k5e2xey2iz @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722150ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722151ms] [LOG] tempData {data: Array(18), stockbar_code: 688017, view_more_url: http://guba.eastmoney.com/list,688017.html, view_more_url_f: http://guba.eastmoney.com/list,688017,f.html, view_more_ba_name: 绿的谐波} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722152ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722154ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722155ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722155ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722155ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722156ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722156ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722156ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722157ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722157ms] [LOG] post_title:两台Figure AI人形机器人大秀新技能：不到 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722157ms] [LOG] post_title:我赚钱了见好就收周一开盘我就清仓 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722157ms] [LOG] post_title:机器关节在开派对？绿的谐波靠"具身智能"一年狂赚 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722158ms] [LOG] post_title:三部门联合印发《智能体规范应用与创新发展实施意见 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722158ms] [LOG] post_title:埋伏一个月，终于等到大阳。 reply:10 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722158ms] [LOG] post_title:7.5万亿“终极蓝海”！中国机器人赛道或复刻“电 reply:522 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722158ms] [LOG] post_title:周五卖了，买入601696，周一来看是不是操作错 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722158ms] [LOG] post_title:怎么样，我说这是好股吧！快创新高了，具身智能除了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:好文分享。 reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:全球人形机器人出货量排名第一 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:绿的谐波止盈止损建议现价262.99元以上为技术 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:机器人真正具有投资价值的还是绿的谐波，他是唯一不 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:机器人赛道你上车了吗？ reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:绿的谐波下周逢调整建议低吸，但不要一单子就满仓赌 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:今天转爽文！ reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:对标绿的谐波估值：昊志机电ABB+蓝箭加持，3个 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:减速器爆发投资逻辑是什么？相关概念股一网打尽 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722159ms] [LOG] post_title:周末复盘绿的谐波：周五回顾与下周一展望周五回顾： reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

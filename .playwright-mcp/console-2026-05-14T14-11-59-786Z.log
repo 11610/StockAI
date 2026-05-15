@@ -1,0 +1,33 @@
+[     331ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     558ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     561ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     577ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=601985&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778767920362_9v4k9q0c3u6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1377ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1378ms] [LOG] tempData {data: Array(18), stockbar_code: 601985, view_more_url: http://guba.eastmoney.com/list,601985.html, view_more_url_f: http://guba.eastmoney.com/list,601985,f.html, view_more_ba_name: 中国核电} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1379ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1380ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1380ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1381ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1381ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1381ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1381ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1381ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:新能源发电企业股价普涨，机构关注这些公司！ reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:这又是量化作恶的一天！不限制量化割韭菜就不会有趋 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:明天收不到9.08就完犊子了！趋势一旦走坏就要往 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:唉，缩量下跌，说明920上都是散户在买，大盘上4 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:明天继续发力跌！最好跌停后好加仓。 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:走几步就回踩，你还没法确定是不是就下去了，纯磨人 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:核电到阶段顶了，明后天回调至9.04附近 reply:27 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:股友放心，砸成这样主力自己也是亏损离场的 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:火电、水电、核电：电力股里最容易被误解的三种生意 reply:94 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:能到8.46吗 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:我买入 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:中国核电:中国核电2025年年度股东会会议资料 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:今天吃席去了，没想到真吃席了，利润回吐就是爽阿， reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:被选为砸盘标的吗？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:骨头都不吐，吃相太难看啦！ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1382ms] [LOG] post_title:狼来了吗？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1383ms] [LOG] post_title:大盘涨回来了，可你没涨多少。大盘跌就跟着猛跌 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1383ms] [LOG] post_title:你努力了一星期一天打回原形了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

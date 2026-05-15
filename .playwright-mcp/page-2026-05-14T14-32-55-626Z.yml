@@ -1,0 +1,2753 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "东方财富网" [ref=e7] [cursor=pointer]:
+          - /url: https://www.eastmoney.com/
+          - img "东方财富网" [ref=e8]
+        - link "行情中心" [ref=e10] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+        - generic [ref=e13]:
+          - generic [ref=e14]: 概念版
+          - link "经典版" [ref=e15] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/unify/r/0.300413
+        - generic [ref=e18]:
+          - textbox "输入股票代码、名称、简拼或关键字" [ref=e19]
+          - button "Submit" [ref=e20] [cursor=pointer]
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - link "上证指数 4177.92 -64.65-1.52%" [ref=e25] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - generic [ref=e26]: 上证指数
+              - generic [ref=e27]: "4177.92"
+              - generic [ref=e28]:
+                - generic [ref=e29]: "-64.65"
+                - generic [ref=e30]: "-1.52%"
+            - link [ref=e32] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - img [ref=e33]
+          - generic [ref=e34]:
+            - link "深证成指 15745.74 -344.01-2.14%" [ref=e36] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - generic [ref=e37]: 深证成指
+              - generic [ref=e38]: "15745.74"
+              - generic [ref=e39]:
+                - generic [ref=e40]: "-344.01"
+                - generic [ref=e41]: "-2.14%"
+            - link [ref=e43] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - img [ref=e44]
+          - generic [ref=e45]:
+            - link "创业板指 3951.14 -87.19-2.16%" [ref=e47] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399006
+              - generic [ref=e48]: 创业板指
+              - generic [ref=e49]: "3951.14"
+              - generic [ref=e50]:
+                - generic [ref=e51]: "-87.19"
+                - generic [ref=e52]: "-2.16%"
+            - link [ref=e54] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399006
+              - img [ref=e55]
+          - generic [ref=e56]:
+            - link "北证50 1384.78 -53.68-3.73%" [ref=e58] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.899050
+              - generic [ref=e59]: 北证50
+              - generic [ref=e60]: "1384.78"
+              - generic [ref=e61]:
+                - generic [ref=e62]: "-53.68"
+                - generic [ref=e63]: "-3.73%"
+            - link [ref=e65] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.899050
+              - img [ref=e66]
+          - generic [ref=e67]:
+            - link "数字媒体 6858.68 -342.56-4.76%" [ref=e69] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/90.BK1221
+              - generic [ref=e70]: 数字媒体
+              - generic [ref=e71]: "6858.68"
+              - generic [ref=e72]:
+                - generic [ref=e73]: "-342.56"
+                - generic [ref=e74]: "-4.76%"
+            - link [ref=e76] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/90.BK1221
+              - img [ref=e77]
+        - generic [ref=e78]:
+          - generic "设置行情指数" [ref=e79] [cursor=pointer]
+          - generic "收起" [ref=e80] [cursor=pointer]
+      - generic [ref=e81]:
+        - link "盘口异动" [ref=e83] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/changes/
+        - generic [ref=e85]:
+          - link "14:55:43 同花顺 60日大幅下跌 -5.26%" [ref=e86] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300033.html
+            - text: 14:55:43 同花顺
+            - generic [ref=e87]: 60日大幅下跌 -5.26%
+          - link "14:55:43 新莱应材 有大卖盘 1999手" [ref=e88] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300260.html
+            - text: 14:55:43 新莱应材
+            - generic [ref=e89]: 有大卖盘 1999手
+          - link "14:55:45 山东路桥 60日新低 5.46元" [ref=e90] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000498.html
+            - text: 14:55:45 山东路桥
+            - generic [ref=e91]: 60日新低 5.46元
+          - link "14:55:45 电光科技 有大买盘 3138手" [ref=e92] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz002730.html
+            - text: 14:55:45 电光科技
+            - generic [ref=e93]: 有大买盘 3138手
+          - link "14:55:45 陆家嘴 60日大幅下跌 -3.60%" [ref=e94] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh600663.html
+            - text: 14:55:45 陆家嘴
+            - generic [ref=e95]: 60日大幅下跌 -3.60%
+          - link "14:55:46 锐科激光 有大卖盘 3086手" [ref=e96] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300747.html
+            - text: 14:55:46 锐科激光
+            - generic [ref=e97]: 有大卖盘 3086手
+          - link "14:55:48 万泰生物 60日大幅下跌 -4.62%" [ref=e98] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603392.html
+            - text: 14:55:48 万泰生物
+            - generic [ref=e99]: 60日大幅下跌 -4.62%
+          - link "15:00:00 ST西王 封跌停板 1.64元" [ref=e100] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000639.html
+            - text: 15:00:00 ST西王
+            - generic [ref=e101]: 封跌停板 1.64元
+          - link "15:00:00 正帆科技 打开涨停 46.15元" [ref=e102] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688596.html
+            - text: 15:00:00 正帆科技
+            - generic [ref=e103]: 打开涨停 46.15元
+          - link "15:00:00 长盈通 打开涨停 91.60元" [ref=e104] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688143.html
+            - text: 15:00:00 长盈通
+            - generic [ref=e105]: 打开涨停 91.60元
+          - link "14:55:43 同花顺 60日大幅下跌 -5.26%" [ref=e106] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300033.html
+            - text: 14:55:43 同花顺
+            - generic [ref=e107]: 60日大幅下跌 -5.26%
+          - link "14:55:43 新莱应材 有大卖盘 1999手" [ref=e108] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300260.html
+            - text: 14:55:43 新莱应材
+            - generic [ref=e109]: 有大卖盘 1999手
+          - link "14:55:45 山东路桥 60日新低 5.46元" [ref=e110] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000498.html
+            - text: 14:55:45 山东路桥
+            - generic [ref=e111]: 60日新低 5.46元
+          - link "14:55:45 电光科技 有大买盘 3138手" [ref=e112] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz002730.html
+            - text: 14:55:45 电光科技
+            - generic [ref=e113]: 有大买盘 3138手
+          - link "14:55:45 陆家嘴 60日大幅下跌 -3.60%" [ref=e114] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh600663.html
+            - text: 14:55:45 陆家嘴
+            - generic [ref=e115]: 60日大幅下跌 -3.60%
+          - link "14:55:46 锐科激光 有大卖盘 3086手" [ref=e116] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300747.html
+            - text: 14:55:46 锐科激光
+            - generic [ref=e117]: 有大卖盘 3086手
+          - link "14:55:48 万泰生物 60日大幅下跌 -4.62%" [ref=e118] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603392.html
+            - text: 14:55:48 万泰生物
+            - generic [ref=e119]: 60日大幅下跌 -4.62%
+          - link "15:00:00 ST西王 封跌停板 1.64元" [ref=e120] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000639.html
+            - text: 15:00:00 ST西王
+            - generic [ref=e121]: 封跌停板 1.64元
+          - link "15:00:00 正帆科技 打开涨停 46.15元" [ref=e122] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688596.html
+            - text: 15:00:00 正帆科技
+            - generic [ref=e123]: 打开涨停 46.15元
+          - link "15:00:00 长盈通 打开涨停 91.60元" [ref=e124] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688143.html
+            - text: 15:00:00 长盈通
+            - generic [ref=e125]: 打开涨停 91.60元
+      - generic [ref=e126]:
+        - link "沪深港通" [ref=e128] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/hsgt.html
+        - table [ref=e131]:
+          - rowgroup [ref=e132]:
+            - row "沪股通 收盘当日额度充足 深股通 收盘当日额度充足 港股通(沪) 收盘净买额-56.36亿 港股通(深) 收盘净买额-40.77亿" [ref=e133]:
+              - cell "沪股通 收盘当日额度充足" [ref=e134]:
+                - link "沪股通" [ref=e135] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sh_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e137] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "深股通 收盘当日额度充足" [ref=e138]:
+                - link "深股通" [ref=e139] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sz_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e141] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(沪) 收盘净买额-56.36亿" [ref=e142]:
+                - link "港股通(沪)" [ref=e143] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sh_stocks
+                - text: 收盘
+                - link "净买额" [ref=e145] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "-56.36亿" [ref=e146] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(深) 收盘净买额-40.77亿" [ref=e147]:
+                - link "港股通(深)" [ref=e148] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sz_stocks
+                - text: 收盘
+                - link "净买额" [ref=e150] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "-40.77亿" [ref=e151] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+      - generic [ref=e152]:
+        - link "数据中心" [ref=e154] [cursor=pointer]:
+          - /url: //data.eastmoney.com/center/
+        - generic [ref=e155]:
+          - link "资金流向" [ref=e156] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/
+          - link "主力排名" [ref=e157] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/list.html
+          - link "板块资金" [ref=e158] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bkzj/hy.html
+          - link "个股研报" [ref=e159] [cursor=pointer]:
+            - /url: //data.eastmoney.com/report/
+          - link "新股申购" [ref=e160] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/xg/default.html
+          - link "转债申购" [ref=e161] [cursor=pointer]:
+            - /url: //data.eastmoney.com/kzz/
+          - link "北交所申购" [ref=e162] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/xg/?mkt=bjs
+          - link "AH股比价" [ref=e163] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/center/gridlist.html#ah_comparison
+          - link "年报大全" [ref=e164] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bbsj/
+          - link "融资融券" [ref=e165] [cursor=pointer]:
+            - /url: //data.eastmoney.com/rzrq/
+          - link "龙虎榜" [ref=e166] [cursor=pointer]:
+            - /url: //data.eastmoney.com/stock/lhb.html
+          - link "限售解禁" [ref=e167] [cursor=pointer]:
+            - /url: //data.eastmoney.com/dxf/
+          - link "注册审批" [ref=e168] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/ipo/
+          - link "大宗交易" [ref=e169] [cursor=pointer]:
+            - /url: //data.eastmoney.com/dzjy/
+          - link "估值分析" [ref=e170] [cursor=pointer]:
+            - /url: //data.eastmoney.com/gzfx/
+    - generic [ref=e171]:
+      - link "自选股列表" [ref=e173] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e176]:
+        - generic [ref=e177]: 最近访问：
+        - link "芒果超媒" [ref=e178] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/0.300413
+          - generic [ref=e179]: 芒果超媒
+        - link "上证指数" [ref=e180] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.000001
+          - generic [ref=e181]: 上证指数
+        - link "中国核电" [ref=e182] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.601985
+          - generic [ref=e183]: 中国核电
+        - link "中国平安" [ref=e184] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.601318
+          - generic [ref=e185]: 中国平安
+        - link "长江电力" [ref=e186] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.600900
+          - generic [ref=e187]: 长江电力
+        - link "恒生指数" [ref=e188] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/100.HSI
+          - generic [ref=e189]: 恒生指数
+        - link "中证500" [ref=e190] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.000905
+          - generic [ref=e191]: 中证500
+        - link "沪深300" [ref=e192] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.000300
+          - generic [ref=e193]: 沪深300
+        - link "深证成指" [ref=e194] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/0.399001
+          - generic [ref=e195]: 深证成指
+        - link "创业板指" [ref=e196] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/0.399006
+          - generic [ref=e197]: 创业板指
+    - generic [ref=e198]:
+      - generic [ref=e199]:
+        - generic [ref=e200]:
+          - text: 芒果超媒300413
+          - generic [ref=e202]:
+            - generic [ref=e204]: 更名
+            - link "两融" [ref=e205] [cursor=pointer]:
+              - /url: //data.eastmoney.com/rzrq/detail/300413.html
+            - link "深股通" [ref=e206] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html#sz_hk_board
+            - link "创业板" [ref=e207] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html#gem_board
+          - link "＋加自选" [ref=e208] [cursor=pointer]:
+            - /url: ""
+        - generic [ref=e209]:
+          - generic [ref=e210]: 2026-05-14 15:34:33
+          - generic [ref=e211]: 已收盘
+          - link "模拟交易" [ref=e212] [cursor=pointer]:
+            - /url: "#"
+          - link "实盘交易" [ref=e213] [cursor=pointer]:
+            - /url: https://jy.xzsec.com/Trade/Buy
+      - generic [ref=e214]:
+        - generic [ref=e215]:
+          - generic [ref=e217]: "19.40"
+          - generic [ref=e219]:
+            - generic [ref=e221]: "-0.60"
+            - generic [ref=e223]: "-3.00%"
+        - table [ref=e225]:
+          - rowgroup [ref=e226]:
+            - row "今开 20.13 昨收 20.00 最高价 20.28 最低价 19.39 涨停价 24.00 跌停价 16.00" [ref=e227]:
+              - cell "今开 20.13" [ref=e228]:
+                - generic:
+                  - generic [ref=e229]: 今开
+                  - generic [ref=e231]: "20.13"
+              - cell "昨收 20.00" [ref=e232]:
+                - generic:
+                  - generic [ref=e233]: 昨收
+                  - generic [ref=e235]: "20.00"
+              - cell "最高价 20.28" [ref=e236]:
+                - generic:
+                  - generic [ref=e237]: 最高价
+                  - generic [ref=e239]: "20.28"
+              - cell "最低价 19.39" [ref=e240]:
+                - generic:
+                  - generic [ref=e241]: 最低价
+                  - generic [ref=e243]: "19.39"
+              - cell "涨停价 24.00" [ref=e244]:
+                - generic:
+                  - generic [ref=e245]: 涨停价
+                  - generic [ref=e247]: "24.00"
+              - cell "跌停价 16.00" [ref=e248]:
+                - generic:
+                  - generic [ref=e249]: 跌停价
+                  - generic [ref=e251]: "16.00"
+            - row "换手率 1.77% 量比 1.13 成交量 18.05万 成交额 3.546亿 动态市盈率 45.51 市净率 1.54" [ref=e252]:
+              - cell "换手率 1.77%" [ref=e253]:
+                - generic:
+                  - generic [ref=e254]: 换手率
+                  - generic [ref=e256]: 1.77%
+              - cell "量比 1.13" [ref=e257]:
+                - generic:
+                  - generic [ref=e258]: 量比
+                  - generic [ref=e260]: "1.13"
+              - cell "成交量 18.05万" [ref=e261]:
+                - generic:
+                  - generic [ref=e262]: 成交量
+                  - generic [ref=e264]: 18.05万
+              - cell "成交额 3.546亿" [ref=e265]:
+                - generic:
+                  - generic [ref=e266]: 成交额
+                  - generic [ref=e268]: 3.546亿
+              - cell "动态市盈率 45.51" [ref=e269]:
+                - generic:
+                  - generic [ref=e270]: 动态市盈率
+                  - generic [ref=e272]: "45.51"
+              - cell "市净率 1.54" [ref=e273]:
+                - generic:
+                  - generic [ref=e274]: 市净率
+                  - generic [ref=e276]: "1.54"
+            - row "总市值 362.9亿 流通市值 198.2亿 是否注册制 否 协议控制架构 否 是否盈利 是 设置行情数据" [ref=e277]:
+              - cell "总市值 362.9亿" [ref=e278]:
+                - generic:
+                  - generic [ref=e279]: 总市值
+                  - generic [ref=e281]: 362.9亿
+              - cell "流通市值 198.2亿" [ref=e282]:
+                - generic:
+                  - generic [ref=e283]: 流通市值
+                  - generic [ref=e285]: 198.2亿
+              - cell "是否注册制 否" [ref=e286]:
+                - generic:
+                  - generic [ref=e287]: 是否注册制
+                  - generic [ref=e288]: 否
+              - cell "协议控制架构 否" [ref=e289]:
+                - generic:
+                  - generic [ref=e290]: 协议控制架构
+                  - generic [ref=e291]: 否
+              - cell "是否盈利 是" [ref=e292]:
+                - generic:
+                  - generic [ref=e293]: 是否盈利
+                  - generic [ref=e294]: 是
+              - cell "设置行情数据" [ref=e295]:
+                - generic "设置行情数据" [ref=e297] [cursor=pointer]
+        - generic [ref=e298]:
+          - list:
+            - listitem [ref=e299]:
+              - link "操盘必读" [ref=e300] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cpbd
+            - listitem [ref=e301]:
+              - link "公司概况" [ref=e302] [cursor=pointer]:
+                - /url: "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgk\t"
+            - listitem [ref=e303]:
+              - link "经营分析" [ref=e304] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/jyfx
+            - listitem [ref=e305]:
+              - link "财务分析" [ref=e306] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+            - listitem [ref=e307]:
+              - link "股东研究" [ref=e308] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gdyj
+            - listitem [ref=e309]:
+              - link "核心题材" [ref=e310] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/hxtc
+            - listitem [ref=e311]:
+              - link "分红融资" [ref=e312] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/fhrz
+            - listitem [ref=e313]:
+              - link "公司大事" [ref=e314] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsds
+            - listitem [ref=e315]:
+              - link "查看更多>" [ref=e316] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cpbd
+    - generic [ref=e317]:
+      - generic [ref=e319]:
+        - link "个股日历":
+          - /url: //data.eastmoney.com/stockcalendar/300413.html
+        - generic [ref=e323]:
+          - generic [ref=e324]:
+            - text: 股东大会：
+            - link "于2026-06-05召开2025年年度股东大会" [ref=e325] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gddh/list/300413.html
+          - generic [ref=e326]:
+            - text: 股东户数：
+            - link "2026年05月09日公布截止2026年04月30日股东户数70438户，比上期增加1815户" [ref=e327] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gdhs/detail/300413.html
+          - generic [ref=e328]:
+            - text: 研报：
+            - link "2026年05月05日发布《2025年报及2026Q1季报点评：业务结构持续优化，内容电商迎来盈利拐点》研报" [ref=e329] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/300413.html
+          - generic [ref=e330]:
+            - text: 研报：
+            - link "2026年04月30日发布《26Q1点评：综艺流量韧性强于长剧，新老管线有望驱动广告上行》研报" [ref=e331] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/300413.html
+          - generic [ref=e332]:
+            - text: 机构调研：
+            - link "2026年04月30日披露公司于2026年04月30日接待1家机构调研" [ref=e333] [cursor=pointer]:
+              - /url: //data.eastmoney.com/jgdy/gsjsdy/300413.html
+          - generic [ref=e334]:
+            - text: 研报：
+            - link "2026年04月29日发布《公司信息更新报告：Q1营收延续增长，看好广告回暖/内容变现强化》研报" [ref=e335] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/300413.html
+          - generic [ref=e336]:
+            - text: 研报：
+            - link "2026年04月28日发布《2025&2026Q1业绩点评：广告持续回暖，关注后续剧综表现》研报" [ref=e337] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/300413.html
+          - generic [ref=e338]:
+            - text: 研报：
+            - link "2026年04月27日发布《公司2025年报点评：打造内容变现闭环，提升国际传播效能》等2条研报" [ref=e339] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/300413.html
+          - generic [ref=e340]:
+            - text: 股东户数：
+            - link "2026年04月25日公布截止2026年03月31日股东户数68623户，比上期增加1232户" [ref=e341] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gdhs/detail/300413.html
+          - generic [ref=e342]:
+            - text: 预约披露日：
+            - link "2025年年报预约2026年04月25日披露" [ref=e343] [cursor=pointer]:
+              - /url: //data.eastmoney.com/bbsj/300413.html
+      - iframe [ref=e348]:
+        - generic [ref=f11e2]:
+          - link [ref=f11e3] [cursor=pointer]:
+            - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=471&cg=98&c=1747&ci=1&or=3841&l=17109&bg=17110&b=19628&u=https%3A%2F%2Fmarketing.dfcfs.com%2Fviews%2Faghdhtml%2Factivity2.html
+            - img [ref=f11e4]
+          - img [ref=f11e6]
+    - generic [ref=e349]:
+      - generic [ref=e351]:
+        - generic [ref=e352]:
+          - list:
+            - listitem [ref=e353] [cursor=pointer]: 盘前
+            - listitem [ref=e354] [cursor=pointer]: 盘后
+            - listitem [ref=e355] [cursor=pointer]: 分时
+            - listitem [ref=e356] [cursor=pointer]: 5日
+            - listitem [ref=e358] [cursor=pointer]: 日K
+            - listitem [ref=e359] [cursor=pointer]: 周K
+            - listitem [ref=e360] [cursor=pointer]: 月K
+            - listitem [ref=e361] [cursor=pointer]: 5分钟
+            - listitem [ref=e362] [cursor=pointer]: 15分钟
+            - listitem [ref=e363] [cursor=pointer]: 30分钟
+            - listitem [ref=e364] [cursor=pointer]: 60分钟
+          - link "全屏" [ref=e366] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e371]:
+          - generic [ref=e373]: 指标
+          - list [ref=e375]:
+            - listitem [ref=e376] [cursor=pointer]: 关闭
+            - listitem [ref=e377] [cursor=pointer]: RSI
+            - listitem [ref=e378] [cursor=pointer]: KDJ
+            - listitem [ref=e379] [cursor=pointer]: MACD
+            - listitem [ref=e380] [cursor=pointer]: WR
+            - listitem [ref=e381] [cursor=pointer]: DMI
+            - listitem [ref=e382] [cursor=pointer]: BIAS
+            - listitem [ref=e383] [cursor=pointer]: OBV
+            - listitem [ref=e384] [cursor=pointer]: CCI
+            - listitem [ref=e385] [cursor=pointer]: ROC
+      - generic [ref=e387]:
+        - generic [ref=e388]:
+          - generic [ref=e389]:
+            - generic [ref=e390]:
+              - text: 委比：
+              - emphasis [ref=e391]:
+                - generic [ref=e392]: "-9.24%"
+            - generic [ref=e393]:
+              - text: 委差：
+              - emphasis [ref=e394]:
+                - generic [ref=e395]: "-392"
+          - table [ref=e397]:
+            - rowgroup [ref=e398]:
+              - row "涨停 24.00 闪电买入" [ref=e399]:
+                - cell "涨停" [ref=e400]
+                - cell "24.00" [ref=e401]:
+                  - generic [ref=e402]: "24.00"
+                - cell "闪电买入" [ref=e403]:
+                  - generic [ref=e404] [cursor=pointer]: 闪电买入
+              - row "卖五 19.44 95" [ref=e405]:
+                - cell "卖五" [ref=e406]
+                - cell "19.44" [ref=e407]:
+                  - generic [ref=e408]: "19.44"
+                - cell [ref=e409]
+                - cell "95" [ref=e411]:
+                  - generic [ref=e412]: "95"
+                - cell [ref=e413]
+              - row "卖四 19.43 130" [ref=e414]:
+                - cell "卖四" [ref=e415]
+                - cell "19.43" [ref=e416]:
+                  - generic [ref=e417]: "19.43"
+                - cell [ref=e418]
+                - cell "130" [ref=e420]:
+                  - generic [ref=e421]: "130"
+                - cell [ref=e422]
+              - row "卖三 19.42 343" [ref=e423]:
+                - cell "卖三" [ref=e424]
+                - cell "19.42" [ref=e425]:
+                  - generic [ref=e426]: "19.42"
+                - cell [ref=e427]
+                - cell "343" [ref=e429]:
+                  - generic [ref=e430]: "343"
+                - cell [ref=e431]
+              - row "卖二 19.41 323" [ref=e432]:
+                - cell "卖二" [ref=e433]
+                - cell "19.41" [ref=e434]:
+                  - generic [ref=e435]: "19.41"
+                - cell [ref=e436]
+                - cell "323" [ref=e438]:
+                  - generic [ref=e439]: "323"
+                - cell [ref=e440]
+              - row "卖一 19.40 1426" [ref=e441]:
+                - cell "卖一" [ref=e442]
+                - cell "19.40" [ref=e443]:
+                  - generic [ref=e444]: "19.40"
+                - cell [ref=e445]
+                - cell "1426" [ref=e447]:
+                  - generic [ref=e448]: "1426"
+                - cell [ref=e449]
+              - row "买一 19.39 843" [ref=e450]:
+                - cell "买一" [ref=e451]
+                - cell "19.39" [ref=e452]:
+                  - generic [ref=e453]: "19.39"
+                - cell [ref=e454]
+                - cell "843" [ref=e456]:
+                  - generic [ref=e457]: "843"
+                - cell [ref=e458]
+              - row "买二 19.38 611" [ref=e459]:
+                - cell "买二" [ref=e460]
+                - cell "19.38" [ref=e461]:
+                  - generic [ref=e462]: "19.38"
+                - cell [ref=e463]
+                - cell "611" [ref=e465]:
+                  - generic [ref=e466]: "611"
+                - cell [ref=e467]
+              - row "买三 19.37 129" [ref=e468]:
+                - cell "买三" [ref=e469]
+                - cell "19.37" [ref=e470]:
+                  - generic [ref=e471]: "19.37"
+                - cell [ref=e472]
+                - cell "129" [ref=e474]:
+                  - generic [ref=e475]: "129"
+                - cell [ref=e476]
+              - row "买四 19.36 171" [ref=e477]:
+                - cell "买四" [ref=e478]
+                - cell "19.36" [ref=e479]:
+                  - generic [ref=e480]: "19.36"
+                - cell [ref=e481]
+                - cell "171" [ref=e483]:
+                  - generic [ref=e484]: "171"
+                - cell [ref=e485]
+              - row "买五 19.35 171" [ref=e486]:
+                - cell "买五" [ref=e487]
+                - cell "19.35" [ref=e488]:
+                  - generic [ref=e489]: "19.35"
+                - cell [ref=e490]
+                - cell "171" [ref=e492]:
+                  - generic [ref=e493]: "171"
+                - cell [ref=e494]
+              - row "跌停 16.00 闪电卖出" [ref=e495]:
+                - cell "跌停" [ref=e496]
+                - cell "16.00" [ref=e497]:
+                  - generic [ref=e498]: "16.00"
+                - cell "闪电卖出" [ref=e499]:
+                  - generic [ref=e500] [cursor=pointer]: 闪电卖出
+        - table [ref=e502]:
+          - rowgroup [ref=e503]:
+            - row "总手： 18.05万 金额： 3.546亿" [ref=e504]:
+              - cell "总手：" [ref=e505]
+              - cell "18.05万" [ref=e506]:
+                - generic [ref=e507]: 18.05万
+              - cell "金额：" [ref=e508]
+              - cell "3.546亿" [ref=e509]:
+                - generic [ref=e510]: 3.546亿
+            - row "换手： 1.77% 量比： 1.13" [ref=e511]:
+              - cell "换手：" [ref=e512]
+              - cell "1.77%" [ref=e513]:
+                - generic [ref=e514]: 1.77%
+              - cell "量比：" [ref=e515]
+              - cell "1.13" [ref=e516]:
+                - generic [ref=e517]: "1.13"
+            - row "外盘： 6.409万 内盘： 11.64万" [ref=e518]:
+              - cell "外盘：" [ref=e519]
+              - cell "6.409万" [ref=e520]:
+                - generic [ref=e521]: 6.409万
+              - cell "内盘：" [ref=e522]
+              - cell "11.64万" [ref=e523]:
+                - generic [ref=e524]: 11.64万
+        - generic [ref=e525]:
+          - table [ref=e526]:
+            - rowgroup [ref=e527]:
+              - row "大于20万内盘 大于20万外盘" [ref=e528]:
+                - cell "大于20万内盘 大于20万外盘" [ref=e529]:
+                  - text: 大于20万内盘
+                  - text: 大于20万外盘
+            - rowgroup [ref=e532]:
+              - row "15:00:00 19.40 2116" [ref=e533]:
+                - cell "15:00:00" [ref=e534]
+                - cell "19.40" [ref=e535]:
+                  - generic [ref=e536]: "19.40"
+                - cell "2116" [ref=e537]:
+                  - generic [ref=e538]: "2116"
+              - row "14:57:00 19.40 1" [ref=e539]:
+                - cell "14:57:00" [ref=e540]
+                - cell "19.40" [ref=e541]:
+                  - generic [ref=e542]: "19.40"
+                - cell "1" [ref=e545]:
+                  - generic [ref=e546]: "1"
+              - row "14:56:57 19.39 66" [ref=e547]:
+                - cell "14:56:57" [ref=e548]
+                - cell "19.39" [ref=e549]:
+                  - generic [ref=e550]: "19.39"
+                - cell "66" [ref=e553]:
+                  - generic [ref=e554]: "66"
+              - row "14:56:54 19.40 200" [ref=e555]:
+                - cell "14:56:54" [ref=e556]
+                - cell "19.40" [ref=e557]:
+                  - generic [ref=e558]: "19.40"
+                - cell "200" [ref=e561]:
+                  - generic [ref=e562]: "200"
+              - row "14:56:51 19.39 109" [ref=e563]:
+                - cell "14:56:51" [ref=e564]
+                - cell "19.39" [ref=e565]:
+                  - generic [ref=e566]: "19.39"
+                - cell "109" [ref=e567]:
+                  - generic [ref=e568]: "109"
+              - row "14:56:48 19.39 60" [ref=e569]:
+                - cell "14:56:48" [ref=e570]
+                - cell "19.39" [ref=e571]:
+                  - generic [ref=e572]: "19.39"
+                - cell "60" [ref=e573]:
+                  - generic [ref=e574]: "60"
+              - row "14:56:45 19.39 17" [ref=e575]:
+                - cell "14:56:45" [ref=e576]
+                - cell "19.39" [ref=e577]:
+                  - generic [ref=e578]: "19.39"
+                - cell "17" [ref=e579]:
+                  - generic [ref=e580]: "17"
+              - row "14:56:42 19.39 65" [ref=e581]:
+                - cell "14:56:42" [ref=e582]
+                - cell "19.39" [ref=e583]:
+                  - generic [ref=e584]: "19.39"
+                - cell "65" [ref=e587]:
+                  - generic [ref=e588]: "65"
+          - link "点击查看更多分时成交" [ref=e590] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/f1.html?newcode=0.300413
+    - iframe [ref=e592]:
+      - list [ref=f12e5]:
+        - listitem [ref=f12e6]:
+          - link [ref=f12e7] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f12e8]
+        - listitem [ref=f12e9]:
+          - link [ref=f12e10] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f12e11]
+        - listitem [ref=f12e12]:
+          - link [ref=f12e13] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f12e14]
+    - generic [ref=e593]:
+      - generic [ref=e594]:
+        - generic [ref=e596]:
+          - generic [ref=e597]:
+            - text: 资讯
+            - link "更多>" [ref=e598] [cursor=pointer]:
+              - /url: //so.eastmoney.com/news/s?keyword=%E8%8A%92%E6%9E%9C%E8%B6%85%E5%AA%92
+          - list [ref=e600]:
+            - listitem [ref=e601]:
+              - link "个股资讯" [ref=e602] [cursor=pointer]:
+                - /url: //so.eastmoney.com/news/s?keyword=%E8%8A%92%E6%9E%9C%E8%B6%85%E5%AA%92
+            - listitem [ref=e603]:
+              - link "行业资讯" [ref=e604] [cursor=pointer]:
+                - /url: //stock.eastmoney.com/hangye/hy1221.html
+          - list [ref=e607]:
+            - listitem [ref=e608]:
+              - link "6家平台将投入超60亿元 支持优秀真人微短剧创作传播" [ref=e609] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605143737765697.html
+              - generic [ref=e610]: 05-14
+            - listitem [ref=e611]:
+              - link "湖南卫视芒果TV调整周末编排" [ref=e612] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605083731349234.html
+              - generic [ref=e613]: 05-08
+            - listitem [ref=e614]:
+              - link "芒果超媒：公司先后推出了AIGC微短剧《坐标》、影漫联动AIGC漫剧《玉茗茶骨：攻略计划》等多部作品" [ref=e615] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605063728961666.html
+              - generic [ref=e616]: 05-06
+            - listitem [ref=e617]:
+              - link "【调研快报】芒果超媒接待投资者网上提问调研" [ref=e618] [cursor=pointer]:
+                - /url: http://stock.eastmoney.com/a/202605013727269647.html
+              - generic [ref=e619]: 05-01
+            - listitem [ref=e620]:
+              - link "芒果超媒：目前小芒电商平台上有多款泡泡玛特相关产品的销售" [ref=e621] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202604303726653991.html
+              - generic [ref=e622]: 04-30
+        - generic [ref=e624]:
+          - generic [ref=e625]:
+            - list [ref=e626]:
+              - listitem [ref=e627]: 公告
+              - listitem [ref=e628]: 研报
+            - link "更多>" [ref=e629] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/300413.html
+          - list [ref=e632]:
+            - listitem [ref=e633]:
+              - link "芒果超媒:300413芒果超媒业绩说明会20260430" [ref=e634] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/300413/AN202604301821884257.html
+              - generic [ref=e635]: 04-30
+            - listitem [ref=e636]:
+              - link "芒果超媒:2026年一季度报告" [ref=e637] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/300413/AN202604251821584475.html
+              - generic [ref=e638]: 04-25
+            - listitem [ref=e639]:
+              - link "芒果超媒:2025年年度报告摘要(英文版)" [ref=e640] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/300413/AN202604241821552689.html
+              - generic [ref=e641]: 04-25
+            - listitem [ref=e642]:
+              - link "芒果超媒:2025年年度审计报告" [ref=e643] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/300413/AN202604241821552728.html
+              - generic [ref=e644]: 04-25
+            - listitem [ref=e645]:
+              - link "芒果超媒:募集资金年度存放、管理与使用情况鉴证报告" [ref=e646] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/300413/AN202604241821552709.html
+              - generic [ref=e647]: 04-25
+            - listitem [ref=e648]:
+              - link "芒果超媒:关于会计师事务所2025年度履职情况的评估报告" [ref=e649] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/300413/AN202604241821552759.html
+              - generic [ref=e650]: 04-25
+        - generic [ref=e652]:
+          - generic [ref=e653]:
+            - generic [ref=e654]:
+              - link [ref=e655] [cursor=pointer]:
+                - /url: //i.eastmoney.com/
+                - img [ref=e656]
+              - generic [ref=e658]:
+                - generic [ref=e659] [cursor=pointer]: 登录
+                - link "注册" [ref=e660] [cursor=pointer]:
+                  - /url: https://passport2.eastmoney.com/pub/reg
+            - generic [ref=e661]:
+              - generic [ref=e662]:
+                - textbox "请输入标题" [ref=e663]
+                - generic [ref=e664]: 0/40
+              - generic [ref=e665]:
+                - generic [ref=e669]:
+                  - listitem "表情" [ref=e670]:
+                    - button [ref=e671] [cursor=pointer]:
+                      - img [ref=e674]
+                  - listitem "图片" [ref=e685]:
+                    - button [ref=e686] [cursor=pointer]:
+                      - img [ref=e689]
+                  - listitem "股票" [ref=e701]:
+                    - button [ref=e702] [cursor=pointer]:
+                      - img [ref=e705]
+                  - listitem "添加话题" [ref=e713]:
+                    - button [ref=e714] [cursor=pointer]:
+                      - img [ref=e717]
+                  - listitem "at人" [ref=e726]:
+                    - button [ref=e727] [cursor=pointer]:
+                      - img [ref=e730]
+                  - listitem "投票" [ref=e732]:
+                    - button [ref=e733] [cursor=pointer]:
+                      - img [ref=e736]
+                  - listitem "添加超链" [ref=e753]:
+                    - button "超链接" [ref=e754] [cursor=pointer]:
+                      - img "超链接" [ref=e757]
+                  - listitem "粗体" [ref=e765]:
+                    - button [ref=e766] [cursor=pointer]:
+                      - img [ref=e769]
+                  - listitem "斜体" [ref=e771]:
+                    - button [ref=e772] [cursor=pointer]:
+                      - img [ref=e775]
+                  - listitem "下划线" [ref=e777]:
+                    - button [ref=e778] [cursor=pointer]:
+                      - img [ref=e781]
+                  - listitem "颜色" [ref=e783]:
+                    - button [ref=e784] [cursor=pointer]:
+                      - img [ref=e787]
+                  - listitem "清除样式" [ref=e789]:
+                    - button [ref=e790] [cursor=pointer]:
+                      - img [ref=e793]
+                  - listitem "对齐方式" [ref=e795]:
+                    - button [ref=e796] [cursor=pointer]:
+                      - img [ref=e799]
+                  - listitem "更多" [ref=e801]:
+                    - button [ref=e802] [cursor=pointer]:
+                      - img [ref=e805]
+                - link "去创作中心看看" [ref=e808] [cursor=pointer]:
+                  - /url: //mycaifuhao.eastmoney.com/public/article/publish
+              - generic [ref=e809]:
+                - generic [ref=e810]:
+                  - paragraph [ref=e812]
+                  - generic: 随便说说...
+                - generic [ref=e814]: "0"
+              - generic [ref=e815]:
+                - generic [ref=e816]:
+                  - link "长文" [ref=e818] [cursor=pointer]:
+                    - /url: //mycaifuhao.eastmoney.com/public/article/publish
+                    - emphasis [ref=e819]
+                    - text: 长文
+                  - generic [ref=e821] [cursor=pointer]:
+                    - emphasis [ref=e822]
+                    - text: 草稿箱
+                - generic [ref=e823]:
+                  - generic [ref=e824] [cursor=pointer]:
+                    - text: 谁可评论：所有人
+                    - emphasis [ref=e825]
+                  - generic [ref=e826] [cursor=pointer]: 发布
+          - list
+        - generic [ref=e827]:
+          - generic [ref=e828]:
+            - list [ref=e830]:
+              - listitem [ref=e831] [cursor=pointer]: 全部
+              - listitem [ref=e832] [cursor=pointer]: 热门
+              - listitem [ref=e833] [cursor=pointer]:
+                - link "问董秘" [ref=e834]:
+                  - /url: //guba.eastmoney.com/qa/qa_search.aspx?company=300413&qatype=1
+              - listitem [ref=e835] [cursor=pointer]: 视频
+            - generic [ref=e836]:
+              - list [ref=e837]:
+                - listitem [ref=e838] [cursor=pointer]: 最新评论
+                - listitem [ref=e839] [cursor=pointer]: 最新发帖
+              - textbox "搜索该股票相关信息" [ref=e841]
+            - list [ref=e842]:
+              - listitem [ref=e843]:
+                - generic [ref=e844]:
+                  - list [ref=e845]:
+                    - listitem [ref=e846]:
+                      - link "avator" [ref=e848] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2429366324756144
+                        - img "avator" [ref=e849]
+                      - generic [ref=e850]:
+                        - link "蕙质兰心的涨涨涨" [ref=e852] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2429366324756144
+                        - generic [ref=e853]: 更新于 05-14 22:28
+                        - generic:
+                          - link:
+                            - /url: https://caifuhao.eastmoney.com/news/20260514222832968481970
+                        - link "$芒果超媒(SZ300413)$ 核心信息（2026-05-14） 一、国家广电总局今日召开推进会：6家重点平台合计投入≥60亿元，专项支持优秀真人微短剧创作与传播；同步目标为2026年推出千部精品微短剧。 二、6家平台及核心投入 •抖音（红果短剧）：15亿元+保底；2亿专项资金（现实/悬疑/都市）；付费分成80%；单部最高150万激励。 •腾讯视频：持续战略投入；取消保底上限、延长头部分账周期；..." [ref=e855] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514222832968481970
+                          - generic [ref=e856]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e857]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e858]: $芒果超媒(SZ300413)$
+                            - text: 核心信息（2026-05-14） 一、国家广电总局今日召开推进会：6家重点平台合计投入≥60亿元，专项支持优秀真人微短剧创作与传播；同步目标为2026年推出千部精品微短剧。 二、6家平台及核心投入 •抖音（红果短剧）：15亿元+保底；2亿专项资金（现实/悬疑/都市）；付费分成80%；单部最高150万激励。 •腾讯视频：持续战略投入；取消保底上限、延长头部分账周期；...
+                        - list [ref=e859]:
+                          - listitem [ref=e860] [cursor=pointer]:
+                            - link "17" [ref=e861]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514222832968481970
+                              - emphasis [ref=e862]
+                              - text: "17"
+                          - listitem [ref=e864] [cursor=pointer]:
+                            - emphasis [ref=e865]
+                            - text: 评论
+                          - listitem [ref=e867] [cursor=pointer]:
+                            - emphasis [ref=e868]
+                            - text: "1"
+                          - listitem [ref=e870] [cursor=pointer]:
+                            - emphasis [ref=e871]
+                            - text: 分享
+                          - listitem [ref=e873] [cursor=pointer]:
+                            - emphasis [ref=e874]
+                            - text: 收藏
+                    - listitem [ref=e875]:
+                      - link "avator" [ref=e877] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4611256455359752
+                        - img "avator" [ref=e878]
+                      - generic [ref=e879]:
+                        - link "大气磅礴" [ref=e881] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4611256455359752
+                        - generic [ref=e882]: 更新于 05-14 22:26
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708268354.html
+                        - link "其实不用慌，芒果超媒从2021年跌到现在，已经跌了快77%，再往下跌的空间真的不大了。" [ref=e884] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708268354.html
+                        - list [ref=e885]:
+                          - link "正文图片" [ref=e886] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/348B8C2F75F9B360D01693E6A032A4FB_w768h1664.jpg
+                            - img "正文图片" [ref=e887]
+                        - list [ref=e888]:
+                          - listitem [ref=e889] [cursor=pointer]:
+                            - link "71" [ref=e890]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708268354.html
+                              - emphasis [ref=e891]
+                              - text: "71"
+                          - listitem [ref=e893] [cursor=pointer]:
+                            - emphasis [ref=e894]
+                            - text: "1"
+                          - listitem [ref=e896] [cursor=pointer]:
+                            - emphasis [ref=e897]
+                            - text: 点赞
+                          - listitem [ref=e899] [cursor=pointer]:
+                            - emphasis [ref=e900]
+                            - text: 分享
+                          - listitem [ref=e902] [cursor=pointer]:
+                            - emphasis [ref=e903]
+                            - text: 收藏
+                    - listitem [ref=e904]:
+                      - link "avator" [ref=e906] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3643017683673250
+                        - img "avator" [ref=e907]
+                      - generic [ref=e908]:
+                        - link "Ksc风禾尽起" [ref=e910] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3643017683673250
+                        - generic [ref=e911]: 更新于 05-14 22:26
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708275669.html
+                        - link "这是奔18块去了？" [ref=e913] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708275669.html
+                        - list [ref=e914]:
+                          - listitem [ref=e915] [cursor=pointer]:
+                            - link "4" [ref=e916]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708275669.html
+                              - emphasis [ref=e917]
+                              - text: "4"
+                          - listitem [ref=e919] [cursor=pointer]:
+                            - emphasis [ref=e920]
+                            - text: 评论
+                          - listitem [ref=e922] [cursor=pointer]:
+                            - emphasis [ref=e923]
+                            - text: "1"
+                          - listitem [ref=e925] [cursor=pointer]:
+                            - emphasis [ref=e926]
+                            - text: 分享
+                          - listitem [ref=e928] [cursor=pointer]:
+                            - emphasis [ref=e929]
+                            - text: 收藏
+                    - listitem [ref=e930]:
+                      - link "avator" [ref=e932] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4611256455359752
+                        - img "avator" [ref=e933]
+                      - generic [ref=e934]:
+                        - link "大气磅礴" [ref=e936] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4611256455359752
+                        - generic [ref=e937]: 更新于 05-14 22:19
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1707747772.html
+                        - link "$芒果超媒(SZ300413)$" [ref=e939] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1707747772.html
+                          - link "$芒果超媒(SZ300413)$" [ref=e941]:
+                            - /url: //quote.eastmoney.com/unify/r/0.300413
+                            - emphasis [ref=e942]: $芒果超媒(SZ300413)$
+                        - list [ref=e943]:
+                          - listitem [ref=e944] [cursor=pointer]:
+                            - link "352" [ref=e945]:
+                              - /url: https://guba.eastmoney.com/news,300413,1707747772.html
+                              - emphasis [ref=e946]
+                              - text: "352"
+                          - listitem [ref=e948] [cursor=pointer]:
+                            - emphasis [ref=e949]
+                            - text: "23"
+                          - listitem [ref=e951] [cursor=pointer]:
+                            - emphasis [ref=e952]
+                            - text: "3"
+                          - listitem [ref=e954] [cursor=pointer]:
+                            - emphasis [ref=e955]
+                            - text: "1"
+                          - listitem [ref=e957] [cursor=pointer]:
+                            - emphasis [ref=e958]
+                            - text: 收藏
+                    - listitem [ref=e959]:
+                      - link "avator" [ref=e961] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4459047675888250
+                        - img "avator" [ref=e962]
+                      - generic [ref=e963]:
+                        - link "快乐多多多" [ref=e965] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4459047675888250
+                        - generic [ref=e966]: 更新于 05-14 22:16
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708127646.html
+                        - link "$芒果超媒(SZ300413)$工作间歇去冲杯咖啡的功夫进来看看，哇……有点惊喜，这是又创新低了！吃瓜吃瓜吃瓜" [ref=e968] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708127646.html
+                          - generic [ref=e969]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e970]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e971]: $芒果超媒(SZ300413)$
+                            - text: 工作间歇去冲杯咖啡的功夫进来看看，哇……有点惊喜，这是又创新低了！
+                            - img "吃瓜" [ref=e972]
+                            - img "吃瓜" [ref=e973]
+                            - img "吃瓜" [ref=e974]
+                        - list [ref=e975]:
+                          - listitem [ref=e976] [cursor=pointer]:
+                            - link "164" [ref=e977]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708127646.html
+                              - emphasis [ref=e978]
+                              - text: "164"
+                          - listitem [ref=e980] [cursor=pointer]:
+                            - emphasis [ref=e981]
+                            - text: "5"
+                          - listitem [ref=e983] [cursor=pointer]:
+                            - emphasis [ref=e984]
+                            - text: "32"
+                          - listitem [ref=e986] [cursor=pointer]:
+                            - emphasis [ref=e987]
+                            - text: 分享
+                          - listitem [ref=e989] [cursor=pointer]:
+                            - emphasis [ref=e990]
+                            - text: 收藏
+                    - listitem [ref=e991]:
+                      - link "avator" [ref=e993] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3506094387705206
+                        - img "avator" [ref=e994]
+                      - generic [ref=e995]:
+                        - link "爱养花的伟东哥" [ref=e997] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3506094387705206
+                        - generic [ref=e998]: 更新于 05-14 22:14
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1699273012.html
+                        - link "月线上有二次赚钱的机会。 一但过了便是受苦受难的穷日子" [ref=e1000] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1699273012.html
+                        - list [ref=e1001]:
+                          - listitem [ref=e1002] [cursor=pointer]:
+                            - link "87" [ref=e1003]:
+                              - /url: https://guba.eastmoney.com/news,300413,1699273012.html
+                              - emphasis [ref=e1004]
+                              - text: "87"
+                          - listitem [ref=e1006] [cursor=pointer]:
+                            - emphasis [ref=e1007]
+                            - text: "2"
+                          - listitem [ref=e1009] [cursor=pointer]:
+                            - emphasis [ref=e1010]
+                            - text: "1"
+                          - listitem [ref=e1012] [cursor=pointer]:
+                            - emphasis [ref=e1013]
+                            - text: 分享
+                          - listitem [ref=e1015] [cursor=pointer]:
+                            - emphasis [ref=e1016]
+                            - text: 收藏
+                    - listitem [ref=e1017]:
+                      - link "avator" [ref=e1019] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4322197665696556
+                        - img "avator" [ref=e1020]
+                      - generic [ref=e1021]:
+                        - link "发财年333" [ref=e1023] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4322197665696556
+                        - generic [ref=e1024]: 更新于 05-14 22:09
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708228502.html
+                        - link "$芒果超媒(SZ300413)$ 好像浪姐7的招商体量，比歌手2026大出一倍都不止，这么实打实的大利好摆在面前，股价照样没有任何起色，是为什么呢？综艺终归只是阶段性营收，改变不了盘面散户激增、资金不认可、长期走弱的大格局。 我好奇，这歌手2026能带来什么惊喜？" [ref=e1026] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708228502.html
+                          - generic [ref=e1027]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1028]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1029]: $芒果超媒(SZ300413)$
+                            - text: 好像浪姐7的招商体量，比歌手2026大出一倍都不止，这么实打实的大利好摆在面前，股价照样没有任何起色，是为什么呢？综艺终归只是阶段性营收，改变不了盘面散户激增、资金不认可、长期走弱的大格局。 我好奇，这歌手2026能带来什么惊喜？
+                        - list [ref=e1030]:
+                          - listitem [ref=e1031] [cursor=pointer]:
+                            - link "156" [ref=e1032]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708228502.html
+                              - emphasis [ref=e1033]
+                              - text: "156"
+                          - listitem [ref=e1035] [cursor=pointer]:
+                            - emphasis [ref=e1036]
+                            - text: "3"
+                          - listitem [ref=e1038] [cursor=pointer]:
+                            - emphasis [ref=e1039]
+                            - text: "7"
+                          - listitem [ref=e1041] [cursor=pointer]:
+                            - emphasis [ref=e1042]
+                            - text: 分享
+                          - listitem [ref=e1044] [cursor=pointer]:
+                            - emphasis [ref=e1045]
+                            - text: 收藏
+                    - listitem [ref=e1046]:
+                      - link "avator" [ref=e1048] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8739097617000788
+                        - img "avator" [ref=e1049]
+                      - generic [ref=e1050]:
+                        - link "来看青青草原" [ref=e1052] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8739097617000788
+                        - generic [ref=e1053]: 更新于 05-14 22:09
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708253643.html
+                        - link "又创新低了哈哈哈哈吃瓜吃瓜吃瓜" [ref=e1055] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708253643.html
+                          - generic [ref=e1056]:
+                            - text: 又创新低了哈哈哈哈
+                            - img "吃瓜" [ref=e1057]
+                            - img "吃瓜" [ref=e1058]
+                            - img "吃瓜" [ref=e1059]
+                        - list [ref=e1060]:
+                          - listitem [ref=e1061] [cursor=pointer]:
+                            - link "58" [ref=e1062]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708253643.html
+                              - emphasis [ref=e1063]
+                              - text: "58"
+                          - listitem [ref=e1065] [cursor=pointer]:
+                            - emphasis [ref=e1066]
+                            - text: "4"
+                          - listitem [ref=e1068] [cursor=pointer]:
+                            - emphasis [ref=e1069]
+                            - text: "8"
+                          - listitem [ref=e1071] [cursor=pointer]:
+                            - emphasis [ref=e1072]
+                            - text: 分享
+                          - listitem [ref=e1074] [cursor=pointer]:
+                            - emphasis [ref=e1075]
+                            - text: 收藏
+                    - listitem [ref=e1076]:
+                      - link "avator" [ref=e1078] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1514513566328008
+                        - img "avator" [ref=e1079]
+                      - generic [ref=e1080]:
+                        - link "所见未必真实反映" [ref=e1082] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1514513566328008
+                        - generic [ref=e1083]: 更新于 05-14 22:08
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708264180.html
+                        - link "都是大厂，准备着" [ref=e1085] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708264180.html
+                        - list [ref=e1086]:
+                          - link "正文图片" [ref=e1087] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/9227ABB288E69E75A6CF96901577419B_w1260h2720.jpg
+                            - img "正文图片" [ref=e1088]
+                        - list [ref=e1089]:
+                          - listitem [ref=e1090] [cursor=pointer]:
+                            - link "73" [ref=e1091]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708264180.html
+                              - emphasis [ref=e1092]
+                              - text: "73"
+                          - listitem [ref=e1094] [cursor=pointer]:
+                            - emphasis [ref=e1095]
+                            - text: "1"
+                          - listitem [ref=e1097] [cursor=pointer]:
+                            - emphasis [ref=e1098]
+                            - text: "3"
+                          - listitem [ref=e1100] [cursor=pointer]:
+                            - emphasis [ref=e1101]
+                            - text: 分享
+                          - listitem [ref=e1103] [cursor=pointer]:
+                            - emphasis [ref=e1104]
+                            - text: 收藏
+                    - listitem [ref=e1105]:
+                      - link "avator" [ref=e1107] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,hk00700.html
+                        - img "avator" [ref=e1108]
+                      - generic [ref=e1109]:
+                        - link "腾讯控股资讯" [ref=e1111] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,hk00700.html
+                        - generic [ref=e1112]: 更新于 05-14 22:04
+                        - link "资讯 6家平台将投入超60亿元 支持优秀真人微短剧创作传播" [ref=e1114] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,hk00700,1708269047.html
+                          - generic [ref=e1115]: 资讯
+                          - text: 6家平台将投入超60亿元 支持优秀真人微短剧创作传播
+                        - link "上证报中国证券网讯（记者杨翔菲）5月14日，国家广播电视总局（下称“广电总局”）召开“微短剧精品创作传播计划”工作部署推进会。会议通报了《“微短剧精品创作传播计划”实施方案》（简称《方案》），介绍了广电总局、11个省级广电主管部门、6家网络视听平台支持优秀微短剧创作传播的各项措施，以及2026年指导推出千部优秀微短剧的目标任务。" [ref=e1117] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,hk00700,1708269047.html
+                        - list [ref=e1118]:
+                          - listitem [ref=e1119] [cursor=pointer]:
+                            - link "504" [ref=e1120]:
+                              - /url: https://guba.eastmoney.com/news,hk00700,1708269047.html
+                              - emphasis [ref=e1121]
+                              - text: "504"
+                          - listitem [ref=e1123] [cursor=pointer]:
+                            - emphasis [ref=e1124]
+                            - text: 评论
+                          - listitem [ref=e1126] [cursor=pointer]:
+                            - emphasis [ref=e1127]
+                            - text: "7"
+                          - listitem [ref=e1129] [cursor=pointer]:
+                            - emphasis [ref=e1130]
+                            - text: "3"
+                          - listitem [ref=e1132] [cursor=pointer]:
+                            - emphasis [ref=e1133]
+                            - text: 收藏
+                    - listitem [ref=e1134]:
+                      - link "avator" [ref=e1136] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2429366324756144
+                        - img "avator" [ref=e1137]
+                      - generic [ref=e1138]:
+                        - link "蕙质兰心的涨涨涨" [ref=e1140] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2429366324756144
+                        - generic [ref=e1141]: 更新于 05-14 21:35
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708211559.html
+                        - link "$芒果超媒(SZ300413)$ 歌手2026七家客户 独家冠名：美团 影像技术合作伙伴：vivo 超级合作伙伴：王老吉 合作伙伴：欧丽薇兰、阿维塔、沙宣、修正药业" [ref=e1143] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708211559.html
+                          - generic [ref=e1144]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1145]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1146]: $芒果超媒(SZ300413)$
+                            - text: 歌手2026七家客户 独家冠名：美团 影像技术合作伙伴：vivo 超级合作伙伴：王老吉 合作伙伴：欧丽薇兰、阿维塔、沙宣、修正药业
+                        - list [ref=e1147]:
+                          - listitem [ref=e1148] [cursor=pointer]:
+                            - link "236" [ref=e1149]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708211559.html
+                              - emphasis [ref=e1150]
+                              - text: "236"
+                          - listitem [ref=e1152] [cursor=pointer]:
+                            - emphasis [ref=e1153]
+                            - text: "6"
+                          - listitem [ref=e1155] [cursor=pointer]:
+                            - emphasis [ref=e1156]
+                            - text: "2"
+                          - listitem [ref=e1158] [cursor=pointer]:
+                            - emphasis [ref=e1159]
+                            - text: 分享
+                          - listitem [ref=e1161] [cursor=pointer]:
+                            - emphasis [ref=e1162]
+                            - text: 收藏
+                    - listitem [ref=e1163]:
+                      - link "avator" [ref=e1165] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5026426636364708
+                        - img "avator" [ref=e1166]
+                      - generic [ref=e1167]:
+                        - link "吹口哨的风" [ref=e1169] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5026426636364708
+                        - generic [ref=e1170]: 更新于 05-14 21:32
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708214494.html
+                        - link "17.85不能做双底，就真可能要奔14、15去了" [ref=e1172] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708214494.html
+                        - list [ref=e1173]:
+                          - listitem [ref=e1174] [cursor=pointer]:
+                            - link "42" [ref=e1175]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708214494.html
+                              - emphasis [ref=e1176]
+                              - text: "42"
+                          - listitem [ref=e1178] [cursor=pointer]:
+                            - emphasis [ref=e1179]
+                            - text: "3"
+                          - listitem [ref=e1181] [cursor=pointer]:
+                            - emphasis [ref=e1182]
+                            - text: "6"
+                          - listitem [ref=e1184] [cursor=pointer]:
+                            - emphasis [ref=e1185]
+                            - text: 分享
+                          - listitem [ref=e1187] [cursor=pointer]:
+                            - emphasis [ref=e1188]
+                            - text: 收藏
+                    - listitem [ref=e1189]:
+                      - link "avator" [ref=e1191] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5371113558330334
+                        - img "avator" [ref=e1192]
+                      - generic [ref=e1193]:
+                        - link "快乐来自于心态" [ref=e1195] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5371113558330334
+                        - generic [ref=e1196]: 更新于 05-14 21:25
+                        - generic:
+                          - link:
+                            - /url: https://caifuhao.eastmoney.com/news/20260514182451933136930
+                        - link "看看月底能不能起来虽然今天芒果超媒的股价出现了小幅下跌（收盘跌幅3.00%），但从公司基本面和最新动态来看，今天确实迎来了一个重磅的实质性利好消息。 核心利好：《歌手2026》正式定档，开启“乐坛世界杯” 就在今天（5月14日），芒果超媒的王牌综艺IP《歌手2026》正式官宣定档。 *播出时间：5月22日起，每周五19:30在湖南卫视和芒果TV双平台直播。 *重大升级：本季节目将“直播”基因推向极..." [ref=e1198] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514182451933136930
+                        - list [ref=e1199]:
+                          - listitem [ref=e1200] [cursor=pointer]:
+                            - link "348" [ref=e1201]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514182451933136930
+                              - emphasis [ref=e1202]
+                              - text: "348"
+                          - listitem [ref=e1204] [cursor=pointer]:
+                            - emphasis [ref=e1205]
+                            - text: "10"
+                          - listitem [ref=e1207] [cursor=pointer]:
+                            - emphasis [ref=e1208]
+                            - text: 点赞
+                          - listitem [ref=e1210] [cursor=pointer]:
+                            - emphasis [ref=e1211]
+                            - text: "1"
+                          - listitem [ref=e1213] [cursor=pointer]:
+                            - emphasis [ref=e1214]
+                            - text: 收藏
+                    - listitem [ref=e1215]:
+                      - link "avator" [ref=e1217] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7464025400339198
+                        - img "avator" [ref=e1218]
+                      - generic [ref=e1219]:
+                        - link "老凤祥差我3w块" [ref=e1221] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7464025400339198
+                        - generic [ref=e1222]: 更新于 05-14 21:21
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708246156.html
+                        - link "$芒果超媒(SZ300413)$上次1962割肉去了伊利，转了一圈你还在原地" [ref=e1224] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708246156.html
+                          - generic [ref=e1225]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1226]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1227]: $芒果超媒(SZ300413)$
+                            - text: 上次1962割肉去了伊利，转了一圈你还在原地
+                        - list [ref=e1228]:
+                          - listitem [ref=e1229] [cursor=pointer]:
+                            - link "20" [ref=e1230]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708246156.html
+                              - emphasis [ref=e1231]
+                              - text: "20"
+                          - listitem [ref=e1233] [cursor=pointer]:
+                            - emphasis [ref=e1234]
+                            - text: "1"
+                          - listitem [ref=e1236] [cursor=pointer]:
+                            - emphasis [ref=e1237]
+                            - text: "2"
+                          - listitem [ref=e1239] [cursor=pointer]:
+                            - emphasis [ref=e1240]
+                            - text: 分享
+                          - listitem [ref=e1242] [cursor=pointer]:
+                            - emphasis [ref=e1243]
+                            - text: 收藏
+                    - listitem [ref=e1244]:
+                      - link "avator" [ref=e1246] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5862067630845202
+                        - img "avator" [ref=e1247]
+                      - generic [ref=e1248]:
+                        - link "股友183e1616Y5" [ref=e1250] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5862067630845202
+                        - generic [ref=e1251]: 更新于 05-14 21:18
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708249870.html
+                        - link "25的时候说可以抄底了，22的时候又说可以抄底了，20的时候还说可以抄底了，现在19了依旧再说可以抄底了.......到底谁在相信可以抄底了这句话的啊？买哪只股不好？买这只？" [ref=e1253] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708249870.html
+                        - list [ref=e1254]:
+                          - listitem [ref=e1255] [cursor=pointer]:
+                            - link "64" [ref=e1256]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708249870.html
+                              - emphasis [ref=e1257]
+                              - text: "64"
+                          - listitem [ref=e1259] [cursor=pointer]:
+                            - emphasis [ref=e1260]
+                            - text: "1"
+                          - listitem [ref=e1262] [cursor=pointer]:
+                            - emphasis [ref=e1263]
+                            - text: "9"
+                          - listitem [ref=e1265] [cursor=pointer]:
+                            - emphasis [ref=e1266]
+                            - text: 分享
+                          - listitem [ref=e1268] [cursor=pointer]:
+                            - emphasis [ref=e1269]
+                            - text: 收藏
+                    - listitem [ref=e1270]:
+                      - link "avator" [ref=e1272] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8456406798395728
+                        - img "avator" [ref=e1273]
+                      - generic [ref=e1274]:
+                        - link "股友F5091578u7" [ref=e1276] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8456406798395728
+                        - generic [ref=e1277]: 更新于 05-14 21:16
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708221113.html
+                        - link "看趋势图，从9月开始一路跌，再怎么洗也改变不了趋势变烂的事实。那么多洗的，如果真买，也不会是这个走势。哪头是水一目了然" [ref=e1279] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708221113.html
+                        - list [ref=e1280]:
+                          - listitem [ref=e1281] [cursor=pointer]:
+                            - link "101" [ref=e1282]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708221113.html
+                              - emphasis [ref=e1283]
+                              - text: "101"
+                          - listitem [ref=e1285] [cursor=pointer]:
+                            - emphasis [ref=e1286]
+                            - text: "4"
+                          - listitem [ref=e1288] [cursor=pointer]:
+                            - emphasis [ref=e1289]
+                            - text: "10"
+                          - listitem [ref=e1291] [cursor=pointer]:
+                            - emphasis [ref=e1292]
+                            - text: 分享
+                          - listitem [ref=e1294] [cursor=pointer]:
+                            - emphasis [ref=e1295]
+                            - text: 收藏
+                    - listitem [ref=e1296]:
+                      - link "avator" [ref=e1298] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8474376487932722
+                        - img "avator" [ref=e1299]
+                      - generic [ref=e1300]:
+                        - link "稳定的康徐佳蕾1" [ref=e1302] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8474376487932722
+                        - generic [ref=e1303]: 更新于 05-14 20:58
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708247853.html
+                        - link "如果19.37不是低点那么这日线下跌22一22.8那一波不算往下还有一跌18，5一18，9之间不好说这波比上一波周线调整31到18，5涨26但这波上涨力度小到24都难" [ref=e1305] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708247853.html
+                        - list [ref=e1306]:
+                          - listitem [ref=e1307] [cursor=pointer]:
+                            - link "30" [ref=e1308]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708247853.html
+                              - emphasis [ref=e1309]
+                              - text: "30"
+                          - listitem [ref=e1311] [cursor=pointer]:
+                            - emphasis [ref=e1312]
+                            - text: 评论
+                          - listitem [ref=e1314] [cursor=pointer]:
+                            - emphasis [ref=e1315]
+                            - text: 点赞
+                          - listitem [ref=e1317] [cursor=pointer]:
+                            - emphasis [ref=e1318]
+                            - text: 分享
+                          - listitem [ref=e1320] [cursor=pointer]:
+                            - emphasis [ref=e1321]
+                            - text: 收藏
+                    - listitem [ref=e1322]:
+                      - link "avator" [ref=e1324] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8474376487932722
+                        - img "avator" [ref=e1325]
+                      - generic [ref=e1326]:
+                        - link "稳定的康徐佳蕾1" [ref=e1328] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8474376487932722
+                        - generic [ref=e1329]: 更新于 05-14 20:53
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708246471.html
+                        - link "当然下波低点15、5起码到10月份底或11月份底" [ref=e1331] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708246471.html
+                        - list [ref=e1332]:
+                          - listitem [ref=e1333] [cursor=pointer]:
+                            - link "20" [ref=e1334]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708246471.html
+                              - emphasis [ref=e1335]
+                              - text: "20"
+                          - listitem [ref=e1337] [cursor=pointer]:
+                            - emphasis [ref=e1338]
+                            - text: 评论
+                          - listitem [ref=e1340] [cursor=pointer]:
+                            - emphasis [ref=e1341]
+                            - text: 点赞
+                          - listitem [ref=e1343] [cursor=pointer]:
+                            - emphasis [ref=e1344]
+                            - text: 分享
+                          - listitem [ref=e1346] [cursor=pointer]:
+                            - emphasis [ref=e1347]
+                            - text: 收藏
+                    - listitem [ref=e1348]:
+                      - link "avator" [ref=e1350] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8474376487932722
+                        - img "avator" [ref=e1351]
+                      - generic [ref=e1352]:
+                        - link "稳定的康徐佳蕾1" [ref=e1354] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8474376487932722
+                        - generic [ref=e1355]: 更新于 05-14 20:51
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708246159.html
+                        - link "也许跌47到18、5那也得涨到24或235" [ref=e1357] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708246159.html
+                        - list [ref=e1358]:
+                          - listitem [ref=e1359] [cursor=pointer]:
+                            - link "19" [ref=e1360]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708246159.html
+                              - emphasis [ref=e1361]
+                              - text: "19"
+                          - listitem [ref=e1363] [cursor=pointer]:
+                            - emphasis [ref=e1364]
+                            - text: 评论
+                          - listitem [ref=e1366] [cursor=pointer]:
+                            - emphasis [ref=e1367]
+                            - text: 点赞
+                          - listitem [ref=e1369] [cursor=pointer]:
+                            - emphasis [ref=e1370]
+                            - text: 分享
+                          - listitem [ref=e1372] [cursor=pointer]:
+                            - emphasis [ref=e1373]
+                            - text: 收藏
+                    - listitem [ref=e1374]:
+                      - link "avator" [ref=e1376] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6507535241155606
+                        - img "avator" [ref=e1377]
+                      - generic [ref=e1378]:
+                        - link "股友wBIrdE" [ref=e1380] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6507535241155606
+                        - generic [ref=e1381]: 更新于 05-14 20:45
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708219516.html
+                        - link "$芒果超媒(SZ300413)$张家界摘帽了，明天开始停牌，歌手2026也要开始了" [ref=e1383] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708219516.html
+                          - generic [ref=e1384]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1385]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1386]: $芒果超媒(SZ300413)$
+                            - text: 张家界摘帽了，明天开始停牌，歌手2026也要开始了
+                        - list [ref=e1387]:
+                          - listitem [ref=e1388] [cursor=pointer]:
+                            - link "104" [ref=e1389]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708219516.html
+                              - emphasis [ref=e1390]
+                              - text: "104"
+                          - listitem [ref=e1392] [cursor=pointer]:
+                            - emphasis [ref=e1393]
+                            - text: "3"
+                          - listitem [ref=e1395] [cursor=pointer]:
+                            - emphasis [ref=e1396]
+                            - text: "3"
+                          - listitem [ref=e1398] [cursor=pointer]:
+                            - emphasis [ref=e1399]
+                            - text: 分享
+                          - listitem [ref=e1401] [cursor=pointer]:
+                            - emphasis [ref=e1402]
+                            - text: 收藏
+                    - listitem [ref=e1403]:
+                      - link "avator" [ref=e1405] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9723112149082020
+                        - img "avator" [ref=e1406]
+                      - generic [ref=e1407]:
+                        - link "豪爽泼辣的龚翔云" [ref=e1409] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9723112149082020
+                        - generic [ref=e1410]: 更新于 05-14 20:38
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708242427.html
+                        - link "亏在张家界的，加倍的挣回来！" [ref=e1412] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708242427.html
+                        - list [ref=e1413]:
+                          - listitem [ref=e1414] [cursor=pointer]:
+                            - link "14" [ref=e1415]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708242427.html
+                              - emphasis [ref=e1416]
+                              - text: "14"
+                          - listitem [ref=e1418] [cursor=pointer]:
+                            - emphasis [ref=e1419]
+                            - text: 评论
+                          - listitem [ref=e1421] [cursor=pointer]:
+                            - emphasis [ref=e1422]
+                            - text: 点赞
+                          - listitem [ref=e1424] [cursor=pointer]:
+                            - emphasis [ref=e1425]
+                            - text: 分享
+                          - listitem [ref=e1427] [cursor=pointer]:
+                            - emphasis [ref=e1428]
+                            - text: 收藏
+                    - listitem [ref=e1429]:
+                      - link "avator" [ref=e1431] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5156336103799568
+                        - img "avator" [ref=e1432]
+                      - generic [ref=e1433]:
+                        - link "自由的冯兰芳1" [ref=e1435] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5156336103799568
+                        - generic [ref=e1436]: 更新于 05-14 20:17
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708236635.html
+                        - link "$芒果超媒(SZ300413)$大盘涨了一倍，芒果跌了一半，这一波15见，不要急补仓" [ref=e1438] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708236635.html
+                          - generic [ref=e1439]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1440]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1441]: $芒果超媒(SZ300413)$
+                            - text: 大盘涨了一倍，芒果跌了一半，这一波15见，不要急补仓
+                        - list [ref=e1442]:
+                          - listitem [ref=e1443] [cursor=pointer]:
+                            - link "23" [ref=e1444]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708236635.html
+                              - emphasis [ref=e1445]
+                              - text: "23"
+                          - listitem [ref=e1447] [cursor=pointer]:
+                            - emphasis [ref=e1448]
+                            - text: 评论
+                          - listitem [ref=e1450] [cursor=pointer]:
+                            - emphasis [ref=e1451]
+                            - text: "2"
+                          - listitem [ref=e1453] [cursor=pointer]:
+                            - emphasis [ref=e1454]
+                            - text: 分享
+                          - listitem [ref=e1456] [cursor=pointer]:
+                            - emphasis [ref=e1457]
+                            - text: 收藏
+                    - listitem [ref=e1458]:
+                      - link "avator" [ref=e1460] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5092055306677816
+                        - img "avator" [ref=e1461]
+                      - generic [ref=e1462]:
+                        - link "红了要跑绿了要抛" [ref=e1464] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5092055306677816
+                        - generic [ref=e1465]: 更新于 05-14 20:17
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708169171.html
+                        - link "$芒果超媒(SZ300413)$明天必破新低是肯定的！这公司有问题吗？一般多少会吭声一下或回购?股票这么跌只怕还有更大的雷！" [ref=e1467] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708169171.html
+                          - generic [ref=e1468]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1469]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1470]: $芒果超媒(SZ300413)$
+                            - text: 明天必破新低是肯定的！这公司有问题吗？一般多少会吭声一下或回购?股票这么跌只怕还有更大的雷！
+                        - list [ref=e1471]:
+                          - listitem [ref=e1472] [cursor=pointer]:
+                            - link "65" [ref=e1473]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708169171.html
+                              - emphasis [ref=e1474]
+                              - text: "65"
+                          - listitem [ref=e1476] [cursor=pointer]:
+                            - emphasis [ref=e1477]
+                            - text: "2"
+                          - listitem [ref=e1479] [cursor=pointer]:
+                            - emphasis [ref=e1480]
+                            - text: "29"
+                          - listitem [ref=e1482] [cursor=pointer]:
+                            - emphasis [ref=e1483]
+                            - text: 分享
+                          - listitem [ref=e1485] [cursor=pointer]:
+                            - emphasis [ref=e1486]
+                            - text: 收藏
+                    - listitem [ref=e1487]:
+                      - link "avator" [ref=e1489] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6553005420085448
+                        - img "avator" [ref=e1490]
+                      - generic [ref=e1491]:
+                        - link "基民DqFUwP" [ref=e1493] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6553005420085448
+                        - generic [ref=e1494]: 更新于 05-14 20:04
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708228041.html
+                        - link "亏了20几个点了。还要不要加仓" [ref=e1496] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708228041.html
+                        - list [ref=e1497]:
+                          - listitem [ref=e1498] [cursor=pointer]:
+                            - link "124" [ref=e1499]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708228041.html
+                              - emphasis [ref=e1500]
+                              - text: "124"
+                          - listitem [ref=e1502] [cursor=pointer]:
+                            - emphasis [ref=e1503]
+                            - text: "4"
+                          - listitem [ref=e1505] [cursor=pointer]:
+                            - emphasis [ref=e1506]
+                            - text: "2"
+                          - listitem [ref=e1508] [cursor=pointer]:
+                            - emphasis [ref=e1509]
+                            - text: "1"
+                          - listitem [ref=e1511] [cursor=pointer]:
+                            - emphasis [ref=e1512]
+                            - text: 收藏
+                    - listitem [ref=e1513]:
+                      - link "avator" [ref=e1515] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9179305824453574
+                        - img "avator" [ref=e1516]
+                      - generic [ref=e1517]:
+                        - link "股友FByNuM" [ref=e1519] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9179305824453574
+                        - generic [ref=e1520]: 更新于 05-14 20:03
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708232829.html
+                        - link "慢慢来，耐心等待，假如每股19.4元人民币左右买一层，再跌又到18.6元人民币左右买二层。假如继续跌，就继续买入。买到钱加仓完成了任务为止。" [ref=e1522] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708232829.html
+                        - list [ref=e1523]:
+                          - listitem [ref=e1524] [cursor=pointer]:
+                            - link "35" [ref=e1525]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708232829.html
+                              - emphasis [ref=e1526]
+                              - text: "35"
+                          - listitem [ref=e1528] [cursor=pointer]:
+                            - emphasis [ref=e1529]
+                            - text: 评论
+                          - listitem [ref=e1531] [cursor=pointer]:
+                            - emphasis [ref=e1532]
+                            - text: "2"
+                          - listitem [ref=e1534] [cursor=pointer]:
+                            - emphasis [ref=e1535]
+                            - text: 分享
+                          - listitem [ref=e1537] [cursor=pointer]:
+                            - emphasis [ref=e1538]
+                            - text: 收藏
+                    - listitem [ref=e1539]:
+                      - link "avator" [ref=e1541] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2429366324756144
+                        - img "avator" [ref=e1542]
+                      - generic [ref=e1543]:
+                        - link "蕙质兰心的涨涨涨" [ref=e1545] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2429366324756144
+                        - generic [ref=e1546]: 更新于 05-14 19:52
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1704984442.html
+                        - link "$芒果超媒(SZ300413)$但凡喷芒果的，点头像进去看一下，都是新注册的，几个月的，不炒股只管喷，去年10月开始同时在喷极米天娱数科百度维科精密海兰信电广传媒st阳光等，同一群脏东西，把股吧社区搞的乌烟瘴气，直接拉黑举报，呵呵呵，其中几个股都新高了，这帮东西还觉得自己多能耐，你们只配网上叫几声，现实中一无是处，大门开着赶紧去，网上蹦跶没用！ 每天轮流组团表演小丑破防，滚远点" [ref=e1548] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1704984442.html
+                          - generic [ref=e1549]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1550]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1551]: $芒果超媒(SZ300413)$
+                            - text: 但凡喷芒果的，点头像进去看一下，都是新注册的，几个月的，不炒股只管喷，去年10月开始同时在喷极米天娱数科百度维科精密海兰信电广传媒st阳光等，同一群脏东西，把股吧社区搞的乌烟瘴气，直接拉黑举报，呵呵呵，其中几个股都新高了，这帮东西还觉得自己多能耐，你们只配网上叫几声，现实中一无是处，大门开着赶紧去，网上蹦跶没用！ 每天轮流组团表演小丑破防，滚远点
+                        - list [ref=e1552]:
+                          - listitem [ref=e1553] [cursor=pointer]:
+                            - link "291" [ref=e1554]:
+                              - /url: https://guba.eastmoney.com/news,300413,1704984442.html
+                              - emphasis [ref=e1555]
+                              - text: "291"
+                          - listitem [ref=e1557] [cursor=pointer]:
+                            - emphasis [ref=e1558]
+                            - text: "10"
+                          - listitem [ref=e1560] [cursor=pointer]:
+                            - emphasis [ref=e1561]
+                            - text: "5"
+                          - listitem [ref=e1563] [cursor=pointer]:
+                            - emphasis [ref=e1564]
+                            - text: "1"
+                          - listitem [ref=e1566] [cursor=pointer]:
+                            - emphasis [ref=e1567]
+                            - text: 收藏
+                    - listitem [ref=e1568]:
+                      - link "avator" [ref=e1570] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6051047504025422
+                        - img "avator" [ref=e1571]
+                      - generic [ref=e1572]:
+                        - link "股友198569P2f2" [ref=e1574] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6051047504025422
+                        - generic [ref=e1575]: 更新于 05-14 19:47
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1673953828.html
+                        - link "$芒果超媒(SZ300413)$有些人是不知道上网实名制？截图都有，我先打个电话给芒果董秘，坐等看你们不懈努力天天发帖，举报一下先，看看你们一条几毛钱" [ref=e1577] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1673953828.html
+                          - generic [ref=e1578]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1579]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1580]: $芒果超媒(SZ300413)$
+                            - text: 有些人是不知道上网实名制？截图都有，我先打个电话给芒果董秘，坐等看你们不懈努力天天发帖，举报一下先，看看你们一条几毛钱
+                        - list [ref=e1581]:
+                          - listitem [ref=e1582] [cursor=pointer]:
+                            - link "580" [ref=e1583]:
+                              - /url: https://guba.eastmoney.com/news,300413,1673953828.html
+                              - emphasis [ref=e1584]
+                              - text: "580"
+                          - listitem [ref=e1586] [cursor=pointer]:
+                            - emphasis [ref=e1587]
+                            - text: "18"
+                          - listitem [ref=e1589] [cursor=pointer]:
+                            - emphasis [ref=e1590]
+                            - text: "4"
+                          - listitem [ref=e1592] [cursor=pointer]:
+                            - emphasis [ref=e1593]
+                            - text: 分享
+                          - listitem [ref=e1595] [cursor=pointer]:
+                            - emphasis [ref=e1596]
+                            - text: 收藏
+                    - listitem [ref=e1597]:
+                      - link "avator" [ref=e1599] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3686094941181830
+                        - img "avator" [ref=e1600]
+                      - generic [ref=e1601]:
+                        - link "奋斗不息的炮竹红" [ref=e1603] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3686094941181830
+                        - generic [ref=e1604]: 更新于 05-14 19:47
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708226676.html
+                        - link "韭菜就喜欢说它洗盘，弱势都是洗盘，而且是天天洗，年年洗，哈哈哈哈。" [ref=e1606] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708226676.html
+                        - list [ref=e1607]:
+                          - listitem [ref=e1608] [cursor=pointer]:
+                            - link "24" [ref=e1609]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708226676.html
+                              - emphasis [ref=e1610]
+                              - text: "24"
+                          - listitem [ref=e1612] [cursor=pointer]:
+                            - emphasis [ref=e1613]
+                            - text: 评论
+                          - listitem [ref=e1615] [cursor=pointer]:
+                            - emphasis [ref=e1616]
+                            - text: "8"
+                          - listitem [ref=e1618] [cursor=pointer]:
+                            - emphasis [ref=e1619]
+                            - text: 分享
+                          - listitem [ref=e1621] [cursor=pointer]:
+                            - emphasis [ref=e1622]
+                            - text: 收藏
+                    - listitem [ref=e1623]:
+                      - link "avator" [ref=e1625] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8682326172954512
+                        - img "avator" [ref=e1626]
+                      - generic [ref=e1627]:
+                        - link "成都天哥" [ref=e1629] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8682326172954512
+                        - generic [ref=e1630]: 更新于 05-14 19:40
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708211160.html
+                        - link "24年歌手涨了20个点，这一次应该要涨50个点" [ref=e1632] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708211160.html
+                        - list [ref=e1633]:
+                          - listitem [ref=e1634] [cursor=pointer]:
+                            - link "132" [ref=e1635]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708211160.html
+                              - emphasis [ref=e1636]
+                              - text: "132"
+                          - listitem [ref=e1638] [cursor=pointer]:
+                            - emphasis [ref=e1639]
+                            - text: "5"
+                          - listitem [ref=e1641] [cursor=pointer]:
+                            - emphasis [ref=e1642]
+                            - text: "2"
+                          - listitem [ref=e1644] [cursor=pointer]:
+                            - emphasis [ref=e1645]
+                            - text: "2"
+                          - listitem [ref=e1647] [cursor=pointer]:
+                            - emphasis [ref=e1648]
+                            - text: 收藏
+                    - listitem [ref=e1649]:
+                      - link "avator" [ref=e1651] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8014066977756372
+                        - img "avator" [ref=e1652]
+                      - generic [ref=e1653]:
+                        - link "白天赚晚上爽" [ref=e1655] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8014066977756372
+                        - generic [ref=e1656]: 更新于 05-14 19:30
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708196229.html
+                        - link "$芒果超媒(SZ300413)$唯一的一家国资上市平台公司，被社保做空还有谁做空？真是胆大妄为。" [ref=e1658] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708196229.html
+                          - generic [ref=e1659]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1660]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1661]: $芒果超媒(SZ300413)$
+                            - text: 唯一的一家国资上市平台公司，被社保做空还有谁做空？真是胆大妄为。
+                        - list [ref=e1662]:
+                          - listitem [ref=e1663] [cursor=pointer]:
+                            - link "50" [ref=e1664]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708196229.html
+                              - emphasis [ref=e1665]
+                              - text: "50"
+                          - listitem [ref=e1667] [cursor=pointer]:
+                            - emphasis [ref=e1668]
+                            - text: "2"
+                          - listitem [ref=e1670] [cursor=pointer]:
+                            - emphasis [ref=e1671]
+                            - text: "3"
+                          - listitem [ref=e1673] [cursor=pointer]:
+                            - emphasis [ref=e1674]
+                            - text: 分享
+                          - listitem [ref=e1676] [cursor=pointer]:
+                            - emphasis [ref=e1677]
+                            - text: 收藏
+                    - listitem [ref=e1678]:
+                      - link "avator" [ref=e1680] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3807097782007428
+                        - img "avator" [ref=e1681]
+                      - generic [ref=e1682]:
+                        - link "股友X008359k95" [ref=e1684] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3807097782007428
+                        - generic [ref=e1685]: 更新于 05-14 19:12
+                        - link "跌跌出市" [ref=e1687] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514171647187276630
+                        - link "$芒果超媒(SZ300413)$从3开头变成1开头了一绿到底，太养眼了" [ref=e1689] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514171647187276630
+                          - generic [ref=e1690]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1691]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1692]: $芒果超媒(SZ300413)$
+                            - text: 从3开头变成1开头了一绿到底，太养眼了
+                        - list [ref=e1693]:
+                          - listitem [ref=e1694] [cursor=pointer]:
+                            - link "61" [ref=e1695]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514171647187276630
+                              - emphasis [ref=e1696]
+                              - text: "61"
+                          - listitem [ref=e1698] [cursor=pointer]:
+                            - emphasis [ref=e1699]
+                            - text: "3"
+                          - listitem [ref=e1701] [cursor=pointer]:
+                            - emphasis [ref=e1702]
+                            - text: "21"
+                          - listitem [ref=e1704] [cursor=pointer]:
+                            - emphasis [ref=e1705]
+                            - text: 分享
+                          - listitem [ref=e1707] [cursor=pointer]:
+                            - emphasis [ref=e1708]
+                            - text: 收藏
+                    - listitem [ref=e1709]:
+                      - link "avator" [ref=e1711] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9179305824453574
+                        - img "avator" [ref=e1712]
+                      - generic [ref=e1713]:
+                        - link "股友FByNuM" [ref=e1715] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9179305824453574
+                        - generic [ref=e1716]: 更新于 05-14 19:08
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708215574.html
+                        - link "你写的这么多，难道主力和机构不懂吗，还大量卖出去。真是无语了。" [ref=e1718] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708215574.html
+                        - list [ref=e1719]:
+                          - listitem [ref=e1720] [cursor=pointer]:
+                            - link "42" [ref=e1721]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708215574.html
+                              - emphasis [ref=e1722]
+                              - text: "42"
+                          - listitem [ref=e1724] [cursor=pointer]:
+                            - emphasis [ref=e1725]
+                            - text: "1"
+                          - listitem [ref=e1727] [cursor=pointer]:
+                            - emphasis [ref=e1728]
+                            - text: 点赞
+                          - listitem [ref=e1730] [cursor=pointer]:
+                            - emphasis [ref=e1731]
+                            - text: 分享
+                          - listitem [ref=e1733] [cursor=pointer]:
+                            - emphasis [ref=e1734]
+                            - text: 收藏
+                    - listitem [ref=e1735]:
+                      - link "avator" [ref=e1737] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9179305824453574
+                        - img "avator" [ref=e1738]
+                      - generic [ref=e1739]:
+                        - link "股友FByNuM" [ref=e1741] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9179305824453574
+                        - generic [ref=e1742]: 更新于 05-14 19:03
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708218068.html
+                        - link "芒果超媒明天继续跌正常的。原因是主力和机构大量的抛弃芒果超媒，这是个好现象啊。这有这样的做法，我们就可以在低点左右接回来，和乐而不为。都是带血筹码。" [ref=e1744] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708218068.html
+                        - list [ref=e1745]:
+                          - listitem [ref=e1746] [cursor=pointer]:
+                            - link "27" [ref=e1747]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708218068.html
+                              - emphasis [ref=e1748]
+                              - text: "27"
+                          - listitem [ref=e1750] [cursor=pointer]:
+                            - emphasis [ref=e1751]
+                            - text: 评论
+                          - listitem [ref=e1753] [cursor=pointer]:
+                            - emphasis [ref=e1754]
+                            - text: "3"
+                          - listitem [ref=e1756] [cursor=pointer]:
+                            - emphasis [ref=e1757]
+                            - text: 分享
+                          - listitem [ref=e1759] [cursor=pointer]:
+                            - emphasis [ref=e1760]
+                            - text: 收藏
+                    - listitem [ref=e1761]:
+                      - link "avator" [ref=e1763] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2026305834804018
+                        - img "avator" [ref=e1764]
+                      - generic [ref=e1765]:
+                        - link "漫游训练师" [ref=e1767] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2026305834804018
+                        - generic [ref=e1768]: 更新于 05-14 18:31
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708209328.html
+                        - link "$芒果超媒(SZ300413)$芒果真的好会圈米，这期招商居然都是大牌子" [ref=e1770] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708209328.html
+                          - generic [ref=e1771]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1772]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1773]: $芒果超媒(SZ300413)$
+                            - text: 芒果真的好会圈米，这期招商居然都是大牌子
+                        - list [ref=e1774]:
+                          - link "正文图片" [ref=e1775] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/8134A91A660C1082DA29805912C54FBD_w769h1665.jpg
+                            - img "正文图片" [ref=e1776]
+                        - list [ref=e1777]:
+                          - listitem [ref=e1778] [cursor=pointer]:
+                            - link "164" [ref=e1779]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708209328.html
+                              - emphasis [ref=e1780]
+                              - text: "164"
+                          - listitem [ref=e1782] [cursor=pointer]:
+                            - emphasis [ref=e1783]
+                            - text: 评论
+                          - listitem [ref=e1785] [cursor=pointer]:
+                            - emphasis [ref=e1786]
+                            - text: "6"
+                          - listitem [ref=e1788] [cursor=pointer]:
+                            - emphasis [ref=e1789]
+                            - text: 分享
+                          - listitem [ref=e1791] [cursor=pointer]:
+                            - emphasis [ref=e1792]
+                            - text: 收藏
+                    - listitem [ref=e1793]:
+                      - link "avator" [ref=e1795] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8894316457499924
+                        - img "avator" [ref=e1796]
+                      - generic [ref=e1797]:
+                        - link "A5杀" [ref=e1799] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8894316457499924
+                        - generic [ref=e1800]: 更新于 05-14 18:19
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708205833.html
+                        - link "$芒果超媒(SZ300413)$歌手2026" [ref=e1802] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708205833.html
+                          - generic [ref=e1803]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1804]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1805]: $芒果超媒(SZ300413)$
+                            - text: 歌手2026
+                        - list [ref=e1806]:
+                          - listitem [ref=e1807] [cursor=pointer]:
+                            - link "25" [ref=e1808]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708205833.html
+                              - emphasis [ref=e1809]
+                              - text: "25"
+                          - listitem [ref=e1811] [cursor=pointer]:
+                            - emphasis [ref=e1812]
+                            - text: 评论
+                          - listitem [ref=e1814] [cursor=pointer]:
+                            - emphasis [ref=e1815]
+                            - text: "1"
+                          - listitem [ref=e1817] [cursor=pointer]:
+                            - emphasis [ref=e1818]
+                            - text: 分享
+                          - listitem [ref=e1820] [cursor=pointer]:
+                            - emphasis [ref=e1821]
+                            - text: 收藏
+                    - listitem [ref=e1822]:
+                      - link "avator" [ref=e1824] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1514513566328008
+                        - img "avator" [ref=e1825]
+                      - generic [ref=e1826]:
+                        - link "所见未必真实反映" [ref=e1828] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1514513566328008
+                        - generic [ref=e1829]: 更新于 05-14 18:12
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708203652.html
+                        - link "准备着" [ref=e1831] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708203652.html
+                        - list [ref=e1832]:
+                          - listitem [ref=e1833] [cursor=pointer]:
+                            - link "17" [ref=e1834]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708203652.html
+                              - emphasis [ref=e1835]
+                              - text: "17"
+                          - listitem [ref=e1837] [cursor=pointer]:
+                            - emphasis [ref=e1838]
+                            - text: 评论
+                          - listitem [ref=e1840] [cursor=pointer]:
+                            - emphasis [ref=e1841]
+                            - text: "1"
+                          - listitem [ref=e1843] [cursor=pointer]:
+                            - emphasis [ref=e1844]
+                            - text: 分享
+                          - listitem [ref=e1846] [cursor=pointer]:
+                            - emphasis [ref=e1847]
+                            - text: 收藏
+                    - listitem [ref=e1848]:
+                      - link "avator" [ref=e1850] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3686094941181830
+                        - img "avator" [ref=e1851]
+                      - generic [ref=e1852]:
+                        - link "奋斗不息的炮竹红" [ref=e1854] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3686094941181830
+                        - generic [ref=e1855]: 更新于 05-14 17:41
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708185009.html
+                        - link "很多韭菜在超霉上即使入错行又是嫁错郎，哈哈哈哈。" [ref=e1857] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708185009.html
+                        - list [ref=e1858]:
+                          - listitem [ref=e1859] [cursor=pointer]:
+                            - link "46" [ref=e1860]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708185009.html
+                              - emphasis [ref=e1861]
+                              - text: "46"
+                          - listitem [ref=e1863] [cursor=pointer]:
+                            - emphasis [ref=e1864]
+                            - text: "1"
+                          - listitem [ref=e1866] [cursor=pointer]:
+                            - emphasis [ref=e1867]
+                            - text: "19"
+                          - listitem [ref=e1869] [cursor=pointer]:
+                            - emphasis [ref=e1870]
+                            - text: 分享
+                          - listitem [ref=e1872] [cursor=pointer]:
+                            - emphasis [ref=e1873]
+                            - text: 收藏
+                    - listitem [ref=e1874]:
+                      - link "avator" [ref=e1876] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3686094941181830
+                        - img "avator" [ref=e1877]
+                      - generic [ref=e1878]:
+                        - link "奋斗不息的炮竹红" [ref=e1880] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3686094941181830
+                        - generic [ref=e1881]: 更新于 05-14 17:28
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1707835259.html
+                        - link "韭菜们，平台必将跌破，下去18再也上不来了，下周继续阴跌加暴跌创新低，一直这样了。什么时候止损都是对的。" [ref=e1883] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1707835259.html
+                        - list [ref=e1884]:
+                          - listitem [ref=e1885] [cursor=pointer]:
+                            - link "213" [ref=e1886]:
+                              - /url: https://guba.eastmoney.com/news,300413,1707835259.html
+                              - emphasis [ref=e1887]
+                              - text: "213"
+                          - listitem [ref=e1889] [cursor=pointer]:
+                            - emphasis [ref=e1890]
+                            - text: "10"
+                          - listitem [ref=e1892] [cursor=pointer]:
+                            - emphasis [ref=e1893]
+                            - text: "37"
+                          - listitem [ref=e1895] [cursor=pointer]:
+                            - emphasis [ref=e1896]
+                            - text: 分享
+                          - listitem [ref=e1898] [cursor=pointer]:
+                            - emphasis [ref=e1899]
+                            - text: 收藏
+                    - listitem [ref=e1900]:
+                      - link "avator" [ref=e1902] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4981057683861230
+                        - img "avator" [ref=e1903]
+                      - generic [ref=e1904]:
+                        - link "股友2839502CU0" [ref=e1906] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4981057683861230
+                        - generic [ref=e1907]: 更新于 05-14 17:24
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708019719.html
+                        - link "谁来救救芒果，要熟透了，要跌落了" [ref=e1909] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708019719.html
+                        - list [ref=e1910]:
+                          - listitem [ref=e1911] [cursor=pointer]:
+                            - link "200" [ref=e1912]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708019719.html
+                              - emphasis [ref=e1913]
+                              - text: "200"
+                          - listitem [ref=e1915] [cursor=pointer]:
+                            - emphasis [ref=e1916]
+                            - text: "7"
+                          - listitem [ref=e1918] [cursor=pointer]:
+                            - emphasis [ref=e1919]
+                            - text: "17"
+                          - listitem [ref=e1921] [cursor=pointer]:
+                            - emphasis [ref=e1922]
+                            - text: 分享
+                          - listitem [ref=e1924] [cursor=pointer]:
+                            - emphasis [ref=e1925]
+                            - text: 收藏
+                    - listitem [ref=e1926]:
+                      - link "avator" [ref=e1928] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6572256565986592
+                        - img "avator" [ref=e1929]
+                      - generic [ref=e1930]:
+                        - link "旺旺汪大牛" [ref=e1932] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6572256565986592
+                        - generic [ref=e1933]: 更新于 05-14 17:24
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300413,1708065293.html
+                        - link "$芒果超媒(SZ300413)$太狠了、一点反弹不给" [ref=e1935] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300413,1708065293.html
+                          - generic [ref=e1936]:
+                            - link "$芒果超媒(SZ300413)$" [ref=e1937]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300413
+                              - emphasis [ref=e1938]: $芒果超媒(SZ300413)$
+                            - text: 太狠了、一点反弹不给
+                        - list [ref=e1939]:
+                          - listitem [ref=e1940] [cursor=pointer]:
+                            - link "38" [ref=e1941]:
+                              - /url: https://guba.eastmoney.com/news,300413,1708065293.html
+                              - emphasis [ref=e1942]
+                              - text: "38"
+                          - listitem [ref=e1944] [cursor=pointer]:
+                            - emphasis [ref=e1945]
+                            - text: "1"
+                          - listitem [ref=e1947] [cursor=pointer]:
+                            - emphasis [ref=e1948]
+                            - text: "13"
+                          - listitem [ref=e1950] [cursor=pointer]:
+                            - emphasis [ref=e1951]
+                            - text: 分享
+                          - listitem [ref=e1953] [cursor=pointer]:
+                            - emphasis [ref=e1954]
+                            - text: 收藏
+                  - generic [ref=e1955] [cursor=pointer]: 点击加载更多
+          - generic [ref=e1956]:
+            - text: 郑重声明：用户在本社区发表的所有资料、言论等仅代表个人观点，与本网站立场无关，不对您构成任何投资建议。用户应基于自己的独立判断，自行决定证券投资并承担相应风险。
+            - link "《东方财富社区管理规定》" [ref=e1957] [cursor=pointer]:
+              - /url: //guba.eastmoney.com/gltl.aspx
+          - list
+      - generic [ref=e1958]:
+        - generic [ref=e1959]:
+          - link "公司资料" [ref=e1961] [cursor=pointer]:
+            - /url: "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgk\t"
+          - generic [ref=e1963]:
+            - generic [ref=e1964]:
+              - generic [ref=e1965]:
+                - emphasis [ref=e1966]: 公司名称
+                - text: 芒果超媒股份有限公司
+              - generic [ref=e1967]:
+                - emphasis [ref=e1968]: 所属区域
+                - text: 湖南省
+              - generic [ref=e1969]:
+                - emphasis [ref=e1970]: 所属行业
+                - text: 互联网-互联网服务-网络媒体
+              - generic [ref=e1971]:
+                - emphasis [ref=e1972]: 主营业务
+                - text: 芒果TV互联网视频、新媒体互动娱乐内容制作、内容电商等。
+            - generic [ref=e1973]:
+              - generic [ref=e1974]:
+                - generic [ref=e1975]: 收入构成（2025年报）
+                - table [ref=e1979]:
+                  - rowgroup [ref=e1980]:
+                    - row "按产品 营业收入(元) 占比" [ref=e1981]:
+                      - columnheader "按产品" [ref=e1982]
+                      - columnheader "营业收入(元)" [ref=e1983]
+                      - columnheader "占比" [ref=e1984]
+                  - rowgroup [ref=e1985]:
+                    - row "内容电商 22.40亿 16.22%" [ref=e1986]:
+                      - cell "内容电商" [ref=e1987]: 内容电商
+                      - cell "22.40亿" [ref=e1989]
+                      - cell "16.22%" [ref=e1990]
+                    - row "新媒体互动娱乐内容制作与运营 13.99亿 10.13%" [ref=e1991]:
+                      - cell "新媒体互动娱乐内容制作与运营" [ref=e1992]: 新媒体互动娱乐内容制作与运营
+                      - cell "13.99亿" [ref=e1994]
+                      - cell "10.13%" [ref=e1995]
+                    - row "其他 4795.89万 0.35%" [ref=e1996]:
+                      - cell "其他" [ref=e1997]: 其他
+                      - cell "4795.89万" [ref=e1999]
+                      - cell "0.35%" [ref=e2000]
+                    - row "芒果TV互联网视频业务 101.26亿 73.31%" [ref=e2001]:
+                      - cell "芒果TV互联网视频业务" [ref=e2002]: 芒果TV互联网视频业务
+                      - cell "101.26亿" [ref=e2004]
+                      - cell "73.31%" [ref=e2005]
+              - link "点击查看更多" [ref=e2007] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/jyfx
+        - generic [ref=e2008]:
+          - link "公司核心数据" [ref=e2010] [cursor=pointer]:
+            - /url: //data.eastmoney.com/stockdata/300413.html
+          - table [ref=e2014]:
+            - rowgroup [ref=e2015]:
+              - 'row "收益(一): 0.107 ROE: 0.85% 同比: -47.37%" [ref=e2016]':
+                - cell "收益(一):" [ref=e2017]
+                - cell "0.107" [ref=e2018]
+                - cell "ROE:" [ref=e2019]
+                - cell "0.85%" [ref=e2020]
+                - cell "同比:" [ref=e2021]
+                - cell "-47.37%" [ref=e2022]
+              - 'row "净资产: 12.60 总股本: 18.71亿 净利率: 6.47%" [ref=e2023]':
+                - cell "净资产:" [ref=e2024]
+                - cell "12.60" [ref=e2025]
+                - cell "总股本:" [ref=e2026]
+                - cell "18.71亿" [ref=e2027]
+                - cell "净利率:" [ref=e2028]
+                - cell "6.47%" [ref=e2029]
+              - 'row "总营收: 30.84亿 流通股: 10.22亿 负债率: 28.92%" [ref=e2030]':
+                - cell "总营收:" [ref=e2031]
+                - cell "30.84亿" [ref=e2032]
+                - cell "流通股:" [ref=e2033]
+                - cell "10.22亿" [ref=e2034]
+                - cell "负债率:" [ref=e2035]
+                - cell "28.92%" [ref=e2036]
+              - 'row "净利润: 1.994亿 PE(动): 45.51 总值: 362.9亿" [ref=e2037]':
+                - cell "净利润:" [ref=e2038]
+                - cell "1.994亿" [ref=e2039]
+                - cell "PE(动):" [ref=e2040]
+                - cell "45.51" [ref=e2041]
+                - cell "总值:" [ref=e2042]
+                - cell "362.9亿" [ref=e2043]
+              - 'row "毛利率: 23.31% 市净率: 1.54 流值: 198.2亿" [ref=e2044]':
+                - cell "毛利率:" [ref=e2045]
+                - cell "23.31%" [ref=e2046]
+                - cell "市净率:" [ref=e2047]
+                - cell "1.54" [ref=e2048]
+                - cell "流值:" [ref=e2049]
+                - cell "198.2亿" [ref=e2050]
+              - 'row "每股未分配利润: 6.659元 上市时间: 2015-01-21" [ref=e2051]':
+                - 'cell "每股未分配利润: 6.659元" [ref=e2052]'
+                - 'cell "上市时间: 2015-01-21" [ref=e2053]'
+        - generic [ref=e2054]:
+          - generic [ref=e2055]: 所属板块
+          - generic [ref=e2058]:
+            - generic [ref=e2059]:
+              - link "传媒" [ref=e2060] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0486
+              - generic [ref=e2061]: "-3.20%"
+              - link "名臣健康" [ref=e2063] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002919
+            - generic [ref=e2064]:
+              - link "数字媒体" [ref=e2065] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK1221
+              - generic [ref=e2066]: "-4.76%"
+              - link "*ST返利" [ref=e2068] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.600228
+            - generic [ref=e2069]:
+              - link "视频媒体" [ref=e2070] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK1296
+              - generic [ref=e2071]: "-3.00%"
+              - link "芒果超媒" [ref=e2073] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.300413
+            - generic [ref=e2074]:
+              - link "湖南板块" [ref=e2075] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0158
+              - generic [ref=e2076]: "-1.60%"
+              - link "华升股份" [ref=e2078] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.600156
+            - generic [ref=e2079]:
+              - link "融资融券" [ref=e2080] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0596
+              - generic [ref=e2081]: "-1.94%"
+              - link "华秦科技" [ref=e2083] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.688281
+            - generic [ref=e2084]:
+              - link "深成500" [ref=e2085] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0568
+              - generic [ref=e2086]: "-2.21%"
+              - link "协鑫集成" [ref=e2088] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002506
+            - generic [ref=e2089]:
+              - link "HS300_" [ref=e2090] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0500
+              - generic [ref=e2091]: "-1.72%"
+              - link "卓胜微" [ref=e2093] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.300782
+            - generic [ref=e2094]:
+              - link "创业成份" [ref=e2095] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0638
+              - generic [ref=e2096]: "-2.79%"
+              - link "卓胜微" [ref=e2098] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.300782
+            - generic [ref=e2099]:
+              - link "在线教育" [ref=e2100] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0662
+              - generic [ref=e2101]: "-2.89%"
+              - link "平治信息" [ref=e2103] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.300571
+            - generic [ref=e2104]:
+              - link "电商概念" [ref=e2105] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0665
+              - generic [ref=e2106]: "-1.37%"
+              - link "利仁科技" [ref=e2108] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.001259
+        - generic [ref=e2109]:
+          - generic [ref=e2110]:
+            - link "股本结构" [ref=e2111] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gbjg
+            - generic [ref=e2112]: 单位：万股
+          - generic [ref=e2114]:
+            - table [ref=e2115]:
+              - rowgroup [ref=e2116]:
+                - row "日期 总股本 已上市流通A股 限售流通A股" [ref=e2117]:
+                  - columnheader "日期" [ref=e2118]
+                  - columnheader "总股本" [ref=e2119]
+                  - columnheader "已上市流通A股" [ref=e2120]
+                  - columnheader "限售流通A股" [ref=e2121]
+              - rowgroup [ref=e2122]:
+                - row "2022-02-24 187072.08 102170.00 84902.09" [ref=e2123]:
+                  - cell "2022-02-24" [ref=e2124]
+                  - cell "187072.08" [ref=e2125]
+                  - cell "102170.00" [ref=e2126]
+                  - cell "84902.09" [ref=e2127]
+                - row "2021-12-31 187072.08 93135.67 93936.42" [ref=e2128]:
+                  - cell "2021-12-31" [ref=e2129]
+                  - cell "187072.08" [ref=e2130]
+                  - cell "93135.67" [ref=e2131]
+                  - cell "93936.42" [ref=e2132]
+                - row "2021-08-24 187072.08 93135.67 93936.42" [ref=e2133]:
+                  - cell "2021-08-24" [ref=e2134]
+                  - cell "187072.08" [ref=e2135]
+                  - cell "93135.67" [ref=e2136]
+                  - cell "93936.42" [ref=e2137]
+                - row "2020-12-31 178037.75 93135.67 84902.09" [ref=e2138]:
+                  - cell "2020-12-31" [ref=e2139]
+                  - cell "178037.75" [ref=e2140]
+                  - cell "93135.67" [ref=e2141]
+                  - cell "84902.09" [ref=e2142]
+            - link "点击查看更多" [ref=e2144] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gbjg
+        - generic [ref=e2145]:
+          - link "资金流向" [ref=e2147] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/300413.html
+          - generic [ref=e2150]:
+            - generic [ref=e2151]:
+              - table [ref=e2152]:
+                - rowgroup [ref=e2153]:
+                  - row "主力流入 7841万" [ref=e2154]:
+                    - cell "主力流入" [ref=e2155]
+                    - cell "7841万" [ref=e2156]
+                  - row "主力流出 1.301亿" [ref=e2157]:
+                    - cell "主力流出" [ref=e2158]
+                    - cell "1.301亿" [ref=e2159]
+                  - row "主力净流入 -5172万" [ref=e2160]:
+                    - cell "主力净流入" [ref=e2161]
+                    - cell "-5172万" [ref=e2162]
+              - table [ref=e2163]:
+                - rowgroup [ref=e2164]:
+                  - row "(元) 流入 流出" [ref=e2165]:
+                    - columnheader "(元)" [ref=e2166]
+                    - columnheader "流入" [ref=e2167]
+                    - columnheader "流出" [ref=e2168]
+                - rowgroup [ref=e2169]:
+                  - row "超大 999.9万 2866万" [ref=e2170]:
+                    - cell "超大" [ref=e2171]
+                    - cell "999.9万" [ref=e2172]
+                    - cell "2866万" [ref=e2173]
+                  - row "大单 6841万 1.015亿" [ref=e2174]:
+                    - cell "大单" [ref=e2175]
+                    - cell "6841万" [ref=e2176]
+                    - cell "1.015亿" [ref=e2177]
+                  - row "中单 1.243亿 1.128亿" [ref=e2178]:
+                    - cell "中单" [ref=e2179]
+                    - cell "1.243亿" [ref=e2180]
+                    - cell "1.128亿" [ref=e2181]
+                  - row "小单 1.452亿 1.049亿" [ref=e2182]:
+                    - cell "小单" [ref=e2183]
+                    - cell "1.452亿" [ref=e2184]
+                    - cell "1.049亿" [ref=e2185]
+            - generic [ref=e2186]:
+              - generic [ref=e2187]: 当日实时资金流
+              - table [ref=e2189]:
+                - rowgroup [ref=e2190]:
+                  - row "-1866万 -3305万" [ref=e2191]:
+                    - cell "-1866万" [ref=e2192]:
+                      - generic [ref=e2193]: "-1866万"
+                    - cell "-3305万" [ref=e2194]:
+                      - generic [ref=e2195]: "-3305万"
+                    - cell [ref=e2196]
+                    - cell [ref=e2198]
+                  - row "1147万 4025万" [ref=e2200]:
+                    - cell [ref=e2201]
+                    - cell [ref=e2203]
+                    - cell "1147万" [ref=e2205]:
+                      - generic [ref=e2206]: 1147万
+                    - cell "4025万" [ref=e2207]:
+                      - generic [ref=e2208]: 4025万
+                  - row "净超大 净大单 净中单 净小单" [ref=e2209]:
+                    - cell "净超大" [ref=e2210]
+                    - cell "净大单" [ref=e2211]
+                    - cell "净中单" [ref=e2212]
+                    - cell "净小单" [ref=e2213]
+        - generic [ref=e2214]:
+          - link "[数字媒体]相关个股" [ref=e2216] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/bk/90.BK1221.html
+          - generic [ref=e2219]:
+            - table [ref=e2221]:
+              - rowgroup [ref=e2222]:
+                - row "名称 最新价 涨跌幅" [ref=e2223]:
+                  - columnheader "名称" [ref=e2224]
+                  - columnheader "最新价" [ref=e2225]
+                  - columnheader "涨跌幅" [ref=e2226]
+              - rowgroup [ref=e2227]:
+                - row "*ST返利 6.61 -1.34%" [ref=e2228]:
+                  - cell "*ST返利" [ref=e2229]:
+                    - link "*ST返利" [ref=e2230] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.600228
+                  - cell "6.61" [ref=e2231]
+                  - cell "-1.34%" [ref=e2232]
+                - row "*ST三六 12.93 -2.49%" [ref=e2233]:
+                  - cell "*ST三六" [ref=e2234]:
+                    - link "*ST三六" [ref=e2235] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/0.300295
+                  - cell "12.93" [ref=e2236]
+                  - cell "-2.49%" [ref=e2237]
+                - row "芒果超媒 19.40 -3.00%" [ref=e2238]:
+                  - cell "芒果超媒" [ref=e2239]:
+                    - link "芒果超媒" [ref=e2240] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/0.300413
+                  - cell "19.40" [ref=e2241]
+                  - cell "-3.00%" [ref=e2242]
+                - row "生 意 宝 15.81 -3.48%" [ref=e2243]:
+                  - cell "生 意 宝" [ref=e2244]:
+                    - link "生 意 宝" [ref=e2245] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/0.002095
+                  - cell "15.81" [ref=e2246]
+                  - cell "-3.48%" [ref=e2247]
+                - row "凡拓数创 37.56 -3.49%" [ref=e2248]:
+                  - cell "凡拓数创" [ref=e2249]:
+                    - link "凡拓数创" [ref=e2250] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/0.301313
+                  - cell "37.56" [ref=e2251]
+                  - cell "-3.49%" [ref=e2252]
+            - table [ref=e2254]:
+              - rowgroup [ref=e2255]:
+                - row "名称 最新价 涨跌幅" [ref=e2256]:
+                  - columnheader "名称" [ref=e2257]
+                  - columnheader "最新价" [ref=e2258]
+                  - columnheader "涨跌幅" [ref=e2259]
+              - rowgroup [ref=e2260]:
+                - row "卓创资讯 58.42 -3.87%" [ref=e2261]:
+                  - cell "卓创资讯" [ref=e2262]:
+                    - link "卓创资讯" [ref=e2263] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/0.301299
+                  - cell "58.42" [ref=e2264]
+                  - cell "-3.87%" [ref=e2265]
+                - row "新华网 19.90 -4.05%" [ref=e2266]:
+                  - cell "新华网" [ref=e2267]:
+                    - link "新华网" [ref=e2268] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.603888
+                  - cell "19.90" [ref=e2269]
+                  - cell "-4.05%" [ref=e2270]
+                - row "川网传媒 16.53 -4.12%" [ref=e2271]:
+                  - cell "川网传媒" [ref=e2272]:
+                    - link "川网传媒" [ref=e2273] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/0.300987
+                  - cell "16.53" [ref=e2274]
+                  - cell "-4.12%" [ref=e2275]
+                - row "视觉中国 21.48 -4.36%" [ref=e2276]:
+                  - cell "视觉中国" [ref=e2277]:
+                    - link "视觉中国" [ref=e2278] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/0.000681
+                  - cell "21.48" [ref=e2279]
+                  - cell "-4.36%" [ref=e2280]
+                - row "风语筑 9.85 -5.01%" [ref=e2281]:
+                  - cell "风语筑" [ref=e2282]:
+                    - link "风语筑" [ref=e2283] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.603466
+                  - cell "9.85" [ref=e2284]
+                  - cell "-5.01%" [ref=e2285]
+            - link "点击查看更多" [ref=e2287] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/boardlist.html#boards2-90.BK1221
+        - link "利润趋势" [ref=e2290] [cursor=pointer]:
+          - /url: //data.eastmoney.com/stockdata/300413.html#cwsj
+        - generic [ref=e2298]:
+          - generic [ref=e2299]: 阶段涨幅
+          - table [ref=e2303]:
+            - rowgroup [ref=e2304]:
+              - row "阶段 芒果超媒 传媒 视频媒体 数字媒体" [ref=e2305]:
+                - columnheader "阶段" [ref=e2306]
+                - columnheader "芒果超媒" [ref=e2307]
+                - columnheader "传媒" [ref=e2308]
+                - columnheader "视频媒体" [ref=e2309]
+                - columnheader "数字媒体" [ref=e2310]
+            - rowgroup [ref=e2311]:
+              - row "今日 -3.00% -3.20% -3.00% -4.76%" [ref=e2312]:
+                - cell "今日" [ref=e2313]
+                - cell "-3.00%" [ref=e2314]
+                - cell "-3.20%" [ref=e2315]
+                - cell "-3.00%" [ref=e2316]
+                - cell "-4.76%" [ref=e2317]
+              - row "3日 -4.06% -3.46% -4.05% -5.21%" [ref=e2318]:
+                - cell "3日" [ref=e2319]
+                - cell "-4.06%" [ref=e2320]
+                - cell "-3.46%" [ref=e2321]
+                - cell "-4.05%" [ref=e2322]
+                - cell "-5.21%" [ref=e2323]
+              - row "5日 -3.34% -3.12% -3.34% -4.51%" [ref=e2324]:
+                - cell "5日" [ref=e2325]
+                - cell "-3.34%" [ref=e2326]
+                - cell "-3.12%" [ref=e2327]
+                - cell "-3.34%" [ref=e2328]
+                - cell "-4.51%" [ref=e2329]
+              - row "6日 -1.87% -1.25% -1.87% -2.18%" [ref=e2330]:
+                - cell "6日" [ref=e2331]
+                - cell "-1.87%" [ref=e2332]
+                - cell "-1.25%" [ref=e2333]
+                - cell "-1.87%" [ref=e2334]
+                - cell "-2.18%" [ref=e2335]
+              - row "10日 -4.62% 0.60% -4.62% -1.31%" [ref=e2336]:
+                - cell "10日" [ref=e2337]
+                - cell "-4.62%" [ref=e2338]
+                - cell "0.60%" [ref=e2339]
+                - cell "-4.62%" [ref=e2340]
+                - cell "-1.31%" [ref=e2341]
+  - generic [ref=e2343]:
+    - generic [ref=e2344]:
+      - generic [ref=e2345]:
+        - link "东方财富" [ref=e2347] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+        - link [ref=e2348] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+          - emphasis [ref=e2349]
+        - text: 扫一扫下载APP
+      - generic [ref=e2350]:
+        - generic [ref=e2351]: 东方财富产品
+        - list [ref=e2352]:
+          - listitem [ref=e2353]:
+            - link "东方财富免费版" [ref=e2354] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+          - listitem [ref=e2355]:
+            - link "东方财富Level-2" [ref=e2356] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+          - listitem [ref=e2357]:
+            - link "东方财富策略版" [ref=e2358] [cursor=pointer]:
+              - /url: https://www.dfcfw.com/CLB/
+          - listitem [ref=e2359]:
+            - link "妙想投研助理" [ref=e2360] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+          - listitem [ref=e2361]:
+            - link "Choice金融终端" [ref=e2362] [cursor=pointer]:
+              - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+      - generic [ref=e2363]:
+        - generic [ref=e2364]: 证券交易
+        - list [ref=e2365]:
+          - listitem [ref=e2366]:
+            - link "东方财富证券开户" [ref=e2367] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+          - listitem [ref=e2368]:
+            - link "东方财富在线交易" [ref=e2369] [cursor=pointer]:
+              - /url: https://jywg.18.cn/Trade/Buy
+          - listitem [ref=e2370]:
+            - link "东方财富证券交易" [ref=e2371] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+      - generic [ref=e2372]:
+        - generic [ref=e2373]: 关注东方财富
+        - list [ref=e2374]:
+          - listitem [ref=e2375]:
+            - link "东方财富网微博" [ref=e2376] [cursor=pointer]:
+              - /url: http://weibo.com/dfcfw
+              - emphasis [ref=e2377]
+              - text: 东方财富网微博
+          - listitem [ref=e2378]:
+            - link "东方财富网微信" [ref=e2379] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e2380]
+              - text: 东方财富网微信
+          - listitem [ref=e2381]:
+            - link "意见与建议" [ref=e2382] [cursor=pointer]:
+              - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+              - emphasis [ref=e2383]
+              - text: 意见与建议
+      - generic [ref=e2384]:
+        - link "天天基金" [ref=e2386] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+        - link [ref=e2387] [cursor=pointer]:
+          - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+          - emphasis [ref=e2388]
+        - text: 扫一扫下载APP
+      - generic [ref=e2389]:
+        - generic [ref=e2390]: 基金交易
+        - list [ref=e2391]:
+          - listitem [ref=e2392]:
+            - link "基金开户" [ref=e2393] [cursor=pointer]:
+              - /url: https://trade6.1234567.com.cn/reg/step1
+          - listitem [ref=e2394]:
+            - link "基金交易" [ref=e2395] [cursor=pointer]:
+              - /url: https://trade.1234567.com.cn/login
+          - listitem [ref=e2396]:
+            - link "活期宝" [ref=e2397] [cursor=pointer]:
+              - /url: http://huoqibao.1234567.com.cn/
+          - listitem [ref=e2398]:
+            - link "基金产品" [ref=e2399] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/trade/default.html
+          - listitem [ref=e2400]:
+            - link "稳健理财" [ref=e2401] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/gslc/
+      - generic [ref=e2402]:
+        - generic [ref=e2403]: 关注天天基金
+        - list [ref=e2404]:
+          - listitem [ref=e2405]:
+            - link "天天基金网微博" [ref=e2406] [cursor=pointer]:
+              - /url: http://weibo.com/ttfund
+              - emphasis [ref=e2407]
+              - text: 天天基金网微博
+          - listitem [ref=e2408]:
+            - link "天天基金网微信" [ref=e2409] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e2410]
+              - text: 天天基金网微信
+      - generic [ref=e2411]:
+        - link "东方财富期货" [ref=e2413] [cursor=pointer]:
+          - /url: https://qs.dfcfw.com/1605
+        - link [ref=e2414] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+          - emphasis [ref=e2415]
+        - text: 扫一扫下载APP
+      - generic [ref=e2416]:
+        - generic [ref=e2417]: 期货交易
+        - list [ref=e2418]:
+          - listitem [ref=e2419]:
+            - link "期货手机开户" [ref=e2420] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1606
+          - listitem [ref=e2421]:
+            - link "期货电脑开户" [ref=e2422] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1607
+          - listitem [ref=e2423]:
+            - link "期货官方网站" [ref=e2424] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1608
+    - generic [ref=e2425]:
+      - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+      - link "jubao@eastmoney.com" [ref=e2426] [cursor=pointer]:
+        - /url: mailto:jubao@eastmoney.com
+    - generic [ref=e2427]:
+      - emphasis [ref=e2428]
+      - text: 沪ICP证:沪B2-20070217
+      - link "网站备案号:沪ICP备05006054号-11" [ref=e2429] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+      - link "沪公网安备 31010402000120号" [ref=e2430] [cursor=pointer]:
+        - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+        - emphasis [ref=e2431]
+        - text: 沪公网安备 31010402000120号
+      - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+    - generic [ref=e2432]:
+      - link "关于我们" [ref=e2433] [cursor=pointer]:
+        - /url: http://about.eastmoney.com
+      - link "可持续发展" [ref=e2434] [cursor=pointer]:
+        - /url: https://about.eastmoney.com/about/sdindex
+      - link "广告服务" [ref=e2435] [cursor=pointer]:
+        - /url: http://emhd2.eastmoney.com/market
+      - link "供应商平台" [ref=e2436] [cursor=pointer]:
+        - /url: https://srm.eastmoney.com/official-site/
+      - link "联系我们" [ref=e2437] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/contact
+      - link "诚聘英才" [ref=e2438] [cursor=pointer]:
+        - /url: https://zhaopin.eastmoney.com/
+      - link "法律声明" [ref=e2439] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/legal
+      - link "隐私保护" [ref=e2440] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/conceal
+      - link "征稿启事" [ref=e2441] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/parper
+      - link "友情链接" [ref=e2442] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/links
+    - generic [ref=e2443]:
+      - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e2444]
+      - generic "上海网警网络110" [ref=e2445]
+      - generic "网络社会征信网" [ref=e2446]
+      - link "上海违法和违规信息举报中心" [ref=e2447] [cursor=pointer]:
+        - /url: http://www.shjbzx.cn/
+      - link "中国互联网违法和不良信息举报中心" [ref=e2448] [cursor=pointer]:
+        - /url: http://www.12377.cn
+  - generic [ref=e2449]:
+    - generic:
+      - generic [ref=e2450]:
+        - link "网站首页" [ref=e2451] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e2452] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e2454] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e2456] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e2458] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e2460] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e2462] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e2464] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e2466] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e2468] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e2469]:
+        - link "登录" [ref=e2471] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//quote.eastmoney.com/concept/sz300413.html
+        - link "我的菜单" [ref=e2473] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e2475] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e2477] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e2478]:
+    - link "自选股" [ref=e2479] [cursor=pointer]:
+      - /url: "#"
+    - link "意见反馈" [ref=e2480] [cursor=pointer]:
+      - /url: //corp.eastmoney.com/liuyan.html
+    - link "功能引导" [ref=e2481] [cursor=pointer]:
+      - /url: "#"

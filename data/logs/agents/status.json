@@ -1,0 +1,14 @@
+{
+    "start":  "20:15:32",
+    "agents":  [
+                   {
+                       "name":  "macro",
+                       "pid":  29196
+                   },
+                   {
+                       "name":  "sector",
+                       "pid":  32696
+                   }
+               ],
+    "wave":  1
+}

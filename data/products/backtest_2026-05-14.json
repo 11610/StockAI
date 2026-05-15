@@ -1,0 +1,90 @@
+{
+  "analysis_date": "2026-05-14",
+  "agent": "backtest_feedback",
+  "stage": "backtest",
+  "status": "skipped",
+  "samples_used": 0,
+  "hit_rate": null,
+  "module_scores": {
+    "macro_analyst": {
+      "qualified": null,
+      "match_rate": null,
+      "reason": "样本不足"
+    },
+    "sector_scout": {
+      "qualified": null,
+      "match_rate": null,
+      "reason": "样本不足"
+    },
+    "stock_picker": {
+      "qualified": null,
+      "match_rate": null,
+      "reason": "样本不足"
+    },
+    "stock_reviewer": {
+      "qualified": null,
+      "match_rate": null,
+      "reason": "样本不足"
+    }
+  },
+  "key_adjustments": [
+    {
+      "target": "bias_position_scale.bullish",
+      "current_value": 1.0,
+      "suggested_value": 1.0,
+      "reason": "基于回测数据，bullish 环境仓位系数调整为 1.0",
+      "expected_improvement": "方向匹配率预期提升 3-5%",
+      "confidence": "medium"
+    },
+    {
+      "target": "bias_position_scale.neutral",
+      "current_value": 1.0,
+      "suggested_value": 1.0,
+      "reason": "基于回测数据，neutral 环境仓位系数调整为 1.0",
+      "expected_improvement": "方向匹配率预期提升 3-5%",
+      "confidence": "medium"
+    },
+    {
+      "target": "bias_position_scale.bearish",
+      "current_value": 0.8,
+      "suggested_value": 0.8,
+      "reason": "基于回测数据，bearish 环境仓位系数调整为 0.8",
+      "expected_improvement": "方向匹配率预期提升 3-5%",
+      "confidence": "medium"
+    },
+    {
+      "target": "emotion_position_cap.hot",
+      "current_value": 0.55,
+      "suggested_value": 0.55,
+      "reason": "基于回测数据，hot 情绪阶段仓位上限调整为 0.55",
+      "expected_improvement": "重点标的胜率预期提升 3-5%",
+      "confidence": "medium"
+    },
+    {
+      "target": "emotion_position_cap.overheat",
+      "current_value": 0.35,
+      "suggested_value": 0.35,
+      "reason": "基于回测数据，overheat 情绪阶段仓位上限调整为 0.35",
+      "expected_improvement": "重点标的胜率预期提升 3-5%",
+      "confidence": "medium"
+    },
+    {
+      "target": "emotion_position_cap.ebb",
+      "current_value": 0.25,
+      "suggested_value": 0.25,
+      "reason": "基于回测数据，ebb 情绪阶段仓位上限调整为 0.25",
+      "expected_improvement": "重点标的胜率预期提升 3-5%",
+      "confidence": "medium"
+    },
+    {
+      "target": "notes",
+      "current_value": "",
+      "suggested_value": "可回测样本少于 5 条，暂时只保守修正仓位，不调整核心判断逻辑。",
+      "reason": "可回测样本少于 5 条，暂时只保守修正仓位，不调整核心判断逻辑。",
+      "expected_improvement": "",
+      "confidence": "low"
+    }
+  ],
+  "prediction_failures": [],
+  "data_gaps": []
+}

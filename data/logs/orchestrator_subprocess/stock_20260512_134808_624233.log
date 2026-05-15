@@ -1,0 +1,184 @@
+--- Logging error in Loguru Handler #1 ---
+Record was: {'elapsed': datetime.timedelta(microseconds=735432), 'exception': None, 'extra': {'sid': '', 'session_id': 'cd961287-4b50-4cd7-b6bc-313d28fd330f'}, 'file': (name='__init__.py', path='kimi_cli\\cli\\__init__.py'), 'function': '_run', 'level': (name='INFO', no=20, icon='\u2139\ufe0f'), 'line': 571, 'message': 'Created new session: cd961287-4b50-4cd7-b6bc-313d28fd330f', 'module': '__init__', 'name': 'kimi_cli.cli', 'process': (id=36304, name='MainProcess'), 'thread': (id=25348, name='MainThread'), 'time': datetime(2026, 5, 12, 13, 48, 9, 907228, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800), '中国标准时间'))}
+Traceback (most recent call last):
+  File "loguru\_handler.py", line 177, in emit
+  File "loguru\_file_sink.py", line 173, in write
+  File "loguru\_file_sink.py", line 204, in _terminate_file
+PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\MSN\\.kimi\\logs\\kimi.log' -> 'C:\\Users\\MSN\\.kimi\\logs\\kimi.2026-05-11_17-23-51_059191.log'
+--- End of logging error ---
+分析日期: 2026-05-12; 任务: stock; 输入文件: D:\StockAI\data\inputs\agent_input
+_stock_2026-05-12.json; 产物文件: D:\StockAI\data\products/stock_2026-05-12.jso
+n; 请先读取输入文件获取完整指令。
+TurnBegin(
+    user_input='分析日期: 2026-05-12; 任务: stock; 输入文件: D:\\StockAI\\data\
+\inputs\\agent_input_stock_2026-05-12.json; 产物文件: D:\\StockAI\\data\\produc
+ts/stock_2026-05-12.json; 请先读取输入文件获取完整指令。'
+)
+StatusUpdate(
+    context_usage=None,
+    context_tokens=None,
+    max_context_tokens=None,
+    token_usage=None,
+    message_id=None,
+    plan_mode=None,
+    mcp_status=MCPStatusSnapshot(
+        loading=True,
+        connected=0,
+        total=5,
+        tools=0,
+        servers=(
+            MCPServerSnapshot(
+                name='playwright',
+                status='connecting',
+                tools=()
+            ),
+            MCPServerSnapshot(name='context7', status='connecting', tools=()),
+            MCPServerSnapshot(name='github', status='connecting', tools=()),
+            MCPServerSnapshot(
+                name='sequential-thinking',
+                status='connecting',
+                tools=()
+            ),
+            MCPServerSnapshot(name='memory', status='connecting', tools=())
+        )
+    )
+)
+MCPLoadingBegin()
+StatusUpdate(
+    context_usage=None,
+    context_tokens=None,
+    max_context_tokens=None,
+    token_usage=None,
+    message_id=None,
+    plan_mode=None,
+    mcp_status=MCPStatusSnapshot(
+        loading=False,
+        connected=5,
+        total=5,
+        tools=61,
+        servers=(
+            MCPServerSnapshot(
+                name='playwright',
+                status='connected',
+                tools=(
+                    'browser_close',
+                    'browser_resize',
+                    'browser_console_messages',
+                    'browser_handle_dialog',
+                    'browser_evaluate',
+                    'browser_file_upload',
+                    'browser_drop',
+                    'browser_fill_form',
+                    'browser_press_key',
+                    'browser_type',
+                    'browser_navigate',
+                    'browser_navigate_back',
+                    'browser_network_requests',
+                    'browser_network_request',
+                    'browser_run_code_unsafe',
+                    'browser_take_screenshot',
+                    'browser_snapshot',
+                    'browser_click',
+                    'browser_drag',
+                    'browser_hover',
+                    'browser_select_option',
+                    'browser_tabs',
+                    'browser_wait_for'
+                )
+            ),
+            MCPServerSnapshot(
+                name='context7',
+                status='connected',
+                tools=('resolve-library-id', 'query-docs')
+            ),
+            MCPServerSnapshot(
+                name='github',
+                status='connected',
+                tools=(
+                    'create_or_update_file',
+                    'search_repositories',
+                    'create_repository',
+                    'get_file_contents',
+                    'push_files',
+                    'create_issue',
+                    'create_pull_request',
+                    'fork_repository',
+                    'create_branch',
+                    'list_commits',
+                    'list_issues',
+                    'update_issue',
+                    'add_issue_comment',
+                    'search_code',
+                    'search_issues',
+                    'search_users',
+                    'get_issue',
+                    'get_pull_request',
+                    'list_pull_requests',
+                    'create_pull_request_review',
+                    'merge_pull_request',
+                    'get_pull_request_files',
+                    'get_pull_request_status',
+                    'update_pull_request_branch',
+                    'get_pull_request_comments',
+                    'get_pull_request_reviews'
+                )
+            ),
+            MCPServerSnapshot(
+                name='sequential-thinking',
+                status='connected',
+                tools=('sequentialthinking',)
+            ),
+            MCPServerSnapshot(
+                name='memory',
+                status='connected',
+                tools=(
+                    'create_entities',
+                    'create_relations',
+                    'add_observations',
+                    'delete_entities',
+                    'delete_observations',
+                    'delete_relations',
+                    'read_graph',
+                    'search_nodes',
+                    'open_nodes'
+                )
+            )
+        )
+    )
+)
+MCPLoadingEnd()
+StepBegin(n=1)
+ThinkPart(
+    type='think',
+    think='用户要求我执行A股个股分析任务。让我按照五阶段工作流来执行：\n\n1. 首
+先读取输入文件获取指令\n2. 然后读取必要的前序产物和知识库\n3. 注册各阶段并执行
+分析\n\n让我先读取输入文件和前序产物。',
+    encrypted=None
+)
+ToolCall(
+    type='function',
+    id='tool_1aVcuwdO0scq5TOfupKUvZGT',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "python -c \\"import json; data=json.load(open(r
+\'D:\\\\StockAI\\\\data\\\\inputs\\\\agent_input_stock_2026-05-12.json\',encodi
+ng=\'utf-8\')); print(json.dumps(data, ensure_ascii=False, indent=2))\\""}'
+    ),
+    extras=None
+)
+ToolCall(
+    type='function',
+    id='tool_T1kxct1EwGtmvIK23rwBstnF',
+    function=FunctionBody(
+        name='Shell',
+        arguments='{"command": "python -c \\"import json; data=json.load(open(r
+\'D:\\\\StockAI\\\\data\\\\products\\\\macro_2026-05-12.json'
+    ),
+    extras=None
+)
+ToolResult(
+    tool_call_id='tool_1aVcuwdO0scq5TOfupKUvZGT',
+    return_value=ToolReturnValue(
+        is_error=False,
+        output='{\r\n  "analysis_date": "2026-05-12",\r\n  "task": "stock_picki
+ng",\r\n  "output_file": "D:\\\\StockAI\\\\data\\\\products\\\\stock_2026-05-12

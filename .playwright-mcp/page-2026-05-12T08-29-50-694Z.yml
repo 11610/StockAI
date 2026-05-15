@@ -1,0 +1,1893 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - iframe [ref=e4]:
+      - generic [ref=f2e2]:
+        - list:
+          - listitem [ref=f2e3] [cursor=pointer]:
+            - link "闲钱理财存活期宝（关联基金） 1.49 % 最高7日年化收益(05-11) 〉" [ref=f2e4]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_01_0?spm=001001001.sbb
+              - generic [ref=f2e5]:
+                - heading "闲钱理财存活期宝（关联基金）" [level=3] [ref=f2e6]
+                - paragraph [ref=f2e7]:
+                  - text: "1.49"
+                  - generic [ref=f2e8]: "%"
+                - paragraph [ref=f2e9]: 最高7日年化收益(05-11)
+              - generic [ref=f2e12]: 〉
+          - listitem [ref=f2e13] [cursor=pointer]:
+            - link "稳健理财 81.48 % 近1年收益 〉" [ref=f2e14]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_02_0?spm=001001001.sbb
+              - generic [ref=f2e15]:
+                - heading "稳健理财" [level=3] [ref=f2e16]
+                - paragraph [ref=f2e17]:
+                  - text: "81.48"
+                  - generic [ref=f2e18]: "%"
+                - paragraph [ref=f2e19]: 近1年收益
+              - generic [ref=f2e22]: 〉
+          - listitem [ref=f2e23] [cursor=pointer]:
+            - link "连续3年五星评级基金 70.60 % 近3年收益率 〉" [ref=f2e24]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_03_0
+              - generic [ref=f2e25]:
+                - heading "连续3年五星评级基金" [level=3] [ref=f2e26]
+                - paragraph [ref=f2e27]:
+                  - text: "70.60"
+                  - generic [ref=f2e28]: "%"
+                - paragraph [ref=f2e29]: 近3年收益率
+              - generic [ref=f2e32]: 〉
+          - listitem [ref=f2e33] [cursor=pointer]:
+            - link "看好的盘不错过 44.24 % 近3年收益率 〉" [ref=f2e34]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_04_0?spm=001001001.sbb
+              - generic [ref=f2e35]:
+                - heading "看好的盘不错过" [level=3] [ref=f2e36]
+                - paragraph [ref=f2e37]:
+                  - text: "44.24"
+                  - generic [ref=f2e38]: "%"
+                - paragraph [ref=f2e39]: 近3年收益率
+              - generic [ref=f2e42]: 〉
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "财经" [ref=e8] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/
+      - listitem [ref=e10]:
+        - link "焦点" [ref=e11] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/yaowen.html
+      - listitem [ref=e13]:
+        - link "股票" [ref=e14] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/
+      - listitem [ref=e16]:
+        - link "新股" [ref=e18] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/newstock.html
+      - listitem [ref=e20]:
+        - link "期指" [ref=e21] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/gzqh.html
+      - listitem [ref=e23]:
+        - link "期权" [ref=e24] [cursor=pointer]:
+          - /url: //option.eastmoney.com/
+      - listitem [ref=e26]:
+        - link "行情" [ref=e28] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/flash/sz300059.html
+      - listitem [ref=e30]:
+        - link "数据" [ref=e31] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e33]:
+        - link "全球" [ref=e34] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/global.html
+      - listitem [ref=e36]:
+        - link "美股" [ref=e37] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/america.html
+      - listitem [ref=e39]:
+        - link "港股" [ref=e40] [cursor=pointer]:
+          - /url: //hk.eastmoney.com/
+      - listitem [ref=e42]:
+        - link "期货" [ref=e43] [cursor=pointer]:
+          - /url: //futures.eastmoney.com/
+      - listitem [ref=e45]:
+        - link "外汇" [ref=e46] [cursor=pointer]:
+          - /url: //forex.eastmoney.com/
+      - listitem [ref=e48]:
+        - link "黄金" [ref=e49] [cursor=pointer]:
+          - /url: //gold.eastmoney.com
+      - listitem [ref=e51]:
+        - link "银行" [ref=e52] [cursor=pointer]:
+          - /url: //bank.eastmoney.com/
+      - listitem [ref=e54]:
+        - link "基金" [ref=e55] [cursor=pointer]:
+          - /url: //www.1234567.com.cn/
+      - listitem [ref=e57]:
+        - link "理财" [ref=e58] [cursor=pointer]:
+          - /url: //money.eastmoney.com/
+      - listitem [ref=e60]:
+        - link "保险" [ref=e61] [cursor=pointer]:
+          - /url: //insurance.eastmoney.com/
+      - listitem [ref=e63]:
+        - link "债券" [ref=e64] [cursor=pointer]:
+          - /url: //bond.eastmoney.com/
+      - listitem [ref=e66]:
+        - link "视频" [ref=e67] [cursor=pointer]:
+          - /url: //video.eastmoney.com/
+      - listitem [ref=e69]:
+        - link "股吧" [ref=e71] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/
+      - listitem [ref=e73]:
+        - link "基金吧" [ref=e74] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/jj.html
+      - listitem [ref=e76]:
+        - link "博客" [ref=e77] [cursor=pointer]:
+          - /url: //blog.eastmoney.com/
+      - listitem [ref=e79]:
+        - link "搜索" [ref=e80] [cursor=pointer]:
+          - /url: //so.eastmoney.com/
+    - iframe [ref=e82]:
+      - link [ref=f1e3] [cursor=pointer]:
+        - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=28&c=1312&ci=1&or=47&l=13091&bg=13091&b=19160&u=https%3A%2F%2Fchoice.eastmoney.com%2Fterminal%3Fadid%3Dweb_choice_dcsy_website_01_01_01_0
+        - img [ref=f1e4]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - link [ref=e85] [cursor=pointer]:
+          - /url: //www.eastmoney.com/
+        - link "数据中心" [ref=e86] [cursor=pointer]:
+          - /url: /center/
+      - generic [ref=e87]:
+        - link "全球财经快讯" [ref=e89] [cursor=pointer]:
+          - /url: //kuaixun.eastmoney.com/
+          - generic [ref=e90]: 全球财经快讯
+        - link "行情中心" [ref=e92] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+          - generic [ref=e93]: 行情中心
+        - link "Choice数据" [ref=e95] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_sjzx_website_01_01_01_0
+          - generic [ref=e96]: Choice数据
+        - link "妙想大模型" [ref=e98] [cursor=pointer]:
+          - /url: //ai.eastmoney.com/miaoxiang/?adid=web_mx_sjzx_website_02_01_01_0
+          - generic [ref=e99]: 妙想大模型
+      - generic [ref=e101]:
+        - generic [ref=e102]: "1"
+        - textbox "输代码、名称或简拼" [ref=e103]
+        - button "搜索" [ref=e104] [cursor=pointer]
+    - list [ref=e106]:
+      - listitem [ref=e107]:
+        - link "特色" [ref=e108] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/center/
+        - link "龙虎榜单" [ref=e109] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/stock/lhb.html
+        - link "融资融券" [ref=e110] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/rzrq/
+        - link "股权质押" [ref=e111] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/gpzy/
+        - link "大宗交易" [ref=e112] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/dzjy/default.html
+        - link "机构调研" [ref=e113] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/jgdy/
+        - link "期指持仓" [ref=e114] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/IF/Data/Contract.html?va=IF
+        - link "公告大全" [ref=e115] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/notices/
+        - link "条件选股" [ref=e116] [cursor=pointer]:
+          - /url: https://xuangu.eastmoney.com/
+      - listitem [ref=e117]:
+        - link "财报" [ref=e118] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "业绩报表" [ref=e119] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "最新预告" [ref=e120] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/yjyg.html
+        - link "分红送配" [ref=e121] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/yjfp/
+      - listitem [ref=e122]:
+        - link "研报" [ref=e123] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/
+        - link "个股研报" [ref=e124] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/stock.jshtml
+        - link "行业研报" [ref=e125] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/industry.jshtml
+        - link "盈利预测" [ref=e126] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/profitforecast.jshtml
+      - listitem [ref=e127]:
+        - link "新股" [ref=e128] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/
+        - link "新股申购" [ref=e129] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/default.html
+        - link "新股日历" [ref=e130] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/calendar.html
+        - link "新股上会" [ref=e131] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/gh/default.html
+      - listitem [ref=e132]:
+        - link "资金" [ref=e133] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/
+        - link "大盘资金" [ref=e134] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/dpzjlx.html
+        - link "个股资金" [ref=e135] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/detail.html
+        - link "板块资金" [ref=e136] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bkzj/
+        - link "沪 港 通" [ref=e137] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/hsgt/hsgtV2.html
+      - listitem [ref=e138]:
+        - link "基金" [ref=e139] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/
+        - link "基金净值" [ref=e140] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/fund.html
+        - link "基金定投" [ref=e141] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/dingtou/syph_yndt.html
+        - link "基金排行" [ref=e142] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/fundranking.html
+      - listitem [ref=e143]:
+        - link "经济" [ref=e144] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "CPI" [ref=e145] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "PPI" [ref=e146] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/ppi.html
+        - link "PMI" [ref=e147] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/pmi.html
+        - link "GDP" [ref=e148] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/gdp.html
+        - link "LPR" [ref=e149] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/cjsj/globalRateLPR.html
+        - link "房价" [ref=e150] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/newhouse.html
+    - generic [ref=e151]:
+      - link "行情中心" [ref=e154] [cursor=pointer]:
+        - /url: //quote.eastmoney.com/center/
+      - generic [ref=e155]:
+        - link "指数" [ref=e156] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=654
+        - text: "|"
+        - link "期指" [ref=e157] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=655
+        - text: "|"
+        - link "期权" [ref=e158] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=3646
+        - text: "|"
+        - link "个股" [ref=e159] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=656
+        - text: "|"
+        - link "板块" [ref=e160] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=657
+        - text: "|"
+        - link "排行" [ref=e161] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=658
+        - text: "|"
+        - link "新股" [ref=e162] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=660
+        - text: "|"
+        - link "基金" [ref=e163] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=661
+        - text: "|"
+        - link "港股" [ref=e164] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=663
+        - text: "|"
+        - link "美股" [ref=e165] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=665
+        - text: "|"
+        - link "期货" [ref=e166] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=666
+        - text: "|"
+        - link "外汇" [ref=e167] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=667
+        - text: "|"
+        - link "黄金" [ref=e168] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=668
+        - text: "|"
+        - link "自选股" [ref=e169] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=669
+        - text: "|"
+        - link "自选基金" [ref=e170] [cursor=pointer]:
+          - /url: //favor.fund.eastmoney.com/
+    - generic [ref=e172]:
+      - generic [ref=e173]: 您最近访问数据：
+      - list [ref=e175]:
+        - listitem [ref=e176]:
+          - link "融资融券" [ref=e177] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/rzrq/
+    - generic:
+      - generic [ref=e179]:
+        - generic [ref=e180]: 全景图
+        - generic [ref=e181] [cursor=pointer]: 首页
+        - generic [ref=e183]: 我的数据
+        - list [ref=e186]:
+          - listitem [ref=e187]:
+            - link "热门数据" [ref=e188] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e190]: 热门数据
+          - listitem [ref=e192]:
+            - link "资金流向" [ref=e193] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/zjlx/
+              - generic [ref=e195]: 资金流向
+          - listitem [ref=e197]:
+            - link "特色数据" [ref=e198] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/stock/lhb.html
+              - generic [ref=e200]: 特色数据
+          - listitem [ref=e202]:
+            - link "新股数据" [ref=e203] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/xg/
+              - generic [ref=e205]: 新股数据
+          - listitem [ref=e207]:
+            - link "沪深港通" [ref=e208] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/hsgt/index.html
+              - generic [ref=e210]: 沪深港通
+          - listitem [ref=e212]:
+            - link "公告大全" [ref=e213] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/notices/
+              - generic [ref=e215]: 公告大全
+          - listitem [ref=e217]:
+            - link "研究报告" [ref=e218] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/report/
+              - generic [ref=e220]: 研究报告
+          - listitem [ref=e222]:
+            - link "年报季报" [ref=e223] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/bbsj/
+              - generic [ref=e225]: 年报季报
+          - listitem [ref=e227]:
+            - link "股东股本" [ref=e228] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/gdfx/
+              - generic [ref=e230]: 股东股本
+          - listitem [ref=e232]:
+            - link "期货期权" [ref=e233] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/futures/sh/data.html
+              - generic [ref=e235]: 期货期权
+          - listitem [ref=e237]:
+            - link "经济数据" [ref=e238] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/cjsj/cpi.html
+              - generic [ref=e240]: 经济数据
+          - listitem [ref=e242]:
+            - link "基金数据" [ref=e243] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/data/
+              - generic [ref=e245]: 基金数据
+      - generic [ref=e247]:
+        - generic [ref=e248]:
+          - generic [ref=e249]:
+            - link "东方财富网" [ref=e250] [cursor=pointer]:
+              - /url: //www.eastmoney.com/
+            - text: ">"
+            - link "数据中心" [ref=e251] [cursor=pointer]:
+              - /url: /center/
+            - text: ">"
+            - link "资金流向" [ref=e252] [cursor=pointer]:
+              - /url: /zjlx/
+            - text: "> 行业板块资金流向排行"
+          - link "洞察主力动向，点击查看主力资金历史数据>>" [ref=e254] [cursor=pointer]:
+            - /url: //choice.eastmoney.com/Activity/Choice/57.html?adid=web_choice_sjzx_activity_04_01_01_0
+        - generic [ref=e255]:
+          - generic [ref=e258]: 沪深资金流向
+          - generic [ref=e260]:
+            - link "点击查看沪深港通资金流向" [ref=e263] [cursor=pointer]:
+              - /url: /hsgt/
+            - generic [ref=e264]: 个股资金流向：
+            - generic [ref=e265]:
+              - textbox "输代码、名称或简拼" [ref=e266]
+              - button "查询" [ref=e267] [cursor=pointer]
+            - generic [ref=e268]:
+              - generic:
+                - generic [ref=e269]: 板块资金流向：
+                - generic [ref=e271] [cursor=pointer]: 更多板块资金流向
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - link "上证" [ref=e276] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+            - text: ":"
+            - generic [ref=e277]: 4214.49 ↓-10.53 ↓-0.25% 1.47万亿元
+            - text: "(涨:"
+            - link "625" [ref=e278] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/list.html#10_0_0_u?sortType=C&sortRule=-1
+            - text: "平: 31 跌:"
+            - link "1686" [ref=e279] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sr=1#hs_a_board
+            - text: )
+            - link "深证" [ref=e280] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+            - text: ":"
+            - generic [ref=e281]: 15824.92 ↓-74.38 ↓-0.47% 1.78万亿元
+            - text: "(涨:"
+            - link "671" [ref=e282] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/list.html#10_0_0_u?sortType=C&sortRule=-1
+            - text: "平: 33跌:"
+            - link "2211" [ref=e283] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html?st=ChangePercent&sr=1#hs_a_board
+            - text: )
+          - generic [ref=e284]:
+            - generic:
+              - link "大盘资金流" [ref=e285] [cursor=pointer]:
+                - /url: /zjlx/dpzjlx.html
+              - link "个股资金流" [ref=e286] [cursor=pointer]:
+                - /url: /zjlx/detail.html
+              - link "板块资金流" [ref=e287] [cursor=pointer]:
+                - /url: /bkzj/hy.html
+              - link "主力排名" [ref=e288] [cursor=pointer]:
+                - /url: /zjlx/list.html
+              - link "资金流监测" [ref=e289] [cursor=pointer]:
+                - /url: /bkzj/jlr.html
+          - generic [ref=e290]:
+            - list:
+              - listitem [ref=e291]: 行业资金流
+              - listitem [ref=e292] [cursor=pointer]: 概念资金流
+              - listitem [ref=e293] [cursor=pointer]: 地域资金流
+          - generic [ref=e294]:
+            - list:
+              - listitem [ref=e295] [cursor=pointer]: 今日排行
+              - listitem [ref=e297] [cursor=pointer]: 5日排行
+              - listitem [ref=e299] [cursor=pointer]: 10日排行
+        - generic [ref=e306]:
+          - img [ref=e308]
+          - table [ref=e311]:
+            - rowgroup [ref=e312]:
+              - row "序号 名称 相关 今日 涨跌幅 今日主力净流入 今日超大单净流入 今日大单净流入 今日中单净流入 今日小单净流入 今日主力净 流入最大股" [ref=e313]:
+                - columnheader "序号" [ref=e314]:
+                  - generic [ref=e315]: 序号
+                - columnheader "名称" [ref=e316]:
+                  - generic [ref=e317]: 名称
+                - columnheader "相关" [ref=e318]:
+                  - generic [ref=e319]: 相关
+                - columnheader "今日 涨跌幅" [ref=e320]:
+                  - generic [ref=e321] [cursor=pointer]:
+                    - text: 今日
+                    - text: 涨跌幅
+                - columnheader "今日主力净流入" [ref=e322]:
+                  - generic [ref=e323]: 今日主力净流入
+                - columnheader "今日超大单净流入" [ref=e324]:
+                  - generic [ref=e325]: 今日超大单净流入
+                - columnheader "今日大单净流入" [ref=e326]:
+                  - generic [ref=e327]: 今日大单净流入
+                - columnheader "今日中单净流入" [ref=e328]:
+                  - generic [ref=e329]: 今日中单净流入
+                - columnheader "今日小单净流入" [ref=e330]:
+                  - generic [ref=e331]: 今日小单净流入
+                - columnheader "今日主力净 流入最大股" [ref=e332]:
+                  - generic [ref=e333]:
+                    - text: 今日主力净
+                    - text: 流入最大股
+              - row "净额 净占比 净额 净占比 净额 净占比 净额 净占比 净额 净占比" [ref=e334]:
+                - columnheader "净额" [ref=e335]:
+                  - generic [ref=e336] [cursor=pointer]: 净额
+                - columnheader "净占比" [ref=e338]:
+                  - generic [ref=e339] [cursor=pointer]: 净占比
+                - columnheader "净额" [ref=e340]:
+                  - generic [ref=e341] [cursor=pointer]: 净额
+                - columnheader "净占比" [ref=e342]:
+                  - generic [ref=e343] [cursor=pointer]: 净占比
+                - columnheader "净额" [ref=e344]:
+                  - generic [ref=e345] [cursor=pointer]: 净额
+                - columnheader "净占比" [ref=e346]:
+                  - generic [ref=e347] [cursor=pointer]: 净占比
+                - columnheader "净额" [ref=e348]:
+                  - generic [ref=e349] [cursor=pointer]: 净额
+                - columnheader "净占比" [ref=e350]:
+                  - generic [ref=e351] [cursor=pointer]: 净占比
+                - columnheader "净额" [ref=e352]:
+                  - generic [ref=e353] [cursor=pointer]: 净额
+                - columnheader "净占比" [ref=e354]:
+                  - generic [ref=e355] [cursor=pointer]: 净占比
+            - rowgroup [ref=e356]:
+              - row "1 电网设备 大单详情 股吧 1.48% 40.60亿 4.13% 41.17亿 4.19% -5706.14万 -0.06% -10.13亿 -1.03% -29.54亿 -3.00% 汉缆股份" [ref=e357]:
+                - cell "1" [ref=e358]
+                - cell "电网设备" [ref=e359]:
+                  - link "电网设备" [ref=e360] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0457
+                - cell "大单详情 股吧" [ref=e361]:
+                  - link "大单详情" [ref=e362] [cursor=pointer]:
+                    - /url: /bkzj/BK0457.html
+                  - link "股吧" [ref=e363] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0457.html
+                - cell "1.48%" [ref=e364]
+                - cell "40.60亿" [ref=e365]
+                - cell "4.13%" [ref=e366]
+                - cell "41.17亿" [ref=e367]
+                - cell "4.19%" [ref=e368]
+                - cell "-5706.14万" [ref=e369]
+                - cell "-0.06%" [ref=e370]
+                - cell "-10.13亿" [ref=e371]
+                - cell "-1.03%" [ref=e372]
+                - cell "-29.54亿" [ref=e373]
+                - cell "-3.00%" [ref=e374]
+                - cell "汉缆股份" [ref=e375]:
+                  - link "汉缆股份" [ref=e376] [cursor=pointer]:
+                    - /url: /zjlx/002498.html
+              - row "2 电力 大单详情 股吧 1.44% 17.39亿 1.88% 12.59亿 1.36% 4.80亿 0.52% 2.64亿 0.29% -20.03亿 -2.17% 太阳能" [ref=e377]:
+                - cell "2" [ref=e378]
+                - cell "电力" [ref=e379]:
+                  - link "电力" [ref=e380] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0428
+                - cell "大单详情 股吧" [ref=e381]:
+                  - link "大单详情" [ref=e382] [cursor=pointer]:
+                    - /url: /bkzj/BK0428.html
+                  - link "股吧" [ref=e383] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0428.html
+                - cell "1.44%" [ref=e384]
+                - cell "17.39亿" [ref=e385]
+                - cell "1.88%" [ref=e386]
+                - cell "12.59亿" [ref=e387]
+                - cell "1.36%" [ref=e388]
+                - cell "4.80亿" [ref=e389]
+                - cell "0.52%" [ref=e390]
+                - cell "2.64亿" [ref=e391]
+                - cell "0.29%" [ref=e392]
+                - cell "-20.03亿" [ref=e393]
+                - cell "-2.17%" [ref=e394]
+                - cell "太阳能" [ref=e395]:
+                  - link "太阳能" [ref=e396] [cursor=pointer]:
+                    - /url: /zjlx/000591.html
+              - row "3 证券Ⅱ 大单详情 股吧 0.36% 5.28亿 1.17% 10.62亿 2.35% -5.34亿 -1.18% -4.48亿 -0.99% -8037.94万 -0.18% 东方证券" [ref=e397]:
+                - cell "3" [ref=e398]
+                - cell "证券Ⅱ" [ref=e399]:
+                  - link "证券Ⅱ" [ref=e400] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0473
+                - cell "大单详情 股吧" [ref=e401]:
+                  - link "大单详情" [ref=e402] [cursor=pointer]:
+                    - /url: /bkzj/BK0473.html
+                  - link "股吧" [ref=e403] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0473.html
+                - cell "0.36%" [ref=e404]
+                - cell "5.28亿" [ref=e405]
+                - cell "1.17%" [ref=e406]
+                - cell "10.62亿" [ref=e407]
+                - cell "2.35%" [ref=e408]
+                - cell "-5.34亿" [ref=e409]
+                - cell "-1.18%" [ref=e410]
+                - cell "-4.48亿" [ref=e411]
+                - cell "-0.99%" [ref=e412]
+                - cell "-8037.94万" [ref=e413]
+                - cell "-0.18%" [ref=e414]
+                - cell "东方证券" [ref=e415]:
+                  - link "东方证券" [ref=e416] [cursor=pointer]:
+                    - /url: /zjlx/600958.html
+              - row "4 工程咨询服务Ⅱ 大单详情 股吧 -0.99% 4.81亿 5.54% 5.34亿 6.15% -5266.38万 -0.61% -4081.43万 -0.47% -4.63亿 -5.34% 太极实业" [ref=e417]:
+                - cell "4" [ref=e418]
+                - cell "工程咨询服务Ⅱ" [ref=e419]:
+                  - link "工程咨询服务Ⅱ" [ref=e420] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0726
+                - cell "大单详情 股吧" [ref=e421]:
+                  - link "大单详情" [ref=e422] [cursor=pointer]:
+                    - /url: /bkzj/BK0726.html
+                  - link "股吧" [ref=e423] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0726.html
+                - cell "-0.99%" [ref=e424]
+                - cell "4.81亿" [ref=e425]
+                - cell "5.54%" [ref=e426]
+                - cell "5.34亿" [ref=e427]
+                - cell "6.15%" [ref=e428]
+                - cell "-5266.38万" [ref=e429]
+                - cell "-0.61%" [ref=e430]
+                - cell "-4081.43万" [ref=e431]
+                - cell "-0.47%" [ref=e432]
+                - cell "-4.63亿" [ref=e433]
+                - cell "-5.34%" [ref=e434]
+                - cell "太极实业" [ref=e435]:
+                  - link "太极实业" [ref=e436] [cursor=pointer]:
+                    - /url: /zjlx/600667.html
+              - row "5 铁路公路 大单详情 股吧 -0.14% 2.94亿 4.41% 2.12亿 3.19% 8127.43万 1.22% -1.60亿 -2.40% -1.34亿 -2.01% 京沪高铁" [ref=e437]:
+                - cell "5" [ref=e438]
+                - cell "铁路公路" [ref=e439]:
+                  - link "铁路公路" [ref=e440] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0421
+                - cell "大单详情 股吧" [ref=e441]:
+                  - link "大单详情" [ref=e442] [cursor=pointer]:
+                    - /url: /bkzj/BK0421.html
+                  - link "股吧" [ref=e443] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0421.html
+                - cell "-0.14%" [ref=e444]
+                - cell "2.94亿" [ref=e445]
+                - cell "4.41%" [ref=e446]
+                - cell "2.12亿" [ref=e447]
+                - cell "3.19%" [ref=e448]
+                - cell "8127.43万" [ref=e449]
+                - cell "1.22%" [ref=e450]
+                - cell "-1.60亿" [ref=e451]
+                - cell "-2.40%" [ref=e452]
+                - cell "-1.34亿" [ref=e453]
+                - cell "-2.01%" [ref=e454]
+                - cell "京沪高铁" [ref=e455]:
+                  - link "京沪高铁" [ref=e456] [cursor=pointer]:
+                    - /url: /zjlx/601816.html
+              - row "6 非金属材料Ⅱ 大单详情 股吧 2.45% 2.49亿 3.71% 3.62亿 5.40% -1.13亿 -1.69% -1.21亿 -1.81% -1.33亿 -1.99% 石英股份" [ref=e457]:
+                - cell "6" [ref=e458]
+                - cell "非金属材料Ⅱ" [ref=e459]:
+                  - link "非金属材料Ⅱ" [ref=e460] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1020
+                - cell "大单详情 股吧" [ref=e461]:
+                  - link "大单详情" [ref=e462] [cursor=pointer]:
+                    - /url: /bkzj/BK1020.html
+                  - link "股吧" [ref=e463] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1020.html
+                - cell "2.45%" [ref=e464]
+                - cell "2.49亿" [ref=e465]
+                - cell "3.71%" [ref=e466]
+                - cell "3.62亿" [ref=e467]
+                - cell "5.40%" [ref=e468]
+                - cell "-1.13亿" [ref=e469]
+                - cell "-1.69%" [ref=e470]
+                - cell "-1.21亿" [ref=e471]
+                - cell "-1.81%" [ref=e472]
+                - cell "-1.33亿" [ref=e473]
+                - cell "-1.99%" [ref=e474]
+                - cell "石英股份" [ref=e475]:
+                  - link "石英股份" [ref=e476] [cursor=pointer]:
+                    - /url: /zjlx/603688.html
+              - row "7 体育Ⅱ 大单详情 股吧 2.67% 1.61亿 9.95% 1.07亿 6.64% 5342.63万 3.31% 4297.59万 2.66% -2.04亿 -12.62% 中体产业" [ref=e477]:
+                - cell "7" [ref=e478]
+                - cell "体育Ⅱ" [ref=e479]:
+                  - link "体育Ⅱ" [ref=e480] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1273
+                - cell "大单详情 股吧" [ref=e481]:
+                  - link "大单详情" [ref=e482] [cursor=pointer]:
+                    - /url: /bkzj/BK1273.html
+                  - link "股吧" [ref=e483] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1273.html
+                - cell "2.67%" [ref=e484]
+                - cell "1.61亿" [ref=e485]
+                - cell "9.95%" [ref=e486]
+                - cell "1.07亿" [ref=e487]
+                - cell "6.64%" [ref=e488]
+                - cell "5342.63万" [ref=e489]
+                - cell "3.31%" [ref=e490]
+                - cell "4297.59万" [ref=e491]
+                - cell "2.66%" [ref=e492]
+                - cell "-2.04亿" [ref=e493]
+                - cell "-12.62%" [ref=e494]
+                - cell "中体产业" [ref=e495]:
+                  - link "中体产业" [ref=e496] [cursor=pointer]:
+                    - /url: /zjlx/600158.html
+              - row "8 影视院线 大单详情 股吧 -0.54% 1.07亿 1.20% -7766.88万 -0.86% 1.85亿 2.06% -8570.48万 -0.95% -2176.87万 -0.24% 华策影视" [ref=e497]:
+                - cell "8" [ref=e498]
+                - cell "影视院线" [ref=e499]:
+                  - link "影视院线" [ref=e500] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1222
+                - cell "大单详情 股吧" [ref=e501]:
+                  - link "大单详情" [ref=e502] [cursor=pointer]:
+                    - /url: /bkzj/BK1222.html
+                  - link "股吧" [ref=e503] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1222.html
+                - cell "-0.54%" [ref=e504]
+                - cell "1.07亿" [ref=e505]
+                - cell "1.20%" [ref=e506]
+                - cell "-7766.88万" [ref=e507]
+                - cell "-0.86%" [ref=e508]
+                - cell "1.85亿" [ref=e509]
+                - cell "2.06%" [ref=e510]
+                - cell "-8570.48万" [ref=e511]
+                - cell "-0.95%" [ref=e512]
+                - cell "-2176.87万" [ref=e513]
+                - cell "-0.24%" [ref=e514]
+                - cell "华策影视" [ref=e515]:
+                  - link "华策影视" [ref=e516] [cursor=pointer]:
+                    - /url: /zjlx/300133.html
+              - row "9 白色家电 大单详情 股吧 -0.65% 5855.52万 0.88% -7801.21万 -1.17% 1.37亿 2.05% -1.58亿 -2.37% 9976.58万 1.50% 格力电器" [ref=e517]:
+                - cell "9" [ref=e518]
+                - cell "白色家电" [ref=e519]:
+                  - link "白色家电" [ref=e520] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1239
+                - cell "大单详情 股吧" [ref=e521]:
+                  - link "大单详情" [ref=e522] [cursor=pointer]:
+                    - /url: /bkzj/BK1239.html
+                  - link "股吧" [ref=e523] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1239.html
+                - cell "-0.65%" [ref=e524]
+                - cell "5855.52万" [ref=e525]
+                - cell "0.88%" [ref=e526]
+                - cell "-7801.21万" [ref=e527]
+                - cell "-1.17%" [ref=e528]
+                - cell "1.37亿" [ref=e529]
+                - cell "2.05%" [ref=e530]
+                - cell "-1.58亿" [ref=e531]
+                - cell "-2.37%" [ref=e532]
+                - cell "9976.58万" [ref=e533]
+                - cell "1.50%" [ref=e534]
+                - cell "格力电器" [ref=e535]:
+                  - link "格力电器" [ref=e536] [cursor=pointer]:
+                    - /url: /zjlx/000651.html
+              - row "10 基础建设 大单详情 股吧 -0.30% 2110.45万 0.14% -2743.63万 -0.18% 4854.08万 0.31% 1.38亿 0.89% -1.39亿 -0.90% 中国电建" [ref=e537]:
+                - cell "10" [ref=e538]
+                - cell "基础建设" [ref=e539]:
+                  - link "基础建设" [ref=e540] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1247
+                - cell "大单详情 股吧" [ref=e541]:
+                  - link "大单详情" [ref=e542] [cursor=pointer]:
+                    - /url: /bkzj/BK1247.html
+                  - link "股吧" [ref=e543] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1247.html
+                - cell "-0.30%" [ref=e544]
+                - cell "2110.45万" [ref=e545]
+                - cell "0.14%" [ref=e546]
+                - cell "-2743.63万" [ref=e547]
+                - cell "-0.18%" [ref=e548]
+                - cell "4854.08万" [ref=e549]
+                - cell "0.31%" [ref=e550]
+                - cell "1.38亿" [ref=e551]
+                - cell "0.89%" [ref=e552]
+                - cell "-1.39亿" [ref=e553]
+                - cell "-0.90%" [ref=e554]
+                - cell "中国电建" [ref=e555]:
+                  - link "中国电建" [ref=e556] [cursor=pointer]:
+                    - /url: /zjlx/601669.html
+              - row "11 油气开采Ⅱ 大单详情 股吧 -0.67% 1997.74万 0.86% -8760.23万 -3.78% 1.08亿 4.65% 5114.78万 2.21% -7112.52万 -3.07% 中国海油" [ref=e557]:
+                - cell "11" [ref=e558]
+                - cell "油气开采Ⅱ" [ref=e559]:
+                  - link "油气开采Ⅱ" [ref=e560] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1276
+                - cell "大单详情 股吧" [ref=e561]:
+                  - link "大单详情" [ref=e562] [cursor=pointer]:
+                    - /url: /bkzj/BK1276.html
+                  - link "股吧" [ref=e563] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1276.html
+                - cell "-0.67%" [ref=e564]
+                - cell "1997.74万" [ref=e565]
+                - cell "0.86%" [ref=e566]
+                - cell "-8760.23万" [ref=e567]
+                - cell "-3.78%" [ref=e568]
+                - cell "1.08亿" [ref=e569]
+                - cell "4.65%" [ref=e570]
+                - cell "5114.78万" [ref=e571]
+                - cell "2.21%" [ref=e572]
+                - cell "-7112.52万" [ref=e573]
+                - cell "-3.07%" [ref=e574]
+                - cell "中国海油" [ref=e575]:
+                  - link "中国海油" [ref=e576] [cursor=pointer]:
+                    - /url: /zjlx/600938.html
+              - row "12 黑色家电 大单详情 股吧 -0.22% 1197.24万 0.22% 1938.53万 0.35% -741.30万 -0.14% -1799.31万 -0.33% 602.08万 0.11% 兆驰股份" [ref=e577]:
+                - cell "12" [ref=e578]
+                - cell "黑色家电" [ref=e579]:
+                  - link "黑色家电" [ref=e580] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1241
+                - cell "大单详情 股吧" [ref=e581]:
+                  - link "大单详情" [ref=e582] [cursor=pointer]:
+                    - /url: /bkzj/BK1241.html
+                  - link "股吧" [ref=e583] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1241.html
+                - cell "-0.22%" [ref=e584]
+                - cell "1197.24万" [ref=e585]
+                - cell "0.22%" [ref=e586]
+                - cell "1938.53万" [ref=e587]
+                - cell "0.35%" [ref=e588]
+                - cell "-741.30万" [ref=e589]
+                - cell "-0.14%" [ref=e590]
+                - cell "-1799.31万" [ref=e591]
+                - cell "-0.33%" [ref=e592]
+                - cell "602.08万" [ref=e593]
+                - cell "0.11%" [ref=e594]
+                - cell "兆驰股份" [ref=e595]:
+                  - link "兆驰股份" [ref=e596] [cursor=pointer]:
+                    - /url: /zjlx/002429.html
+              - row "13 饰品 大单详情 股吧 -0.78% 551.00万 0.28% -2275.82万 -1.15% 2826.82万 1.43% 5568.31万 2.82% -6119.31万 -3.10% ST新华锦" [ref=e597]:
+                - cell "13" [ref=e598]
+                - cell "饰品" [ref=e599]:
+                  - link "饰品" [ref=e600] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0734
+                - cell "大单详情 股吧" [ref=e601]:
+                  - link "大单详情" [ref=e602] [cursor=pointer]:
+                    - /url: /bkzj/BK0734.html
+                  - link "股吧" [ref=e603] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0734.html
+                - cell "-0.78%" [ref=e604]
+                - cell "551.00万" [ref=e605]
+                - cell "0.28%" [ref=e606]
+                - cell "-2275.82万" [ref=e607]
+                - cell "-1.15%" [ref=e608]
+                - cell "2826.82万" [ref=e609]
+                - cell "1.43%" [ref=e610]
+                - cell "5568.31万" [ref=e611]
+                - cell "2.82%" [ref=e612]
+                - cell "-6119.31万" [ref=e613]
+                - cell "-3.10%" [ref=e614]
+                - cell "ST新华锦" [ref=e615]:
+                  - link "ST新华锦" [ref=e616] [cursor=pointer]:
+                    - /url: /zjlx/600735.html
+              - row "14 照明设备Ⅱ 大单详情 股吧 -1.34% 83.77万 0.04% -3197.38万 -1.71% 3281.16万 1.75% 8198.85万 4.38% -8246.72万 -4.40% 立达信" [ref=e617]:
+                - cell "14" [ref=e618]
+                - cell "照明设备Ⅱ" [ref=e619]:
+                  - link "照明设备Ⅱ" [ref=e620] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1245
+                - cell "大单详情 股吧" [ref=e621]:
+                  - link "大单详情" [ref=e622] [cursor=pointer]:
+                    - /url: /bkzj/BK1245.html
+                  - link "股吧" [ref=e623] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1245.html
+                - cell "-1.34%" [ref=e624]
+                - cell "83.77万" [ref=e625]
+                - cell "0.04%" [ref=e626]
+                - cell "-3197.38万" [ref=e627]
+                - cell "-1.71%" [ref=e628]
+                - cell "3281.16万" [ref=e629]
+                - cell "1.75%" [ref=e630]
+                - cell "8198.85万" [ref=e631]
+                - cell "4.38%" [ref=e632]
+                - cell "-8246.72万" [ref=e633]
+                - cell "-4.40%" [ref=e634]
+                - cell "立达信" [ref=e635]:
+                  - link "立达信" [ref=e636] [cursor=pointer]:
+                    - /url: /zjlx/605365.html
+              - row "15 水泥 大单详情 股吧 -0.48% 58.32万 0.01% 1.16亿 2.49% -1.15亿 -2.47% -356.87万 -0.08% 298.54万 0.06% 苏博特" [ref=e637]:
+                - cell "15" [ref=e638]
+                - cell "水泥" [ref=e639]:
+                  - link "水泥" [ref=e640] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0424
+                - cell "大单详情 股吧" [ref=e641]:
+                  - link "大单详情" [ref=e642] [cursor=pointer]:
+                    - /url: /bkzj/BK0424.html
+                  - link "股吧" [ref=e643] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0424.html
+                - cell "-0.48%" [ref=e644]
+                - cell "58.32万" [ref=e645]
+                - cell "0.01%" [ref=e646]
+                - cell "1.16亿" [ref=e647]
+                - cell "2.49%" [ref=e648]
+                - cell "-1.15亿" [ref=e649]
+                - cell "-2.47%" [ref=e650]
+                - cell "-356.87万" [ref=e651]
+                - cell "-0.08%" [ref=e652]
+                - cell "298.54万" [ref=e653]
+                - cell "0.06%" [ref=e654]
+                - cell "苏博特" [ref=e655]:
+                  - link "苏博特" [ref=e656] [cursor=pointer]:
+                    - /url: /zjlx/603916.html
+              - row "16 农业综合Ⅱ 大单详情 股吧 -1.63% -1040.90万 -5.56% -984.12万 -5.26% -56.78万 -0.30% 1309.95万 7.00% -390.04万 -2.08% 润农节水" [ref=e657]:
+                - cell "16" [ref=e658]
+                - cell "农业综合Ⅱ" [ref=e659]:
+                  - link "农业综合Ⅱ" [ref=e660] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1257
+                - cell "大单详情 股吧" [ref=e661]:
+                  - link "大单详情" [ref=e662] [cursor=pointer]:
+                    - /url: /bkzj/BK1257.html
+                  - link "股吧" [ref=e663] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1257.html
+                - cell "-1.63%" [ref=e664]
+                - cell "-1040.90万" [ref=e665]
+                - cell "-5.56%" [ref=e666]
+                - cell "-984.12万" [ref=e667]
+                - cell "-5.26%" [ref=e668]
+                - cell "-56.78万" [ref=e669]
+                - cell "-0.30%" [ref=e670]
+                - cell "1309.95万" [ref=e671]
+                - cell "7.00%" [ref=e672]
+                - cell "-390.04万" [ref=e673]
+                - cell "-2.08%" [ref=e674]
+                - cell "润农节水" [ref=e675]:
+                  - link "润农节水" [ref=e676] [cursor=pointer]:
+                    - /url: /zjlx/920964.html
+              - row "17 医药商业 大单详情 股吧 -0.93% -1042.78万 -0.20% 5969.16万 1.16% -7011.93万 -1.36% 3173.57万 0.62% -2130.79万 -0.41% 重药控股" [ref=e677]:
+                - cell "17" [ref=e678]
+                - cell "医药商业" [ref=e679]:
+                  - link "医药商业" [ref=e680] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1042
+                - cell "大单详情 股吧" [ref=e681]:
+                  - link "大单详情" [ref=e682] [cursor=pointer]:
+                    - /url: /bkzj/BK1042.html
+                  - link "股吧" [ref=e683] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1042.html
+                - cell "-0.93%" [ref=e684]
+                - cell "-1042.78万" [ref=e685]
+                - cell "-0.20%" [ref=e686]
+                - cell "5969.16万" [ref=e687]
+                - cell "1.16%" [ref=e688]
+                - cell "-7011.93万" [ref=e689]
+                - cell "-1.36%" [ref=e690]
+                - cell "3173.57万" [ref=e691]
+                - cell "0.62%" [ref=e692]
+                - cell "-2130.79万" [ref=e693]
+                - cell "-0.41%" [ref=e694]
+                - cell "重药控股" [ref=e695]:
+                  - link "重药控股" [ref=e696] [cursor=pointer]:
+                    - /url: /zjlx/000950.html
+              - row "18 贵金属 大单详情 股吧 -1.26% -2046.39万 -0.08% -1.44亿 -0.59% 1.23亿 0.50% 6.48亿 2.64% -6.27亿 -2.55% 兴业银锡" [ref=e697]:
+                - cell "18" [ref=e698]
+                - cell "贵金属" [ref=e699]:
+                  - link "贵金属" [ref=e700] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0732
+                - cell "大单详情 股吧" [ref=e701]:
+                  - link "大单详情" [ref=e702] [cursor=pointer]:
+                    - /url: /bkzj/BK0732.html
+                  - link "股吧" [ref=e703] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0732.html
+                - cell "-1.26%" [ref=e704]
+                - cell "-2046.39万" [ref=e705]
+                - cell "-0.08%" [ref=e706]
+                - cell "-1.44亿" [ref=e707]
+                - cell "-0.59%" [ref=e708]
+                - cell "1.23亿" [ref=e709]
+                - cell "0.50%" [ref=e710]
+                - cell "6.48亿" [ref=e711]
+                - cell "2.64%" [ref=e712]
+                - cell "-6.27亿" [ref=e713]
+                - cell "-2.55%" [ref=e714]
+                - cell "兴业银锡" [ref=e715]:
+                  - link "兴业银锡" [ref=e716] [cursor=pointer]:
+                    - /url: /zjlx/000426.html
+              - row "19 其他家电Ⅱ 大单详情 股吧 -2.67% -2094.53万 -7.05% -637.45万 -2.15% -1457.08万 -4.91% 1212.39万 4.08% 882.14万 2.97% 奥佳华" [ref=e717]:
+                - cell "19" [ref=e718]
+                - cell "其他家电Ⅱ" [ref=e719]:
+                  - link "其他家电Ⅱ" [ref=e720] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1243
+                - cell "大单详情 股吧" [ref=e721]:
+                  - link "大单详情" [ref=e722] [cursor=pointer]:
+                    - /url: /bkzj/BK1243.html
+                  - link "股吧" [ref=e723] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1243.html
+                - cell "-2.67%" [ref=e724]
+                - cell "-2094.53万" [ref=e725]
+                - cell "-7.05%" [ref=e726]
+                - cell "-637.45万" [ref=e727]
+                - cell "-2.15%" [ref=e728]
+                - cell "-1457.08万" [ref=e729]
+                - cell "-4.91%" [ref=e730]
+                - cell "1212.39万" [ref=e731]
+                - cell "4.08%" [ref=e732]
+                - cell "882.14万" [ref=e733]
+                - cell "2.97%" [ref=e734]
+                - cell "奥佳华" [ref=e735]:
+                  - link "奥佳华" [ref=e736] [cursor=pointer]:
+                    - /url: /zjlx/002614.html
+              - row "20 林业Ⅱ 大单详情 股吧 -1.43% -2357.80万 -0.58% 4790.90万 1.18% -7148.70万 -1.75% -442.60万 -0.11% 2800.40万 0.69% 福建金森" [ref=e737]:
+                - cell "20" [ref=e738]
+                - cell "林业Ⅱ" [ref=e739]:
+                  - link "林业Ⅱ" [ref=e740] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1255
+                - cell "大单详情 股吧" [ref=e741]:
+                  - link "大单详情" [ref=e742] [cursor=pointer]:
+                    - /url: /bkzj/BK1255.html
+                  - link "股吧" [ref=e743] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1255.html
+                - cell "-1.43%" [ref=e744]
+                - cell "-2357.80万" [ref=e745]
+                - cell "-0.58%" [ref=e746]
+                - cell "4790.90万" [ref=e747]
+                - cell "1.18%" [ref=e748]
+                - cell "-7148.70万" [ref=e749]
+                - cell "-1.75%" [ref=e750]
+                - cell "-442.60万" [ref=e751]
+                - cell "-0.11%" [ref=e752]
+                - cell "2800.40万" [ref=e753]
+                - cell "0.69%" [ref=e754]
+                - cell "福建金森" [ref=e755]:
+                  - link "福建金森" [ref=e756] [cursor=pointer]:
+                    - /url: /zjlx/002679.html
+              - row "21 渔业 大单详情 股吧 -2.29% -2711.11万 -6.49% -683.67万 -1.64% -2027.44万 -4.85% 1993.52万 4.77% 717.58万 1.72% 开创国际" [ref=e757]:
+                - cell "21" [ref=e758]
+                - cell "渔业" [ref=e759]:
+                  - link "渔业" [ref=e760] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1260
+                - cell "大单详情 股吧" [ref=e761]:
+                  - link "大单详情" [ref=e762] [cursor=pointer]:
+                    - /url: /bkzj/BK1260.html
+                  - link "股吧" [ref=e763] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1260.html
+                - cell "-2.29%" [ref=e764]
+                - cell "-2711.11万" [ref=e765]
+                - cell "-6.49%" [ref=e766]
+                - cell "-683.67万" [ref=e767]
+                - cell "-1.64%" [ref=e768]
+                - cell "-2027.44万" [ref=e769]
+                - cell "-4.85%" [ref=e770]
+                - cell "1993.52万" [ref=e771]
+                - cell "4.77%" [ref=e772]
+                - cell "717.58万" [ref=e773]
+                - cell "1.72%" [ref=e774]
+                - cell "开创国际" [ref=e775]:
+                  - link "开创国际" [ref=e776] [cursor=pointer]:
+                    - /url: /zjlx/600097.html
+              - row "22 冶钢原料 大单详情 股吧 -0.83% -3234.86万 -0.99% 5954.08万 1.83% -9188.94万 -2.82% -1803.05万 -0.55% 5037.91万 1.55% 大中矿业" [ref=e777]:
+                - cell "22" [ref=e778]
+                - cell "冶钢原料" [ref=e779]:
+                  - link "冶钢原料" [ref=e780] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1228
+                - cell "大单详情 股吧" [ref=e781]:
+                  - link "大单详情" [ref=e782] [cursor=pointer]:
+                    - /url: /bkzj/BK1228.html
+                  - link "股吧" [ref=e783] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1228.html
+                - cell "-0.83%" [ref=e784]
+                - cell "-3234.86万" [ref=e785]
+                - cell "-0.99%" [ref=e786]
+                - cell "5954.08万" [ref=e787]
+                - cell "1.83%" [ref=e788]
+                - cell "-9188.94万" [ref=e789]
+                - cell "-2.82%" [ref=e790]
+                - cell "-1803.05万" [ref=e791]
+                - cell "-0.55%" [ref=e792]
+                - cell "5037.91万" [ref=e793]
+                - cell "1.55%" [ref=e794]
+                - cell "大中矿业" [ref=e795]:
+                  - link "大中矿业" [ref=e796] [cursor=pointer]:
+                    - /url: /zjlx/001203.html
+              - row "23 医疗服务 大单详情 股吧 -1.57% -3462.40万 -0.14% -3.84亿 -1.52% 3.50亿 1.38% 2875.47万 0.11% -19.81万 0.00% 药明康德" [ref=e797]:
+                - cell "23" [ref=e798]
+                - cell "医疗服务" [ref=e799]:
+                  - link "医疗服务" [ref=e800] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0727
+                - cell "大单详情 股吧" [ref=e801]:
+                  - link "大单详情" [ref=e802] [cursor=pointer]:
+                    - /url: /bkzj/BK0727.html
+                  - link "股吧" [ref=e803] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0727.html
+                - cell "-1.57%" [ref=e804]
+                - cell "-3462.40万" [ref=e805]
+                - cell "-0.14%" [ref=e806]
+                - cell "-3.84亿" [ref=e807]
+                - cell "-1.52%" [ref=e808]
+                - cell "3.50亿" [ref=e809]
+                - cell "1.38%" [ref=e810]
+                - cell "2875.47万" [ref=e811]
+                - cell "0.11%" [ref=e812]
+                - cell "-19.81万" [ref=e813]
+                - cell "0.00%" [ref=e814]
+                - cell "药明康德" [ref=e815]:
+                  - link "药明康德" [ref=e816] [cursor=pointer]:
+                    - /url: /zjlx/603259.html
+              - row "24 厨卫电器 大单详情 股吧 -1.16% -3798.34万 -3.17% 116.09万 0.10% -3914.43万 -3.26% 1798.98万 1.50% 1999.36万 1.67% 日出东方" [ref=e817]:
+                - cell "24" [ref=e818]
+                - cell "厨卫电器" [ref=e819]:
+                  - link "厨卫电器" [ref=e820] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1240
+                - cell "大单详情 股吧" [ref=e821]:
+                  - link "大单详情" [ref=e822] [cursor=pointer]:
+                    - /url: /bkzj/BK1240.html
+                  - link "股吧" [ref=e823] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1240.html
+                - cell "-1.16%" [ref=e824]
+                - cell "-3798.34万" [ref=e825]
+                - cell "-3.17%" [ref=e826]
+                - cell "116.09万" [ref=e827]
+                - cell "0.10%" [ref=e828]
+                - cell "-3914.43万" [ref=e829]
+                - cell "-3.26%" [ref=e830]
+                - cell "1798.98万" [ref=e831]
+                - cell "1.50%" [ref=e832]
+                - cell "1999.36万" [ref=e833]
+                - cell "1.67%" [ref=e834]
+                - cell "日出东方" [ref=e835]:
+                  - link "日出东方" [ref=e836] [cursor=pointer]:
+                    - /url: /zjlx/603366.html
+              - row "25 医疗美容 大单详情 股吧 -1.27% -4205.84万 -6.39% -1682.37万 -2.56% -2523.47万 -3.84% 1136.19万 1.73% 440.11万 0.67% *ST美谷" [ref=e837]:
+                - cell "25" [ref=e838]
+                - cell "医疗美容" [ref=e839]:
+                  - link "医疗美容" [ref=e840] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1253
+                - cell "大单详情 股吧" [ref=e841]:
+                  - link "大单详情" [ref=e842] [cursor=pointer]:
+                    - /url: /bkzj/BK1253.html
+                  - link "股吧" [ref=e843] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1253.html
+                - cell "-1.27%" [ref=e844]
+                - cell "-4205.84万" [ref=e845]
+                - cell "-6.39%" [ref=e846]
+                - cell "-1682.37万" [ref=e847]
+                - cell "-2.56%" [ref=e848]
+                - cell "-2523.47万" [ref=e849]
+                - cell "-3.84%" [ref=e850]
+                - cell "1136.19万" [ref=e851]
+                - cell "1.73%" [ref=e852]
+                - cell "440.11万" [ref=e853]
+                - cell "0.67%" [ref=e854]
+                - cell "*ST美谷" [ref=e855]:
+                  - link "*ST美谷" [ref=e856] [cursor=pointer]:
+                    - /url: /zjlx/000615.html
+              - row "26 房地产服务 大单详情 股吧 -0.36% -5315.05万 -3.39% -1055.27万 -0.67% -4259.78万 -2.72% -2590.17万 -1.65% 7905.23万 5.04% 世联行" [ref=e857]:
+                - cell "26" [ref=e858]
+                - cell "房地产服务" [ref=e859]:
+                  - link "房地产服务" [ref=e860] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1045
+                - cell "大单详情 股吧" [ref=e861]:
+                  - link "大单详情" [ref=e862] [cursor=pointer]:
+                    - /url: /bkzj/BK1045.html
+                  - link "股吧" [ref=e863] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1045.html
+                - cell "-0.36%" [ref=e864]
+                - cell "-5315.05万" [ref=e865]
+                - cell "-3.39%" [ref=e866]
+                - cell "-1055.27万" [ref=e867]
+                - cell "-0.67%" [ref=e868]
+                - cell "-4259.78万" [ref=e869]
+                - cell "-2.72%" [ref=e870]
+                - cell "-2590.17万" [ref=e871]
+                - cell "-1.65%" [ref=e872]
+                - cell "7905.23万" [ref=e873]
+                - cell "5.04%" [ref=e874]
+                - cell "世联行" [ref=e875]:
+                  - link "世联行" [ref=e876] [cursor=pointer]:
+                    - /url: /zjlx/002285.html
+              - row "27 汽车服务 大单详情 股吧 -2.22% -5619.44万 -6.15% -3314.70万 -3.63% -2304.74万 -2.52% 6214.20万 6.80% -743.71万 -0.81% 浩物股份" [ref=e877]:
+                - cell "27" [ref=e878]
+                - cell "汽车服务" [ref=e879]:
+                  - link "汽车服务" [ref=e880] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1016
+                - cell "大单详情 股吧" [ref=e881]:
+                  - link "大单详情" [ref=e882] [cursor=pointer]:
+                    - /url: /bkzj/BK1016.html
+                  - link "股吧" [ref=e883] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1016.html
+                - cell "-2.22%" [ref=e884]
+                - cell "-5619.44万" [ref=e885]
+                - cell "-6.15%" [ref=e886]
+                - cell "-3314.70万" [ref=e887]
+                - cell "-3.63%" [ref=e888]
+                - cell "-2304.74万" [ref=e889]
+                - cell "-2.52%" [ref=e890]
+                - cell "6214.20万" [ref=e891]
+                - cell "6.80%" [ref=e892]
+                - cell "-743.71万" [ref=e893]
+                - cell "-0.81%" [ref=e894]
+                - cell "浩物股份" [ref=e895]:
+                  - link "浩物股份" [ref=e896] [cursor=pointer]:
+                    - /url: /zjlx/000757.html
+              - row "28 酒店餐饮 大单详情 股吧 -1.58% -5719.94万 -5.38% -1686.21万 -1.59% -4033.73万 -3.79% -2160.39万 -2.03% 7880.33万 7.41% 华天酒店" [ref=e897]:
+                - cell "28" [ref=e898]
+                - cell "酒店餐饮" [ref=e899]:
+                  - link "酒店餐饮" [ref=e900] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1271
+                - cell "大单详情 股吧" [ref=e901]:
+                  - link "大单详情" [ref=e902] [cursor=pointer]:
+                    - /url: /bkzj/BK1271.html
+                  - link "股吧" [ref=e903] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1271.html
+                - cell "-1.58%" [ref=e904]
+                - cell "-5719.94万" [ref=e905]
+                - cell "-5.38%" [ref=e906]
+                - cell "-1686.21万" [ref=e907]
+                - cell "-1.59%" [ref=e908]
+                - cell "-4033.73万" [ref=e909]
+                - cell "-3.79%" [ref=e910]
+                - cell "-2160.39万" [ref=e911]
+                - cell "-2.03%" [ref=e912]
+                - cell "7880.33万" [ref=e913]
+                - cell "7.41%" [ref=e914]
+                - cell "华天酒店" [ref=e915]:
+                  - link "华天酒店" [ref=e916] [cursor=pointer]:
+                    - /url: /zjlx/000428.html
+              - row "29 动物保健Ⅱ 大单详情 股吧 -2.07% -5884.83万 -5.01% -3233.63万 -2.76% -2651.20万 -2.26% 5313.63万 4.53% -161.33万 -0.14% 贤丰控股" [ref=e917]:
+                - cell "29" [ref=e918]
+                - cell "动物保健Ⅱ" [ref=e919]:
+                  - link "动物保健Ⅱ" [ref=e920] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1254
+                - cell "大单详情 股吧" [ref=e921]:
+                  - link "大单详情" [ref=e922] [cursor=pointer]:
+                    - /url: /bkzj/BK1254.html
+                  - link "股吧" [ref=e923] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1254.html
+                - cell "-2.07%" [ref=e924]
+                - cell "-5884.83万" [ref=e925]
+                - cell "-5.01%" [ref=e926]
+                - cell "-3233.63万" [ref=e927]
+                - cell "-2.76%" [ref=e928]
+                - cell "-2651.20万" [ref=e929]
+                - cell "-2.26%" [ref=e930]
+                - cell "5313.63万" [ref=e931]
+                - cell "4.53%" [ref=e932]
+                - cell "-161.33万" [ref=e933]
+                - cell "-0.14%" [ref=e934]
+                - cell "贤丰控股" [ref=e935]:
+                  - link "贤丰控股" [ref=e936] [cursor=pointer]:
+                    - /url: /zjlx/002141.html
+              - row "30 专业连锁Ⅱ 大单详情 股吧 -1.92% -6340.53万 -4.22% -6202.62万 -4.13% -137.91万 -0.09% 7486.42万 4.98% -1145.89万 -0.76% 天音控股" [ref=e937]:
+                - cell "30" [ref=e938]
+                - cell "专业连锁Ⅱ" [ref=e939]:
+                  - link "专业连锁Ⅱ" [ref=e940] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1270
+                - cell "大单详情 股吧" [ref=e941]:
+                  - link "大单详情" [ref=e942] [cursor=pointer]:
+                    - /url: /bkzj/BK1270.html
+                  - link "股吧" [ref=e943] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1270.html
+                - cell "-1.92%" [ref=e944]
+                - cell "-6340.53万" [ref=e945]
+                - cell "-4.22%" [ref=e946]
+                - cell "-6202.62万" [ref=e947]
+                - cell "-4.13%" [ref=e948]
+                - cell "-137.91万" [ref=e949]
+                - cell "-0.09%" [ref=e950]
+                - cell "7486.42万" [ref=e951]
+                - cell "4.98%" [ref=e952]
+                - cell "-1145.89万" [ref=e953]
+                - cell "-0.76%" [ref=e954]
+                - cell "天音控股" [ref=e955]:
+                  - link "天音控股" [ref=e956] [cursor=pointer]:
+                    - /url: /zjlx/000829.html
+              - row "31 出版 大单详情 股吧 -0.98% -7076.69万 -1.43% -1917.56万 -0.39% -5159.13万 -1.04% 6266.35万 1.27% 810.34万 0.16% 中国科传" [ref=e957]:
+                - cell "31" [ref=e958]
+                - cell "出版" [ref=e959]:
+                  - link "出版" [ref=e960] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1218
+                - cell "大单详情 股吧" [ref=e961]:
+                  - link "大单详情" [ref=e962] [cursor=pointer]:
+                    - /url: /bkzj/BK1218.html
+                  - link "股吧" [ref=e963] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1218.html
+                - cell "-0.98%" [ref=e964]
+                - cell "-7076.69万" [ref=e965]
+                - cell "-1.43%" [ref=e966]
+                - cell "-1917.56万" [ref=e967]
+                - cell "-0.39%" [ref=e968]
+                - cell "-5159.13万" [ref=e969]
+                - cell "-1.04%" [ref=e970]
+                - cell "6266.35万" [ref=e971]
+                - cell "1.27%" [ref=e972]
+                - cell "810.34万" [ref=e973]
+                - cell "0.16%" [ref=e974]
+                - cell "中国科传" [ref=e975]:
+                  - link "中国科传" [ref=e976] [cursor=pointer]:
+                    - /url: /zjlx/601858.html
+              - row "32 纺织制造 大单详情 股吧 -0.75% -7620.60万 -1.15% -4846.53万 -0.73% -2774.07万 -0.42% 1.77亿 2.66% -1.00亿 -1.51% 聚杰微纤" [ref=e977]:
+                - cell "32" [ref=e978]
+                - cell "纺织制造" [ref=e979]:
+                  - link "纺织制造" [ref=e980] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1224
+                - cell "大单详情 股吧" [ref=e981]:
+                  - link "大单详情" [ref=e982] [cursor=pointer]:
+                    - /url: /bkzj/BK1224.html
+                  - link "股吧" [ref=e983] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1224.html
+                - cell "-0.75%" [ref=e984]
+                - cell "-7620.60万" [ref=e985]
+                - cell "-1.15%" [ref=e986]
+                - cell "-4846.53万" [ref=e987]
+                - cell "-0.73%" [ref=e988]
+                - cell "-2774.07万" [ref=e989]
+                - cell "-0.42%" [ref=e990]
+                - cell "1.77亿" [ref=e991]
+                - cell "2.66%" [ref=e992]
+                - cell "-1.00亿" [ref=e993]
+                - cell "-1.51%" [ref=e994]
+                - cell "聚杰微纤" [ref=e995]:
+                  - link "聚杰微纤" [ref=e996] [cursor=pointer]:
+                    - /url: /zjlx/300819.html
+              - row "33 休闲食品 大单详情 股吧 -0.81% -7679.98万 -2.51% -5047.01万 -1.65% -2632.97万 -0.86% 5756.48万 1.88% 1923.50万 0.63% 盐津铺子" [ref=e997]:
+                - cell "33" [ref=e998]
+                - cell "休闲食品" [ref=e999]:
+                  - link "休闲食品" [ref=e1000] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1281
+                - cell "大单详情 股吧" [ref=e1001]:
+                  - link "大单详情" [ref=e1002] [cursor=pointer]:
+                    - /url: /bkzj/BK1281.html
+                  - link "股吧" [ref=e1003] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1281.html
+                - cell "-0.81%" [ref=e1004]
+                - cell "-7679.98万" [ref=e1005]
+                - cell "-2.51%" [ref=e1006]
+                - cell "-5047.01万" [ref=e1007]
+                - cell "-1.65%" [ref=e1008]
+                - cell "-2632.97万" [ref=e1009]
+                - cell "-0.86%" [ref=e1010]
+                - cell "5756.48万" [ref=e1011]
+                - cell "1.88%" [ref=e1012]
+                - cell "1923.50万" [ref=e1013]
+                - cell "0.63%" [ref=e1014]
+                - cell "盐津铺子" [ref=e1015]:
+                  - link "盐津铺子" [ref=e1016] [cursor=pointer]:
+                    - /url: /zjlx/002847.html
+              - row "34 家居用品 大单详情 股吧 -0.85% -8367.65万 -0.94% -9064.78万 -1.02% 697.13万 0.08% 1.63亿 1.84% -8614.66万 -0.97% ST喜临门" [ref=e1017]:
+                - cell "34" [ref=e1018]
+                - cell "家居用品" [ref=e1019]:
+                  - link "家居用品" [ref=e1020] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0440
+                - cell "大单详情 股吧" [ref=e1021]:
+                  - link "大单详情" [ref=e1022] [cursor=pointer]:
+                    - /url: /bkzj/BK0440.html
+                  - link "股吧" [ref=e1023] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0440.html
+                - cell "-0.85%" [ref=e1024]
+                - cell "-8367.65万" [ref=e1025]
+                - cell "-0.94%" [ref=e1026]
+                - cell "-9064.78万" [ref=e1027]
+                - cell "-1.02%" [ref=e1028]
+                - cell "697.13万" [ref=e1029]
+                - cell "0.08%" [ref=e1030]
+                - cell "1.63亿" [ref=e1031]
+                - cell "1.84%" [ref=e1032]
+                - cell "-8614.66万" [ref=e1033]
+                - cell "-0.97%" [ref=e1034]
+                - cell "ST喜临门" [ref=e1035]:
+                  - link "ST喜临门" [ref=e1036] [cursor=pointer]:
+                    - /url: /zjlx/603008.html
+              - row "35 饮料乳品 大单详情 股吧 -1.80% -1.24亿 -2.24% -7747.19万 -1.40% -4695.39万 -0.85% 4736.74万 0.85% 6483.43万 1.17% 伊利股份" [ref=e1037]:
+                - cell "35" [ref=e1038]
+                - cell "饮料乳品" [ref=e1039]:
+                  - link "饮料乳品" [ref=e1040] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1282
+                - cell "大单详情 股吧" [ref=e1041]:
+                  - link "大单详情" [ref=e1042] [cursor=pointer]:
+                    - /url: /bkzj/BK1282.html
+                  - link "股吧" [ref=e1043] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1282.html
+                - cell "-1.80%" [ref=e1044]
+                - cell "-1.24亿" [ref=e1045]
+                - cell "-2.24%" [ref=e1046]
+                - cell "-7747.19万" [ref=e1047]
+                - cell "-1.40%" [ref=e1048]
+                - cell "-4695.39万" [ref=e1049]
+                - cell "-0.85%" [ref=e1050]
+                - cell "4736.74万" [ref=e1051]
+                - cell "0.85%" [ref=e1052]
+                - cell "6483.43万" [ref=e1053]
+                - cell "1.17%" [ref=e1054]
+                - cell "伊利股份" [ref=e1055]:
+                  - link "伊利股份" [ref=e1056] [cursor=pointer]:
+                    - /url: /zjlx/600887.html
+              - row "36 橡胶 大单详情 股吧 -1.52% -1.31亿 -3.31% -4708.53万 -1.19% -8417.36万 -2.12% 5607.67万 1.41% 5361.02万 1.35% 科创新源" [ref=e1057]:
+                - cell "36" [ref=e1058]
+                - cell "橡胶" [ref=e1059]:
+                  - link "橡胶" [ref=e1060] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1018
+                - cell "大单详情 股吧" [ref=e1061]:
+                  - link "大单详情" [ref=e1062] [cursor=pointer]:
+                    - /url: /bkzj/BK1018.html
+                  - link "股吧" [ref=e1063] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1018.html
+                - cell "-1.52%" [ref=e1064]
+                - cell "-1.31亿" [ref=e1065]
+                - cell "-3.31%" [ref=e1066]
+                - cell "-4708.53万" [ref=e1067]
+                - cell "-1.19%" [ref=e1068]
+                - cell "-8417.36万" [ref=e1069]
+                - cell "-2.12%" [ref=e1070]
+                - cell "5607.67万" [ref=e1071]
+                - cell "1.41%" [ref=e1072]
+                - cell "5361.02万" [ref=e1073]
+                - cell "1.35%" [ref=e1074]
+                - cell "科创新源" [ref=e1075]:
+                  - link "科创新源" [ref=e1076] [cursor=pointer]:
+                    - /url: /zjlx/300731.html
+              - row "37 装修建材 大单详情 股吧 -1.00% -1.36亿 -1.70% -1.68亿 -2.09% 3127.14万 0.39% 9418.41万 1.17% 1729.17万 0.22% 北京利尔" [ref=e1077]:
+                - cell "37" [ref=e1078]
+                - cell "装修建材" [ref=e1079]:
+                  - link "装修建材" [ref=e1080] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0476
+                - cell "大单详情 股吧" [ref=e1081]:
+                  - link "大单详情" [ref=e1082] [cursor=pointer]:
+                    - /url: /bkzj/BK0476.html
+                  - link "股吧" [ref=e1083] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0476.html
+                - cell "-1.00%" [ref=e1084]
+                - cell "-1.36亿" [ref=e1085]
+                - cell "-1.70%" [ref=e1086]
+                - cell "-1.68亿" [ref=e1087]
+                - cell "-2.09%" [ref=e1088]
+                - cell "3127.14万" [ref=e1089]
+                - cell "0.39%" [ref=e1090]
+                - cell "9418.41万" [ref=e1091]
+                - cell "1.17%" [ref=e1092]
+                - cell "1729.17万" [ref=e1093]
+                - cell "0.22%" [ref=e1094]
+                - cell "北京利尔" [ref=e1095]:
+                  - link "北京利尔" [ref=e1096] [cursor=pointer]:
+                    - /url: /zjlx/002392.html
+              - row "38 地面兵装Ⅱ 大单详情 股吧 1.13% -1.39亿 -1.65% -1450.57万 -0.17% -1.24亿 -1.48% 1.17亿 1.38% 2242.10万 0.27% 光电股份" [ref=e1097]:
+                - cell "38" [ref=e1098]
+                - cell "地面兵装Ⅱ" [ref=e1099]:
+                  - link "地面兵装Ⅱ" [ref=e1100] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1229
+                - cell "大单详情 股吧" [ref=e1101]:
+                  - link "大单详情" [ref=e1102] [cursor=pointer]:
+                    - /url: /bkzj/BK1229.html
+                  - link "股吧" [ref=e1103] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1229.html
+                - cell "1.13%" [ref=e1104]
+                - cell "-1.39亿" [ref=e1105]
+                - cell "-1.65%" [ref=e1106]
+                - cell "-1450.57万" [ref=e1107]
+                - cell "-0.17%" [ref=e1108]
+                - cell "-1.24亿" [ref=e1109]
+                - cell "-1.48%" [ref=e1110]
+                - cell "1.17亿" [ref=e1111]
+                - cell "1.38%" [ref=e1112]
+                - cell "2242.10万" [ref=e1113]
+                - cell "0.27%" [ref=e1114]
+                - cell "光电股份" [ref=e1115]:
+                  - link "光电股份" [ref=e1116] [cursor=pointer]:
+                    - /url: /zjlx/600184.html
+              - row "39 保险Ⅱ 大单详情 股吧 -0.58% -1.41亿 -1.64% -1.30亿 -1.50% -1163.08万 -0.13% -2865.92万 -0.33% 1.70亿 1.97% 中国人保" [ref=e1117]:
+                - cell "39" [ref=e1118]
+                - cell "保险Ⅱ" [ref=e1119]:
+                  - link "保险Ⅱ" [ref=e1120] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0474
+                - cell "大单详情 股吧" [ref=e1121]:
+                  - link "大单详情" [ref=e1122] [cursor=pointer]:
+                    - /url: /bkzj/BK0474.html
+                  - link "股吧" [ref=e1123] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0474.html
+                - cell "-0.58%" [ref=e1124]
+                - cell "-1.41亿" [ref=e1125]
+                - cell "-1.64%" [ref=e1126]
+                - cell "-1.30亿" [ref=e1127]
+                - cell "-1.50%" [ref=e1128]
+                - cell "-1163.08万" [ref=e1129]
+                - cell "-0.13%" [ref=e1130]
+                - cell "-2865.92万" [ref=e1131]
+                - cell "-0.33%" [ref=e1132]
+                - cell "1.70亿" [ref=e1133]
+                - cell "1.97%" [ref=e1134]
+                - cell "中国人保" [ref=e1135]:
+                  - link "中国人保" [ref=e1136] [cursor=pointer]:
+                    - /url: /zjlx/601319.html
+              - row "40 文娱用品 大单详情 股吧 -2.05% -1.43亿 -3.86% -5533.72万 -1.49% -8794.83万 -2.37% 4536.00万 1.22% 9792.56万 2.64% 群兴玩具" [ref=e1137]:
+                - cell "40" [ref=e1138]
+                - cell "文娱用品" [ref=e1139]:
+                  - link "文娱用品" [ref=e1140] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1266
+                - cell "大单详情 股吧" [ref=e1141]:
+                  - link "大单详情" [ref=e1142] [cursor=pointer]:
+                    - /url: /bkzj/BK1266.html
+                  - link "股吧" [ref=e1143] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1266.html
+                - cell "-2.05%" [ref=e1144]
+                - cell "-1.43亿" [ref=e1145]
+                - cell "-3.86%" [ref=e1146]
+                - cell "-5533.72万" [ref=e1147]
+                - cell "-1.49%" [ref=e1148]
+                - cell "-8794.83万" [ref=e1149]
+                - cell "-2.37%" [ref=e1150]
+                - cell "4536.00万" [ref=e1151]
+                - cell "1.22%" [ref=e1152]
+                - cell "9792.56万" [ref=e1153]
+                - cell "2.64%" [ref=e1154]
+                - cell "群兴玩具" [ref=e1155]:
+                  - link "群兴玩具" [ref=e1156] [cursor=pointer]:
+                    - /url: /zjlx/002575.html
+              - row "41 特钢Ⅱ 大单详情 股吧 -1.77% -1.44亿 -5.12% -1.24亿 -4.40% -2025.67万 -0.72% 3837.15万 1.36% 1.06亿 3.76% 中信特钢" [ref=e1157]:
+                - cell "41" [ref=e1158]
+                - cell "特钢Ⅱ" [ref=e1159]:
+                  - link "特钢Ⅱ" [ref=e1160] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1227
+                - cell "大单详情 股吧" [ref=e1161]:
+                  - link "大单详情" [ref=e1162] [cursor=pointer]:
+                    - /url: /bkzj/BK1227.html
+                  - link "股吧" [ref=e1163] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1227.html
+                - cell "-1.77%" [ref=e1164]
+                - cell "-1.44亿" [ref=e1165]
+                - cell "-5.12%" [ref=e1166]
+                - cell "-1.24亿" [ref=e1167]
+                - cell "-4.40%" [ref=e1168]
+                - cell "-2025.67万" [ref=e1169]
+                - cell "-0.72%" [ref=e1170]
+                - cell "3837.15万" [ref=e1171]
+                - cell "1.36%" [ref=e1172]
+                - cell "1.06亿" [ref=e1173]
+                - cell "3.76%" [ref=e1174]
+                - cell "中信特钢" [ref=e1175]:
+                  - link "中信特钢" [ref=e1176] [cursor=pointer]:
+                    - /url: /zjlx/000708.html
+              - row "42 房地产开发 大单详情 股吧 -0.01% -1.48亿 -0.54% -3759.67万 -0.14% -1.10亿 -0.40% -3.49亿 -1.26% 4.96亿 1.80% 深振业Ａ" [ref=e1177]:
+                - cell "42" [ref=e1178]
+                - cell "房地产开发" [ref=e1179]:
+                  - link "房地产开发" [ref=e1180] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK0451
+                - cell "大单详情 股吧" [ref=e1181]:
+                  - link "大单详情" [ref=e1182] [cursor=pointer]:
+                    - /url: /bkzj/BK0451.html
+                  - link "股吧" [ref=e1183] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK0451.html
+                - cell "-0.01%" [ref=e1184]
+                - cell "-1.48亿" [ref=e1185]
+                - cell "-0.54%" [ref=e1186]
+                - cell "-3759.67万" [ref=e1187]
+                - cell "-0.14%" [ref=e1188]
+                - cell "-1.10亿" [ref=e1189]
+                - cell "-0.40%" [ref=e1190]
+                - cell "-3.49亿" [ref=e1191]
+                - cell "-1.26%" [ref=e1192]
+                - cell "4.96亿" [ref=e1193]
+                - cell "1.80%" [ref=e1194]
+                - cell "深振业Ａ" [ref=e1195]:
+                  - link "深振业Ａ" [ref=e1196] [cursor=pointer]:
+                    - /url: /zjlx/000006.html
+              - row "43 非白酒 大单详情 股吧 -0.83% -1.49亿 -7.76% -6978.47万 -3.63% -7961.04万 -4.14% 8630.65万 4.48% 6308.85万 3.28% *ST尼雅" [ref=e1197]:
+                - cell "43" [ref=e1198]
+                - cell "非白酒" [ref=e1199]:
+                  - link "非白酒" [ref=e1200] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1279
+                - cell "大单详情 股吧" [ref=e1201]:
+                  - link "大单详情" [ref=e1202] [cursor=pointer]:
+                    - /url: /bkzj/BK1279.html
+                  - link "股吧" [ref=e1203] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1279.html
+                - cell "-0.83%" [ref=e1204]
+                - cell "-1.49亿" [ref=e1205]
+                - cell "-7.76%" [ref=e1206]
+                - cell "-6978.47万" [ref=e1207]
+                - cell "-3.63%" [ref=e1208]
+                - cell "-7961.04万" [ref=e1209]
+                - cell "-4.14%" [ref=e1210]
+                - cell "8630.65万" [ref=e1211]
+                - cell "4.48%" [ref=e1212]
+                - cell "6308.85万" [ref=e1213]
+                - cell "3.28%" [ref=e1214]
+                - cell "*ST尼雅" [ref=e1215]:
+                  - link "*ST尼雅" [ref=e1216] [cursor=pointer]:
+                    - /url: /zjlx/600084.html
+              - row "44 油服工程 大单详情 股吧 -1.18% -1.54亿 -4.49% -5606.21万 -1.64% -9773.68万 -2.85% 513.30万 0.15% 1.30亿 3.79% *ST准油" [ref=e1217]:
+                - cell "44" [ref=e1218]
+                - cell "油服工程" [ref=e1219]:
+                  - link "油服工程" [ref=e1220] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1275
+                - cell "大单详情 股吧" [ref=e1221]:
+                  - link "大单详情" [ref=e1222] [cursor=pointer]:
+                    - /url: /bkzj/BK1275.html
+                  - link "股吧" [ref=e1223] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1275.html
+                - cell "-1.18%" [ref=e1224]
+                - cell "-1.54亿" [ref=e1225]
+                - cell "-4.49%" [ref=e1226]
+                - cell "-5606.21万" [ref=e1227]
+                - cell "-1.64%" [ref=e1228]
+                - cell "-9773.68万" [ref=e1229]
+                - cell "-2.85%" [ref=e1230]
+                - cell "513.30万" [ref=e1231]
+                - cell "0.15%" [ref=e1232]
+                - cell "1.30亿" [ref=e1233]
+                - cell "3.79%" [ref=e1234]
+                - cell "*ST准油" [ref=e1235]:
+                  - link "*ST准油" [ref=e1236] [cursor=pointer]:
+                    - /url: /zjlx/002207.html
+              - row "45 调味发酵品Ⅱ 大单详情 股吧 -1.03% -1.61亿 -3.38% 6203.10万 1.30% -2.23亿 -4.68% 7325.17万 1.54% 8214.91万 1.72% 中炬高新" [ref=e1237]:
+                - cell "45" [ref=e1238]
+                - cell "调味发酵品Ⅱ" [ref=e1239]:
+                  - link "调味发酵品Ⅱ" [ref=e1240] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1278
+                - cell "大单详情 股吧" [ref=e1241]:
+                  - link "大单详情" [ref=e1242] [cursor=pointer]:
+                    - /url: /bkzj/BK1278.html
+                  - link "股吧" [ref=e1243] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1278.html
+                - cell "-1.03%" [ref=e1244]
+                - cell "-1.61亿" [ref=e1245]
+                - cell "-3.38%" [ref=e1246]
+                - cell "6203.10万" [ref=e1247]
+                - cell "1.30%" [ref=e1248]
+                - cell "-2.23亿" [ref=e1249]
+                - cell "-4.68%" [ref=e1250]
+                - cell "7325.17万" [ref=e1251]
+                - cell "1.54%" [ref=e1252]
+                - cell "8214.91万" [ref=e1253]
+                - cell "1.72%" [ref=e1254]
+                - cell "中炬高新" [ref=e1255]:
+                  - link "中炬高新" [ref=e1256] [cursor=pointer]:
+                    - /url: /zjlx/600872.html
+              - row "46 焦炭Ⅱ 大单详情 股吧 -2.56% -1.74亿 -15.44% -7328.90万 -6.52% -1.00亿 -8.92% 2398.72万 2.13% 1.50亿 13.31% 云煤能源" [ref=e1257]:
+                - cell "46" [ref=e1258]
+                - cell "焦炭Ⅱ" [ref=e1259]:
+                  - link "焦炭Ⅱ" [ref=e1260] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1249
+                - cell "大单详情 股吧" [ref=e1261]:
+                  - link "大单详情" [ref=e1262] [cursor=pointer]:
+                    - /url: /bkzj/BK1249.html
+                  - link "股吧" [ref=e1263] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1249.html
+                - cell "-2.56%" [ref=e1264]
+                - cell "-1.74亿" [ref=e1265]
+                - cell "-15.44%" [ref=e1266]
+                - cell "-7328.90万" [ref=e1267]
+                - cell "-6.52%" [ref=e1268]
+                - cell "-1.00亿" [ref=e1269]
+                - cell "-8.92%" [ref=e1270]
+                - cell "2398.72万" [ref=e1271]
+                - cell "2.13%" [ref=e1272]
+                - cell "1.50亿" [ref=e1273]
+                - cell "13.31%" [ref=e1274]
+                - cell "云煤能源" [ref=e1275]:
+                  - link "云煤能源" [ref=e1276] [cursor=pointer]:
+                    - /url: /zjlx/600792.html
+              - row "47 旅游及景区 大单详情 股吧 -1.06% -1.76亿 -6.48% -1.22亿 -4.49% -5401.27万 -1.99% 1.01亿 3.72% 7485.10万 2.75% 凯撒旅业" [ref=e1277]:
+                - cell "47" [ref=e1278]
+                - cell "旅游及景区" [ref=e1279]:
+                  - link "旅游及景区" [ref=e1280] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1272
+                - cell "大单详情 股吧" [ref=e1281]:
+                  - link "大单详情" [ref=e1282] [cursor=pointer]:
+                    - /url: /bkzj/BK1272.html
+                  - link "股吧" [ref=e1283] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1272.html
+                - cell "-1.06%" [ref=e1284]
+                - cell "-1.76亿" [ref=e1285]
+                - cell "-6.48%" [ref=e1286]
+                - cell "-1.22亿" [ref=e1287]
+                - cell "-4.49%" [ref=e1288]
+                - cell "-5401.27万" [ref=e1289]
+                - cell "-1.99%" [ref=e1290]
+                - cell "1.01亿" [ref=e1291]
+                - cell "3.72%" [ref=e1292]
+                - cell "7485.10万" [ref=e1293]
+                - cell "2.75%" [ref=e1294]
+                - cell "凯撒旅业" [ref=e1295]:
+                  - link "凯撒旅业" [ref=e1296] [cursor=pointer]:
+                    - /url: /zjlx/000796.html
+              - row "48 农产品加工 大单详情 股吧 -0.82% -1.78亿 -6.39% -1.22亿 -4.39% -5576.40万 -2.01% 9164.75万 3.30% 8440.07万 3.04% 安德利" [ref=e1297]:
+                - cell "48" [ref=e1298]
+                - cell "农产品加工" [ref=e1299]:
+                  - link "农产品加工" [ref=e1300] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1256
+                - cell "大单详情 股吧" [ref=e1301]:
+                  - link "大单详情" [ref=e1302] [cursor=pointer]:
+                    - /url: /bkzj/BK1256.html
+                  - link "股吧" [ref=e1303] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1256.html
+                - cell "-0.82%" [ref=e1304]
+                - cell "-1.78亿" [ref=e1305]
+                - cell "-6.39%" [ref=e1306]
+                - cell "-1.22亿" [ref=e1307]
+                - cell "-4.39%" [ref=e1308]
+                - cell "-5576.40万" [ref=e1309]
+                - cell "-2.01%" [ref=e1310]
+                - cell "9164.75万" [ref=e1311]
+                - cell "3.30%" [ref=e1312]
+                - cell "8440.07万" [ref=e1313]
+                - cell "3.04%" [ref=e1314]
+                - cell "安德利" [ref=e1315]:
+                  - link "安德利" [ref=e1316] [cursor=pointer]:
+                    - /url: /zjlx/605198.html
+              - row "49 造纸 大单详情 股吧 -1.62% -1.86亿 -3.86% -2.07亿 -4.30% 2108.65万 0.44% 1.61亿 3.34% 4840.80万 1.00% 太阳纸业" [ref=e1317]:
+                - cell "49" [ref=e1318]
+                - cell "造纸" [ref=e1319]:
+                  - link "造纸" [ref=e1320] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1267
+                - cell "大单详情 股吧" [ref=e1321]:
+                  - link "大单详情" [ref=e1322] [cursor=pointer]:
+                    - /url: /bkzj/BK1267.html
+                  - link "股吧" [ref=e1323] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1267.html
+                - cell "-1.62%" [ref=e1324]
+                - cell "-1.86亿" [ref=e1325]
+                - cell "-3.86%" [ref=e1326]
+                - cell "-2.07亿" [ref=e1327]
+                - cell "-4.30%" [ref=e1328]
+                - cell "2108.65万" [ref=e1329]
+                - cell "0.44%" [ref=e1330]
+                - cell "1.61亿" [ref=e1331]
+                - cell "3.34%" [ref=e1332]
+                - cell "4840.80万" [ref=e1333]
+                - cell "1.00%" [ref=e1334]
+                - cell "太阳纸业" [ref=e1335]:
+                  - link "太阳纸业" [ref=e1336] [cursor=pointer]:
+                    - /url: /zjlx/002078.html
+              - row "50 化妆品 大单详情 股吧 -1.44% -1.92亿 -8.09% -8590.47万 -3.62% -1.06亿 -4.47% 4988.08万 2.10% 1.37亿 5.79% 科思股份" [ref=e1337]:
+                - cell "50" [ref=e1338]
+                - cell "化妆品" [ref=e1339]:
+                  - link "化妆品" [ref=e1340] [cursor=pointer]:
+                    - /url: //quote.eastmoney.com/unify/r/90.BK1252
+                - cell "大单详情 股吧" [ref=e1341]:
+                  - link "大单详情" [ref=e1342] [cursor=pointer]:
+                    - /url: /bkzj/BK1252.html
+                  - link "股吧" [ref=e1343] [cursor=pointer]:
+                    - /url: //guba.eastmoney.com/list,BK1252.html
+                - cell "-1.44%" [ref=e1344]
+                - cell "-1.92亿" [ref=e1345]
+                - cell "-8.09%" [ref=e1346]
+                - cell "-8590.47万" [ref=e1347]
+                - cell "-3.62%" [ref=e1348]
+                - cell "-1.06亿" [ref=e1349]
+                - cell "-4.47%" [ref=e1350]
+                - cell "4988.08万" [ref=e1351]
+                - cell "2.10%" [ref=e1352]
+                - cell "1.37亿" [ref=e1353]
+                - cell "5.79%" [ref=e1354]
+                - cell "科思股份" [ref=e1355]:
+                  - link "科思股份" [ref=e1356] [cursor=pointer]:
+                    - /url: /zjlx/300856.html
+          - generic [ref=e1357]:
+            - generic [ref=e1358]:
+              - generic [ref=e1359]: "1"
+              - link "2" [ref=e1360] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "3" [ref=e1361] [cursor=pointer]:
+                - /url: "javascript:"
+              - link "下一页" [ref=e1362] [cursor=pointer]:
+                - /url: "javascript:"
+            - generic [ref=e1364]:
+              - text: 跳转到
+              - textbox [ref=e1365]: "1"
+              - button "确定" [ref=e1366]
+    - generic [ref=e1367]:
+      - paragraph [ref=e1368]:
+        - text: 数据来源：
+        - link "东方财富Choice数据" [ref=e1369] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_dcsy_download_06_01_01_0
+      - paragraph [ref=e1370]:
+        - strong [ref=e1371]: 郑重声明：
+        - text: 东方财富网发布此信息的目的在于传播更多信息，与本站立场无关。东方财富网不保证该信息（包括但不限于文字、视频、音频、数据及图表）全部或者部分内容的准确性、真实性、完整性、有效性、及时性、原创性等。相关信息并未经过本网站证实，不对您构成任何投资建议，据此操作，风险自担。
+      - generic [ref=e1372]:
+        - generic [ref=e1373]:
+          - generic [ref=e1374]:
+            - link "东方财富" [ref=e1376] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+            - link [ref=e1377] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+              - emphasis [ref=e1378]
+            - text: 扫一扫下载APP
+          - generic [ref=e1379]:
+            - generic [ref=e1380]: 东方财富产品
+            - list [ref=e1381]:
+              - listitem [ref=e1382]:
+                - link "东方财富免费版" [ref=e1383] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+              - listitem [ref=e1384]:
+                - link "东方财富Level-2" [ref=e1385] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+              - listitem [ref=e1386]:
+                - link "东方财富策略版" [ref=e1387] [cursor=pointer]:
+                  - /url: https://www.dfcfw.com/CLB/
+              - listitem [ref=e1388]:
+                - link "妙想投研助理" [ref=e1389] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+              - listitem [ref=e1390]:
+                - link "Choice金融终端" [ref=e1391] [cursor=pointer]:
+                  - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+          - generic [ref=e1392]:
+            - generic [ref=e1393]: 证券交易
+            - list [ref=e1394]:
+              - listitem [ref=e1395]:
+                - link "东方财富证券开户" [ref=e1396] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+              - listitem [ref=e1397]:
+                - link "东方财富在线交易" [ref=e1398] [cursor=pointer]:
+                  - /url: https://jywg.18.cn/Trade/Buy
+              - listitem [ref=e1399]:
+                - link "东方财富证券交易" [ref=e1400] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+          - generic [ref=e1401]:
+            - generic [ref=e1402]: 关注东方财富
+            - list [ref=e1403]:
+              - listitem [ref=e1404]:
+                - link "东方财富网微博" [ref=e1405] [cursor=pointer]:
+                  - /url: http://weibo.com/dfcfw
+                  - emphasis [ref=e1406]
+                  - text: 东方财富网微博
+              - listitem [ref=e1407]:
+                - link "东方财富网微信" [ref=e1408] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e1409]
+                  - text: 东方财富网微信
+              - listitem [ref=e1410]:
+                - link "意见与建议" [ref=e1411] [cursor=pointer]:
+                  - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+                  - emphasis [ref=e1412]
+                  - text: 意见与建议
+          - generic [ref=e1413]:
+            - link "天天基金" [ref=e1415] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+            - link [ref=e1416] [cursor=pointer]:
+              - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+              - emphasis [ref=e1417]
+            - text: 扫一扫下载APP
+          - generic [ref=e1418]:
+            - generic [ref=e1419]: 基金交易
+            - list [ref=e1420]:
+              - listitem [ref=e1421]:
+                - link "基金开户" [ref=e1422] [cursor=pointer]:
+                  - /url: https://trade6.1234567.com.cn/reg/step1
+              - listitem [ref=e1423]:
+                - link "基金交易" [ref=e1424] [cursor=pointer]:
+                  - /url: https://trade.1234567.com.cn/login
+              - listitem [ref=e1425]:
+                - link "活期宝" [ref=e1426] [cursor=pointer]:
+                  - /url: http://huoqibao.1234567.com.cn/
+              - listitem [ref=e1427]:
+                - link "基金产品" [ref=e1428] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/trade/default.html
+              - listitem [ref=e1429]:
+                - link "稳健理财" [ref=e1430] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/gslc/
+          - generic [ref=e1431]:
+            - generic [ref=e1432]: 关注天天基金
+            - list [ref=e1433]:
+              - listitem [ref=e1434]:
+                - link "天天基金网微博" [ref=e1435] [cursor=pointer]:
+                  - /url: http://weibo.com/ttfund
+                  - emphasis [ref=e1436]
+                  - text: 天天基金网微博
+              - listitem [ref=e1437]:
+                - link "天天基金网微信" [ref=e1438] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e1439]
+                  - text: 天天基金网微信
+          - generic [ref=e1440]:
+            - link "东方财富期货" [ref=e1442] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1605
+            - link [ref=e1443] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+              - emphasis [ref=e1444]
+            - text: 扫一扫下载APP
+          - generic [ref=e1445]:
+            - generic [ref=e1446]: 期货交易
+            - list [ref=e1447]:
+              - listitem [ref=e1448]:
+                - link "期货手机开户" [ref=e1449] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1606
+              - listitem [ref=e1450]:
+                - link "期货电脑开户" [ref=e1451] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1607
+              - listitem [ref=e1452]:
+                - link "期货官方网站" [ref=e1453] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1608
+        - generic [ref=e1454]:
+          - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+          - link "jubao@eastmoney.com" [ref=e1455] [cursor=pointer]:
+            - /url: mailto:jubao@eastmoney.com
+        - generic [ref=e1456]:
+          - emphasis [ref=e1457]
+          - text: 沪ICP证:沪B2-20070217
+          - link "网站备案号:沪ICP备05006054号-11" [ref=e1458] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - link "沪公网安备 31010402000120号" [ref=e1459] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+            - emphasis [ref=e1460]
+            - text: 沪公网安备 31010402000120号
+          - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+        - generic [ref=e1461]:
+          - link "关于我们" [ref=e1462] [cursor=pointer]:
+            - /url: http://about.eastmoney.com
+          - link "可持续发展" [ref=e1463] [cursor=pointer]:
+            - /url: https://about.eastmoney.com/about/sdindex
+          - link "广告服务" [ref=e1464] [cursor=pointer]:
+            - /url: http://emhd2.eastmoney.com/market
+          - link "供应商平台" [ref=e1465] [cursor=pointer]:
+            - /url: https://srm.eastmoney.com/official-site/
+          - link "联系我们" [ref=e1466] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/contact
+          - link "诚聘英才" [ref=e1467] [cursor=pointer]:
+            - /url: https://zhaopin.eastmoney.com/
+          - link "法律声明" [ref=e1468] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/legal
+          - link "隐私保护" [ref=e1469] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/conceal
+          - link "征稿启事" [ref=e1470] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/parper
+          - link "友情链接" [ref=e1471] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/links
+        - generic [ref=e1472]:
+          - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e1473]
+          - generic "上海网警网络110" [ref=e1474]
+          - generic "网络社会征信网" [ref=e1475]
+          - link "上海违法和违规信息举报中心" [ref=e1476] [cursor=pointer]:
+            - /url: http://www.shjbzx.cn/
+          - link "中国互联网违法和不良信息举报中心" [ref=e1477] [cursor=pointer]:
+            - /url: http://www.12377.cn
+  - generic [ref=e1478]:
+    - generic:
+      - generic [ref=e1479]:
+        - link "网站首页" [ref=e1480] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e1481] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e1483] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e1485] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e1487] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e1489] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e1491] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e1493] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e1495] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e1497] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e1498]:
+        - link "登录" [ref=e1500] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//data.eastmoney.com/bkzj/hy.html
+        - link "我的菜单" [ref=e1502] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e1504] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e1506] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e1507]:
+    - list [ref=e1508]:
+      - listitem [ref=e1509]: 动态
+      - listitem [ref=e1512]: 个人
+      - listitem [ref=e1515]: 自选
+      - listitem [ref=e1518]: 消息
+      - listitem [ref=e1521]: 搜索
+    - list [ref=e1524]:
+      - listitem "设置" [ref=e1525]
+      - listitem [ref=e1527]:
+        - link "涉企 举报" [ref=e1528] [cursor=pointer]:
+          - /url: https://help.eastmoney.com/more_info.html?pagetype=9
+          - text: 涉企
+          - text: 举报
+      - listitem [ref=e1529]:
+        - link "意见 反馈" [ref=e1530] [cursor=pointer]:
+          - /url: http://corp.eastmoney.com/liuyan.html
+          - text: 意见
+          - text: 反馈
+      - listitem [ref=e1531]
+      - listitem [ref=e1533]:
+        - generic [ref=e1534]:
+          - text: 回到
+          - text: 顶部

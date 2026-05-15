@@ -1,0 +1,2784 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - iframe [ref=e4]:
+      - link [ref=f14e3] [cursor=pointer]:
+        - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=1082&ci=1&or=3841&l=16129&bg=16129&b=18445&u=https%3A%2F%2Fzqhd.eastmoney.com%2Findex.html%3Fad_id%3Dwebtg_hskh_act_gbzwy1tz_01_01_01_0
+        - img [ref=f14e4]
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "财经" [ref=e8] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/
+      - listitem [ref=e10]:
+        - link "焦点" [ref=e11] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/yaowen.html
+      - listitem [ref=e13]:
+        - link "股票" [ref=e14] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/
+      - listitem [ref=e16]:
+        - link "新股" [ref=e18] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/newstock.html
+      - listitem [ref=e20]:
+        - link "期指" [ref=e21] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/gzqh.html
+      - listitem [ref=e23]:
+        - link "期权" [ref=e24] [cursor=pointer]:
+          - /url: //option.eastmoney.com/
+      - listitem [ref=e26]:
+        - link "行情" [ref=e28] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/flash/sz300059.html
+      - listitem [ref=e30]:
+        - link "数据" [ref=e31] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e33]:
+        - link "全球" [ref=e34] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/global.html
+      - listitem [ref=e36]:
+        - link "美股" [ref=e37] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/america.html
+      - listitem [ref=e39]:
+        - link "港股" [ref=e40] [cursor=pointer]:
+          - /url: //hk.eastmoney.com/
+      - listitem [ref=e42]:
+        - link "期货" [ref=e43] [cursor=pointer]:
+          - /url: //futures.eastmoney.com/
+      - listitem [ref=e45]:
+        - link "外汇" [ref=e46] [cursor=pointer]:
+          - /url: //forex.eastmoney.com/
+      - listitem [ref=e48]:
+        - link "黄金" [ref=e49] [cursor=pointer]:
+          - /url: //gold.eastmoney.com
+      - listitem [ref=e51]:
+        - link "银行" [ref=e52] [cursor=pointer]:
+          - /url: //bank.eastmoney.com/
+      - listitem [ref=e54]:
+        - link "基金" [ref=e55] [cursor=pointer]:
+          - /url: //www.1234567.com.cn/
+      - listitem [ref=e57]:
+        - link "理财" [ref=e58] [cursor=pointer]:
+          - /url: //money.eastmoney.com/
+      - listitem [ref=e60]:
+        - link "保险" [ref=e61] [cursor=pointer]:
+          - /url: //insurance.eastmoney.com/
+      - listitem [ref=e63]:
+        - link "债券" [ref=e64] [cursor=pointer]:
+          - /url: //bond.eastmoney.com/
+      - listitem [ref=e66]:
+        - link "视频" [ref=e67] [cursor=pointer]:
+          - /url: //video.eastmoney.com/
+      - listitem [ref=e69]:
+        - link "股吧" [ref=e71] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/
+      - listitem [ref=e73]:
+        - link "基金吧" [ref=e74] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/jj.html
+      - listitem [ref=e76]:
+        - link "博客" [ref=e77] [cursor=pointer]:
+          - /url: //blog.eastmoney.com/
+      - listitem [ref=e79]:
+        - link "搜索" [ref=e80] [cursor=pointer]:
+          - /url: //so.eastmoney.com/
+    - iframe [ref=e82]:
+      - link [ref=f13e3] [cursor=pointer]:
+        - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=28&c=1312&ci=1&or=47&l=13091&bg=13091&b=14856&u=http%3A%2F%2Fhuoqibao.1234567.com.cn%2F%3Fspm%3D100004002.b.015
+        - img [ref=f13e4]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - link [ref=e85] [cursor=pointer]:
+          - /url: //www.eastmoney.com/
+        - link "数据中心" [ref=e86] [cursor=pointer]:
+          - /url: /center/
+      - generic [ref=e87]:
+        - link "全球财经快讯" [ref=e89] [cursor=pointer]:
+          - /url: //kuaixun.eastmoney.com/
+          - generic [ref=e90]: 全球财经快讯
+        - link "行情中心" [ref=e92] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+          - generic [ref=e93]: 行情中心
+        - link "Choice数据" [ref=e95] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_sjzx_website_01_01_01_0
+          - generic [ref=e96]: Choice数据
+        - link "妙想大模型" [ref=e98] [cursor=pointer]:
+          - /url: //ai.eastmoney.com/miaoxiang/?adid=web_mx_sjzx_website_02_01_01_0
+          - generic [ref=e99]: 妙想大模型
+      - generic [ref=e101]:
+        - generic [ref=e102]: "1"
+        - generic [ref=e103]: "1"
+        - textbox "输代码、名称或简拼" [ref=e104]
+        - button "搜索" [ref=e105] [cursor=pointer]
+    - list [ref=e107]:
+      - listitem [ref=e108]:
+        - link "特色" [ref=e109] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/center/
+        - link "龙虎榜单" [ref=e110] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/stock/lhb.html
+        - link "融资融券" [ref=e111] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/rzrq/
+        - link "股权质押" [ref=e112] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/gpzy/
+        - link "大宗交易" [ref=e113] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/dzjy/default.html
+        - link "机构调研" [ref=e114] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/jgdy/
+        - link "期指持仓" [ref=e115] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/IF/Data/Contract.html?va=IF
+        - link "公告大全" [ref=e116] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/notices/
+        - link "条件选股" [ref=e117] [cursor=pointer]:
+          - /url: https://xuangu.eastmoney.com/
+      - listitem [ref=e118]:
+        - link "财报" [ref=e119] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "业绩报表" [ref=e120] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "最新预告" [ref=e121] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/yjyg.html
+        - link "分红送配" [ref=e122] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/yjfp/
+      - listitem [ref=e123]:
+        - link "研报" [ref=e124] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/
+        - link "个股研报" [ref=e125] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/stock.jshtml
+        - link "行业研报" [ref=e126] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/industry.jshtml
+        - link "盈利预测" [ref=e127] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/profitforecast.jshtml
+      - listitem [ref=e128]:
+        - link "新股" [ref=e129] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/
+        - link "新股申购" [ref=e130] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/default.html
+        - link "新股日历" [ref=e131] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/calendar.html
+        - link "新股上会" [ref=e132] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/gh/default.html
+      - listitem [ref=e133]:
+        - link "资金" [ref=e134] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/
+        - link "大盘资金" [ref=e135] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/dpzjlx.html
+        - link "个股资金" [ref=e136] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/detail.html
+        - link "板块资金" [ref=e137] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bkzj/
+        - link "沪 港 通" [ref=e138] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/hsgt/hsgtV2.html
+      - listitem [ref=e139]:
+        - link "基金" [ref=e140] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/
+        - link "基金净值" [ref=e141] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/fund.html
+        - link "基金定投" [ref=e142] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/dingtou/syph_yndt.html
+        - link "基金排行" [ref=e143] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/fundranking.html
+      - listitem [ref=e144]:
+        - link "经济" [ref=e145] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "CPI" [ref=e146] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "PPI" [ref=e147] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/ppi.html
+        - link "PMI" [ref=e148] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/pmi.html
+        - link "GDP" [ref=e149] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/gdp.html
+        - link "LPR" [ref=e150] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/cjsj/globalRateLPR.html
+        - link "房价" [ref=e151] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/newhouse.html
+    - generic [ref=e152]:
+      - link "行情中心" [ref=e155] [cursor=pointer]:
+        - /url: //quote.eastmoney.com/center/
+      - generic [ref=e156]:
+        - link "指数" [ref=e157] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=654
+        - text: "|"
+        - link "期指" [ref=e158] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=655
+        - text: "|"
+        - link "期权" [ref=e159] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=3646
+        - text: "|"
+        - link "个股" [ref=e160] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=656
+        - text: "|"
+        - link "板块" [ref=e161] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=657
+        - text: "|"
+        - link "排行" [ref=e162] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=658
+        - text: "|"
+        - link "新股" [ref=e163] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=660
+        - text: "|"
+        - link "基金" [ref=e164] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=661
+        - text: "|"
+        - link "港股" [ref=e165] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=663
+        - text: "|"
+        - link "美股" [ref=e166] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=665
+        - text: "|"
+        - link "期货" [ref=e167] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=666
+        - text: "|"
+        - link "外汇" [ref=e168] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=667
+        - text: "|"
+        - link "黄金" [ref=e169] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=668
+        - text: "|"
+        - link "自选股" [ref=e170] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=669
+        - text: "|"
+        - link "自选基金" [ref=e171] [cursor=pointer]:
+          - /url: //favor.fund.eastmoney.com/
+    - generic [ref=e173]:
+      - generic [ref=e174]: 您最近访问数据：
+      - list [ref=e176]:
+        - listitem [ref=e177]:
+          - link "行业资金流" [ref=e178] [cursor=pointer]:
+            - /url: https://data.eastmoney.com/bkzj/hy.html
+        - listitem [ref=e179]:
+          - link "融资融券" [ref=e180] [cursor=pointer]:
+            - /url: http://data.eastmoney.com/rzrq/
+    - generic [ref=e181]:
+      - generic [ref=e182]:
+        - generic [ref=e183]:
+          - link "东方财富网" [ref=e184] [cursor=pointer]:
+            - /url: //www.eastmoney.com/
+          - text: ">"
+          - link "数据中心" [ref=e185] [cursor=pointer]:
+            - /url: /center/
+          - text: "> 芒果超媒个股数据"
+        - generic [ref=e186]:
+          - generic [ref=e187]: 最近访问：
+          - list [ref=e188]:
+            - listitem [ref=e189]:
+              - link "芒果超媒" [ref=e190] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/0.300413
+      - generic [ref=e191]:
+        - generic [ref=e192]:
+          - generic [ref=e193]:
+            - heading "芒果超媒" [level=2] [ref=e194] [cursor=pointer]
+            - generic [ref=e195] [cursor=pointer]: "300413"
+          - generic [ref=e198]:
+            - text: （2026-05-14 星期四 22:33:02）
+            - generic [ref=e200]: 名
+            - generic "该股为融资融券标的股" [ref=e201]:
+              - link "融" [ref=e202] [cursor=pointer]:
+                - /url: /rzrq/detail/300413.html
+            - generic "该股为深股通标的股" [ref=e203]:
+              - link "深股通" [ref=e204] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/center/list.html#28013804_12_3
+            - link "加自选" [ref=e206] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/favor/
+              - text: 加自选
+          - generic [ref=e208]:
+            - link "行情" [ref=e209] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.300413
+            - link "股吧" [ref=e210] [cursor=pointer]:
+              - /url: https://guba.eastmoney.com/interface/GetList.aspx?code=0.300413
+            - link "资讯" [ref=e211] [cursor=pointer]:
+              - /url: //so.eastmoney.com/web/s?keyword=300413
+            - link "F10" [ref=e212] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cpbd
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - generic:
+              - strong [ref=e215]: "19.40"
+              - generic [ref=e217]:
+                - generic [ref=e218]: "-0.60"
+                - generic [ref=e219]: "-3.00%"
+          - generic [ref=e220]:
+            - table [ref=e221]:
+              - rowgroup [ref=e222]:
+                - row "今开： 20.13 最高： 20.28 最低： 19.39 成交量： 18.05万手 总市值： 362.9亿 流通市值： 198.2亿 市盈： 45.51 市净： 1.54" [ref=e223]:
+                  - cell "今开：" [ref=e224]
+                  - cell "20.13" [ref=e225]
+                  - cell "最高：" [ref=e226]
+                  - cell "20.28" [ref=e227]
+                  - cell "最低：" [ref=e228]
+                  - cell "19.39" [ref=e229]
+                  - cell "成交量：" [ref=e230]
+                  - cell "18.05万手" [ref=e231]
+                  - cell "总市值：" [ref=e232]
+                  - cell "362.9亿" [ref=e233]
+                  - cell "流通市值：" [ref=e234]
+                  - cell "198.2亿" [ref=e235]
+                  - cell "市盈：" [ref=e236]
+                  - cell "45.51" [ref=e237]
+                  - cell "市净：" [ref=e238]
+                  - cell "1.54" [ref=e239]
+            - generic [ref=e240]:
+              - term [ref=e241]:
+                - link "资金流：" [ref=e242] [cursor=pointer]:
+                  - /url: /zjlx/300413.html
+              - definition [ref=e243]:
+                - text: 今日：主力净流入
+                - generic [ref=e244]: "-5172万"
+                - text: ，主力排名4845；
+              - definition [ref=e245]:
+                - text: 5日：主力净流入
+                - generic [ref=e246]: "-5354万"
+                - text: ，主力排名3358；
+              - definition [ref=e247]:
+                - text: 10日：主力净流入
+                - generic [ref=e248]: "-2亿"
+                - text: ，主力排名4985；
+        - list [ref=e250]:
+          - listitem [ref=e251] [cursor=pointer]: 个股概况
+          - listitem [ref=e252] [cursor=pointer]: 深度数据
+          - listitem [ref=e253] [cursor=pointer]: 资讯公告
+          - listitem [ref=e255] [cursor=pointer]: 公司运营
+          - listitem [ref=e256] [cursor=pointer]: 机构主力
+          - listitem [ref=e257] [cursor=pointer]: 股东数据
+          - listitem [ref=e258] [cursor=pointer]: 财务数据
+          - listitem [ref=e259] [cursor=pointer]: 发行分配
+          - listitem [ref=e260] [cursor=pointer]: 公司概况
+        - generic [ref=e261]:
+          - generic [ref=e262]:
+            - generic [ref=e264]: 个股概况
+            - generic [ref=e265]:
+              - link "分时" [ref=e266] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/0.300413
+              - link "K线" [ref=e267] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/0.300413
+              - link "资金流统计" [ref=e268] [cursor=pointer]:
+                - /url: /zjlx/300413.html
+              - link "重点关注" [ref=e269] [cursor=pointer]:
+                - /url: /stockcalendar/300413.html
+              - link "行业排名" [ref=e270] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/glgg
+          - generic:
+            - generic [ref=e274]:
+              - generic [ref=e275]:
+                - link "分时" [ref=e277] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/unify/r/0.300413
+                - link "更多" [ref=e279] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/unify/r/0.300413
+              - generic [ref=e280]:
+                - list [ref=e282]:
+                  - listitem [ref=e283]: 芒果超媒
+                  - listitem [ref=e285] [cursor=pointer]: 数字媒体
+                  - listitem [ref=e286] [cursor=pointer]: 大盘( 深证成指)
+                - link "全屏" [ref=e287] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/concept/SZ300413.html?from=data#fschart-r
+                  - text: 全屏
+                - list [ref=e291]:
+                  - listitem [ref=e292] [cursor=pointer]: RSI
+                  - listitem [ref=e293] [cursor=pointer]: KDJ
+                  - listitem [ref=e294] [cursor=pointer]: MACD
+                  - listitem [ref=e295] [cursor=pointer]: W%R
+                  - listitem [ref=e296] [cursor=pointer]: DMI
+                  - listitem [ref=e297] [cursor=pointer]: BIAS
+                  - listitem [ref=e298] [cursor=pointer]: OBV
+                  - listitem [ref=e299] [cursor=pointer]: CCI
+                  - listitem [ref=e300] [cursor=pointer]: ROC
+            - generic [ref=e309]:
+              - generic [ref=e310]:
+                - link "K线" [ref=e312] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/unify/r/0.300413
+                - link "更多" [ref=e314] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/unify/r/0.300413
+              - generic [ref=e315]:
+                - list [ref=e317]:
+                  - listitem [ref=e318]: 芒果超媒
+                  - listitem [ref=e320] [cursor=pointer]: 数字媒体
+                  - listitem [ref=e321] [cursor=pointer]: 大盘( 深证成指)
+                - link "全屏" [ref=e322] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/concept/SZ300413.html?from=data#fschart-r
+                  - text: 全屏
+                - generic [ref=e325]:
+                  - generic [ref=e328]: 均线
+                  - list [ref=e330]:
+                    - listitem [ref=e331] [cursor=pointer]: RSI
+                    - listitem [ref=e332] [cursor=pointer]: KDJ
+                    - listitem [ref=e333] [cursor=pointer]: MACD
+                    - listitem [ref=e334] [cursor=pointer]: W%R
+                    - listitem [ref=e335] [cursor=pointer]: DMI
+                    - listitem [ref=e336] [cursor=pointer]: BIAS
+                    - listitem [ref=e337] [cursor=pointer]: OBV
+                    - listitem [ref=e338] [cursor=pointer]: CCI
+                    - listitem [ref=e339] [cursor=pointer]: ROC
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - link "芒果超媒资金流统计" [ref=e356] [cursor=pointer]:
+                - /url: /zjlx/300413.html
+              - link "更多" [ref=e358] [cursor=pointer]:
+                - /url: /zjlx/300413.html
+            - table [ref=e359]:
+              - rowgroup [ref=e360]:
+                - row "资金流 统计 今日资金(今日涨幅-3.00%) 5日资金(5日涨幅-3.34%) 10日资金(10日涨幅-4.62%)" [ref=e361]:
+                  - columnheader "资金流 统计" [ref=e362]:
+                    - text: 资金流
+                    - text: 统计
+                  - columnheader "今日资金(今日涨幅-3.00%)" [ref=e363]:
+                    - link "今日资金" [ref=e364] [cursor=pointer]:
+                      - /url: /zjlx/detail.html
+                    - text: (今日涨幅
+                    - generic [ref=e365]: "-3.00%"
+                    - text: )
+                  - columnheader "5日资金(5日涨幅-3.34%)" [ref=e366]:
+                    - link "5日资金" [ref=e367] [cursor=pointer]:
+                      - /url: /zjlx/detail.html?stat=5
+                    - text: (5日涨幅
+                    - generic [ref=e368]: "-3.34%"
+                    - text: )
+                  - columnheader "10日资金(10日涨幅-4.62%)" [ref=e369]:
+                    - link "10日资金" [ref=e370] [cursor=pointer]:
+                      - /url: /zjlx/detail.html?stat=10
+                    - text: (10日涨幅
+                    - generic [ref=e371]: "-4.62%"
+                    - text: )
+                - row "主力 超大单 大单 中单 小单 主力 超大单 大单 中单 小单 主力 超大单 大单 中单 小单" [ref=e372]:
+                  - columnheader "主力" [ref=e373]
+                  - columnheader "超大单" [ref=e374]
+                  - columnheader "大单" [ref=e375]
+                  - columnheader "中单" [ref=e376]
+                  - columnheader "小单" [ref=e377]
+                  - columnheader "主力" [ref=e378]
+                  - columnheader "超大单" [ref=e379]
+                  - columnheader "大单" [ref=e380]
+                  - columnheader "中单" [ref=e381]
+                  - columnheader "小单" [ref=e382]
+                  - columnheader "主力" [ref=e383]
+                  - columnheader "超大单" [ref=e384]
+                  - columnheader "大单" [ref=e385]
+                  - columnheader "中单" [ref=e386]
+                  - columnheader "小单" [ref=e387]
+              - rowgroup [ref=e388]:
+                - row "净流入额 -5171.64万 -1866.32万 -3305.31万 1146.62万 4025.01万 -5353.52万 -867.73万 -4485.78万 826.91万 4526.61万 -2.19亿 -2894.84万 -1.90亿 3555.68万 1.84亿" [ref=e389]:
+                  - cell "净流入额" [ref=e390]:
+                    - link "净流入额" [ref=e391] [cursor=pointer]:
+                      - /url: /zjlx/detail.html
+                  - cell "-5171.64万" [ref=e392]
+                  - cell "-1866.32万" [ref=e393]
+                  - cell "-3305.31万" [ref=e394]
+                  - cell "1146.62万" [ref=e395]
+                  - cell "4025.01万" [ref=e396]
+                  - cell "-5353.52万" [ref=e397]
+                  - cell "-867.73万" [ref=e398]
+                  - cell "-4485.78万" [ref=e399]
+                  - cell "826.91万" [ref=e400]
+                  - cell "4526.61万" [ref=e401]
+                  - cell "-2.19亿" [ref=e402]
+                  - cell "-2894.84万" [ref=e403]
+                  - cell "-1.90亿" [ref=e404]
+                  - cell "3555.68万" [ref=e405]
+                  - cell "1.84亿" [ref=e406]
+                - row "净占比 -14.59% -5.26% -9.32% 3.23% 11.35% -3.38% -0.55% -2.84% 0.52% 2.86% -6.38% -0.84% -5.54% 1.03% 5.34%" [ref=e407]:
+                  - cell "净占比" [ref=e408]:
+                    - link "净占比" [ref=e409] [cursor=pointer]:
+                      - /url: /zjlx/detail.html
+                  - cell "-14.59%" [ref=e410]
+                  - cell "-5.26%" [ref=e411]
+                  - cell "-9.32%" [ref=e412]
+                  - cell "3.23%" [ref=e413]
+                  - cell "11.35%" [ref=e414]
+                  - cell "-3.38%" [ref=e415]
+                  - cell "-0.55%" [ref=e416]
+                  - cell "-2.84%" [ref=e417]
+                  - cell "0.52%" [ref=e418]
+                  - cell "2.86%" [ref=e419]
+                  - cell "-6.38%" [ref=e420]
+                  - cell "-0.84%" [ref=e421]
+                  - cell "-5.54%" [ref=e422]
+                  - cell "1.03%" [ref=e423]
+                  - cell "5.34%" [ref=e424]
+                - row "主力排行 4845 3358 4985" [ref=e425]:
+                  - cell "主力排行" [ref=e426]:
+                    - link "主力排行" [ref=e427] [cursor=pointer]:
+                      - /url: /zjlx/list.html
+                  - cell "4845" [ref=e428]
+                  - cell "3358" [ref=e429]
+                  - cell "4985" [ref=e430]
+          - generic:
+            - generic [ref=e431]:
+              - generic [ref=e433]: 芒果超媒行业排名
+              - generic [ref=e434]:
+                - list [ref=e436]:
+                  - listitem [ref=e437]: 总市值
+                  - listitem [ref=e439] [cursor=pointer]:
+                    - link "市盈率" [ref=e440]:
+                      - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/thbj
+                  - listitem [ref=e441] [cursor=pointer]:
+                    - link "市净率" [ref=e442]:
+                      - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/thbj
+                  - listitem [ref=e443] [cursor=pointer]:
+                    - link "ROE" [ref=e444]:
+                      - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/thbj
+                - generic [ref=e445]:
+                  - generic [ref=e446]: 单位:亿(元)
+                  - generic [ref=e447]: 数字媒体共15只股票
+                - list [ref=e451]:
+                  - listitem [ref=e452]: 总市值
+                  - listitem [ref=e453]: 行业平均
+                  - listitem [ref=e454]: 市场平均
+                - table [ref=e456]:
+                  - rowgroup [ref=e457]:
+                    - row "排名 简称 总市值 ? 市盈率 市净率 ROE(%)" [ref=e458]:
+                      - columnheader "排名" [ref=e459]
+                      - columnheader "简称" [ref=e460]
+                      - columnheader "总市值 ?" [ref=e461]:
+                        - text: 总市值
+                        - generic "此处总市值指的该公司在A股市场（含限售）的总股本*价格计算得出的估值" [ref=e462]: "?"
+                      - columnheader "市盈率" [ref=e463]
+                      - columnheader "市净率" [ref=e464]
+                      - columnheader "ROE(%)" [ref=e465]
+                  - row "1 昆仑万维 615.50亿 -35.98 5.03 -6.98" [ref=e466]:
+                    - cell "1" [ref=e467]
+                    - cell "昆仑万维" [ref=e468]
+                    - cell "615.50亿" [ref=e469]
+                    - cell "-35.98" [ref=e470]
+                    - cell "5.03" [ref=e471]
+                    - cell "-6.98" [ref=e472]
+                  - row "2 芒果超媒 362.92亿 34.64 1.54 0.85" [ref=e473]:
+                    - cell "2" [ref=e474]
+                    - cell "芒果超媒" [ref=e475]
+                    - cell "362.92亿" [ref=e476]
+                    - cell "34.64" [ref=e477]
+                    - cell "1.54" [ref=e478]
+                    - cell "0.85" [ref=e479]
+                  - row "3 人民网 210.30亿 110.35 5.47 -0.86" [ref=e480]:
+                    - cell "3" [ref=e481]
+                    - cell "人民网" [ref=e482]
+                    - cell "210.30亿" [ref=e483]
+                    - cell "110.35" [ref=e484]
+                    - cell "5.47" [ref=e485]
+                    - cell "-0.86" [ref=e486]
+                  - row "4 中文在线 202.74亿 -32.24 80.31 -12.77" [ref=e487]:
+                    - cell "4" [ref=e488]
+                    - cell "中文在线" [ref=e489]
+                    - cell "202.74亿" [ref=e490]
+                    - cell "-32.24" [ref=e491]
+                    - cell "80.31" [ref=e492]
+                    - cell "-12.77" [ref=e493]
+                  - row "5 视觉中国 150.48亿 49.49 3.93 6.41" [ref=e494]:
+                    - cell "5" [ref=e495]
+                    - cell "视觉中国" [ref=e496]
+                    - cell "150.48亿" [ref=e497]
+                    - cell "49.49" [ref=e498]
+                    - cell "3.93" [ref=e499]
+                    - cell "6.41" [ref=e500]
+                  - row "- 行业平均 142.61亿 76.30 9.46 -1.03" [ref=e501]:
+                    - cell "-" [ref=e502]
+                    - cell "行业平均" [ref=e503]
+                    - cell "142.61亿" [ref=e504]
+                    - cell "76.30" [ref=e505]
+                    - cell "9.46" [ref=e506]
+                    - cell "-1.03" [ref=e507]
+                  - row "- 市场平均 217.20亿 166.37 7.45 0.53" [ref=e508]:
+                    - cell "-" [ref=e509]
+                    - cell "市场平均" [ref=e510]
+                    - cell "217.20亿" [ref=e511]
+                    - cell "166.37" [ref=e512]
+                    - cell "7.45" [ref=e513]
+                    - cell "0.53" [ref=e514]
+            - generic [ref=e515]:
+              - generic [ref=e516]:
+                - generic [ref=e517]: 芒果超媒重点关注
+                - link "更多" [ref=e519] [cursor=pointer]:
+                  - /url: /stockcalendar/300413.html
+              - generic [ref=e520]:
+                - generic [ref=e521]:
+                  - paragraph [ref=e523]:
+                    - link "股东大会" [ref=e524] [cursor=pointer]:
+                      - /url: /gddh/list/300413.html
+                  - link "更多" [ref=e525] [cursor=pointer]:
+                    - /url: /gddh/list/300413.html
+                - generic "于2026-06-05召开2025年年度股东大会" [ref=e526]:
+                  - paragraph [ref=e528]: 于2026-06-05召开2025年年度股东大会
+                - generic [ref=e529]:
+                  - paragraph [ref=e531]:
+                    - link "股东户数" [ref=e532] [cursor=pointer]:
+                      - /url: /gdhs/detail/300413.html
+                  - link "更多" [ref=e533] [cursor=pointer]:
+                    - /url: /gdhs/detail/300413.html
+                - generic "2026年05月09日公布截止2026年04月30日股东户数70438户，比上期增加1815户" [ref=e534]:
+                  - paragraph [ref=e536]: 2026年05月09日公布截止2026年04月30日股东户数70438户，比上期增加1815户
+                - generic "2026年04月25日公布截止2026年03月31日股东户数68623户，比上期增加1232户" [ref=e537]:
+                  - paragraph [ref=e539]: 2026年04月25日公布截止2026年03月31日股东户数68623户，比上期增加1232户
+                - generic "2026年04月25日公布截止2025年12月31日股东户数54721户，比上期增加8623户" [ref=e540]:
+                  - paragraph [ref=e542]: 2026年04月25日公布截止2025年12月31日股东户数54721户，比上期增加8623户
+                - generic [ref=e543]:
+                  - paragraph [ref=e545]:
+                    - link "研报" [ref=e546] [cursor=pointer]:
+                      - /url: /report/300413.html
+                  - link "更多" [ref=e547] [cursor=pointer]:
+                    - /url: /report/300413.html
+                - generic "2026年05月05日发布《2025年报及2026Q1季报点评：业务结构持续优化，内容电商迎来盈利拐点》研报" [ref=e548]:
+                  - paragraph [ref=e550]:
+                    - text: 2026年05月05日发布
+                    - link "《2025年报及2026Q1季报点评：业务结构持续优化，内容电商迎来盈利拐点》" [ref=e551] [cursor=pointer]:
+                      - /url: /report/info/AP202605051821972960.html
+                    - text: 研报
+                - generic "2026年04月30日发布《26Q1点评：综艺流量韧性强于长剧，新老管线有望驱动广告上行》研报" [ref=e552]:
+                  - paragraph [ref=e554]:
+                    - text: 2026年04月30日发布
+                    - link "《26Q1点评：综艺流量韧性强于长剧，新老管线有望驱动广告上行》" [ref=e555] [cursor=pointer]:
+                      - /url: /report/info/AP202604301821831000.html
+                    - text: 研报
+                - generic "2026年04月29日发布《公司信息更新报告：Q1营收延续增长，看好广告回暖/内容变现强化》研报" [ref=e556]:
+                  - paragraph [ref=e558]:
+                    - text: 2026年04月29日发布
+                    - link "《公司信息更新报告：Q1营收延续增长，看好广告回暖/内容变现强化》" [ref=e559] [cursor=pointer]:
+                      - /url: /report/info/AP202604291821740964.html
+                    - text: 研报
+                - generic [ref=e560]:
+                  - paragraph [ref=e562]:
+                    - link "机构调研" [ref=e563] [cursor=pointer]:
+                      - /url: /jgdy/gsjsdy/300413.html
+                  - link "更多" [ref=e564] [cursor=pointer]:
+                    - /url: /jgdy/gsjsdy/300413.html
+                - generic "2026年04月30日披露公司于2026年04月30日接待1家机构调研" [ref=e565]:
+                  - paragraph [ref=e567]: 2026年04月30日披露公司于2026年04月30日接待1家机构调研
+                - generic [ref=e568]:
+                  - paragraph [ref=e570]:
+                    - link "公司投资" [ref=e571] [cursor=pointer]:
+                      - /url: /gstz/stock/300413.html
+                  - link "更多" [ref=e572] [cursor=pointer]:
+                    - /url: /gstz/stock/300413.html
+                - generic "2026年04月25日公布截止2025年12月31日持有有价证券2只，共计8.87亿元，本报告期内损益4.10亿元；长期股权投资6家公司，共计122.45亿元，本报告期内损益-134.55万元" [ref=e573]:
+                  - paragraph [ref=e575]: 2026年04月25日公布截止2025年12月31日持有有价证券2只，共计8.87亿元，本报告期内损益4.10亿元；长期股权投资6家公司，共计122.45亿元，本报告期内损益-134.55万元
+                - generic [ref=e576]:
+                  - paragraph [ref=e578]:
+                    - link "分红送配" [ref=e579] [cursor=pointer]:
+                      - /url: /yjfp/detail/300413.html
+                  - link "更多" [ref=e580] [cursor=pointer]:
+                    - /url: /yjfp/detail/300413.html
+                - generic "2026年04月25日公布2025年年报分红，分配方案：10派2.60元(含税)[预案]" [ref=e581]:
+                  - paragraph [ref=e583]: 2026年04月25日公布2025年年报分红，分配方案：10派2.60元(含税)[预案]
+                - generic [ref=e584]:
+                  - paragraph [ref=e586]:
+                    - link "公告" [ref=e587] [cursor=pointer]:
+                      - /url: /notices/stock/300413.html
+                  - link "更多" [ref=e588] [cursor=pointer]:
+                    - /url: /notices/stock/300413.html
+                - generic "2026年04月25日发布《芒果超媒:2026年一季度报告》等46条公告" [ref=e589]:
+                  - paragraph [ref=e591]:
+                    - text: 2026年04月25日发布
+                    - link "《芒果超媒:2026年一季度报告》" [ref=e592] [cursor=pointer]:
+                      - /url: /notices/detail/300413/AN202604251821584475,%E8%8A%92%E6%9E%9C%E8%B6%85%E5%AA%92.html
+                    - text: 等46条公告
+                - generic "2026年04月03日发布《芒果超媒:关于2025年度利润分配预案征求投资者意见的公告》等6条公告" [ref=e593]:
+                  - paragraph [ref=e595]:
+                    - text: 2026年04月03日发布
+                    - link "《芒果超媒:关于2025年度利润分配预案征求投资者意见的公告》" [ref=e596] [cursor=pointer]:
+                      - /url: /notices/detail/300413/AN202604031821015606,%E8%8A%92%E6%9E%9C%E8%B6%85%E5%AA%92.html
+                    - text: 等6条公告
+                - generic [ref=e597]:
+                  - paragraph [ref=e599]:
+                    - link "业绩报表" [ref=e600] [cursor=pointer]:
+                      - /url: /bbsj/300413.html
+                  - link "更多" [ref=e601] [cursor=pointer]:
+                    - /url: /bbsj/300413.html
+                - generic "2026年一季报归属净利润1.994亿元，同比下降47.37%，基本每股收益0.11元" [ref=e602]:
+                  - paragraph [ref=e604]: 2026年一季报归属净利润1.994亿元，同比下降47.37%，基本每股收益0.11元
+                - generic "2025年年报归属净利润12.27亿元，同比下降10.06%，基本每股收益0.66元" [ref=e605]:
+                  - paragraph [ref=e607]: 2025年年报归属净利润12.27亿元，同比下降10.06%，基本每股收益0.66元
+                - generic [ref=e608]:
+                  - paragraph [ref=e610]:
+                    - link "预约披露" [ref=e611] [cursor=pointer]:
+                      - /url: /bbsj/300413.html
+                  - link "更多" [ref=e612] [cursor=pointer]:
+                    - /url: /bbsj/300413.html
+                - generic "2026年第一季度季报预约2026年04月25日披露" [ref=e613]:
+                  - paragraph [ref=e615]: 2026年第一季度季报预约2026年04月25日披露
+                - generic "2025年年报预约2026年04月25日披露" [ref=e616]:
+                  - paragraph [ref=e618]: 2025年年报预约2026年04月25日披露
+                - generic [ref=e619]:
+                  - paragraph [ref=e621]:
+                    - link "委托理财" [ref=e622] [cursor=pointer]:
+                      - /url: /wtlc/detail/300413.html
+                  - link "更多" [ref=e623] [cursor=pointer]:
+                    - /url: /wtlc/detail/300413.html
+                - generic "2026年04月03日全资子公司湖南快乐阳光互动娱乐传媒有限公司认购安全性高、流动性好、有保本约定的产品,且期限不得超过12个月 8.3亿元" [ref=e624]:
+                  - paragraph [ref=e626]: 2026年04月03日全资子公司湖南快乐阳光互动娱乐传媒有限公司认购安全性高、流动性好、有保本约定的产品,且期限不得超过12个月 8.3亿元
+        - generic [ref=e627]:
+          - generic [ref=e628]:
+            - generic [ref=e630]: 深度数据
+            - generic [ref=e631]:
+              - link "核心题材" [ref=e632] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/hxtc
+              - link "融资融券" [ref=e633] [cursor=pointer]:
+                - /url: /rzrq/detail/300413.html
+              - link "千股千评" [ref=e634] [cursor=pointer]:
+                - /url: /stockcomment/300413.html
+              - link "龙虎榜单" [ref=e635] [cursor=pointer]:
+                - /url: /stock/lhb/lcsb/300413.html
+              - link "大宗交易" [ref=e636] [cursor=pointer]:
+                - /url: /dzjy/detail/300413.html
+          - link "芒果超媒核心题材" [ref=e642] [cursor=pointer]:
+            - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/hxtc
+          - generic [ref=e644]:
+            - paragraph [ref=e645]: 要点1：所属板块传媒 数字媒体 视频媒体 湖南板块 破增发价股 中盘股 富时罗素 深证100R 创业板综 MSCI中国 深股通 创业成份 融资融券 深成500 HS300_ 文娱消费 AI应用 AI语料 多模态AI 短剧互动游戏 AIGC概念 虚拟数字人 元宇宙概念 盲盒经济 华为概念 影视概念 知识产权 独角兽 网红经济 区块链 人工智能 央国企改革 电商概念 在线教育
+            - paragraph [ref=e646]: 要点2：经营范围广播电视节目制作;文化娱乐经纪;演出经纪;电子产品及配件的技术咨询服务;智能技术咨询、服务;计算机硬件开发;计算机网络系统工程服务;计算机技术转让;计算机网络平台的开发及建设;计算机技术咨询;计算机技术开发、技术服务;信息网络传播视听节目业务;电子产品及配件、智能产品的销售;电子产品、智能化技术的研发;日用化学品、日用百货、文体用品、玩具、五金工具、家用电器、服装鞋帽、家具、通讯器材、首饰珠宝零售;旅游产品开发、销售,旅游信息咨询、服务;广告设计及户外广告发布、代理电视、报纸广告;活动策划、展览、培训;预包装食品、酒类销售;中药、保健食品、医疗器械、音像制品、书报刊零售;第二类增值电信业务中的信息服务业务(不含固定网电话信息服务业务和移动网信息服务);保险兼业代理;自营和代理各类商品及技术的进出口,但国家限定公司经营或禁止进出口的商品和技术除外;化肥零售;销售不再分装的包装种子;林木种子、农作物种子的销售。(依法须经批准的项目,经相关部门批准后方可开展经营活动)
+            - paragraph [ref=e647]: 要点3：主营业务公司主营业务板块包括芒果TV互联网视频、新媒体互动娱乐内容制作和内容电商等。芒果TV互联网视频业务包括广告、会员及运营商业务；新媒体互动娱乐内容制作包括内容制作及运营、艺人经纪、音乐版权、IP衍生等业务；内容电商业务依托自身媒体创意、内容制作和艺人资源优势，通过APP、大屏、小程序、直播间等渠道，进行整合传播和营销，引导消费需求，实现商品销售。
+            - paragraph [ref=e648]: 要点4：行业背景（一）推进文化与科技融合发展，主流媒体迎来战略机遇期 2025年初，国务院办公厅印发《关于推动文化高质量发展的若干经济政策》的通知，要求探索文化和科技融合的有效机制，支持利用互联网思维和信息技术改进文化创作生产流程。 （二）长视频内容供给基本持平，微短剧成为新的内容增量 根据云合数据，2025年上半年长视频行业综艺节目和长剧集供给基本保持稳定，但有效播放量同比有不同程度下降，平台更加聚焦虹吸效应明显的头部内容以及主打部分核心用户圈层的垂类内容。 （三）长视频竞争格局趋于稳定，内容变现效率面临挑战 QM数据显示，2025年6月，腾讯视频、爱奇艺、芒果TV和优酷四大长视频平台月活跃用户规模分别为3.63亿、3.56亿、2.76亿和2.01亿。长视频品牌广告招商仍然相对承压，AI等新技术助力广告产品创新、提升广告投放效率。大屏治理已取得阶段性治理成果，牌照方有望受益行业规范和高质量发展。 （四）IP衍生市场规模持续扩容，行业发展具有较大潜力 国泰海通研报数据显示，国内IP衍生类产品交易市场规模持续扩大，2020-2024年复合增长率超15%，2025年总额有望突破2000亿元。 （五）人工智能持续推动行业变革，全面赋能传媒应用场景 文化传媒行业正处于拥抱AI、加快培育新质生产力的关键窗口期，随着AIGC的创新应用不断深入，内容创作、生产、分发等全流程的质效有望持续提升，并且将衍生新的商业模式。
+            - paragraph [ref=e649]: 要点5：核心竞争力（一）平台优势 公司作为党的主流媒体和国有文化平台型企业，传承“导向金不换”的媒体基因，坚持正确的政治方向、舆论导向和价值取向，坚守“以人民为中心”的创作理念，筑牢意识形态主阵地，切实营造良好网络生态，提高主流舆论传播力、引导力、影响力和公信力。 （二）融合优势 公司着力推进“两个融合”，即推动新媒体与传统媒体融合发展、文化与科技融合发展。公司已成功打造芒果TV、金鹰卡通、小芒电商和湖南卫视深度融合生态，各平台充分发挥业务协同和资源整合效应，切实把媒体融合优势转化为发展动能。 （三）机制优势 公司具备高效灵活的市场化运作机制，平台管理运营效能持续提升。公司创新性推出赛道主理人制度、工作室制度等内容团队管理机制，持续探索内容生产组织机制最优解；通过人才市场化流动、“H”型人才双通道管理、青年人才培养工程等，推动内部团队有序良性竞争；建立“智能中台矩阵”，构建内容、技术、风控、运营的协同联动机制，解放内容团队生产力。 （四）创新优势 公司坚持“不创新毋宁死”的创新理念，打造强大的内容团队体系，持续锁定核心生产要素，坚定捍卫内容创新核心竞争力。芒果TV、湖南卫视目前共有8个节目内容主理人赛道，超50个综艺团队，是国内头部的长视频内容制播机构。 （五）用户优势 依托独特内容战略及青春、都市、女性的平台用户定位，芒果TV实现从清晰用户群体、精准内容产品到广告客户之间的高度吻合。芒果TV平台具有“活力、时尚、品质”的鲜明品牌标签，女性用户占比高于行业水平。 （六）生态优势 公司依托内容自制优势，围绕传媒互联网上下游全产业链，打造协同互补的芒果新媒体生态闭环。 （七）牌照优势 芒果TV是互联网视频行业唯一同时具备IPTV、OTT业务牌照的市场竞争主体。智慧大屏业务覆盖31个省级行政区域，是公司布局客厅经济的重要支撑点。依托完备的牌照优势，公司视听业务内容覆盖手机、PAD、PC、IPTV、OTT等全终端，是全行业第一家实现“一云多屏”的视频媒体。 （八）商业模式优势 公司坚持“内容为王”，形成可持续发展的良性商业模式。依托完备的市场化运营机制，持续提升业务创新效率与风险控制能力，实现投入产出效益最大化，成为在线视频行业连续多年保持盈利的市场主体。
+            - paragraph [ref=e650]: 要点6：现金收购湖南金鹰卡通传媒有限公司100%股权2023年7月26日公司对外公告, 芒果超媒股份有限公司(以下简称“公司”或“芒果超媒”)拟以自有资金现金收购公司控股股东芒果传媒有限公司(以下简称“芒果传媒”)持有的湖南金鹰卡通传媒有限公司(简称“金鹰卡通公司”或“标的公司”)100%股权(以下简称“标的股权”)。以评估价值为基础,经各方友好协商后,确定标的公司 100%股权的交易价格为83,479.51 万元(前述交易以下简称“本次交易”)。本次交易后续尚需获得有关部门的审批或备案,能否最终成功实施及交易进度尚存在不确定性。此外,本次交易存在标的公司业绩承诺无法实现及业绩补偿实施违约的风险、评估估值风险、交易被暂停中止或取消的风险以及其他风险。敬请广大投资者注意投资风险。
+          - generic [ref=e652]:
+            - generic [ref=e653]:
+              - link "芒果超媒融资融券" [ref=e655] [cursor=pointer]:
+                - /url: /rzrq/detail/300413.html
+              - link "更多" [ref=e657] [cursor=pointer]:
+                - /url: /rzrq/detail/300413.html
+            - generic [ref=e658]:
+              - table [ref=e661]:
+                - rowgroup [ref=e662]:
+                  - row "交易时间 融资 融券 融资融券余额(元) 融资融券余额差值(元)" [ref=e663]:
+                    - columnheader "交易时间" [ref=e664]
+                    - columnheader "融资" [ref=e665]
+                    - columnheader "融券" [ref=e666]
+                    - columnheader "融资融券余额(元)" [ref=e667]
+                    - columnheader "融资融券余额差值(元)" [ref=e668]
+                  - row "余额(元) 余额占流通市值比(%) 买入额(元) 偿还额(元) 净买入(元) 余额(元) 余量(万股) 卖出量(万股) 偿还量(万股) 融券净卖出(万股)" [ref=e669]:
+                    - columnheader "余额(元)" [ref=e670]
+                    - columnheader "余额占流通市值比(%)" [ref=e671]
+                    - columnheader "买入额(元)" [ref=e672]
+                    - columnheader "偿还额(元)" [ref=e673]
+                    - columnheader "净买入(元)" [ref=e674]
+                    - columnheader "余额(元)" [ref=e675]
+                    - columnheader "余量(万股)" [ref=e676]
+                    - columnheader "卖出量(万股)" [ref=e677]
+                    - columnheader "偿还量(万股)" [ref=e678]
+                    - columnheader "融券净卖出(万股)" [ref=e679]
+                - rowgroup [ref=e680]:
+                  - row "2026-05-13 9.67亿 4.73 2823.92万 3845.37万 -1021.45万 130.40万 6.52 2.02 0.15 1.87 9.69亿 9.66亿" [ref=e681]:
+                    - cell "2026-05-13" [ref=e682]
+                    - cell "9.67亿" [ref=e683]
+                    - cell "4.73" [ref=e684]
+                    - cell "2823.92万" [ref=e685]
+                    - cell "3845.37万" [ref=e686]
+                    - cell "-1021.45万" [ref=e687]
+                    - cell "130.40万" [ref=e688]
+                    - cell "6.52" [ref=e689]
+                    - cell "2.02" [ref=e690]
+                    - cell "0.15" [ref=e691]
+                    - cell "1.87" [ref=e692]
+                    - cell "9.69亿" [ref=e693]
+                    - cell "9.66亿" [ref=e694]
+                  - row "2026-05-12 9.78亿 4.81 3647.55万 3943.66万 -296.11万 92.58万 4.65 1.11 1.20 -0.09 9.79亿 9.77亿" [ref=e695]:
+                    - cell "2026-05-12" [ref=e696]
+                    - cell "9.78亿" [ref=e697]
+                    - cell "4.81" [ref=e698]
+                    - cell "3647.55万" [ref=e699]
+                    - cell "3943.66万" [ref=e700]
+                    - cell "-296.11万" [ref=e701]
+                    - cell "92.58万" [ref=e702]
+                    - cell "4.65" [ref=e703]
+                    - cell "1.11" [ref=e704]
+                    - cell "1.20" [ref=e705]
+                    - cell "-0.09" [ref=e706]
+                    - cell "9.79亿" [ref=e707]
+                    - cell "9.77亿" [ref=e708]
+                  - row "2026-05-11 9.81亿 4.75 4711.98万 3357.53万 1354.46万 95.84万 4.74 0.99 0.15 0.84 9.82亿 9.80亿" [ref=e709]:
+                    - cell "2026-05-11" [ref=e710]
+                    - cell "9.81亿" [ref=e711]
+                    - cell "4.75" [ref=e712]
+                    - cell "4711.98万" [ref=e713]
+                    - cell "3357.53万" [ref=e714]
+                    - cell "1354.46万" [ref=e715]
+                    - cell "95.84万" [ref=e716]
+                    - cell "4.74" [ref=e717]
+                    - cell "0.99" [ref=e718]
+                    - cell "0.15" [ref=e719]
+                    - cell "0.84" [ref=e720]
+                    - cell "9.82亿" [ref=e721]
+                    - cell "9.80亿" [ref=e722]
+              - link "点击查看更多" [ref=e725] [cursor=pointer]:
+                - /url: /rzrq/detail/300413.html
+          - generic [ref=e726]:
+            - generic [ref=e727]:
+              - link "芒果超媒龙虎榜单" [ref=e729] [cursor=pointer]:
+                - /url: /stock/lhb/lcsb/300413.html
+              - link "更多" [ref=e731] [cursor=pointer]:
+                - /url: /stock/lhb/lcsb/300413.html
+            - generic [ref=e732]:
+              - table [ref=e737]:
+                - rowgroup [ref=e738]:
+                  - row "交易时间 相关 收盘价(元) 涨跌幅(%) 后1日涨跌幅(%) 后5日涨跌幅(%) 后10日涨跌幅(%) 上榜营业部买入合计(万) 上榜营业部卖出合计(万) 上榜营业部买卖净额合计(万) 上榜原因" [ref=e739]:
+                    - columnheader "交易时间" [ref=e740]:
+                      - generic [ref=e741]: 交易时间
+                    - columnheader "相关" [ref=e742]:
+                      - generic [ref=e743]: 相关
+                    - columnheader "收盘价(元)" [ref=e744]:
+                      - generic [ref=e745]: 收盘价(元)
+                    - columnheader "涨跌幅(%)" [ref=e746]:
+                      - generic [ref=e747]: 涨跌幅(%)
+                    - columnheader "后1日涨跌幅(%)" [ref=e748]:
+                      - generic [ref=e749]: 后1日涨跌幅(%)
+                    - columnheader "后5日涨跌幅(%)" [ref=e750]:
+                      - generic [ref=e751]: 后5日涨跌幅(%)
+                    - columnheader "后10日涨跌幅(%)" [ref=e752]:
+                      - generic [ref=e753]: 后10日涨跌幅(%)
+                    - columnheader "上榜营业部买入合计(万)" [ref=e754]:
+                      - generic [ref=e755]: 上榜营业部买入合计(万)
+                    - columnheader "上榜营业部卖出合计(万)" [ref=e756]:
+                      - generic [ref=e757]: 上榜营业部卖出合计(万)
+                    - columnheader "上榜营业部买卖净额合计(万)" [ref=e758]:
+                      - generic [ref=e759]: 上榜营业部买卖净额合计(万)
+                    - columnheader "上榜原因" [ref=e760]:
+                      - generic [ref=e761]: 上榜原因
+                - rowgroup [ref=e762]:
+                  - row "2020-01-02 明细 38.46 10.01 2.31 2.29 4.60 7987.75 2176.28 5811.47 日涨幅偏离值达到7%的前五只证券" [ref=e763]:
+                    - cell "2020-01-02" [ref=e764]
+                    - cell "明细" [ref=e765]:
+                      - link "明细" [ref=e766] [cursor=pointer]:
+                        - /url: /stock/lhb,2020-01-02,300413.html
+                    - cell "38.46" [ref=e767]
+                    - cell "10.01" [ref=e768]
+                    - cell "2.31" [ref=e769]
+                    - cell "2.29" [ref=e770]
+                    - cell "4.60" [ref=e771]
+                    - cell "7987.75" [ref=e772]
+                    - cell "2176.28" [ref=e773]
+                    - cell "5811.47" [ref=e774]
+                    - cell "日涨幅偏离值达到7%的前五只证券" [ref=e775]:
+                      - link "日涨幅偏离值达到7%的前五只证券" [ref=e776] [cursor=pointer]:
+                        - /url: /stock/lhb,2020-01-02,300413.html
+                  - row "2018-04-27 明细 36.85 -3.96 -2.44 8.14 10.45 2633.32 83.52 2549.79 日振幅值达到15%的前五只证券" [ref=e777]:
+                    - cell "2018-04-27" [ref=e778]
+                    - cell "明细" [ref=e779]:
+                      - link "明细" [ref=e780] [cursor=pointer]:
+                        - /url: /stock/lhb,2018-04-27,300413.html
+                    - cell "36.85" [ref=e781]
+                    - cell "-3.96" [ref=e782]
+                    - cell "-2.44" [ref=e783]
+                    - cell "8.14" [ref=e784]
+                    - cell "10.45" [ref=e785]
+                    - cell "2633.32" [ref=e786]
+                    - cell "83.52" [ref=e787]
+                    - cell "2549.79" [ref=e788]
+                    - cell "日振幅值达到15%的前五只证券" [ref=e789]:
+                      - link "日振幅值达到15%的前五只证券" [ref=e790] [cursor=pointer]:
+                        - /url: /stock/lhb,2018-04-27,300413.html
+                  - row "2018-03-05 明细 42.61 9.99 -1.46 -0.77 -6.36 2818.09 866.55 1951.54 日涨幅偏离值达到7%的前五只证券" [ref=e791]:
+                    - cell "2018-03-05" [ref=e792]
+                    - cell "明细" [ref=e793]:
+                      - link "明细" [ref=e794] [cursor=pointer]:
+                        - /url: /stock/lhb,2018-03-05,300413.html
+                    - cell "42.61" [ref=e795]
+                    - cell "9.99" [ref=e796]
+                    - cell "-1.46" [ref=e797]
+                    - cell "-0.77" [ref=e798]
+                    - cell "-6.36" [ref=e799]
+                    - cell "2818.09" [ref=e800]
+                    - cell "866.55" [ref=e801]
+                    - cell "1951.54" [ref=e802]
+                    - cell "日涨幅偏离值达到7%的前五只证券" [ref=e803]:
+                      - link "日涨幅偏离值达到7%的前五只证券" [ref=e804] [cursor=pointer]:
+                        - /url: /stock/lhb,2018-03-05,300413.html
+              - link "点击查看更多" [ref=e807] [cursor=pointer]:
+                - /url: /stock/lhb/lcsb/300413.html
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - link "芒果超媒大宗交易" [ref=e811] [cursor=pointer]:
+                - /url: /dzjy/detail/300413.html
+              - link "更多" [ref=e813] [cursor=pointer]:
+                - /url: /dzjy/detail/300413.html
+            - generic [ref=e814]:
+              - table [ref=e817]:
+                - rowgroup [ref=e818]:
+                  - row "交易时间 涨跌幅(%) 收盘价(元) 成交价(元) 折溢率(%) 成交量(万股) 成交额(万元) 成交额/流通市值(%) 买方营业部 卖方营业部" [ref=e819]:
+                    - columnheader "交易时间" [ref=e820]
+                    - columnheader "涨跌幅(%)" [ref=e821]
+                    - columnheader "收盘价(元)" [ref=e822]
+                    - columnheader "成交价(元)" [ref=e823]
+                    - columnheader "折溢率(%)" [ref=e824]
+                    - columnheader "成交量(万股)" [ref=e825]
+                    - columnheader "成交额(万元)" [ref=e826]
+                    - columnheader "成交额/流通市值(%)" [ref=e827]
+                    - columnheader "买方营业部" [ref=e828]
+                    - columnheader "卖方营业部" [ref=e829]
+                - rowgroup [ref=e830]:
+                  - row "2024-03-29 -0.65 24.31 24.31 0.00 29.19 709.61 0.03% 机构专用 机构专用" [ref=e831]:
+                    - cell "2024-03-29" [ref=e832]
+                    - cell "-0.65" [ref=e833]
+                    - cell "24.31" [ref=e834]
+                    - cell "24.31" [ref=e835]
+                    - cell "0.00" [ref=e836]
+                    - cell "29.19" [ref=e837]
+                    - cell "709.61" [ref=e838]
+                    - cell "0.03%" [ref=e839]
+                    - cell "机构专用" [ref=e840]:
+                      - link "机构专用" [ref=e841] [cursor=pointer]:
+                        - /url: /dzjy/yyb/0.html
+                    - cell "机构专用" [ref=e842]:
+                      - link "机构专用" [ref=e843] [cursor=pointer]:
+                        - /url: /dzjy/yyb/0.html
+                  - row "2024-01-16 0.36 22.11 17.80 -19.49 38.00 676.40 0.03% 国联证券股份有限公司无锡东港镇... 东兴证券股份有限公司北京金融大..." [ref=e844]:
+                    - cell "2024-01-16" [ref=e845]
+                    - cell "0.36" [ref=e846]
+                    - cell "22.11" [ref=e847]
+                    - cell "17.80" [ref=e848]
+                    - cell "-19.49" [ref=e849]
+                    - cell "38.00" [ref=e850]
+                    - cell "676.40" [ref=e851]
+                    - cell "0.03%" [ref=e852]
+                    - cell "国联证券股份有限公司无锡东港镇..." [ref=e853]:
+                      - link "国联证券股份有限公司无锡东港镇..." [ref=e854] [cursor=pointer]:
+                        - /url: /dzjy/yyb/10436849.html
+                    - cell "东兴证券股份有限公司北京金融大..." [ref=e855]:
+                      - link "东兴证券股份有限公司北京金融大..." [ref=e856] [cursor=pointer]:
+                        - /url: /dzjy/yyb/10000152106.html
+                  - row "2023-12-11 -0.07 30.24 30.24 0.00 10.30 311.47 0.01% 机构专用 中信证券股份有限公司上海分公司" [ref=e857]:
+                    - cell "2023-12-11" [ref=e858]
+                    - cell "-0.07" [ref=e859]
+                    - cell "30.24" [ref=e860]
+                    - cell "30.24" [ref=e861]
+                    - cell "0.00" [ref=e862]
+                    - cell "10.30" [ref=e863]
+                    - cell "311.47" [ref=e864]
+                    - cell "0.01%" [ref=e865]
+                    - cell "机构专用" [ref=e866]:
+                      - link "机构专用" [ref=e867] [cursor=pointer]:
+                        - /url: /dzjy/yyb/0.html
+                    - cell "中信证券股份有限公司上海分公司" [ref=e868]:
+                      - link "中信证券股份有限公司上海分公司" [ref=e869] [cursor=pointer]:
+                        - /url: /dzjy/yyb/10135341.html
+              - link "点击查看更多" [ref=e872] [cursor=pointer]:
+                - /url: /dzjy/detail/300413.html
+        - generic [ref=e873]:
+          - generic [ref=e874]:
+            - generic [ref=e876]: 资讯公告
+            - generic [ref=e877]:
+              - link "个股资讯" [ref=e878] [cursor=pointer]:
+                - /url: //so.eastmoney.com/Search.htm?q=(300413)(芒果超媒)&m=0&t=2
+              - link "行业资讯" [ref=e879] [cursor=pointer]:
+                - /url: //stock.eastmoney.com/hangye/hy1221.html
+              - link "公告" [ref=e880] [cursor=pointer]:
+                - /url: /notices/stock/300413.html
+              - link "互动易" [ref=e881] [cursor=pointer]:
+                - /url: //gb.eastmoney.com/qa/qa_search.aspx?company=300413
+              - link "个股研报" [ref=e882] [cursor=pointer]:
+                - /url: /report/300413.html
+              - link "行业研报" [ref=e883] [cursor=pointer]:
+                - /url: /report/1221yb.html
+              - link "机构评级" [ref=e884] [cursor=pointer]:
+                - /url: /report/hyyl,300413_1.html
+              - link "业绩预测" [ref=e885] [cursor=pointer]:
+                - /url: /report/hyyl,300413_1.html
+          - generic [ref=e889]:
+            - generic [ref=e890]:
+              - list [ref=e891]:
+                - listitem [ref=e892] [cursor=pointer]: 芒果超媒资讯
+                - listitem [ref=e894] [cursor=pointer]:
+                  - link "行业资讯" [ref=e895]:
+                    - /url: //stock.eastmoney.com/hangye/hy1221.html
+              - link "更多" [ref=e896] [cursor=pointer]:
+                - /url: //so.eastmoney.com/Search.htm?q=(300413)(芒果超媒)&m=0&t=2
+            - list [ref=e898]:
+              - listitem [ref=e899]:
+                - generic [ref=e900]: .
+                - link "6家平台将投入超60亿元 支持优秀真人微短剧创作传播" [ref=e901] [cursor=pointer]:
+                  - /url: //finance.eastmoney.com/a/202605143737765697.html
+                - generic "05-14" [ref=e902]
+              - listitem [ref=e903]:
+                - generic [ref=e904]: .
+                - link "芒果超媒：融资净偿还1021.45万元，融资余额9.67亿元" [ref=e905] [cursor=pointer]:
+                  - /url: //finance.eastmoney.com/a/202605143736787880.html
+                - generic "05-14" [ref=e906]
+              - listitem [ref=e907]:
+                - generic [ref=e908]: .
+                - link "芒果超媒：融资净偿还296.11万元，融资余额9.78亿元" [ref=e909] [cursor=pointer]:
+                  - /url: //finance.eastmoney.com/a/202605133735217569.html
+                - generic "05-13" [ref=e910]
+          - generic [ref=e911]:
+            - generic [ref=e912]:
+              - list [ref=e913]:
+                - listitem [ref=e914] [cursor=pointer]: 芒果超媒公告
+              - link "更多" [ref=e915] [cursor=pointer]:
+                - /url: /notices/stock/300413.html
+            - list [ref=e917]:
+              - listitem [ref=e918]:
+                - generic [ref=e919]: .
+                - link "芒果超媒:300413芒果超媒业绩说明会20260430" [ref=e920] [cursor=pointer]:
+                  - /url: /notices/detail/300413/AN202604301821884257.html
+                - generic "04-30" [ref=e921]
+              - listitem [ref=e922]:
+                - generic [ref=e923]: .
+                - link "芒果超媒:2026年一季度报告" [ref=e924] [cursor=pointer]:
+                  - /url: /notices/detail/300413/AN202604251821584475.html
+                - generic "04-25" [ref=e925]
+              - listitem [ref=e926]:
+                - generic [ref=e927]: .
+                - link "芒果超媒:2025年年度报告摘要(英文版)" [ref=e928] [cursor=pointer]:
+                  - /url: /notices/detail/300413/AN202604241821552689.html
+                - generic "04-25" [ref=e929]
+          - generic [ref=e930]:
+            - generic [ref=e931]:
+              - list [ref=e932]:
+                - listitem [ref=e933] [cursor=pointer]: 芒果超媒互动易
+              - link "更多" [ref=e934] [cursor=pointer]:
+                - /url: //guba.eastmoney.com/qa/qa_search.aspx?company=300413&keyword=&questioner=&qatype=1
+            - list [ref=e936]:
+              - listitem [ref=e937]:
+                - generic [ref=e938]: .
+                - link "本季浪姐的直播模式非常好，这是值得肯定的，有个提议：希望音乐总监选曲的时候不能主" [ref=e939] [cursor=pointer]:
+                  - /url: http://guba.eastmoney.com/news,300413,1705043121.html
+                - generic "05-01" [ref=e940]
+              - listitem [ref=e941]:
+                - generic [ref=e942]: .
+                - link "贵司在AI相关研发及大模型投入已超12亿，2022年至2025年未投入期，截止2" [ref=e943] [cursor=pointer]:
+                  - /url: http://guba.eastmoney.com/news,300413,1705042926.html
+                - generic "05-07" [ref=e944]
+              - listitem [ref=e945]:
+                - generic [ref=e946]: .
+                - link "请问截至2026年4月30日公司的股东总数是多少？谢谢" [ref=e947] [cursor=pointer]:
+                  - /url: http://guba.eastmoney.com/news,300413,1704999004.html
+                - generic "05-02" [ref=e948]
+          - generic [ref=e949]:
+            - generic [ref=e950]:
+              - list [ref=e951]:
+                - listitem [ref=e952] [cursor=pointer]: 芒果超媒研报
+                - listitem [ref=e953] [cursor=pointer]:
+                  - link "行业研报" [ref=e954]:
+                    - /url: /report/1221yb.html
+              - link "更多" [ref=e955] [cursor=pointer]:
+                - /url: /report/300413.html
+            - list [ref=e957]:
+              - listitem [ref=e958]:
+                - generic [ref=e959]: .
+                - link "2025年报及2026Q1季报点评：业务结构持续优化，内容电商迎来盈利拐点" [ref=e960] [cursor=pointer]:
+                  - /url: /report/info/AP202605051821972960.html
+                - generic "05-05" [ref=e961]
+              - listitem [ref=e962]:
+                - generic [ref=e963]: .
+                - link "平台业务稳健，关注内容储备表现" [ref=e964] [cursor=pointer]:
+                  - /url: /report/info/AP202604291821781552.html
+                - generic "04-29" [ref=e965]
+              - listitem [ref=e966]:
+                - generic [ref=e967]: .
+                - link "公司信息更新报告：Q1营收延续增长，看好广告回暖/内容变现强化" [ref=e968] [cursor=pointer]:
+                  - /url: /report/info/AP202604291821740964.html
+                - generic "04-29" [ref=e969]
+        - generic [ref=e970]:
+          - generic [ref=e971]:
+            - generic [ref=e973]: 公司运营
+            - generic [ref=e974]:
+              - link "股权质押" [ref=e975] [cursor=pointer]:
+                - /url: /gpzy/detail/300413.html
+              - link "并购重组" [ref=e976] [cursor=pointer]:
+                - /url: /bgcz/detail/300413.html
+              - link "股票回购" [ref=e977] [cursor=pointer]:
+                - /url: /gphg/300413.html
+              - link "重大合同" [ref=e978] [cursor=pointer]:
+                - /url: /zdht/detail/300413.html
+              - link "关联交易" [ref=e979] [cursor=pointer]:
+                - /url: /gljy/detail/300413.html
+              - link "证券投资" [ref=e980] [cursor=pointer]:
+                - /url: /gstz/stock/300413.html
+              - link "长期股权投资" [ref=e981] [cursor=pointer]:
+                - /url: /gstz/stock/300413.html?type=2
+              - link "委托理财" [ref=e982] [cursor=pointer]:
+                - /url: /wtlc/detail/300413.html
+          - generic [ref=e986]:
+            - generic [ref=e987]:
+              - link "芒果超媒股权质押" [ref=e989] [cursor=pointer]:
+                - /url: /gpzy/detail/300413.html
+              - link "更多" [ref=e991] [cursor=pointer]:
+                - /url: /gpzy/detail/300413.html
+            - generic [ref=e992]:
+              - table [ref=e996]:
+                - rowgroup [ref=e997]:
+                  - row "序号 质押开始日期 股东名称 质押股份数量(股) 占所持股份比例(%) 占总股本比例(%) 质押机构 质押日收盘价(元) 预警线(估算) 平仓线(估算) 状态 公告日期" [ref=e998]:
+                    - columnheader "序号" [ref=e999]:
+                      - generic [ref=e1000]: 序号
+                    - columnheader "质押开始日期" [ref=e1001]:
+                      - generic [ref=e1002]: 质押开始日期
+                    - columnheader "股东名称" [ref=e1003]:
+                      - generic [ref=e1004]: 股东名称
+                    - columnheader "质押股份数量(股)" [ref=e1005]:
+                      - generic [ref=e1006]: 质押股份数量(股)
+                    - columnheader "占所持股份比例(%)" [ref=e1007]:
+                      - generic [ref=e1008]: 占所持股份比例(%)
+                    - columnheader "占总股本比例(%)" [ref=e1009]:
+                      - generic [ref=e1010]: 占总股本比例(%)
+                    - columnheader "质押机构" [ref=e1011]:
+                      - generic [ref=e1012]: 质押机构
+                    - columnheader "质押日收盘价(元)" [ref=e1013]:
+                      - generic [ref=e1014]: 质押日收盘价(元)
+                    - columnheader "预警线(估算)" [ref=e1015]:
+                      - generic [ref=e1016]: 预警线(估算)
+                    - columnheader "平仓线(估算)" [ref=e1017]:
+                      - generic [ref=e1018]: 平仓线(估算)
+                    - columnheader "状态" [ref=e1019]:
+                      - generic [ref=e1020]: 状态
+                    - columnheader "公告日期" [ref=e1021]:
+                      - generic [ref=e1022]: 公告日期
+                - rowgroup [ref=e1023]:
+                  - row "1 2016-05-30 湖南高新创业投资集团有限公司 1278万 56.97 0.72 长沙银行股份有限公司 13.99 11.19 9.79 已解押 2019-10-17" [ref=e1024]:
+                    - cell "1" [ref=e1025]
+                    - cell "2016-05-30" [ref=e1026]
+                    - cell "湖南高新创业投资集团有限公司" [ref=e1027]
+                    - cell "1278万" [ref=e1028]
+                    - cell "56.97" [ref=e1029]
+                    - cell "0.72" [ref=e1030]
+                    - cell "长沙银行股份有限公司" [ref=e1031]
+                    - cell "13.99" [ref=e1032]
+                    - cell "11.19" [ref=e1033]
+                    - cell "9.79" [ref=e1034]
+                    - cell "已解押" [ref=e1035]
+                    - cell "2019-10-17" [ref=e1036]
+                  - row "2 2016-05-30 湖南高新创业投资集团有限公司 894.4万 39.88 0.50 长沙银行股份有限公司 13.99 11.19 9.79 已解押 2019-10-17" [ref=e1037]:
+                    - cell "2" [ref=e1038]
+                    - cell "2016-05-30" [ref=e1039]
+                    - cell "湖南高新创业投资集团有限公司" [ref=e1040]
+                    - cell "894.4万" [ref=e1041]
+                    - cell "39.88" [ref=e1042]
+                    - cell "0.50" [ref=e1043]
+                    - cell "长沙银行股份有限公司" [ref=e1044]
+                    - cell "13.99" [ref=e1045]
+                    - cell "11.19" [ref=e1046]
+                    - cell "9.79" [ref=e1047]
+                    - cell "已解押" [ref=e1048]
+                    - cell "2019-10-17" [ref=e1049]
+              - link "点击查看更多" [ref=e1052] [cursor=pointer]:
+                - /url: /gpzy/detail/300413.html
+          - generic [ref=e1053]:
+            - generic [ref=e1054]:
+              - link "芒果超媒并购重组" [ref=e1056] [cursor=pointer]:
+                - /url: /bgcz/detail/300413.html
+              - link "更多" [ref=e1058] [cursor=pointer]:
+                - /url: /bgcz/detail/300413.html
+            - generic [ref=e1059]:
+              - table [ref=e1062]:
+                - rowgroup [ref=e1063]:
+                  - row "序号 交易标的 买方 卖方 交易金额(元) 币种 标的类型 股权转让比例(%) 最新公告日期" [ref=e1064]:
+                    - columnheader "序号" [ref=e1065]
+                    - columnheader "交易标的" [ref=e1066]
+                    - columnheader "买方" [ref=e1067]
+                    - columnheader "卖方" [ref=e1068]
+                    - columnheader "交易金额(元)" [ref=e1069]
+                    - columnheader "币种" [ref=e1070]
+                    - columnheader "标的类型" [ref=e1071]
+                    - columnheader "股权转让比例(%)" [ref=e1072]
+                    - columnheader "最新公告日期" [ref=e1073]
+                - rowgroup [ref=e1074]:
+                  - row "1 小芒电子商务有限责任公司 湖南快乐阳光互动娱乐传媒有限公司 小芒电子商务有限责任公司 4.14亿 人民币 股权 - 2024-07-25" [ref=e1075]:
+                    - cell "1" [ref=e1076]
+                    - cell "小芒电子商务有限责任公司" [ref=e1077]:
+                      - generic "小芒电子商务有限责任公司" [ref=e1078]
+                    - cell "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1079]:
+                      - generic "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1080]
+                    - cell "小芒电子商务有限责任公司" [ref=e1081]:
+                      - generic "小芒电子商务有限责任公司" [ref=e1082]
+                    - cell "4.14亿" [ref=e1083]
+                    - cell "人民币" [ref=e1084]
+                    - cell "股权" [ref=e1085]
+                    - cell "-" [ref=e1086]
+                    - cell "2024-07-25" [ref=e1087]
+                  - row "2 小芒电子商务有限责任公司 芒果超媒股份有限公司 湖南快乐阳光互动娱乐传媒有限公司 - - 股权 12.59 2024-07-25" [ref=e1088]:
+                    - cell "2" [ref=e1089]
+                    - cell "小芒电子商务有限责任公司" [ref=e1090]:
+                      - generic "小芒电子商务有限责任公司" [ref=e1091]
+                    - cell "芒果超媒股份有限公司" [ref=e1092]:
+                      - generic "芒果超媒股份有限公司" [ref=e1093]
+                    - cell "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1094]:
+                      - generic "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1095]
+                    - cell "-" [ref=e1096]
+                    - cell "-" [ref=e1097]
+                    - cell "股权" [ref=e1098]
+                    - cell "12.59" [ref=e1099]
+                    - cell "2024-07-25" [ref=e1100]
+                  - row "3 湖南金鹰卡通传媒有限公司 芒果超媒股份有限公司 芒果传媒有限公司 8.35亿 人民币 股权 100.00 2023-10-24" [ref=e1101]:
+                    - cell "3" [ref=e1102]
+                    - cell "湖南金鹰卡通传媒有限公司" [ref=e1103]:
+                      - generic "湖南金鹰卡通传媒有限公司" [ref=e1104]
+                    - cell "芒果超媒股份有限公司" [ref=e1105]:
+                      - generic "芒果超媒股份有限公司" [ref=e1106]
+                    - cell "芒果传媒有限公司" [ref=e1107]:
+                      - generic "芒果传媒有限公司" [ref=e1108]
+                    - cell "8.35亿" [ref=e1109]
+                    - cell "人民币" [ref=e1110]
+                    - cell "股权" [ref=e1111]
+                    - cell "100.00" [ref=e1112]
+                    - cell "2023-10-24" [ref=e1113]
+              - link "点击查看更多" [ref=e1116] [cursor=pointer]:
+                - /url: /bgcz/detail/300413.html
+          - generic [ref=e1117]:
+            - generic [ref=e1118]:
+              - link "芒果超媒重大合同" [ref=e1120] [cursor=pointer]:
+                - /url: /zdht/detail/300413.html
+              - link "更多" [ref=e1122] [cursor=pointer]:
+                - /url: /zdht/detail/300413.html
+            - generic [ref=e1123]:
+              - table [ref=e1126]:
+                - rowgroup [ref=e1127]:
+                  - row "序号 合同名称 签署主体 与上市公司关系 其他签署方 与上市公司关系 合同类型 合同金额(元) 占上年度营业收入比例(%) 公告后20日涨跌幅(%) 更新时间" [ref=e1128]:
+                    - columnheader "序号" [ref=e1129]
+                    - columnheader "合同名称" [ref=e1130]
+                    - columnheader "签署主体" [ref=e1131]
+                    - columnheader "与上市公司关系" [ref=e1132]
+                    - columnheader "其他签署方" [ref=e1133]
+                    - columnheader "与上市公司关系" [ref=e1134]
+                    - columnheader "合同类型" [ref=e1135]
+                    - columnheader "合同金额(元)" [ref=e1136]
+                    - columnheader "占上年度营业收入比例(%)" [ref=e1137]
+                    - columnheader "公告后20日涨跌幅(%)" [ref=e1138]
+                    - columnheader "更新时间" [ref=e1139]
+                - rowgroup [ref=e1140]:
+                  - row "1 视听节目授权经营协议 快乐购物股份有限公司 公司本身 湖南芒果国际文化传播有限责任公司等18家湖南广播电视台控制的企事业单位 无关联关系 合作协议 - - 56.40 2017-09-29" [ref=e1141]:
+                    - cell "1" [ref=e1142]
+                    - cell "视听节目授权经营协议" [ref=e1143]
+                    - cell "快乐购物股份有限公司" [ref=e1144]
+                    - cell "公司本身" [ref=e1145]
+                    - cell "湖南芒果国际文化传播有限责任公司等18家湖南广播电视台控制的企事业单位" [ref=e1146]
+                    - cell "无关联关系" [ref=e1147]
+                    - cell "合作协议" [ref=e1148]
+                    - cell "-" [ref=e1149]
+                    - cell "-" [ref=e1150]
+                    - cell "56.40" [ref=e1151]
+                    - cell "2017-09-29" [ref=e1152]
+                  - row "2 商品销售代理协议 快乐购物股份有限公司 公司本身 湖南广播电视台电视剧频道等5家湖南台控制的企事业单位 无关联关系 委托代理 - - 56.40 2017-09-29" [ref=e1153]:
+                    - cell "2" [ref=e1154]
+                    - cell "商品销售代理协议" [ref=e1155]
+                    - cell "快乐购物股份有限公司" [ref=e1156]
+                    - cell "公司本身" [ref=e1157]
+                    - cell "湖南广播电视台电视剧频道等5家湖南台控制的企事业单位" [ref=e1158]
+                    - cell "无关联关系" [ref=e1159]
+                    - cell "委托代理" [ref=e1160]
+                    - cell "-" [ref=e1161]
+                    - cell "-" [ref=e1162]
+                    - cell "56.40" [ref=e1163]
+                    - cell "2017-09-29" [ref=e1164]
+              - link "点击查看更多" [ref=e1167] [cursor=pointer]:
+                - /url: /zdht/detail/300413.html
+          - generic [ref=e1168]:
+            - generic [ref=e1169]:
+              - link "芒果超媒关联交易" [ref=e1171] [cursor=pointer]:
+                - /url: /gljy/detail/300413.html
+              - link "更多" [ref=e1173] [cursor=pointer]:
+                - /url: /gljy/detail/300413.html
+            - generic [ref=e1174]:
+              - table [ref=e1177]:
+                - rowgroup [ref=e1178]:
+                  - row "序号 交易方 关联关系 交易金额(元) 币种 交易方式 是否存在控制关系 公告日期 相关" [ref=e1179]:
+                    - columnheader "序号" [ref=e1180]
+                    - columnheader "交易方" [ref=e1181]
+                    - columnheader "关联关系" [ref=e1182]
+                    - columnheader "交易金额(元)" [ref=e1183]
+                    - columnheader "币种" [ref=e1184]
+                    - columnheader "交易方式" [ref=e1185]
+                    - columnheader "是否存在控制关系" [ref=e1186]
+                    - columnheader "公告日期" [ref=e1187]
+                    - columnheader "相关" [ref=e1188]
+                - rowgroup [ref=e1189]:
+                  - row "1 张家界旅游集团股份有限公司 其它关联关系 4.75亿 人民币 增资扩股 否 2025-11-15 详情" [ref=e1190]:
+                    - cell "1" [ref=e1191]
+                    - cell "张家界旅游集团股份有限公司" [ref=e1192]:
+                      - generic "张家界旅游集团股份有限公司" [ref=e1193]
+                    - cell "其它关联关系" [ref=e1194]
+                    - cell "4.75亿" [ref=e1195]
+                    - cell "人民币" [ref=e1196]
+                    - cell "增资扩股" [ref=e1197]
+                    - cell "否" [ref=e1198]
+                    - cell "2025-11-15" [ref=e1199]
+                    - cell "详情" [ref=e1200]:
+                      - link "详情" [ref=e1201] [cursor=pointer]:
+                        - /url: /gljy/stock/300413-274000000007053215.html
+                  - row "2 咪咕文化科技有限公司 其它关联关系 454.46万 人民币 接受劳务 否 2025-08-23 详情" [ref=e1202]:
+                    - cell "2" [ref=e1203]
+                    - cell "咪咕文化科技有限公司" [ref=e1204]:
+                      - generic "咪咕文化科技有限公司" [ref=e1205]
+                    - cell "其它关联关系" [ref=e1206]
+                    - cell "454.46万" [ref=e1207]
+                    - cell "人民币" [ref=e1208]
+                    - cell "接受劳务" [ref=e1209]
+                    - cell "否" [ref=e1210]
+                    - cell "2025-08-23" [ref=e1211]
+                    - cell "详情" [ref=e1212]:
+                      - link "详情" [ref=e1213] [cursor=pointer]:
+                        - /url: /gljy/stock/300413-174000005078739918.html
+                  - row "3 湖南广播影视集团有限公司及下属单位 其它关联关系 4.22亿 人民币 其他交易 否 2025-08-23 详情" [ref=e1214]:
+                    - cell "3" [ref=e1215]
+                    - cell "湖南广播影视集团有限公司及下属单位" [ref=e1216]:
+                      - generic "湖南广播影视集团有限公司及下属单位" [ref=e1217]
+                    - cell "其它关联关系" [ref=e1218]
+                    - cell "4.22亿" [ref=e1219]
+                    - cell "人民币" [ref=e1220]
+                    - cell "其他交易" [ref=e1221]
+                    - cell "否" [ref=e1222]
+                    - cell "2025-08-23" [ref=e1223]
+                    - cell "详情" [ref=e1224]:
+                      - link "详情" [ref=e1225] [cursor=pointer]:
+                        - /url: /gljy/stock/300413-174000005078739920.html
+              - link "点击查看更多" [ref=e1228] [cursor=pointer]:
+                - /url: /gljy/detail/300413.html
+          - generic [ref=e1229]:
+            - generic [ref=e1230]:
+              - link "芒果超媒证券投资" [ref=e1232] [cursor=pointer]:
+                - /url: /gstz/stock/300413.html
+              - generic [ref=e1233]: 数据日期：2025-12-31
+            - generic [ref=e1234]:
+              - table [ref=e1237]:
+                - rowgroup [ref=e1238]:
+                  - row "序号 持有证券简称 初始投资金额(元) 持有证券数量(股) 报告期损益(元) 期末账面价值(元) 占期末证券投资比例(%) 持有证券类型 最新市值(元) 占该公司股权比例(%) 公告日期" [ref=e1239]:
+                    - columnheader "序号" [ref=e1240]
+                    - columnheader "持有证券简称" [ref=e1241]
+                    - columnheader "初始投资金额(元)" [ref=e1242]
+                    - columnheader "持有证券数量(股)" [ref=e1243]
+                    - columnheader "报告期损益(元)" [ref=e1244]
+                    - columnheader "期末账面价值(元)" [ref=e1245]
+                    - columnheader "占期末证券投资比例(%)" [ref=e1246]
+                    - columnheader "持有证券类型" [ref=e1247]
+                    - columnheader "最新市值(元)" [ref=e1248]
+                    - columnheader "占该公司股权比例(%)" [ref=e1249]
+                    - columnheader "公告日期" [ref=e1250]
+                - rowgroup [ref=e1251]:
+                  - row "1 湖南达晨晨坤股权投资基金合伙企业(有限合伙) 100.00万 - 86.16万 186.16万 - 基金 - - 2026-04-25" [ref=e1252]:
+                    - cell "1" [ref=e1253]
+                    - cell "湖南达晨晨坤股权投资基金合伙企业(有限合伙)" [ref=e1254]
+                    - cell "100.00万" [ref=e1255]
+                    - cell "-" [ref=e1256]
+                    - cell "86.16万" [ref=e1257]
+                    - cell "186.16万" [ref=e1258]
+                    - cell "-" [ref=e1259]
+                    - cell "基金" [ref=e1260]
+                    - cell "-" [ref=e1261]
+                    - cell "-" [ref=e1262]
+                    - cell "2026-04-25" [ref=e1263]
+                  - row "2 ST张家界 4.75亿 - 4.09亿 8.85亿 - A股 - - 2026-04-25" [ref=e1264]:
+                    - cell "2" [ref=e1265]
+                    - cell "ST张家界" [ref=e1266]
+                    - cell "4.75亿" [ref=e1267]
+                    - cell "-" [ref=e1268]
+                    - cell "4.09亿" [ref=e1269]
+                    - cell "8.85亿" [ref=e1270]
+                    - cell "-" [ref=e1271]
+                    - cell "A股" [ref=e1272]
+                    - cell "-" [ref=e1273]
+                    - cell "-" [ref=e1274]
+                    - cell "2026-04-25" [ref=e1275]
+              - link "点击查看更多" [ref=e1278] [cursor=pointer]:
+                - /url: /gstz/stock/300413.html
+          - generic [ref=e1279]:
+            - generic [ref=e1280]:
+              - link "芒果超媒长期期权投资" [ref=e1282] [cursor=pointer]:
+                - /url: /gstz/stock/300413.html?type=2
+              - generic [ref=e1283]: 数据日期：2025-12-31
+            - generic [ref=e1284]:
+              - table [ref=e1287]:
+                - rowgroup [ref=e1288]:
+                  - row "序号 投资公司名称 持股数量(股) 期初余额(元) 报告期损益(元) 期末账面价值(元) 占长期股权投资总额比例(%) 占该公司股权比例(%) 投资公司类型 公告日期" [ref=e1289]:
+                    - columnheader "序号" [ref=e1290]
+                    - columnheader "投资公司名称" [ref=e1291]
+                    - columnheader "持股数量(股)" [ref=e1292]
+                    - columnheader "期初余额(元)" [ref=e1293]
+                    - columnheader "报告期损益(元)" [ref=e1294]
+                    - columnheader "期末账面价值(元)" [ref=e1295]
+                    - columnheader "占长期股权投资总额比例(%)" [ref=e1296]
+                    - columnheader "占该公司股权比例(%)" [ref=e1297]
+                    - columnheader "投资公司类型" [ref=e1298]
+                    - columnheader "公告日期" [ref=e1299]
+                - rowgroup [ref=e1300]:
+                  - row "1 湖南快乐阳光互动娱乐传媒有限公司 - 108.45亿 - 108.83亿 88.88 100.00 其它 2026-04-25" [ref=e1301]:
+                    - cell "1" [ref=e1302]
+                    - cell "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1303]:
+                      - generic "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1304]
+                    - cell "-" [ref=e1305]
+                    - cell "108.45亿" [ref=e1306]
+                    - cell "-" [ref=e1307]
+                    - cell "108.83亿" [ref=e1308]
+                    - cell "88.88" [ref=e1309]
+                    - cell "100.00" [ref=e1310]
+                    - cell "其它" [ref=e1311]
+                    - cell "2026-04-25" [ref=e1312]
+                  - row "2 快乐购有限责任公司 - 5.96亿 - 5.96亿 4.87 100.00 其它 2026-04-25" [ref=e1313]:
+                    - cell "2" [ref=e1314]
+                    - cell "快乐购有限责任公司" [ref=e1315]:
+                      - generic "快乐购有限责任公司" [ref=e1316]
+                    - cell "-" [ref=e1317]
+                    - cell "5.96亿" [ref=e1318]
+                    - cell "-" [ref=e1319]
+                    - cell "5.96亿" [ref=e1320]
+                    - cell "4.87" [ref=e1321]
+                    - cell "100.00" [ref=e1322]
+                    - cell "其它" [ref=e1323]
+                    - cell "2026-04-25" [ref=e1324]
+                  - row "3 上海天娱传媒有限公司 - 5.35亿 - 5.35亿 4.37 100.00 其它 2026-04-25" [ref=e1325]:
+                    - cell "3" [ref=e1326]
+                    - cell "上海天娱传媒有限公司" [ref=e1327]:
+                      - generic "上海天娱传媒有限公司" [ref=e1328]
+                    - cell "-" [ref=e1329]
+                    - cell "5.35亿" [ref=e1330]
+                    - cell "-" [ref=e1331]
+                    - cell "5.35亿" [ref=e1332]
+                    - cell "4.37" [ref=e1333]
+                    - cell "100.00" [ref=e1334]
+                    - cell "其它" [ref=e1335]
+                    - cell "2026-04-25" [ref=e1336]
+              - link "点击查看更多" [ref=e1339] [cursor=pointer]:
+                - /url: /gstz/stock/300413.html?type=2
+          - generic [ref=e1340]:
+            - generic [ref=e1341]:
+              - link "芒果超媒委托理财" [ref=e1343] [cursor=pointer]:
+                - /url: /wtlc/detail/300413.html
+              - link "更多" [ref=e1345] [cursor=pointer]:
+                - /url: /wtlc/detail/300413.html
+            - generic [ref=e1346]:
+              - table [ref=e1349]:
+                - rowgroup [ref=e1350]:
+                  - row "序号 委托方 与上市公司关系 理财产品名称 认购金额(元) 预计年化收益率(%) 理财产品类型 交易日期 投资期限(天) 实施进度 更新日期" [ref=e1351]:
+                    - columnheader "序号" [ref=e1352]
+                    - columnheader "委托方" [ref=e1353]
+                    - columnheader "与上市公司关系" [ref=e1354]
+                    - columnheader "理财产品名称" [ref=e1355]
+                    - columnheader "认购金额(元)" [ref=e1356]
+                    - columnheader "预计年化收益率(%)" [ref=e1357]
+                    - columnheader "理财产品类型" [ref=e1358]
+                    - columnheader "交易日期" [ref=e1359]
+                    - columnheader "投资期限(天)" [ref=e1360]
+                    - columnheader "实施进度" [ref=e1361]
+                    - columnheader "更新日期" [ref=e1362]
+                - rowgroup [ref=e1363]:
+                  - row "1 湖南快乐阳光互动娱乐传媒有限公司 全资子公司 安全性高、流动性好、有保本约定的产品,且期限不得超过12个月 8.30亿 - - - - 预案 2026-04-03" [ref=e1364]:
+                    - cell "1" [ref=e1365]
+                    - cell "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1366]:
+                      - generic "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1367]
+                    - cell "全资子公司" [ref=e1368]
+                    - cell "安全性高、流动性好、有保本约定的产品,且期限不得超过12个月" [ref=e1369]:
+                      - generic "安全性高、流动性好、有保本约定的产品,且期限不得超过12个月" [ref=e1370]
+                    - cell "8.30亿" [ref=e1371]
+                    - cell "-" [ref=e1372]
+                    - cell "-" [ref=e1373]
+                    - cell "-" [ref=e1374]
+                    - cell "-" [ref=e1375]
+                    - cell "预案" [ref=e1376]
+                    - cell "2026-04-03" [ref=e1377]
+                  - row "2 芒果超媒股份有限公司 公司本身 短期低风险理财产品 22.00亿 - - - - 预案 2025-04-26" [ref=e1378]:
+                    - cell "2" [ref=e1379]
+                    - cell "芒果超媒股份有限公司" [ref=e1380]:
+                      - generic "芒果超媒股份有限公司" [ref=e1381]
+                    - cell "公司本身" [ref=e1382]
+                    - cell "短期低风险理财产品" [ref=e1383]:
+                      - generic "短期低风险理财产品" [ref=e1384]
+                    - cell "22.00亿" [ref=e1385]
+                    - cell "-" [ref=e1386]
+                    - cell "-" [ref=e1387]
+                    - cell "-" [ref=e1388]
+                    - cell "-" [ref=e1389]
+                    - cell "预案" [ref=e1390]
+                    - cell "2025-04-26" [ref=e1391]
+                  - row "3 湖南快乐阳光互动娱乐传媒有限公司 全资子公司 安全性高、流动性好的银行短期保本产品 9.50亿 - - - - 预案 2025-04-12" [ref=e1392]:
+                    - cell "3" [ref=e1393]
+                    - cell "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1394]:
+                      - generic "湖南快乐阳光互动娱乐传媒有限公司" [ref=e1395]
+                    - cell "全资子公司" [ref=e1396]
+                    - cell "安全性高、流动性好的银行短期保本产品" [ref=e1397]:
+                      - generic "安全性高、流动性好的银行短期保本产品" [ref=e1398]
+                    - cell "9.50亿" [ref=e1399]
+                    - cell "-" [ref=e1400]
+                    - cell "-" [ref=e1401]
+                    - cell "-" [ref=e1402]
+                    - cell "-" [ref=e1403]
+                    - cell "预案" [ref=e1404]
+                    - cell "2025-04-12" [ref=e1405]
+              - link "点击查看更多" [ref=e1408] [cursor=pointer]:
+                - /url: /wtlc/detail/300413.html
+        - generic [ref=e1409]:
+          - generic [ref=e1410]:
+            - generic [ref=e1412]: 机构主力
+            - generic [ref=e1413]:
+              - link "机构调研" [ref=e1414] [cursor=pointer]:
+                - /url: /jgdy/gsjsdy/300413.html
+              - link "主力持仓" [ref=e1415] [cursor=pointer]:
+                - /url: /zlsj/detail/300413.html
+          - generic [ref=e1419]:
+            - generic [ref=e1420]:
+              - link "芒果超媒机构调研" [ref=e1422] [cursor=pointer]:
+                - /url: /jgdy/gsjsdy/300413.html
+              - link "更多" [ref=e1424] [cursor=pointer]:
+                - /url: /jgdy/gsjsdy/300413.html
+            - generic [ref=e1425]:
+              - table [ref=e1428]:
+                - rowgroup [ref=e1429]:
+                  - row "接待日期 相关 接待方式 接待人员 接待地点 接待机构数量 公告日期" [ref=e1430]:
+                    - columnheader "接待日期" [ref=e1431]
+                    - columnheader "相关" [ref=e1432]
+                    - columnheader "接待方式" [ref=e1433]
+                    - columnheader "接待人员" [ref=e1434]
+                    - columnheader "接待地点" [ref=e1435]
+                    - columnheader "接待机构数量" [ref=e1436]
+                    - columnheader "公告日期" [ref=e1437]
+                - rowgroup [ref=e1438]:
+                  - row "2026-04-30 详细 业绩说明会 芒果超媒董事、总经理 梁德平,芒果超媒独立董事 罗婷,芒果超媒副总经理、财务总监、董事会秘书 张志红 公司通过全景网“投资者关系互动平台”(https://ir.p5w.net)采用网络远程的方式召开业绩说明会 1 2026-04-30" [ref=e1439]:
+                    - cell "2026-04-30" [ref=e1440]
+                    - cell "详细" [ref=e1441]:
+                      - link "详细" [ref=e1442] [cursor=pointer]:
+                        - /url: /jgdy/dyxx/300413,2026-04-30.html
+                    - cell "业绩说明会" [ref=e1443]:
+                      - generic "业绩说明会" [ref=e1444]
+                    - cell "芒果超媒董事、总经理 梁德平,芒果超媒独立董事 罗婷,芒果超媒副总经理、财务总监、董事会秘书 张志红" [ref=e1445]:
+                      - generic "芒果超媒董事、总经理 梁德平,芒果超媒独立董事 罗婷,芒果超媒副总经理、财务总监、董事会秘书 张志红" [ref=e1446]
+                    - cell "公司通过全景网“投资者关系互动平台”(https://ir.p5w.net)采用网络远程的方式召开业绩说明会" [ref=e1447]:
+                      - generic "公司通过全景网“投资者关系互动平台”(https://ir.p5w.net)采用网络远程的方式召开业绩说明会" [ref=e1448]
+                    - cell "1" [ref=e1449]
+                    - cell "2026-04-30" [ref=e1450]
+                  - row "2025-09-19 详细 “2025年湖南辖区上市公司投资者网上集体接待日暨半年度业绩说明会”活动 芒果超媒副总经理、财务总监、董事会秘书 张志红,芒果超媒董办负责人、证券事务代表 周勇 公司以网络远程的方式,通过“全景路演”网站参加“2025年湖南辖区上市公司投资者网上集体接待日暨半年度业绩说明会”活动 1 2025-09-19" [ref=e1451]:
+                    - cell "2025-09-19" [ref=e1452]
+                    - cell "详细" [ref=e1453]:
+                      - link "详细" [ref=e1454] [cursor=pointer]:
+                        - /url: /jgdy/dyxx/300413,2025-09-19.html
+                    - cell "“2025年湖南辖区上市公司投资者网上集体接待日暨半年度业绩说明会”活动" [ref=e1455]:
+                      - generic "“2025年湖南辖区上市公司投资者网上集体接待日暨半年度业绩说明会”活动" [ref=e1456]
+                    - cell "芒果超媒副总经理、财务总监、董事会秘书 张志红,芒果超媒董办负责人、证券事务代表 周勇" [ref=e1457]:
+                      - generic "芒果超媒副总经理、财务总监、董事会秘书 张志红,芒果超媒董办负责人、证券事务代表 周勇" [ref=e1458]
+                    - cell "公司以网络远程的方式,通过“全景路演”网站参加“2025年湖南辖区上市公司投资者网上集体接待日暨半年度业绩说明会”活动" [ref=e1459]:
+                      - generic "公司以网络远程的方式,通过“全景路演”网站参加“2025年湖南辖区上市公司投资者网上集体接待日暨半年度业绩说明会”活动" [ref=e1460]
+                    - cell "1" [ref=e1461]
+                    - cell "2025-09-19" [ref=e1462]
+                  - row "2025-05-15 详细 其他 - 湖南长沙“七彩盒子”芒果节目生产基地 41 2025-05-15" [ref=e1463]:
+                    - cell "2025-05-15" [ref=e1464]
+                    - cell "详细" [ref=e1465]:
+                      - link "详细" [ref=e1466] [cursor=pointer]:
+                        - /url: /jgdy/dyxx/300413,2025-05-15.html
+                    - cell "其他" [ref=e1467]:
+                      - generic "其他" [ref=e1468]
+                    - cell "-" [ref=e1469]:
+                      - generic "-" [ref=e1470]
+                    - cell "湖南长沙“七彩盒子”芒果节目生产基地" [ref=e1471]:
+                      - generic "湖南长沙“七彩盒子”芒果节目生产基地" [ref=e1472]
+                    - cell "41" [ref=e1473]
+                    - cell "2025-05-15" [ref=e1474]
+              - link "点击查看更多" [ref=e1477] [cursor=pointer]:
+                - /url: /jgdy/gsjsdy/300413.html
+          - generic [ref=e1478]:
+            - link "芒果超媒主力持仓" [ref=e1480] [cursor=pointer]:
+              - /url: /zlsj/detail/300413.html
+            - link "更多" [ref=e1482] [cursor=pointer]:
+              - /url: /zlsj/detail/2026-03-31-0-300413.html
+          - generic [ref=e1484]:
+            - link "最新机构持股一览" [ref=e1486] [cursor=pointer]:
+              - /url: /zlsj/detail/300413.html
+            - generic [ref=e1487]: 统计截止日期：2026-03-31
+          - generic [ref=e1491]:
+            - generic [ref=e1492]:
+              - link "最新机构持股持仓明细" [ref=e1494] [cursor=pointer]:
+                - /url: /zlsj/detail/2026-03-31-0-300413.html
+              - generic [ref=e1495]: 统计截止日期：2026-03-31
+            - generic [ref=e1496]:
+              - table [ref=e1499]:
+                - rowgroup [ref=e1500]:
+                  - row "机构名称 相关 机构属性 持股总数 (万股) 持股市值 (亿元) 占流通股比例(%) 占流通股比例=持流通股数/流通A股(或B股)" [ref=e1501]:
+                    - columnheader "机构名称" [ref=e1502]
+                    - columnheader "相关" [ref=e1503]
+                    - columnheader "机构属性" [ref=e1504]
+                    - columnheader "持股总数 (万股)" [ref=e1505]
+                    - columnheader "持股市值 (亿元)" [ref=e1506]
+                    - columnheader "占流通股比例(%) 占流通股比例=持流通股数/流通A股(或B股)" [ref=e1507]:
+                      - text: 占流通股比例(%)
+                      - generic "占流通股比例=持流通股数/流通A股(或B股)" [ref=e1508]
+                - rowgroup [ref=e1509]:
+                  - row "全国社保基金一一八组合 明细 社保 1751.53 3.61 1.71" [ref=e1510]:
+                    - cell "全国社保基金一一八组合" [ref=e1511]:
+                      - link "全国社保基金一一八组合" [ref=e1512] [cursor=pointer]:
+                        - /url: /zlsj/jgcg/2026-03-31-3-70010118.html
+                    - cell "明细" [ref=e1513]:
+                      - link "明细" [ref=e1514] [cursor=pointer]:
+                        - /url: /zlsj/jgcg/2026-03-31-3-70010118.html
+                    - cell "社保" [ref=e1515]
+                    - cell "1751.53" [ref=e1516]
+                    - cell "3.61" [ref=e1517]
+                    - cell "1.71" [ref=e1518]
+                  - row "全国社保基金一一二组合 明细 社保 988.55 2.04 0.97" [ref=e1519]:
+                    - cell "全国社保基金一一二组合" [ref=e1520]:
+                      - link "全国社保基金一一二组合" [ref=e1521] [cursor=pointer]:
+                        - /url: /zlsj/jgcg/2026-03-31-3-70010112.html
+                    - cell "明细" [ref=e1522]:
+                      - link "明细" [ref=e1523] [cursor=pointer]:
+                        - /url: /zlsj/jgcg/2026-03-31-3-70010112.html
+                    - cell "社保" [ref=e1524]
+                    - cell "988.55" [ref=e1525]
+                    - cell "2.04" [ref=e1526]
+                    - cell "0.97" [ref=e1527]
+                  - row "国泰中证影视主题ETF 明细 基金 74.61 0.15 0.07" [ref=e1528]:
+                    - cell "国泰中证影视主题ETF" [ref=e1529]:
+                      - link "国泰中证影视主题ETF" [ref=e1530] [cursor=pointer]:
+                        - /url: /zlsj/ccjj/2026-03-31-516620.html
+                    - cell "明细" [ref=e1531]:
+                      - link "明细" [ref=e1532] [cursor=pointer]:
+                        - /url: /zlsj/ccjj/2026-03-31-516620.html
+                    - cell "基金" [ref=e1533]
+                    - cell "74.61" [ref=e1534]
+                    - cell "0.15" [ref=e1535]
+                    - cell "0.07" [ref=e1536]
+                  - row "银华创业板两年定期开放混合 明细 基金 99.47 0.20 0.10" [ref=e1537]:
+                    - cell "银华创业板两年定期开放混合" [ref=e1538]:
+                      - link "银华创业板两年定期开放混合" [ref=e1539] [cursor=pointer]:
+                        - /url: /zlsj/ccjj/2026-03-31-161838.html
+                    - cell "明细" [ref=e1540]:
+                      - link "明细" [ref=e1541] [cursor=pointer]:
+                        - /url: /zlsj/ccjj/2026-03-31-161838.html
+                    - cell "基金" [ref=e1542]
+                    - cell "99.47" [ref=e1543]
+                    - cell "0.20" [ref=e1544]
+                    - cell "0.10" [ref=e1545]
+                  - row "银华中证影视主题ETF 明细 基金 73.43 0.15 0.07" [ref=e1546]:
+                    - cell "银华中证影视主题ETF" [ref=e1547]:
+                      - link "银华中证影视主题ETF" [ref=e1548] [cursor=pointer]:
+                        - /url: /zlsj/ccjj/2026-03-31-159855.html
+                    - cell "明细" [ref=e1549]:
+                      - link "明细" [ref=e1550] [cursor=pointer]:
+                        - /url: /zlsj/ccjj/2026-03-31-159855.html
+                    - cell "基金" [ref=e1551]
+                    - cell "73.43" [ref=e1552]
+                    - cell "0.15" [ref=e1553]
+                    - cell "0.07" [ref=e1554]
+              - link "点击查看更多" [ref=e1557] [cursor=pointer]:
+                - /url: /zlsj/detail/2026-03-31-0-300413.html
+        - generic [ref=e1558]:
+          - generic [ref=e1559]:
+            - generic [ref=e1561]: 股东数据
+            - generic [ref=e1562]:
+              - link "十大流通股东" [ref=e1563] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gdyj
+              - link "十大股东" [ref=e1564] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gdyj
+              - link "一致行动人" [ref=e1565] [cursor=pointer]:
+                - /url: /yzxdr/stock/300413.html
+              - link "股东户数" [ref=e1566] [cursor=pointer]:
+                - /url: /gdhs/detail/300413.html
+              - link "股东大会" [ref=e1567] [cursor=pointer]:
+                - /url: /gddh/list/300413.html
+              - link "限售解禁" [ref=e1568] [cursor=pointer]:
+                - /url: /dxf/q/300413.html
+              - link "股东增减持" [ref=e1569] [cursor=pointer]:
+                - /url: /executive/gdzjc/300413.html
+              - link "高管持股变动" [ref=e1570] [cursor=pointer]:
+                - /url: /executive/300413.html
+          - generic [ref=e1574]:
+            - generic [ref=e1575]:
+              - link "芒果超媒十大流通股东" [ref=e1577] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gdyj
+              - generic [ref=e1578]: 统计截止日期：2026-03-31
+            - generic [ref=e1579]:
+              - table [ref=e1582]:
+                - rowgroup [ref=e1583]:
+                  - row "股东名称 股份类型 持股数(万股) 占流通股本比例(%) 较上期持股变动数(万)" [ref=e1584]:
+                    - columnheader "股东名称" [ref=e1585]
+                    - columnheader "股份类型" [ref=e1586]
+                    - columnheader "持股数(万股)" [ref=e1587]
+                    - columnheader "占流通股本比例(%)" [ref=e1588]
+                    - columnheader "较上期持股变动数(万)" [ref=e1589]
+                - rowgroup [ref=e1590]:
+                  - row "芒果传媒有限公司 A股 20028.06 19.60 -" [ref=e1591]:
+                    - cell "芒果传媒有限公司" [ref=e1592]:
+                      - generic "芒果传媒有限公司" [ref=e1593]
+                    - cell "A股" [ref=e1594]:
+                      - generic "A股" [ref=e1595]
+                    - cell "20028.06" [ref=e1596]
+                    - cell "19.60" [ref=e1597]
+                    - cell "-" [ref=e1598]
+                  - row "中移资本控股有限责任公司 A股 13118.88 12.84 -" [ref=e1599]:
+                    - cell "中移资本控股有限责任公司" [ref=e1600]:
+                      - generic "中移资本控股有限责任公司" [ref=e1601]
+                    - cell "A股" [ref=e1602]:
+                      - generic "A股" [ref=e1603]
+                    - cell "13118.88" [ref=e1604]
+                    - cell "12.84" [ref=e1605]
+                    - cell "-" [ref=e1606]
+                  - row "湖南财信精果股权投资合伙企业(有限合伙) A股 9364.79 9.17 -" [ref=e1607]:
+                    - cell "湖南财信精果股权投资合伙企业(有限合伙)" [ref=e1608]:
+                      - generic "湖南财信精果股权投资合伙企业(有限合伙)" [ref=e1609]
+                    - cell "A股" [ref=e1610]:
+                      - generic "A股" [ref=e1611]
+                    - cell "9364.79" [ref=e1612]
+                    - cell "9.17" [ref=e1613]
+                    - cell "-" [ref=e1614]
+                  - row "香港中央结算有限公司 A股 2480.08 2.43 -607.41" [ref=e1615]:
+                    - cell "香港中央结算有限公司" [ref=e1616]:
+                      - generic "香港中央结算有限公司" [ref=e1617]
+                    - cell "A股" [ref=e1618]:
+                      - generic "A股" [ref=e1619]
+                    - cell "2480.08" [ref=e1620]
+                    - cell "2.43" [ref=e1621]
+                    - cell "-607.41" [ref=e1622]
+                  - row "全国社保基金一一八组合 A股 1751.53 1.71 76.77" [ref=e1623]:
+                    - cell "全国社保基金一一八组合" [ref=e1624]:
+                      - generic "全国社保基金一一八组合" [ref=e1625]
+                    - cell "A股" [ref=e1626]:
+                      - generic "A股" [ref=e1627]
+                    - cell "1751.53" [ref=e1628]
+                    - cell "1.71" [ref=e1629]
+                    - cell "76.77" [ref=e1630]
+              - link "点击查看更多" [ref=e1633] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gdyj
+          - generic [ref=e1634]:
+            - generic [ref=e1635]:
+              - link "芒果超媒十大股东" [ref=e1637] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gdyj
+              - generic [ref=e1638]: 统计截止日期：2026-03-31
+            - generic [ref=e1639]:
+              - table [ref=e1643]:
+                - rowgroup [ref=e1644]:
+                  - row "股东名称 股份类型 持股数(万股) 占流通股本 比例(%) 较上期持股 变动数(万)" [ref=e1645]:
+                    - columnheader "股东名称" [ref=e1646]:
+                      - generic [ref=e1647]: 股东名称
+                    - columnheader "股份类型" [ref=e1648]:
+                      - generic [ref=e1649]: 股份类型
+                    - columnheader "持股数(万股)" [ref=e1650]:
+                      - generic [ref=e1651]: 持股数(万股)
+                    - columnheader "占流通股本 比例(%)" [ref=e1652]:
+                      - generic [ref=e1653]:
+                        - text: 占流通股本
+                        - text: 比例(%)
+                    - columnheader "较上期持股 变动数(万)" [ref=e1654]:
+                      - generic [ref=e1655]:
+                        - text: 较上期持股
+                        - text: 变动数(万)
+                - rowgroup [ref=e1656]:
+                  - row "芒果传媒有限公司 流通A股,限... 104930.03 56.09 -" [ref=e1657]:
+                    - cell "芒果传媒有限公司" [ref=e1658]:
+                      - generic "芒果传媒有限公司" [ref=e1659]
+                    - cell "流通A股,限..." [ref=e1660]:
+                      - generic "流通A股,限售流通A股" [ref=e1661]: 流通A股,限...
+                    - cell "104930.03" [ref=e1662]
+                    - cell "56.09" [ref=e1663]
+                    - cell "-" [ref=e1664]
+                  - row "中移资本控股有限责任公司 流通A股 13118.88 7.01 -" [ref=e1665]:
+                    - cell "中移资本控股有限责任公司" [ref=e1666]:
+                      - generic "中移资本控股有限责任公司" [ref=e1667]
+                    - cell "流通A股" [ref=e1668]:
+                      - generic "流通A股" [ref=e1669]
+                    - cell "13118.88" [ref=e1670]
+                    - cell "7.01" [ref=e1671]
+                    - cell "-" [ref=e1672]
+                  - row "湖南财信精果股权投资合伙企业(有... 流通A股 9364.79 5.01 -" [ref=e1673]:
+                    - cell "湖南财信精果股权投资合伙企业(有..." [ref=e1674]:
+                      - generic "湖南财信精果股权投资合伙企业(有限合伙)" [ref=e1675]: 湖南财信精果股权投资合伙企业(有...
+                    - cell "流通A股" [ref=e1676]:
+                      - generic "流通A股" [ref=e1677]
+                    - cell "9364.79" [ref=e1678]
+                    - cell "5.01" [ref=e1679]
+                    - cell "-" [ref=e1680]
+                  - row "香港中央结算有限公司 流通A股 2480.08 1.33 -607.41" [ref=e1681]:
+                    - cell "香港中央结算有限公司" [ref=e1682]:
+                      - generic "香港中央结算有限公司" [ref=e1683]
+                    - cell "流通A股" [ref=e1684]:
+                      - generic "流通A股" [ref=e1685]
+                    - cell "2480.08" [ref=e1686]
+                    - cell "1.33" [ref=e1687]
+                    - cell "-607.41" [ref=e1688]
+                  - row "全国社保基金一一八组合 流通A股 1751.53 0.94 76.77" [ref=e1689]:
+                    - cell "全国社保基金一一八组合" [ref=e1690]:
+                      - generic "全国社保基金一一八组合" [ref=e1691]
+                    - cell "流通A股" [ref=e1692]:
+                      - generic "流通A股" [ref=e1693]
+                    - cell "1751.53" [ref=e1694]
+                    - cell "0.94" [ref=e1695]
+                    - cell "76.77" [ref=e1696]
+              - link "点击查看更多" [ref=e1699] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gdyj
+          - generic [ref=e1700]:
+            - generic [ref=e1701]:
+              - link "芒果超媒一致行动人" [ref=e1703] [cursor=pointer]:
+                - /url: /yzxdr/stock/300413.html?date=2019-09-30
+              - link "更多" [ref=e1705] [cursor=pointer]:
+                - /url: /yzxdr/stock/300413.html?date=2019-09-30
+            - generic [ref=e1706]:
+              - table [ref=e1709]:
+                - rowgroup [ref=e1710]:
+                  - row "股东名称 股东排名 持股数量(股) 持股比例(%) 持股数量变动(股) 公告日期" [ref=e1711]:
+                    - columnheader "股东名称" [ref=e1712]
+                    - columnheader "股东排名" [ref=e1713]
+                    - columnheader "持股数量(股)" [ref=e1714]
+                    - columnheader "持股比例(%)" [ref=e1715]
+                    - columnheader "持股数量变动(股)" [ref=e1716]
+                    - columnheader "公告日期" [ref=e1717]
+                - rowgroup [ref=e1718]:
+                  - row "芒果传媒有限公司,湖南高新创业投资集团有限公司 第1,第4 6.86亿 65.46 - 2019-10-29" [ref=e1719]:
+                    - cell "芒果传媒有限公司,湖南高新创业投资集团有限公司" [ref=e1720]:
+                      - generic "芒果传媒有限公司,湖南高新创业投资集团有限公司" [ref=e1721]
+                    - cell "第1,第4" [ref=e1722]
+                    - cell "6.86亿" [ref=e1723]
+                    - cell "65.46" [ref=e1724]
+                    - cell "-" [ref=e1725]
+                    - cell "2019-10-29" [ref=e1726]
+                  - row "芒果传媒有限公司,湖南高新创业投资集团有限公司 第1,第3 6.95亿 66.34 0.00 2019-08-30" [ref=e1727]:
+                    - cell "芒果传媒有限公司,湖南高新创业投资集团有限公司" [ref=e1728]:
+                      - generic "芒果传媒有限公司,湖南高新创业投资集团有限公司" [ref=e1729]
+                    - cell "第1,第3" [ref=e1730]
+                    - cell "6.95亿" [ref=e1731]
+                    - cell "66.34" [ref=e1732]
+                    - cell "0.00" [ref=e1733]
+                    - cell "2019-08-30" [ref=e1734]
+                  - row "芒果传媒有限公司,湖南高新创业投资集团有限公司 第1,第2 6.95亿 70.17 - 2019-04-30" [ref=e1735]:
+                    - cell "芒果传媒有限公司,湖南高新创业投资集团有限公司" [ref=e1736]:
+                      - generic "芒果传媒有限公司,湖南高新创业投资集团有限公司" [ref=e1737]
+                    - cell "第1,第2" [ref=e1738]
+                    - cell "6.95亿" [ref=e1739]
+                    - cell "70.17" [ref=e1740]
+                    - cell "-" [ref=e1741]
+                    - cell "2019-04-30" [ref=e1742]
+              - link "点击查看更多" [ref=e1745] [cursor=pointer]:
+                - /url: /yzxdr/stock/300413.html?date=2019-09-30
+          - generic [ref=e1746]:
+            - generic [ref=e1747]:
+              - link "芒果超媒股东户数" [ref=e1749] [cursor=pointer]:
+                - /url: /gdhs/detail/300413.html
+              - link "更多" [ref=e1751] [cursor=pointer]:
+                - /url: /gdhs/detail/300413.html
+            - generic [ref=e1752]:
+              - table [ref=e1755]:
+                - rowgroup [ref=e1756]:
+                  - row "股东户数统计截止日 区间涨跌幅(%) 股东户数 户均持股市值(万) 户均持股数量(万) 总市值(亿) 总股本(亿) 股本变动 股本变动原因 股东户数公告日期" [ref=e1757]:
+                    - columnheader "股东户数统计截止日" [ref=e1758]
+                    - columnheader "区间涨跌幅(%)" [ref=e1759]
+                    - columnheader "股东户数" [ref=e1760]
+                    - columnheader "户均持股市值(万)" [ref=e1761]
+                    - columnheader "户均持股数量(万)" [ref=e1762]
+                    - columnheader "总市值(亿)" [ref=e1763]
+                    - columnheader "总股本(亿)" [ref=e1764]
+                    - columnheader "股本变动" [ref=e1765]
+                    - columnheader "股本变动原因" [ref=e1766]
+                    - columnheader "股东户数公告日期" [ref=e1767]
+                  - row "本次 上次 增减 增减比例(%)" [ref=e1768]:
+                    - columnheader "本次" [ref=e1769]
+                    - columnheader "上次" [ref=e1770]
+                    - columnheader "增减" [ref=e1771]
+                    - columnheader "增减比例(%)" [ref=e1772]
+                - rowgroup [ref=e1773]:
+                  - row "2026-04-30 -5.63 70438 68623 1815 2.64 51.63 2.66 363.67 18.71 0 - 2026-05-09" [ref=e1774]:
+                    - cell "2026-04-30" [ref=e1775]
+                    - cell "-5.63" [ref=e1776]
+                    - cell "70438" [ref=e1777]
+                    - cell "68623" [ref=e1778]
+                    - cell "1815" [ref=e1779]
+                    - cell "2.64" [ref=e1780]
+                    - cell "51.63" [ref=e1781]
+                    - cell "2.66" [ref=e1782]
+                    - cell "363.67" [ref=e1783]
+                    - cell "18.71" [ref=e1784]
+                    - cell "0" [ref=e1785]
+                    - cell "-" [ref=e1786]
+                    - cell "2026-05-09" [ref=e1787]
+                  - row "2026-03-31 -15.50 68623 67391 1232 1.83 56.16 2.73 385.37 18.71 0 - 2026-04-25" [ref=e1788]:
+                    - cell "2026-03-31" [ref=e1789]
+                    - cell "-15.50" [ref=e1790]
+                    - cell "68623" [ref=e1791]
+                    - cell "67391" [ref=e1792]
+                    - cell "1232" [ref=e1793]
+                    - cell "1.83" [ref=e1794]
+                    - cell "56.16" [ref=e1795]
+                    - cell "2.73" [ref=e1796]
+                    - cell "385.37" [ref=e1797]
+                    - cell "18.71" [ref=e1798]
+                    - cell "0" [ref=e1799]
+                    - cell "-" [ref=e1800]
+                    - cell "2026-04-25" [ref=e1801]
+                  - row "2026-02-28 -4.28 67391 65517 1874 2.86 67.68 2.78 456.08 18.71 0 - 2026-03-03" [ref=e1802]:
+                    - cell "2026-02-28" [ref=e1803]
+                    - cell "-4.28" [ref=e1804]
+                    - cell "67391" [ref=e1805]
+                    - cell "65517" [ref=e1806]
+                    - cell "1874" [ref=e1807]
+                    - cell "2.86" [ref=e1808]
+                    - cell "67.68" [ref=e1809]
+                    - cell "2.78" [ref=e1810]
+                    - cell "456.08" [ref=e1811]
+                    - cell "18.71" [ref=e1812]
+                    - cell "0" [ref=e1813]
+                    - cell "-" [ref=e1814]
+                    - cell "2026-03-03" [ref=e1815]
+              - link "点击查看更多" [ref=e1818] [cursor=pointer]:
+                - /url: /gdhs/detail/300413.html
+          - generic [ref=e1819]:
+            - generic [ref=e1820]:
+              - link "芒果超媒股东大会" [ref=e1822] [cursor=pointer]:
+                - /url: /gddh/list/300413.html
+              - link "更多" [ref=e1824] [cursor=pointer]:
+                - /url: /gddh/list/300413.html
+            - generic [ref=e1825]:
+              - table [ref=e1828]:
+                - rowgroup [ref=e1829]:
+                  - row "股东大会名称 议题涉及内容 召开开始日 股权登记日 现场登记日 网络投票时间 决议公告日 公告日" [ref=e1830]:
+                    - columnheader "股东大会名称" [ref=e1831]
+                    - columnheader "议题涉及内容" [ref=e1832]
+                    - columnheader "召开开始日" [ref=e1833]
+                    - columnheader "股权登记日" [ref=e1834]
+                    - columnheader "现场登记日" [ref=e1835]
+                    - columnheader "网络投票时间" [ref=e1836]
+                    - columnheader "决议公告日" [ref=e1837]
+                    - columnheader "公告日" [ref=e1838]
+                  - row "开始日 结束日" [ref=e1839]:
+                    - columnheader "开始日" [ref=e1840]
+                    - columnheader "结束日" [ref=e1841]
+                - rowgroup [ref=e1842]:
+                  - row "2025年年度股东大会 董事换届议案,关联交易议案,利润分配方案,年度报告(摘要)议案 2026-06-05 2026-06-01 - 2026-06-05 2026-06-05 - 2026-04-25" [ref=e1843]:
+                    - cell "2025年年度股东大会" [ref=e1844]:
+                      - link "2025年年度股东大会" [ref=e1845] [cursor=pointer]:
+                        - /url: /gddh/detail/300413/235191.html
+                    - cell "董事换届议案,关联交易议案,利润分配方案,年度报告(摘要)议案" [ref=e1846]:
+                      - generic "董事换届议案,关联交易议案,利润分配方案,年度报告(摘要)议案" [ref=e1847]
+                    - cell "2026-06-05" [ref=e1848]
+                    - cell "2026-06-01" [ref=e1849]
+                    - cell "-" [ref=e1850]
+                    - cell "2026-06-05" [ref=e1851]
+                    - cell "2026-06-05" [ref=e1852]
+                    - cell "-" [ref=e1853]
+                    - cell "2026-04-25" [ref=e1854]
+                  - row "2025年第1次临时股东大会 - 2025-12-29 2025-12-24 - 2025-12-29 2025-12-29 2025-12-30 2025-12-13" [ref=e1855]:
+                    - cell "2025年第1次临时股东大会" [ref=e1856]:
+                      - link "2025年第1次临时股东大会" [ref=e1857] [cursor=pointer]:
+                        - /url: /gddh/detail/300413/228484.html
+                    - cell "-" [ref=e1858]:
+                      - generic "-" [ref=e1859]
+                    - cell "2025-12-29" [ref=e1860]
+                    - cell "2025-12-24" [ref=e1861]
+                    - cell "-" [ref=e1862]
+                    - cell "2025-12-29" [ref=e1863]
+                    - cell "2025-12-29" [ref=e1864]
+                    - cell "2025-12-30" [ref=e1865]
+                    - cell "2025-12-13" [ref=e1866]
+                  - row "2024年年度股东大会 关联交易议案,利润分配方案,年度报告(摘要)议案 2025-06-06 2025-06-03 - 2025-06-06 2025-06-06 2025-06-07 2025-04-26" [ref=e1867]:
+                    - cell "2024年年度股东大会" [ref=e1868]:
+                      - link "2024年年度股东大会" [ref=e1869] [cursor=pointer]:
+                        - /url: /gddh/detail/300413/215339.html
+                    - cell "关联交易议案,利润分配方案,年度报告(摘要)议案" [ref=e1870]:
+                      - generic "关联交易议案,利润分配方案,年度报告(摘要)议案" [ref=e1871]
+                    - cell "2025-06-06" [ref=e1872]
+                    - cell "2025-06-03" [ref=e1873]
+                    - cell "-" [ref=e1874]
+                    - cell "2025-06-06" [ref=e1875]
+                    - cell "2025-06-06" [ref=e1876]
+                    - cell "2025-06-07" [ref=e1877]
+                    - cell "2025-04-26" [ref=e1878]
+              - link "点击查看更多" [ref=e1881] [cursor=pointer]:
+                - /url: /gddh/list/300413.html
+          - generic [ref=e1882]:
+            - generic [ref=e1883]:
+              - link "芒果超媒股东增减持" [ref=e1885] [cursor=pointer]:
+                - /url: /executive/gdzjc/300413.html
+              - link "更多" [ref=e1887] [cursor=pointer]:
+                - /url: /executive/gdzjc/300413.html
+            - generic [ref=e1888]:
+              - table [ref=e1891]:
+                - rowgroup [ref=e1892]:
+                  - row "股东名称 持股变动信息 变动后持股信息 变动开始日 变动截止日 公告日" [ref=e1893]:
+                    - columnheader "股东名称" [ref=e1894]
+                    - columnheader "持股变动信息" [ref=e1895]
+                    - columnheader "变动后持股信息" [ref=e1896]
+                    - columnheader "变动开始日" [ref=e1897]
+                    - columnheader "变动截止日" [ref=e1898]
+                    - columnheader "公告日" [ref=e1899]
+                  - row "增减 变动数量(万股) 占总股本比例(%) 占流通股比例(%) 占流通股比例=持流通股数/流通A股(或B股) 持股总数(万股) 占总股本比例(%) 持流通股数(万股) 占流通股比例(%) 占流通股比例=持流通股数/流通A股(或B股)" [ref=e1900]:
+                    - columnheader "增减" [ref=e1901]
+                    - columnheader "变动数量(万股)" [ref=e1902]
+                    - columnheader "占总股本比例(%)" [ref=e1903]
+                    - columnheader "占流通股比例(%) 占流通股比例=持流通股数/流通A股(或B股)" [ref=e1904]:
+                      - text: 占流通股比例(%)
+                      - generic "占流通股比例=持流通股数/流通A股(或B股)" [ref=e1905]
+                    - columnheader "持股总数(万股)" [ref=e1906]
+                    - columnheader "占总股本比例(%)" [ref=e1907]
+                    - columnheader "持流通股数(万股)" [ref=e1908]
+                    - columnheader "占流通股比例(%) 占流通股比例=持流通股数/流通A股(或B股)" [ref=e1909]:
+                      - text: 占流通股比例(%)
+                      - generic "占流通股比例=持流通股数/流通A股(或B股)" [ref=e1910]
+                - rowgroup [ref=e1911]:
+                  - row "湖南高新创业投资集团有限公司 减持 73.03 0.04 0.09 0.00 - - - 2020-05-13 2020-05-19 2020-05-22" [ref=e1912]:
+                    - cell "湖南高新创业投资集团有限公司" [ref=e1913]:
+                      - link "湖南高新创业投资集团有限公司" [ref=e1914] [cursor=pointer]:
+                        - /url: /executive/gdzjc.html?stat=all&name=%E6%B9%96%E5%8D%97%E9%AB%98%E6%96%B0%E5%88%9B%E4%B8%9A%E6%8A%95%E8%B5%84%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+                    - cell "减持" [ref=e1915]
+                    - cell "73.03" [ref=e1916]
+                    - cell "0.04" [ref=e1917]
+                    - cell "0.09" [ref=e1918]
+                    - cell "0.00" [ref=e1919]
+                    - cell "-" [ref=e1920]
+                    - cell "-" [ref=e1921]
+                    - cell "-" [ref=e1922]
+                    - cell "2020-05-13" [ref=e1923]
+                    - cell "2020-05-19" [ref=e1924]
+                    - cell "2020-05-22" [ref=e1925]
+                  - row "湖南高新创业投资集团有限公司 减持 407.81 0.23 0.49 73.03 0.04 73.03 0.09 2019-11-18 2019-11-18 2019-11-23" [ref=e1926]:
+                    - cell "湖南高新创业投资集团有限公司" [ref=e1927]:
+                      - link "湖南高新创业投资集团有限公司" [ref=e1928] [cursor=pointer]:
+                        - /url: /executive/gdzjc.html?stat=all&name=%E6%B9%96%E5%8D%97%E9%AB%98%E6%96%B0%E5%88%9B%E4%B8%9A%E6%8A%95%E8%B5%84%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+                    - cell "减持" [ref=e1929]
+                    - cell "407.81" [ref=e1930]
+                    - cell "0.23" [ref=e1931]
+                    - cell "0.49" [ref=e1932]
+                    - cell "73.03" [ref=e1933]
+                    - cell "0.04" [ref=e1934]
+                    - cell "73.03" [ref=e1935]
+                    - cell "0.09" [ref=e1936]
+                    - cell "2019-11-18" [ref=e1937]
+                    - cell "2019-11-18" [ref=e1938]
+                    - cell "2019-11-23" [ref=e1939]
+                  - row "湖南高新创业投资集团有限公司 减持 1425.06 0.80 1.71 480.85 0.27 480.85 0.58 2019-11-04 2019-11-15 2019-11-23" [ref=e1940]:
+                    - cell "湖南高新创业投资集团有限公司" [ref=e1941]:
+                      - link "湖南高新创业投资集团有限公司" [ref=e1942] [cursor=pointer]:
+                        - /url: /executive/gdzjc.html?stat=all&name=%E6%B9%96%E5%8D%97%E9%AB%98%E6%96%B0%E5%88%9B%E4%B8%9A%E6%8A%95%E8%B5%84%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+                    - cell "减持" [ref=e1943]
+                    - cell "1425.06" [ref=e1944]
+                    - cell "0.80" [ref=e1945]
+                    - cell "1.71" [ref=e1946]
+                    - cell "480.85" [ref=e1947]
+                    - cell "0.27" [ref=e1948]
+                    - cell "480.85" [ref=e1949]
+                    - cell "0.58" [ref=e1950]
+                    - cell "2019-11-04" [ref=e1951]
+                    - cell "2019-11-15" [ref=e1952]
+                    - cell "2019-11-23" [ref=e1953]
+              - link "点击查看更多" [ref=e1956] [cursor=pointer]:
+                - /url: /executive/gdzjc/300413.html
+          - generic [ref=e1957]:
+            - generic [ref=e1958]:
+              - link "芒果超媒高管持股变动" [ref=e1960] [cursor=pointer]:
+                - /url: /executive/300413.html
+              - link "更多" [ref=e1962] [cursor=pointer]:
+                - /url: /executive/300413.html
+            - generic [ref=e1963]:
+              - table [ref=e1968]:
+                - rowgroup [ref=e1969]:
+                  - row "变动人 变动股数 成交均价 变动金额(万元) 变动原因 变动比例(‰) 变动后持股数 持股种类 董监高 人员姓名 职务 变动人与 董监高的 关系 日期" [ref=e1970]:
+                    - columnheader "变动人" [ref=e1971]:
+                      - generic [ref=e1972]: 变动人
+                    - columnheader "变动股数" [ref=e1973]:
+                      - generic [ref=e1974]: 变动股数
+                    - columnheader "成交均价" [ref=e1975]:
+                      - generic [ref=e1976]: 成交均价
+                    - columnheader "变动金额(万元)" [ref=e1977]:
+                      - generic [ref=e1978]: 变动金额(万元)
+                    - columnheader "变动原因" [ref=e1979]:
+                      - generic [ref=e1980]: 变动原因
+                    - columnheader "变动比例(‰)" [ref=e1981]:
+                      - generic [ref=e1982]: 变动比例(‰)
+                    - columnheader "变动后持股数" [ref=e1983]:
+                      - generic [ref=e1984]: 变动后持股数
+                    - columnheader "持股种类" [ref=e1985]:
+                      - generic [ref=e1986]: 持股种类
+                    - columnheader "董监高 人员姓名" [ref=e1987]:
+                      - generic [ref=e1988]:
+                        - text: 董监高
+                        - text: 人员姓名
+                    - columnheader "职务" [ref=e1989]:
+                      - generic [ref=e1990]: 职务
+                    - columnheader "变动人与 董监高的 关系" [ref=e1991]:
+                      - generic [ref=e1992]:
+                        - text: 变动人与
+                        - text: 董监高的
+                        - text: 关系
+                    - columnheader "日期" [ref=e1993]:
+                      - generic [ref=e1994]: 日期
+                - rowgroup [ref=e1995]:
+                  - row "杨贇 1500 74.19 11.13 竞价交易 0.0010 1500.00 A股 杨贇 监事 本人 2020-10-13" [ref=e1996]:
+                    - cell "杨贇" [ref=e1997]:
+                      - link "杨贇" [ref=e1998] [cursor=pointer]:
+                        - /url: /executive/personinfo.html?code=300413&name=杨贇
+                    - cell "1500" [ref=e1999]
+                    - cell "74.19" [ref=e2000]
+                    - cell "11.13" [ref=e2001]
+                    - cell "竞价交易" [ref=e2002]
+                    - cell "0.0010" [ref=e2003]
+                    - cell "1500.00" [ref=e2004]
+                    - cell "A股" [ref=e2005]
+                    - cell "杨贇" [ref=e2006]
+                    - cell "监事" [ref=e2007]
+                    - cell "本人" [ref=e2008]
+                    - cell "2020-10-13" [ref=e2009]
+                  - row "涂春 1400 24.76 3.47 竞价交易 0.0030 - A股 李牛 董秘 配偶 2016-12-02" [ref=e2010]:
+                    - cell "涂春" [ref=e2011]:
+                      - link "涂春" [ref=e2012] [cursor=pointer]:
+                        - /url: /executive/personinfo.html?code=300413&name=涂春
+                    - cell "1400" [ref=e2013]
+                    - cell "24.76" [ref=e2014]
+                    - cell "3.47" [ref=e2015]
+                    - cell "竞价交易" [ref=e2016]
+                    - cell "0.0030" [ref=e2017]
+                    - cell "-" [ref=e2018]
+                    - cell "A股" [ref=e2019]
+                    - cell "李牛" [ref=e2020]
+                    - cell "董秘" [ref=e2021]
+                    - cell "配偶" [ref=e2022]
+                    - cell "2016-12-02" [ref=e2023]
+              - link "点击查看更多" [ref=e2026] [cursor=pointer]:
+                - /url: /executive/300413.html
+        - generic [ref=e2027]:
+          - generic [ref=e2028]:
+            - generic [ref=e2030]: 财务数据
+            - generic [ref=e2031]:
+              - link "业绩报告" [ref=e2032] [cursor=pointer]:
+                - /url: /bbsj/300413.html
+              - link "业绩快报" [ref=e2033] [cursor=pointer]:
+                - /url: /bbsj/300413.html
+              - link "业绩预告" [ref=e2034] [cursor=pointer]:
+                - /url: /bbsj/300413.html
+              - link "预约披露" [ref=e2035] [cursor=pointer]:
+                - /url: /bbsj/300413.html
+              - link "最新财务指标" [ref=e2036] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - link "财务摘要" [ref=e2037] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - link "指标趋势" [ref=e2038] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - link "业务构成" [ref=e2039] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/jyfx
+          - generic [ref=e2043]:
+            - generic [ref=e2044]:
+              - generic [ref=e2045]:
+                - link "芒果超媒最新财务指标" [ref=e2047] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+                - link "更多" [ref=e2049] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - paragraph [ref=e2050]: 根据今日总股本计算所得，综合考虑分红送转、增发、新股上市等情况，可能会与最新报告期不一致
+              - table [ref=e2051]:
+                - rowgroup [ref=e2052]:
+                  - row "指标名称 最新数据 指标名称 最新数据" [ref=e2053]:
+                    - columnheader "指标名称" [ref=e2054]
+                    - columnheader "最新数据" [ref=e2055]
+                    - columnheader "指标名称" [ref=e2056]
+                    - columnheader "最新数据" [ref=e2057]
+                - rowgroup [ref=e2058]:
+                  - row "基本每股收益(元) 0.1066 每股净资产(元) 12.5983" [ref=e2059]:
+                    - cell "基本每股收益(元)" [ref=e2060]
+                    - cell "0.1066" [ref=e2061]
+                    - cell "每股净资产(元)" [ref=e2062]
+                    - cell "12.5983" [ref=e2063]
+                  - row "每股经营现金流(元) -0.2089 每股公积金(元) 4.7278" [ref=e2064]:
+                    - cell "每股经营现金流(元)" [ref=e2065]
+                    - cell "-0.2089" [ref=e2066]
+                    - cell "每股公积金(元)" [ref=e2067]
+                    - cell "4.7278" [ref=e2068]
+                  - row "总股本(万股) 187072.08 流通股本(万股) 102170.00" [ref=e2069]:
+                    - cell "总股本(万股)" [ref=e2070]
+                    - cell "187072.08" [ref=e2071]
+                    - cell "流通股本(万股)" [ref=e2072]
+                    - cell "102170.00" [ref=e2073]
+            - generic [ref=e2074]:
+              - generic [ref=e2075]:
+                - link "芒果超媒指标趋势" [ref=e2077] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+                - link "更多" [ref=e2079] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - list [ref=e2081]:
+                - listitem [ref=e2082]: 利润趋势
+                - listitem [ref=e2084] [cursor=pointer]:
+                  - link "收入趋势" [ref=e2085]:
+                    - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - list [ref=e2091]:
+                - listitem [ref=e2092]: 第一季度
+                - listitem [ref=e2094]: 第二季度
+                - listitem [ref=e2096]: 第三季度
+                - listitem [ref=e2098]: 第四季度
+            - generic [ref=e2100]:
+              - generic [ref=e2101]:
+                - link "芒果超媒主要业务构成" [ref=e2103] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/jyfx
+                - generic [ref=e2104]: 统计截止日期：2025-12-31
+              - generic [ref=e2105]:
+                - list [ref=e2106]:
+                  - listitem [ref=e2107]: 按产品分
+                  - listitem [ref=e2109] [cursor=pointer]:
+                    - link "按行业分" [ref=e2110]:
+                      - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/jyfx
+                  - listitem [ref=e2111] [cursor=pointer]:
+                    - link "按地区分" [ref=e2112]:
+                      - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/jyfx
+                - link "更多" [ref=e2114] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/jyfx
+              - table [ref=e2118]:
+                - rowgroup [ref=e2119]:
+                  - row "主营构成 主营收入(元) 主营成本(元) 主营利润(元)" [ref=e2120]:
+                    - columnheader "主营构成" [ref=e2121]:
+                      - generic [ref=e2122]: 主营构成
+                    - columnheader "主营收入(元)" [ref=e2123]:
+                      - generic [ref=e2124]: 主营收入(元)
+                    - columnheader "主营成本(元)" [ref=e2125]:
+                      - generic [ref=e2126]: 主营成本(元)
+                    - columnheader "主营利润(元)" [ref=e2127]:
+                      - generic [ref=e2128]: 主营利润(元)
+                - rowgroup [ref=e2129]:
+                  - row "芒果TV互联网视频业务 101.26亿 74.32亿 26.94亿" [ref=e2130]:
+                    - cell "芒果TV互联网视频业务" [ref=e2131]
+                    - cell "101.26亿" [ref=e2132]
+                    - cell "74.32亿" [ref=e2133]
+                    - cell "26.94亿" [ref=e2134]
+                  - row "内容电商 22.40亿 20.52亿 1.88亿" [ref=e2135]:
+                    - cell "内容电商" [ref=e2136]
+                    - cell "22.40亿" [ref=e2137]
+                    - cell "20.52亿" [ref=e2138]
+                    - cell "1.88亿" [ref=e2139]
+                  - row "新媒体互动娱乐内容制作与运营 13.99亿 11.02亿 2.97亿" [ref=e2140]:
+                    - cell "新媒体互动娱乐内容制作与运营" [ref=e2141]
+                    - cell "13.99亿" [ref=e2142]
+                    - cell "11.02亿" [ref=e2143]
+                    - cell "2.97亿" [ref=e2144]
+          - generic [ref=e2145]:
+            - generic [ref=e2146]:
+              - link "芒果超媒财务摘要" [ref=e2148] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - link "更多" [ref=e2150] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+            - list [ref=e2152]:
+              - listitem [ref=e2153]: 按报告期分
+              - listitem [ref=e2155] [cursor=pointer]:
+                - link "按年度分" [ref=e2156]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+              - listitem [ref=e2157] [cursor=pointer]:
+                - link "按单季分" [ref=e2158]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/cwfx
+            - table [ref=e2159]:
+              - rowgroup [ref=e2160]:
+                - row "财务指标 2026-03-31 2025-12-31 2025-09-30 2025-06-30 2025-03-31" [ref=e2161]:
+                  - columnheader "财务指标" [ref=e2162]
+                  - columnheader "2026-03-31" [ref=e2163]
+                  - columnheader "2025-12-31" [ref=e2164]
+                  - columnheader "2025-09-30" [ref=e2165]
+                  - columnheader "2025-06-30" [ref=e2166]
+                  - columnheader "2025-03-31" [ref=e2167]
+              - rowgroup [ref=e2168]:
+                - row "基本每股收益(元) 0.110 0.660 0.540 0.410 0.200" [ref=e2169]:
+                  - cell "基本每股收益(元)" [ref=e2170]
+                  - cell "0.110" [ref=e2171]
+                  - cell "0.660" [ref=e2172]
+                  - cell "0.540" [ref=e2173]
+                  - cell "0.410" [ref=e2174]
+                  - cell "0.200" [ref=e2175]
+                - row "每股净资产(元) 12.60 12.49 12.38 12.23 12.24" [ref=e2176]:
+                  - cell "每股净资产(元)" [ref=e2177]
+                  - cell "12.60" [ref=e2178]
+                  - cell "12.49" [ref=e2179]
+                  - cell "12.38" [ref=e2180]
+                  - cell "12.23" [ref=e2181]
+                  - cell "12.24" [ref=e2182]
+                - row "每股现金流(元) -0.21 0.63 0.36 0.25 -0.12" [ref=e2183]:
+                  - cell "每股现金流(元)" [ref=e2184]
+                  - cell "-0.21" [ref=e2185]
+                  - cell "0.63" [ref=e2186]
+                  - cell "0.36" [ref=e2187]
+                  - cell "0.25" [ref=e2188]
+                  - cell "-0.12" [ref=e2189]
+                - row "ROE(%) 0.85 5.36 4.45 3.35 1.67" [ref=e2190]:
+                  - cell "ROE(%)" [ref=e2191]
+                  - cell "0.85" [ref=e2192]
+                  - cell "5.36" [ref=e2193]
+                  - cell "4.45" [ref=e2194]
+                  - cell "3.35" [ref=e2195]
+                  - cell "1.67" [ref=e2196]
+                - row "净利润同比(%) -47.37 -10.06 -29.67 -28.31 -19.80" [ref=e2197]:
+                  - cell "净利润同比(%)" [ref=e2198]
+                  - cell "-47.37" [ref=e2199]
+                  - cell "-10.06" [ref=e2200]
+                  - cell "-29.67" [ref=e2201]
+                  - cell "-28.31" [ref=e2202]
+                  - cell "-19.80" [ref=e2203]
+                - row "营收同比率(%) 6.35 -1.89 -11.82 -14.31 -12.76" [ref=e2204]:
+                  - cell "营收同比率(%)" [ref=e2205]
+                  - cell "6.35" [ref=e2206]
+                  - cell "-1.89" [ref=e2207]
+                  - cell "-11.82" [ref=e2208]
+                  - cell "-14.31" [ref=e2209]
+                  - cell "-12.76" [ref=e2210]
+                - row "毛利率(%) 23.31 23.09 26.91 26.56 26.43" [ref=e2211]:
+                  - cell "毛利率(%)" [ref=e2212]
+                  - cell "23.31" [ref=e2213]
+                  - cell "23.09" [ref=e2214]
+                  - cell "26.91" [ref=e2215]
+                  - cell "26.56" [ref=e2216]
+                  - cell "26.43" [ref=e2217]
+                - row "利润表(元)" [ref=e2218]:
+                  - cell "利润表(元)" [ref=e2219]
+                  - cell [ref=e2220]
+                - row "总营收 30.84亿 138.13亿 90.63亿 59.64亿 29.00亿" [ref=e2221]:
+                  - cell "总营收" [ref=e2222]
+                  - cell "30.84亿" [ref=e2223]
+                  - cell "138.13亿" [ref=e2224]
+                  - cell "90.63亿" [ref=e2225]
+                  - cell "59.64亿" [ref=e2226]
+                  - cell "29.00亿" [ref=e2227]
+                - row "总利润 1.11亿 9.01亿 7.45亿 5.80亿 2.81亿" [ref=e2228]:
+                  - cell "总利润" [ref=e2229]
+                  - cell "1.11亿" [ref=e2230]
+                  - cell "9.01亿" [ref=e2231]
+                  - cell "7.45亿" [ref=e2232]
+                  - cell "5.80亿" [ref=e2233]
+                  - cell "2.81亿" [ref=e2234]
+                - row "净利润 1.99亿 12.27亿 10.16亿 7.63亿 3.79亿" [ref=e2235]:
+                  - cell "净利润" [ref=e2236]
+                  - cell "1.99亿" [ref=e2237]
+                  - cell "12.27亿" [ref=e2238]
+                  - cell "10.16亿" [ref=e2239]
+                  - cell "7.63亿" [ref=e2240]
+                  - cell "3.79亿" [ref=e2241]
+                - row "资产负债表(元)" [ref=e2242]:
+                  - cell "资产负债表(元)" [ref=e2243]
+                  - cell [ref=e2244]
+                - row "总资产 332.30亿 331.72亿 329.49亿 326.99亿 322.07亿" [ref=e2245]:
+                  - cell "总资产" [ref=e2246]
+                  - cell "332.30亿" [ref=e2247]
+                  - cell "331.72亿" [ref=e2248]
+                  - cell "329.49亿" [ref=e2249]
+                  - cell "326.99亿" [ref=e2250]
+                  - cell "322.07亿" [ref=e2251]
+                - row "总负债 96.11亿 97.53亿 97.37亿 97.80亿 92.65亿" [ref=e2252]:
+                  - cell "总负债" [ref=e2253]
+                  - cell "96.11亿" [ref=e2254]
+                  - cell "97.53亿" [ref=e2255]
+                  - cell "97.37亿" [ref=e2256]
+                  - cell "97.80亿" [ref=e2257]
+                  - cell "92.65亿" [ref=e2258]
+                - row "股东权益合计 236.19亿 234.19亿 232.11亿 229.19亿 229.42亿" [ref=e2259]:
+                  - cell "股东权益合计" [ref=e2260]
+                  - cell "236.19亿" [ref=e2261]
+                  - cell "234.19亿" [ref=e2262]
+                  - cell "232.11亿" [ref=e2263]
+                  - cell "229.19亿" [ref=e2264]
+                  - cell "229.42亿" [ref=e2265]
+                - row "现金流量表(元)" [ref=e2266]:
+                  - cell "现金流量表(元)" [ref=e2267]
+                  - cell [ref=e2268]
+                - row "营业性现金流 -3.91亿 11.84亿 6.74亿 4.60亿 -2.17亿" [ref=e2269]:
+                  - cell "营业性现金流" [ref=e2270]
+                  - cell "-3.91亿" [ref=e2271]
+                  - cell "11.84亿" [ref=e2272]
+                  - cell "6.74亿" [ref=e2273]
+                  - cell "4.60亿" [ref=e2274]
+                  - cell "-2.17亿" [ref=e2275]
+                - row "投资性现金流 3725.59万 -28.12亿 -20.58亿 -5.98亿 -11.30亿" [ref=e2276]:
+                  - cell "投资性现金流" [ref=e2277]
+                  - cell "3725.59万" [ref=e2278]
+                  - cell "-28.12亿" [ref=e2279]
+                  - cell "-20.58亿" [ref=e2280]
+                  - cell "-5.98亿" [ref=e2281]
+                  - cell "-11.30亿" [ref=e2282]
+                - row "融资性现金流 -630.43万 -3.97亿 -3.84亿 -190.74万 6647.99万" [ref=e2283]:
+                  - cell "融资性现金流" [ref=e2284]
+                  - cell "-630.43万" [ref=e2285]
+                  - cell "-3.97亿" [ref=e2286]
+                  - cell "-3.84亿" [ref=e2287]
+                  - cell "-190.74万" [ref=e2288]
+                  - cell "6647.99万" [ref=e2289]
+        - generic [ref=e2290]:
+          - generic [ref=e2291]:
+            - generic [ref=e2293]: 发行分配
+            - generic [ref=e2294]:
+              - link "股本结构" [ref=e2295] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gbjg
+              - link "派现与募资对比" [ref=e2296] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/fhrz
+              - link "新股发行" [ref=e2297] [cursor=pointer]:
+                - /url: /xg/xg/detail/300413.html
+              - link "增发" [ref=e2298] [cursor=pointer]:
+                - /url: /other/gkzf.html
+              - link "配股" [ref=e2299] [cursor=pointer]:
+                - /url: /xg/pg/detail/300413.html
+              - link "可转债" [ref=e2300] [cursor=pointer]:
+                - /url: /kzz/default.html
+              - link "分红送配" [ref=e2301] [cursor=pointer]:
+                - /url: /yjfp/detail/300413.html
+          - generic [ref=e2305]:
+            - generic [ref=e2306]:
+              - link "芒果超媒股本结构" [ref=e2308] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gbjg
+              - link "更多" [ref=e2310] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gbjg
+            - generic [ref=e2311]:
+              - table [ref=e2316]:
+                - rowgroup [ref=e2317]:
+                  - row "变动日期 总股本(万股) 流通股本(万股) 已上市流通A股(万股) 限售流通A股(万股) 股本变动原因 公告日期" [ref=e2318]:
+                    - columnheader "变动日期" [ref=e2319]:
+                      - generic [ref=e2320]: 变动日期
+                    - columnheader "总股本(万股)" [ref=e2321]:
+                      - generic [ref=e2322]: 总股本(万股)
+                    - columnheader "流通股本(万股)" [ref=e2323]:
+                      - generic [ref=e2324]: 流通股本(万股)
+                    - columnheader "已上市流通A股(万股)" [ref=e2325]:
+                      - generic [ref=e2326]: 已上市流通A股(万股)
+                    - columnheader "限售流通A股(万股)" [ref=e2327]:
+                      - generic [ref=e2328]: 限售流通A股(万股)
+                    - columnheader "股本变动原因" [ref=e2329]:
+                      - generic [ref=e2330]: 股本变动原因
+                    - columnheader "公告日期" [ref=e2331]:
+                      - generic [ref=e2332]: 公告日期
+                - rowgroup [ref=e2333]:
+                  - row "2022-02-24 18.71万 18.71万 10.22万 8.49万 网下配售股份上市 2022-02-23" [ref=e2334]:
+                    - cell "2022-02-24" [ref=e2335]
+                    - cell "18.71万" [ref=e2336]
+                    - cell "18.71万" [ref=e2337]
+                    - cell "10.22万" [ref=e2338]
+                    - cell "8.49万" [ref=e2339]
+                    - cell "网下配售股份上市" [ref=e2340]
+                    - cell "2022-02-23" [ref=e2341]
+                  - row "2021-12-31 18.71万 18.71万 9.31万 9.39万 年报披露 2022-04-25" [ref=e2342]:
+                    - cell "2021-12-31" [ref=e2343]
+                    - cell "18.71万" [ref=e2344]
+                    - cell "18.71万" [ref=e2345]
+                    - cell "9.31万" [ref=e2346]
+                    - cell "9.39万" [ref=e2347]
+                    - cell "年报披露" [ref=e2348]
+                    - cell "2022-04-25" [ref=e2349]
+                  - row "2021-08-24 18.71万 18.71万 9.31万 9.39万 非公开增发A股上市 2021-08-19" [ref=e2350]:
+                    - cell "2021-08-24" [ref=e2351]
+                    - cell "18.71万" [ref=e2352]
+                    - cell "18.71万" [ref=e2353]
+                    - cell "9.31万" [ref=e2354]
+                    - cell "9.39万" [ref=e2355]
+                    - cell "非公开增发A股上市" [ref=e2356]
+                    - cell "2021-08-19" [ref=e2357]
+              - link "点击查看更多" [ref=e2360] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gbjg
+          - generic [ref=e2361]:
+            - link "芒果超媒派现与募资对比" [ref=e2364] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/fhrz
+            - generic [ref=e2365]:
+              - list [ref=e2366]:
+                - listitem [ref=e2367]: 分红
+                - listitem [ref=e2368]: 融资
+              - generic [ref=e2369]:
+                - paragraph [ref=e2370]:
+                  - text: A股派现 11次 22.38亿
+                  - generic [ref=e2371]: A股融资 4次 186.85亿
+                - paragraph [ref=e2372]
+                - list [ref=e2376]:
+                  - listitem [ref=e2377]:
+                    - paragraph [ref=e2378]: 1.34%
+                    - paragraph [ref=e2379]: 分红率
+                  - listitem [ref=e2380]:
+                    - paragraph [ref=e2381]: 39.64%
+                    - paragraph [ref=e2382]: 股利支付率
+                  - listitem [ref=e2383]:
+                    - paragraph [ref=e2384]: 11.98%
+                    - paragraph [ref=e2385]:
+                      - generic [ref=e2386]:
+                        - text: 派现融资比
+                        - 'generic "分红率: 最近四个季度分红总额/最近一个交易日总市值*100%; 股利支付率：最近会计年度股息支付总额/归属净利润*100%; 派现融资比：上市以来累计派现总额/累计融资金额*100%; 在计算上述指标时只考虑已经实施的分红方案" [ref=e2387]'
+          - generic [ref=e2388]:
+            - generic [ref=e2390]: 芒果超媒发行与分红
+            - list [ref=e2392]:
+              - listitem [ref=e2393]:
+                - generic "2015-01-13 发行7000.00万股，发行价9.06元" [ref=e2394]: 新股： 2015-01-13 发行7000.00万股，发行价9.06元
+                - link "更多" [ref=e2395] [cursor=pointer]:
+                  - /url: /xg/xg/detail/300413.html
+              - listitem [ref=e2396]:
+                - generic "2021-08-24 增发9034.33万股，发行价49.81元" [ref=e2397]: 增发： 2021-08-24 增发9034.33万股，发行价49.81元
+                - link "更多" [ref=e2398] [cursor=pointer]:
+                  - /url: /other/gkzf.html
+              - listitem [ref=e2399]:
+                - generic "2026-04-25(预案) 10派2.60元(含税)" [ref=e2400]: 分红： 2026-04-25(预案) 10派2.60元(含税)
+                - link "更多" [ref=e2401] [cursor=pointer]:
+                  - /url: /yjfp/detail/300413.html
+        - generic [ref=e2402]:
+          - generic [ref=e2403]:
+            - generic [ref=e2405]: 公司概况
+            - generic [ref=e2406]:
+              - link "公司简介" [ref=e2407] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgk
+              - link "主要高管" [ref=e2408] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgg
+          - generic [ref=e2412]:
+            - generic [ref=e2413]:
+              - link "芒果超媒公司简介" [ref=e2415] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgk
+              - link "更多" [ref=e2417] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgk
+            - table [ref=e2418]:
+              - rowgroup [ref=e2419]:
+                - row "公司名称 芒果超媒股份有限公司 法人代表 蔡怀军" [ref=e2420]:
+                  - cell "公司名称" [ref=e2421]
+                  - cell "芒果超媒股份有限公司" [ref=e2422]:
+                    - generic "芒果超媒股份有限公司" [ref=e2424]
+                  - cell "法人代表" [ref=e2425]
+                  - cell "蔡怀军" [ref=e2426]:
+                    - generic [ref=e2427]: 蔡怀军
+                - row "注册地址 湖南省长沙市金鹰影视文化城 注册资本 18.71亿" [ref=e2428]:
+                  - cell "注册地址" [ref=e2429]
+                  - cell "湖南省长沙市金鹰影视文化城" [ref=e2430]:
+                    - generic "湖南省长沙市金鹰影视文化城" [ref=e2432]
+                  - cell "注册资本" [ref=e2433]
+                  - cell "18.71亿" [ref=e2434]:
+                    - generic [ref=e2435]: 18.71亿
+                - row "成立日期 2005-12-28 上市日期 2015-01-21" [ref=e2436]:
+                  - cell "成立日期" [ref=e2437]
+                  - cell "2005-12-28" [ref=e2438]:
+                    - generic [ref=e2439]: 2005-12-28
+                  - cell "上市日期" [ref=e2440]
+                  - cell "2015-01-21" [ref=e2441]:
+                    - generic [ref=e2442]: 2015-01-21
+                - row "主要范围 广播电视节目制作;文化娱乐经纪;演出经纪;电子产品及配件的技术咨询服务;智能技术咨询、服务;计算机硬件开发;计算机网络系统工程服务;计算机技术转让;计算机网络平台的开发及建设;计算机技术咨询;计算机技术开发、技术服务;信息网络传播视听节目业务;电子产品及配件、智能产品的销售;电子产品、智能化技术的研发;日用化学品、日用百货、文体用品、玩具、五金工具、家用电器、服装鞋帽、家具、通讯器材、首饰珠宝零售;旅游产品开发、销售,旅游信息咨询、服务;广告设计及户外广告发布、代理电视、报纸广告;活动策划、展览、培训;预包装食品、酒类销售;中药、保健食品、医疗器械、音像制品、书报刊零售;第二类增值电信业务中的信息服务业务(不含固定网电话信息服务业务和移动网信息服务);保险兼业代理;自营和代理各类商品及技术的进出口,但国家限定公司经营或禁止进出口的商品和技术除外;化肥零售;销售不再分装的包装种子;林木种子、农作物种子的销售。(依法须经批准的项目,经相关部门批准后方可开展经营活动)" [ref=e2443]:
+                  - cell "主要范围" [ref=e2444]
+                  - cell "广播电视节目制作;文化娱乐经纪;演出经纪;电子产品及配件的技术咨询服务;智能技术咨询、服务;计算机硬件开发;计算机网络系统工程服务;计算机技术转让;计算机网络平台的开发及建设;计算机技术咨询;计算机技术开发、技术服务;信息网络传播视听节目业务;电子产品及配件、智能产品的销售;电子产品、智能化技术的研发;日用化学品、日用百货、文体用品、玩具、五金工具、家用电器、服装鞋帽、家具、通讯器材、首饰珠宝零售;旅游产品开发、销售,旅游信息咨询、服务;广告设计及户外广告发布、代理电视、报纸广告;活动策划、展览、培训;预包装食品、酒类销售;中药、保健食品、医疗器械、音像制品、书报刊零售;第二类增值电信业务中的信息服务业务(不含固定网电话信息服务业务和移动网信息服务);保险兼业代理;自营和代理各类商品及技术的进出口,但国家限定公司经营或禁止进出口的商品和技术除外;化肥零售;销售不再分装的包装种子;林木种子、农作物种子的销售。(依法须经批准的项目,经相关部门批准后方可开展经营活动)" [ref=e2445]:
+                    - generic "广播电视节目制作;文化娱乐经纪;演出经纪;电子产品及配件的技术咨询服务;智能技术咨询、服务;计算机硬件开发;计算机网络系统工程服务;计算机技术转让;计算机网络平台的开发及建设;计算机技术咨询;计算机技术开发、技术服务;信息网络传播视听节目业务;电子产品及配件、智能产品的销售;电子产品、智能化技术的研发;日用化学品、日用百货、文体用品、玩具、五金工具、家用电器、服装鞋帽、家具、通讯器材、首饰珠宝零售;旅游产品开发、销售,旅游信息咨询、服务;广告设计及户外广告发布、代理电视、报纸广告;活动策划、展览、培训;预包装食品、酒类销售;中药、保健食品、医疗器械、音像制品、书报刊零售;第二类增值电信业务中的信息服务业务(不含固定网电话信息服务业务和移动网信息服务);保险兼业代理;自营和代理各类商品及技术的进出口,但国家限定公司经营或禁止进出口的商品和技术除外;化肥零售;销售不再分装的包装种子;林木种子、农作物种子的销售。(依法须经批准的项目,经相关部门批准后方可开展经营活动)" [ref=e2446]
+                - row "公司简介 芒果超媒股份有限公司是以视听互动为核心,融网络特色与电视特色于一体,实现“多屏合一”独播、跨屏、自制的新媒体视听综合传播服务平台,同时也是湖南广电旗下唯一互联网视频平台。2017年,芒果TV扭亏为盈,率先实现中国视频行业盈利4.89亿。2018年6月,快乐购(300413.SZ)重大资产重组正式获批,芒果TV作为湖南广电“双核驱动”战略主体之一,与芒果互娱、天娱传媒、芒果影视、芒果娱乐五家公司整体打包注入快乐购,正式成为国内A股首家国有控股的视频平台,同年7月,快乐购正式更名“芒果超媒”。国家一类新闻网站/信息网络传播视听节目许可证/互联网电视内容服务牌照/互联网电视集成播控牌照/IPTV省级播控平台牌照/互联网出版许可证/网络文化经营许可证/增值电信业务经营许可证/手机电视内容服务牌照/全国可供网站转载新闻的新闻单位。连续位列中国互联网企业百强,连续入选《世界媒体五百强》,行业排名前三,国内视频新媒体标杆。" [ref=e2447]:
+                  - cell "公司简介" [ref=e2448]
+                  - cell "芒果超媒股份有限公司是以视听互动为核心,融网络特色与电视特色于一体,实现“多屏合一”独播、跨屏、自制的新媒体视听综合传播服务平台,同时也是湖南广电旗下唯一互联网视频平台。2017年,芒果TV扭亏为盈,率先实现中国视频行业盈利4.89亿。2018年6月,快乐购(300413.SZ)重大资产重组正式获批,芒果TV作为湖南广电“双核驱动”战略主体之一,与芒果互娱、天娱传媒、芒果影视、芒果娱乐五家公司整体打包注入快乐购,正式成为国内A股首家国有控股的视频平台,同年7月,快乐购正式更名“芒果超媒”。国家一类新闻网站/信息网络传播视听节目许可证/互联网电视内容服务牌照/互联网电视集成播控牌照/IPTV省级播控平台牌照/互联网出版许可证/网络文化经营许可证/增值电信业务经营许可证/手机电视内容服务牌照/全国可供网站转载新闻的新闻单位。连续位列中国互联网企业百强,连续入选《世界媒体五百强》,行业排名前三,国内视频新媒体标杆。" [ref=e2449]:
+                    - generic "芒果超媒股份有限公司是以视听互动为核心,融网络特色与电视特色于一体,实现“多屏合一”独播、跨屏、自制的新媒体视听综合传播服务平台,同时也是湖南广电旗下唯一互联网视频平台。2017年,芒果TV扭亏为盈,率先实现中国视频行业盈利4.89亿。2018年6月,快乐购(300413.SZ)重大资产重组正式获批,芒果TV作为湖南广电“双核驱动”战略主体之一,与芒果互娱、天娱传媒、芒果影视、芒果娱乐五家公司整体打包注入快乐购,正式成为国内A股首家国有控股的视频平台,同年7月,快乐购正式更名“芒果超媒”。国家一类新闻网站/信息网络传播视听节目许可证/互联网电视内容服务牌照/互联网电视集成播控牌照/IPTV省级播控平台牌照/互联网出版许可证/网络文化经营许可证/增值电信业务经营许可证/手机电视内容服务牌照/全国可供网站转载新闻的新闻单位。连续位列中国互联网企业百强,连续入选《世界媒体五百强》,行业排名前三,国内视频新媒体标杆。" [ref=e2451]
+          - generic [ref=e2452]:
+            - generic [ref=e2453]:
+              - link "芒果超媒公司主要高管" [ref=e2455] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgg
+              - link "更多" [ref=e2457] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgg
+            - generic [ref=e2458]:
+              - table [ref=e2461]:
+                - rowgroup [ref=e2462]:
+                  - row "姓名 性别 最高学历 职务名称" [ref=e2463]:
+                    - columnheader "姓名" [ref=e2464]
+                    - columnheader "性别" [ref=e2465]
+                    - columnheader "最高学历" [ref=e2466]
+                    - columnheader "职务名称" [ref=e2467]
+                - rowgroup [ref=e2468]:
+                  - row "蔡怀军 男 博士 董事长,法定代表人,非独立董事" [ref=e2469]:
+                    - cell "蔡怀军" [ref=e2470]
+                    - cell "男" [ref=e2471]
+                    - cell "博士" [ref=e2472]
+                    - cell "董事长,法定代表人,非独立董事" [ref=e2473]:
+                      - generic "董事长,法定代表人,非独立董事" [ref=e2474]
+                  - row "梁德平 男 博士 总经理,非独立董事" [ref=e2475]:
+                    - cell "梁德平" [ref=e2476]
+                    - cell "男" [ref=e2477]
+                    - cell "博士" [ref=e2478]
+                    - cell "总经理,非独立董事" [ref=e2479]:
+                      - generic "总经理,非独立董事" [ref=e2480]
+                  - row "郑华平 男 硕士 副总经理" [ref=e2481]:
+                    - cell "郑华平" [ref=e2482]
+                    - cell "男" [ref=e2483]
+                    - cell "硕士" [ref=e2484]
+                    - cell "副总经理" [ref=e2485]:
+                      - generic "副总经理" [ref=e2486]
+                  - row "张志红 男 硕士 副总经理,董事会秘书,财务总监" [ref=e2487]:
+                    - cell "张志红" [ref=e2488]
+                    - cell "男" [ref=e2489]
+                    - cell "硕士" [ref=e2490]
+                    - cell "副总经理,董事会秘书,财务总监" [ref=e2491]:
+                      - generic "副总经理,董事会秘书,财务总监" [ref=e2492]
+                  - row "周海 男 硕士 副总经理" [ref=e2493]:
+                    - cell "周海" [ref=e2494]
+                    - cell "男" [ref=e2495]
+                    - cell "硕士" [ref=e2496]
+                    - cell "副总经理" [ref=e2497]:
+                      - generic "副总经理" [ref=e2498]
+                  - row "彭建 男 本科 非独立董事" [ref=e2499]:
+                    - cell "彭建" [ref=e2500]
+                    - cell "男" [ref=e2501]
+                    - cell "本科" [ref=e2502]
+                    - cell "非独立董事" [ref=e2503]:
+                      - generic "非独立董事" [ref=e2504]
+              - link "点击查看更多" [ref=e2507] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ300413&color=b#/gsgg
+    - generic [ref=e2508]:
+      - paragraph [ref=e2509]:
+        - text: 数据来源：
+        - link "东方财富Choice数据" [ref=e2510] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_dcsy_download_06_01_01_0
+      - paragraph [ref=e2511]:
+        - strong [ref=e2512]: 郑重声明：
+        - text: 东方财富网发布此信息的目的在于传播更多信息，与本站立场无关。东方财富网不保证该信息（包括但不限于文字、视频、音频、数据及图表）全部或者部分内容的准确性、真实性、完整性、有效性、及时性、原创性等。相关信息并未经过本网站证实，不对您构成任何投资建议，据此操作，风险自担。
+      - generic [ref=e2513]:
+        - generic [ref=e2514]:
+          - generic [ref=e2515]:
+            - link "东方财富" [ref=e2517] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+            - link [ref=e2518] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+              - emphasis [ref=e2519]
+            - text: 扫一扫下载APP
+          - generic [ref=e2520]:
+            - generic [ref=e2521]: 东方财富产品
+            - list [ref=e2522]:
+              - listitem [ref=e2523]:
+                - link "东方财富免费版" [ref=e2524] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+              - listitem [ref=e2525]:
+                - link "东方财富Level-2" [ref=e2526] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+              - listitem [ref=e2527]:
+                - link "东方财富策略版" [ref=e2528] [cursor=pointer]:
+                  - /url: https://www.dfcfw.com/CLB/
+              - listitem [ref=e2529]:
+                - link "妙想投研助理" [ref=e2530] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+              - listitem [ref=e2531]:
+                - link "Choice金融终端" [ref=e2532] [cursor=pointer]:
+                  - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+          - generic [ref=e2533]:
+            - generic [ref=e2534]: 证券交易
+            - list [ref=e2535]:
+              - listitem [ref=e2536]:
+                - link "东方财富证券开户" [ref=e2537] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+              - listitem [ref=e2538]:
+                - link "东方财富在线交易" [ref=e2539] [cursor=pointer]:
+                  - /url: https://jywg.18.cn/Trade/Buy
+              - listitem [ref=e2540]:
+                - link "东方财富证券交易" [ref=e2541] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+          - generic [ref=e2542]:
+            - generic [ref=e2543]: 关注东方财富
+            - list [ref=e2544]:
+              - listitem [ref=e2545]:
+                - link "东方财富网微博" [ref=e2546] [cursor=pointer]:
+                  - /url: http://weibo.com/dfcfw
+                  - emphasis [ref=e2547]
+                  - text: 东方财富网微博
+              - listitem [ref=e2548]:
+                - link "东方财富网微信" [ref=e2549] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e2550]
+                  - text: 东方财富网微信
+              - listitem [ref=e2551]:
+                - link "意见与建议" [ref=e2552] [cursor=pointer]:
+                  - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+                  - emphasis [ref=e2553]
+                  - text: 意见与建议
+          - generic [ref=e2554]:
+            - link "天天基金" [ref=e2556] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+            - link [ref=e2557] [cursor=pointer]:
+              - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+              - emphasis [ref=e2558]
+            - text: 扫一扫下载APP
+          - generic [ref=e2559]:
+            - generic [ref=e2560]: 基金交易
+            - list [ref=e2561]:
+              - listitem [ref=e2562]:
+                - link "基金开户" [ref=e2563] [cursor=pointer]:
+                  - /url: https://trade6.1234567.com.cn/reg/step1
+              - listitem [ref=e2564]:
+                - link "基金交易" [ref=e2565] [cursor=pointer]:
+                  - /url: https://trade.1234567.com.cn/login
+              - listitem [ref=e2566]:
+                - link "活期宝" [ref=e2567] [cursor=pointer]:
+                  - /url: http://huoqibao.1234567.com.cn/
+              - listitem [ref=e2568]:
+                - link "基金产品" [ref=e2569] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/trade/default.html
+              - listitem [ref=e2570]:
+                - link "稳健理财" [ref=e2571] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/gslc/
+          - generic [ref=e2572]:
+            - generic [ref=e2573]: 关注天天基金
+            - list [ref=e2574]:
+              - listitem [ref=e2575]:
+                - link "天天基金网微博" [ref=e2576] [cursor=pointer]:
+                  - /url: http://weibo.com/ttfund
+                  - emphasis [ref=e2577]
+                  - text: 天天基金网微博
+              - listitem [ref=e2578]:
+                - link "天天基金网微信" [ref=e2579] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e2580]
+                  - text: 天天基金网微信
+          - generic [ref=e2581]:
+            - link "东方财富期货" [ref=e2583] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1605
+            - link [ref=e2584] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+              - emphasis [ref=e2585]
+            - text: 扫一扫下载APP
+          - generic [ref=e2586]:
+            - generic [ref=e2587]: 期货交易
+            - list [ref=e2588]:
+              - listitem [ref=e2589]:
+                - link "期货手机开户" [ref=e2590] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1606
+              - listitem [ref=e2591]:
+                - link "期货电脑开户" [ref=e2592] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1607
+              - listitem [ref=e2593]:
+                - link "期货官方网站" [ref=e2594] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1608
+        - generic [ref=e2595]:
+          - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+          - link "jubao@eastmoney.com" [ref=e2596] [cursor=pointer]:
+            - /url: mailto:jubao@eastmoney.com
+        - generic [ref=e2597]:
+          - emphasis [ref=e2598]
+          - text: 沪ICP证:沪B2-20070217
+          - link "网站备案号:沪ICP备05006054号-11" [ref=e2599] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - link "沪公网安备 31010402000120号" [ref=e2600] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+            - emphasis [ref=e2601]
+            - text: 沪公网安备 31010402000120号
+          - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+        - generic [ref=e2602]:
+          - link "关于我们" [ref=e2603] [cursor=pointer]:
+            - /url: http://about.eastmoney.com
+          - link "可持续发展" [ref=e2604] [cursor=pointer]:
+            - /url: https://about.eastmoney.com/about/sdindex
+          - link "广告服务" [ref=e2605] [cursor=pointer]:
+            - /url: http://emhd2.eastmoney.com/market
+          - link "供应商平台" [ref=e2606] [cursor=pointer]:
+            - /url: https://srm.eastmoney.com/official-site/
+          - link "联系我们" [ref=e2607] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/contact
+          - link "诚聘英才" [ref=e2608] [cursor=pointer]:
+            - /url: https://zhaopin.eastmoney.com/
+          - link "法律声明" [ref=e2609] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/legal
+          - link "隐私保护" [ref=e2610] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/conceal
+          - link "征稿启事" [ref=e2611] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/parper
+          - link "友情链接" [ref=e2612] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/links
+        - generic [ref=e2613]:
+          - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e2614]
+          - generic "上海网警网络110" [ref=e2615]
+          - generic "网络社会征信网" [ref=e2616]
+          - link "上海违法和违规信息举报中心" [ref=e2617] [cursor=pointer]:
+            - /url: http://www.shjbzx.cn/
+          - link "中国互联网违法和不良信息举报中心" [ref=e2618] [cursor=pointer]:
+            - /url: http://www.12377.cn
+  - generic [ref=e2619]:
+    - generic:
+      - generic [ref=e2620]:
+        - link "网站首页" [ref=e2621] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e2622] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e2624] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e2626] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e2628] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e2630] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e2632] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e2634] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e2636] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e2638] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e2639]:
+        - link "登录" [ref=e2641] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//data.eastmoney.com/stockdata/300413.html
+        - link "我的菜单" [ref=e2643] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e2645] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e2647] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e2648]:
+    - list [ref=e2649]:
+      - listitem [ref=e2650]: 动态
+      - listitem [ref=e2653]: 个人
+      - listitem [ref=e2656]: 自选
+      - listitem [ref=e2659]: 消息
+      - listitem [ref=e2662]: 搜索
+    - list [ref=e2665]:
+      - listitem "设置" [ref=e2666]
+      - listitem [ref=e2668]:
+        - link "涉企 举报" [ref=e2669] [cursor=pointer]:
+          - /url: https://help.eastmoney.com/more_info.html?pagetype=9
+          - text: 涉企
+          - text: 举报
+      - listitem [ref=e2670]:
+        - link "意见 反馈" [ref=e2671] [cursor=pointer]:
+          - /url: http://corp.eastmoney.com/liuyan.html
+          - text: 意见
+          - text: 反馈
+      - listitem [ref=e2672]
+      - listitem [ref=e2674]:
+        - generic [ref=e2675]:
+          - text: 回到
+          - text: 顶部

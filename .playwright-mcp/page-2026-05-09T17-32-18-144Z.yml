@@ -1,0 +1,2620 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "东方财富网" [ref=e7] [cursor=pointer]:
+          - /url: https://www.eastmoney.com/
+          - img "东方财富网" [ref=e8]
+        - link "行情中心" [ref=e10] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+        - generic [ref=e13]:
+          - generic [ref=e14]: 概念版
+          - link "经典版" [ref=e15] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/unify/r/1.688017
+        - generic [ref=e18]:
+          - textbox "输入股票代码、名称、简拼或关键字" [ref=e19]
+          - button "Submit" [ref=e20] [cursor=pointer]
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - link "上证指数 4179.95 -0.140.00%" [ref=e25] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - generic [ref=e26]: 上证指数
+              - generic [ref=e27]: "4179.95"
+              - generic [ref=e28]:
+                - generic [ref=e29]: "-0.14"
+                - generic [ref=e30]: 0.00%
+            - link [ref=e32] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - img [ref=e33]
+          - generic [ref=e34]:
+            - link "深证成指 15563.80 -78.09-0.50%" [ref=e36] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - generic [ref=e37]: 深证成指
+              - generic [ref=e38]: "15563.80"
+              - generic [ref=e39]:
+                - generic [ref=e40]: "-78.09"
+                - generic [ref=e41]: "-0.50%"
+            - link [ref=e43] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - img [ref=e44]
+          - generic [ref=e45]:
+            - link "创业板指 3796.13 -36.93-0.96%" [ref=e47] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399006
+              - generic [ref=e48]: 创业板指
+              - generic [ref=e49]: "3796.13"
+              - generic [ref=e50]:
+                - generic [ref=e51]: "-36.93"
+                - generic [ref=e52]: "-0.96%"
+            - link [ref=e54] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399006
+              - img [ref=e55]
+          - generic [ref=e56]:
+            - link "北证50 1436.36 31.422.24%" [ref=e58] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.899050
+              - generic [ref=e59]: 北证50
+              - generic [ref=e60]: "1436.36"
+              - generic [ref=e61]:
+                - generic [ref=e62]: "31.42"
+                - generic [ref=e63]: 2.24%
+            - link [ref=e65] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.899050
+              - img [ref=e66]
+          - generic [ref=e67]:
+            - link "自动化设备 11943.68 202.171.72%" [ref=e69] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/90.BK1237
+              - generic [ref=e70]: 自动化设备
+              - generic [ref=e71]: "11943.68"
+              - generic [ref=e72]:
+                - generic [ref=e73]: "202.17"
+                - generic [ref=e74]: 1.72%
+            - link [ref=e76] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/90.BK1237
+              - img [ref=e77]
+        - generic [ref=e78]:
+          - generic "设置行情指数" [ref=e79] [cursor=pointer]
+          - generic "收起" [ref=e80] [cursor=pointer]
+      - generic [ref=e81]:
+        - link "盘口异动" [ref=e83] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/changes/
+        - generic [ref=e85]:
+          - link "14:55:34 东田微 火箭发射 17.32%" [ref=e86] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz301183.html
+            - text: 14:55:34 东田微
+            - generic [ref=e87]: 火箭发射 17.32%
+          - link "14:55:34 卧龙电驱 有大买盘 8061手" [ref=e88] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh600580.html
+            - text: 14:55:34 卧龙电驱
+            - generic [ref=e89]: 有大买盘 8061手
+          - link "14:55:34 *ST正平 打开涨停 9.40元" [ref=e90] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603843.html
+            - text: 14:55:34 *ST正平
+            - generic [ref=e91]: 打开涨停 9.40元
+          - link "14:55:37 泰金新能 大笔买入 332手" [ref=e92] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688813.html
+            - text: 14:55:37 泰金新能
+            - generic [ref=e93]: 大笔买入 332手
+          - link "14:55:58 维科精密 大笔买入 440手" [ref=e94] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz301499.html
+            - text: 14:55:58 维科精密
+            - generic [ref=e95]: 大笔买入 440手
+          - link "14:56:01 东田微 封涨停板 240.40元" [ref=e96] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz301183.html
+            - text: 14:56:01 东田微
+            - generic [ref=e97]: 封涨停板 240.40元
+          - link "14:56:35 *ST帅电 封涨停板 18.18元" [ref=e98] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh605336.html
+            - text: 14:56:35 *ST帅电
+            - generic [ref=e99]: 封涨停板 18.18元
+          - link "14:56:42 赛福天 封涨停板 9.63元" [ref=e100] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603028.html
+            - text: 14:56:42 赛福天
+            - generic [ref=e101]: 封涨停板 9.63元
+          - link "14:56:46 *ST正平 封涨停板 9.40元" [ref=e102] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603843.html
+            - text: 14:56:46 *ST正平
+            - generic [ref=e103]: 封涨停板 9.40元
+          - link "14:56:48 福晶科技 封涨停板 108.24元" [ref=e104] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz002222.html
+            - text: 14:56:48 福晶科技
+            - generic [ref=e105]: 封涨停板 108.24元
+          - link "14:55:34 东田微 火箭发射 17.32%" [ref=e106] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz301183.html
+            - text: 14:55:34 东田微
+            - generic [ref=e107]: 火箭发射 17.32%
+          - link "14:55:34 卧龙电驱 有大买盘 8061手" [ref=e108] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh600580.html
+            - text: 14:55:34 卧龙电驱
+            - generic [ref=e109]: 有大买盘 8061手
+          - link "14:55:34 *ST正平 打开涨停 9.40元" [ref=e110] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603843.html
+            - text: 14:55:34 *ST正平
+            - generic [ref=e111]: 打开涨停 9.40元
+          - link "14:55:37 泰金新能 大笔买入 332手" [ref=e112] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688813.html
+            - text: 14:55:37 泰金新能
+            - generic [ref=e113]: 大笔买入 332手
+          - link "14:55:58 维科精密 大笔买入 440手" [ref=e114] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz301499.html
+            - text: 14:55:58 维科精密
+            - generic [ref=e115]: 大笔买入 440手
+          - link "14:56:01 东田微 封涨停板 240.40元" [ref=e116] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz301183.html
+            - text: 14:56:01 东田微
+            - generic [ref=e117]: 封涨停板 240.40元
+          - link "14:56:35 *ST帅电 封涨停板 18.18元" [ref=e118] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh605336.html
+            - text: 14:56:35 *ST帅电
+            - generic [ref=e119]: 封涨停板 18.18元
+          - link "14:56:42 赛福天 封涨停板 9.63元" [ref=e120] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603028.html
+            - text: 14:56:42 赛福天
+            - generic [ref=e121]: 封涨停板 9.63元
+          - link "14:56:46 *ST正平 封涨停板 9.40元" [ref=e122] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603843.html
+            - text: 14:56:46 *ST正平
+            - generic [ref=e123]: 封涨停板 9.40元
+          - link "14:56:48 福晶科技 封涨停板 108.24元" [ref=e124] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz002222.html
+            - text: 14:56:48 福晶科技
+            - generic [ref=e125]: 封涨停板 108.24元
+      - generic [ref=e126]:
+        - link "沪深港通" [ref=e128] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/hsgt.html
+        - table [ref=e131]:
+          - rowgroup [ref=e132]:
+            - row "沪股通 收盘当日额度充足 深股通 收盘当日额度充足 港股通(沪) 收盘净买额101.26亿 港股通(深) 收盘净买额30.43亿" [ref=e133]:
+              - cell "沪股通 收盘当日额度充足" [ref=e134]:
+                - link "沪股通" [ref=e135] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sh_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e137] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "深股通 收盘当日额度充足" [ref=e138]:
+                - link "深股通" [ref=e139] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sz_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e141] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(沪) 收盘净买额101.26亿" [ref=e142]:
+                - link "港股通(沪)" [ref=e143] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sh_stocks
+                - text: 收盘
+                - link "净买额" [ref=e145] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "101.26亿" [ref=e146] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(深) 收盘净买额30.43亿" [ref=e147]:
+                - link "港股通(深)" [ref=e148] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sz_stocks
+                - text: 收盘
+                - link "净买额" [ref=e150] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "30.43亿" [ref=e151] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+      - generic [ref=e152]:
+        - link "数据中心" [ref=e154] [cursor=pointer]:
+          - /url: //data.eastmoney.com/center/
+        - generic [ref=e155]:
+          - link "资金流向" [ref=e156] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/
+          - link "主力排名" [ref=e157] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/list.html
+          - link "板块资金" [ref=e158] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bkzj/hy.html
+          - link "个股研报" [ref=e159] [cursor=pointer]:
+            - /url: //data.eastmoney.com/report/
+          - link "新股申购" [ref=e160] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/xg/default.html
+          - link "转债申购" [ref=e161] [cursor=pointer]:
+            - /url: //data.eastmoney.com/kzz/
+          - link "北交所申购" [ref=e162] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/xg/?mkt=bjs
+          - link "AH股比价" [ref=e163] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/center/gridlist.html#ah_comparison
+          - link "年报大全" [ref=e164] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bbsj/
+          - link "融资融券" [ref=e165] [cursor=pointer]:
+            - /url: //data.eastmoney.com/rzrq/
+          - link "龙虎榜" [ref=e166] [cursor=pointer]:
+            - /url: //data.eastmoney.com/stock/lhb.html
+          - link "限售解禁" [ref=e167] [cursor=pointer]:
+            - /url: //data.eastmoney.com/dxf/
+          - link "注册审批" [ref=e168] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/ipo/
+          - link "大宗交易" [ref=e169] [cursor=pointer]:
+            - /url: //data.eastmoney.com/dzjy/
+          - link "估值分析" [ref=e170] [cursor=pointer]:
+            - /url: //data.eastmoney.com/gzfx/
+    - generic [ref=e171]:
+      - link "自选股列表" [ref=e173] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e176]:
+        - generic [ref=e177]: 最近访问：
+        - link "绿的谐波" [ref=e178] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.688017
+          - generic [ref=e179]: 绿的谐波
+    - generic [ref=e180]:
+      - generic [ref=e181]:
+        - generic [ref=e182]:
+          - text: 绿的谐波688017
+          - generic "新注册科创成长层股票" [ref=e185] [cursor=pointer]: "-"
+          - link "＋加自选" [ref=e186] [cursor=pointer]:
+            - /url: ""
+        - generic [ref=e187]:
+          - link "模拟交易" [ref=e188] [cursor=pointer]:
+            - /url: "#"
+          - link "实盘交易" [ref=e189] [cursor=pointer]:
+            - /url: https://jy.xzsec.com/Trade/Buy
+      - generic [ref=e190]:
+        - generic [ref=e191]:
+          - generic [ref=e192]: "-"
+          - generic [ref=e193]: "--"
+        - table [ref=e195]:
+          - rowgroup [ref=e196]:
+            - row "今开 - 昨收 - 最高价 - 最低价 - 涨停价 - 跌停价 -" [ref=e197]:
+              - cell "今开 -" [ref=e198]:
+                - generic:
+                  - generic [ref=e199]: 今开
+                  - generic [ref=e200]: "-"
+              - cell "昨收 -" [ref=e201]:
+                - generic:
+                  - generic [ref=e202]: 昨收
+                  - generic [ref=e203]: "-"
+              - cell "最高价 -" [ref=e204]:
+                - generic:
+                  - generic [ref=e205]: 最高价
+                  - generic [ref=e206]: "-"
+              - cell "最低价 -" [ref=e207]:
+                - generic:
+                  - generic [ref=e208]: 最低价
+                  - generic [ref=e209]: "-"
+              - cell "涨停价 -" [ref=e210]:
+                - generic:
+                  - generic [ref=e211]: 涨停价
+                  - generic [ref=e212]: "-"
+              - cell "跌停价 -" [ref=e213]:
+                - generic:
+                  - generic [ref=e214]: 跌停价
+                  - generic [ref=e215]: "-"
+            - row "换手率 - 量比 - 成交量 - 成交额 - 动态市盈率 - 市净率 -" [ref=e216]:
+              - cell "换手率 -" [ref=e217]:
+                - generic:
+                  - generic [ref=e218]: 换手率
+                  - generic [ref=e219]: "-"
+              - cell "量比 -" [ref=e220]:
+                - generic:
+                  - generic [ref=e221]: 量比
+                  - generic [ref=e222]: "-"
+              - cell "成交量 -" [ref=e223]:
+                - generic:
+                  - generic [ref=e224]: 成交量
+                  - generic [ref=e225]: "-"
+              - cell "成交额 -" [ref=e226]:
+                - generic:
+                  - generic [ref=e227]: 成交额
+                  - generic [ref=e228]: "-"
+              - cell "动态市盈率 -" [ref=e229]:
+                - generic:
+                  - generic [ref=e230]: 动态市盈率
+                  - generic [ref=e231]: "-"
+              - cell "市净率 -" [ref=e232]:
+                - generic:
+                  - generic [ref=e233]: 市净率
+                  - generic [ref=e234]: "-"
+            - row "总市值 - 流通市值 - 盘后成交额 - 是否同股同权 - 是否盈利 - 设置行情数据" [ref=e235]:
+              - cell "总市值 -" [ref=e236]:
+                - generic:
+                  - generic [ref=e237]: 总市值
+                  - generic [ref=e238]: "-"
+              - cell "流通市值 -" [ref=e239]:
+                - generic:
+                  - generic [ref=e240]: 流通市值
+                  - generic [ref=e241]: "-"
+              - cell "盘后成交额 -" [ref=e242]:
+                - generic:
+                  - generic [ref=e243]: 盘后成交额
+                  - generic [ref=e244]: "-"
+              - cell "是否同股同权 -" [ref=e245]:
+                - generic:
+                  - generic [ref=e246]: 是否同股同权
+                  - generic [ref=e247]: "-"
+              - cell "是否盈利 -" [ref=e248]:
+                - generic:
+                  - generic [ref=e249]: 是否盈利
+                  - generic [ref=e250]: "-"
+              - cell "设置行情数据" [ref=e251]:
+                - generic "设置行情数据" [ref=e253] [cursor=pointer]
+        - generic [ref=e254]:
+          - list:
+            - listitem [ref=e255]:
+              - link "操盘必读" [ref=e256] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/cpbd
+            - listitem [ref=e257]:
+              - link "公司概况" [ref=e258] [cursor=pointer]:
+                - /url: "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/gsgk\t"
+            - listitem [ref=e259]:
+              - link "经营分析" [ref=e260] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/jyfx
+            - listitem [ref=e261]:
+              - link "财务分析" [ref=e262] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/cwfx
+            - listitem [ref=e263]:
+              - link "股东研究" [ref=e264] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/gdyj
+            - listitem [ref=e265]:
+              - link "核心题材" [ref=e266] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/hxtc
+            - listitem [ref=e267]:
+              - link "分红融资" [ref=e268] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/fhrz
+            - listitem [ref=e269]:
+              - link "公司大事" [ref=e270] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/gsds
+            - listitem [ref=e271]:
+              - link "查看更多>" [ref=e272] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/cpbd
+    - generic [ref=e273]:
+      - generic [ref=e275]:
+        - link "个股日历":
+          - /url: //data.eastmoney.com/stockcalendar/688017.html
+        - generic [ref=e279]:
+          - generic [ref=e280]:
+            - text: 股东大会：
+            - link "于2026-05-13召开2025年年度股东大会" [ref=e281] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gddh/list/688017.html
+          - generic [ref=e282]:
+            - text: 公告：
+            - link "2026年05月07日发布《绿的谐波:2025年年度股东会会议资料》" [ref=e283] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/688017.html
+          - generic [ref=e284]:
+            - text: 研报：
+            - link "2026年04月29日发布《2025年年报及2026年一季报点评：战略卡位具身智能，营收净利表现亮眼》研报" [ref=e285] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/688017.html
+          - generic [ref=e286]:
+            - text: 股东户数：
+            - link "2026年04月23日公布截止2026年03月31日股东户数37647户，比上期增加2207户" [ref=e287] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gdhs/detail/688017.html
+          - generic [ref=e288]:
+            - text: 研报：
+            - link "2026年04月23日发布《机器人需求回升，公司25Q4/26Q1净利润大幅增长》等3条研报" [ref=e289] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/688017.html
+          - generic [ref=e290]:
+            - text: 公告：
+            - link "2026年04月23日发布《绿的谐波:会计师事务所履职情况评估报告》等28条公告" [ref=e291] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/688017.html
+          - generic [ref=e292]:
+            - text: 预约披露日：
+            - link "2025年年报预约2026年04月23日披露" [ref=e293] [cursor=pointer]:
+              - /url: //data.eastmoney.com/bbsj/688017.html
+          - generic [ref=e294]:
+            - text: 业绩报表：
+            - link "2026年一季报归属净利润3263万元，同比增长61.17%，基本每股收益0.178元" [ref=e295] [cursor=pointer]:
+              - /url: //data.eastmoney.com/bbsj/688017.html
+          - generic [ref=e296]:
+            - text: 业绩报表：
+            - link "2025年年报归属净利润1.244亿元，同比增长121.42%，基本每股收益0.6924元" [ref=e297] [cursor=pointer]:
+              - /url: //data.eastmoney.com/bbsj/688017.html
+          - generic [ref=e298]:
+            - text: 股东户数：
+            - link "2026年04月23日公布截止2025年12月31日股东户数35440户，比上期增加3652户" [ref=e299] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gdhs/detail/688017.html
+      - iframe [ref=e304]:
+        - generic [ref=f3e2]:
+          - link [ref=f3e3] [cursor=pointer]:
+            - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=471&cg=98&c=1747&ci=1&or=3841&l=17109&bg=17110&b=19628&u=https%3A%2F%2Fmarketing.dfcfs.com%2Fviews%2Faghdhtml%2Factivity2.html
+            - img [ref=f3e4]
+          - img [ref=f3e6]
+    - generic [ref=e305]:
+      - generic [ref=e307]:
+        - generic [ref=e308]:
+          - list:
+            - listitem [ref=e309] [cursor=pointer]: 盘前
+            - listitem [ref=e310] [cursor=pointer]: 盘后
+            - listitem [ref=e311] [cursor=pointer]: 分时
+            - listitem [ref=e312] [cursor=pointer]: 5日
+            - listitem [ref=e314] [cursor=pointer]: 日K
+            - listitem [ref=e315] [cursor=pointer]: 周K
+            - listitem [ref=e316] [cursor=pointer]: 月K
+            - listitem [ref=e317] [cursor=pointer]: 5分钟
+            - listitem [ref=e318] [cursor=pointer]: 15分钟
+            - listitem [ref=e319] [cursor=pointer]: 30分钟
+            - listitem [ref=e320] [cursor=pointer]: 60分钟
+          - link "全屏" [ref=e322] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e358]:
+          - generic [ref=e360]: 指标
+          - list [ref=e362]:
+            - listitem [ref=e363] [cursor=pointer]: 关闭
+            - listitem [ref=e364] [cursor=pointer]: RSI
+            - listitem [ref=e365] [cursor=pointer]: KDJ
+            - listitem [ref=e366] [cursor=pointer]: MACD
+            - listitem [ref=e367] [cursor=pointer]: WR
+            - listitem [ref=e368] [cursor=pointer]: DMI
+            - listitem [ref=e369] [cursor=pointer]: BIAS
+            - listitem [ref=e370] [cursor=pointer]: OBV
+            - listitem [ref=e371] [cursor=pointer]: CCI
+            - listitem [ref=e372] [cursor=pointer]: ROC
+      - generic [ref=e374]:
+        - generic [ref=e375]:
+          - generic [ref=e376]:
+            - generic [ref=e377]:
+              - text: 委比：
+              - emphasis [ref=e378]: "-"
+            - generic [ref=e379]:
+              - text: 委差：
+              - emphasis [ref=e380]: "-"
+          - table [ref=e382]:
+            - rowgroup [ref=e383]:
+              - row "涨停 - 闪电买入" [ref=e384]:
+                - cell "涨停" [ref=e385]
+                - cell "-" [ref=e386]
+                - cell "闪电买入" [ref=e387]:
+                  - generic [ref=e388] [cursor=pointer]: 闪电买入
+              - row "卖五 - - -" [ref=e389]:
+                - cell "卖五" [ref=e390]
+                - cell "-" [ref=e391]
+                - cell [ref=e392]
+                - cell "-" [ref=e393]
+                - cell "-" [ref=e394]
+              - row "卖四 - - -" [ref=e395]:
+                - cell "卖四" [ref=e396]
+                - cell "-" [ref=e397]
+                - cell [ref=e398]
+                - cell "-" [ref=e399]
+                - cell "-" [ref=e400]
+              - row "卖三 - - -" [ref=e401]:
+                - cell "卖三" [ref=e402]
+                - cell "-" [ref=e403]
+                - cell [ref=e404]
+                - cell "-" [ref=e405]
+                - cell "-" [ref=e406]
+              - row "卖二 - - -" [ref=e407]:
+                - cell "卖二" [ref=e408]
+                - cell "-" [ref=e409]
+                - cell [ref=e410]
+                - cell "-" [ref=e411]
+                - cell "-" [ref=e412]
+              - row "卖一 - - -" [ref=e413]:
+                - cell "卖一" [ref=e414]
+                - cell "-" [ref=e415]
+                - cell [ref=e416]
+                - cell "-" [ref=e417]
+                - cell "-" [ref=e418]
+              - row "买一 - - -" [ref=e419]:
+                - cell "买一" [ref=e420]
+                - cell "-" [ref=e421]
+                - cell [ref=e422]
+                - cell "-" [ref=e423]
+                - cell "-" [ref=e424]
+              - row "买二 - - -" [ref=e425]:
+                - cell "买二" [ref=e426]
+                - cell "-" [ref=e427]
+                - cell [ref=e428]
+                - cell "-" [ref=e429]
+                - cell "-" [ref=e430]
+              - row "买三 - - -" [ref=e431]:
+                - cell "买三" [ref=e432]
+                - cell "-" [ref=e433]
+                - cell [ref=e434]
+                - cell "-" [ref=e435]
+                - cell "-" [ref=e436]
+              - row "买四 - - -" [ref=e437]:
+                - cell "买四" [ref=e438]
+                - cell "-" [ref=e439]
+                - cell [ref=e440]
+                - cell "-" [ref=e441]
+                - cell "-" [ref=e442]
+              - row "买五 - - -" [ref=e443]:
+                - cell "买五" [ref=e444]
+                - cell "-" [ref=e445]
+                - cell [ref=e446]
+                - cell "-" [ref=e447]
+                - cell "-" [ref=e448]
+              - row "跌停 - 闪电卖出" [ref=e449]:
+                - cell "跌停" [ref=e450]
+                - cell "-" [ref=e451]
+                - cell "闪电卖出" [ref=e452]:
+                  - generic [ref=e453] [cursor=pointer]: 闪电卖出
+        - table [ref=e455]:
+          - rowgroup [ref=e456]:
+            - row "总手： - 金额： -" [ref=e457]:
+              - cell "总手：" [ref=e458]
+              - cell "-" [ref=e459]
+              - cell "金额：" [ref=e460]
+              - cell "-" [ref=e461]
+            - row "换手： - 量比： -" [ref=e462]:
+              - cell "换手：" [ref=e463]
+              - cell "-" [ref=e464]
+              - cell "量比：" [ref=e465]
+              - cell "-" [ref=e466]
+            - row "外盘： - 内盘： -" [ref=e467]:
+              - cell "外盘：" [ref=e468]
+              - cell "-" [ref=e469]
+              - cell "内盘：" [ref=e470]
+              - cell "-" [ref=e471]
+        - generic [ref=e472]:
+          - table [ref=e473]:
+            - rowgroup [ref=e474]:
+              - row "大于20万内盘 大于20万外盘" [ref=e475]:
+                - cell "大于20万内盘 大于20万外盘" [ref=e476]:
+                  - text: 大于20万内盘
+                  - text: 大于20万外盘
+            - rowgroup [ref=e479]:
+              - row "15:25:01 262.99 8" [ref=e480]:
+                - cell "15:25:01" [ref=e481]
+                - cell "262.99" [ref=e482]:
+                  - generic [ref=e483]: "262.99"
+                - cell "8" [ref=e484]:
+                  - generic [ref=e485]: "8"
+              - row "15:22:54 262.99 2" [ref=e486]:
+                - cell "15:22:54" [ref=e487]
+                - cell "262.99" [ref=e488]:
+                  - generic [ref=e489]: "262.99"
+                - cell "2" [ref=e490]:
+                  - generic [ref=e491]: "2"
+              - row "15:16:19 262.99 2" [ref=e492]:
+                - cell "15:16:19" [ref=e493]
+                - cell "262.99" [ref=e494]:
+                  - generic [ref=e495]: "262.99"
+                - cell "2" [ref=e496]:
+                  - generic [ref=e497]: "2"
+              - row "15:14:11 262.99 2" [ref=e498]:
+                - cell "15:14:11" [ref=e499]
+                - cell "262.99" [ref=e500]:
+                  - generic [ref=e501]: "262.99"
+                - cell "2" [ref=e502]:
+                  - generic [ref=e503]: "2"
+              - row "15:00:03 262.99 1239" [ref=e504]:
+                - cell "15:00:03" [ref=e505]
+                - cell "262.99" [ref=e506]:
+                  - generic [ref=e507]: "262.99"
+                - cell "1239" [ref=e510]:
+                  - generic [ref=e511]: "1239"
+              - row "14:57:00 262.30 37" [ref=e512]:
+                - cell "14:57:00" [ref=e513]
+                - cell "262.30" [ref=e514]:
+                  - generic [ref=e515]: "262.30"
+                - cell "37" [ref=e518]:
+                  - generic [ref=e519]: "37"
+          - link "点击查看更多分时成交" [ref=e521] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/f1.html?newcode=1.688017
+        - generic [ref=e522]:
+          - generic [ref=e523]: 风险警示：
+          - generic [ref=e524]: 科创板投资风险包括但不限于盈利情况、业绩下滑、股权质押、重大技术风险、控股股东资信恶化、重大诉讼、交易强制退市的指标、财务指标强制退市等情况，请广大投资者谨慎投资。
+    - iframe [ref=e526]:
+      - list [ref=f4e5]:
+        - listitem [ref=f4e6]:
+          - link [ref=f4e7] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f4e8]
+        - listitem [ref=f4e9]:
+          - link [ref=f4e10] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f4e11]
+        - listitem [ref=f4e12]:
+          - link [ref=f4e13] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f4e14]
+    - generic [ref=e527]:
+      - generic [ref=e528]:
+        - generic [ref=e530]:
+          - generic [ref=e531]:
+            - text: 资讯
+            - link "更多>" [ref=e532] [cursor=pointer]:
+              - /url: //so.eastmoney.com/news/s?keyword=%E7%BB%BF%E7%9A%84%E8%B0%90%E6%B3%A2
+          - list [ref=e534]:
+            - listitem [ref=e535]:
+              - link "个股资讯" [ref=e536] [cursor=pointer]:
+                - /url: //so.eastmoney.com/news/s?keyword=%E7%BB%BF%E7%9A%84%E8%B0%90%E6%B3%A2
+            - listitem [ref=e537]:
+              - link "行业资讯" [ref=e538] [cursor=pointer]:
+                - /url: //stock.eastmoney.com/hangye/hy1237.html
+          - list [ref=e541]:
+            - listitem [ref=e542]:
+              - link "机构：阶段调整无碍震荡上行！这一板块，6只概念股逆势涨停！" [ref=e543] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605083731362215.html
+              - generic [ref=e544]: 05-08
+            - listitem [ref=e545]:
+              - link "A股震荡整理，沪指半日下跌0.43%" [ref=e546] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605083731315761.html
+              - generic [ref=e547]: 05-08
+            - listitem [ref=e548]:
+              - link "7.5万亿“终极蓝海”！中国机器人赛道或复刻“电车奇迹”(附股)" [ref=e549] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605083731309262.html
+              - generic [ref=e550]: 05-08
+            - listitem [ref=e551]:
+              - link "人形机器人概念拉升，恒锋工具20%涨停，绿的谐波创新高" [ref=e552] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605083731287742.html
+              - generic [ref=e553]: 05-08
+            - listitem [ref=e554]:
+              - link "绿的谐波盘中一度涨超15%，股价最高达到266.05元/股，创下历史新高" [ref=e555] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605083731245075.html
+              - generic [ref=e556]: 05-08
+        - generic [ref=e558]:
+          - generic [ref=e559]:
+            - list [ref=e560]:
+              - listitem [ref=e561]: 公告
+              - listitem [ref=e562]: 研报
+            - link "更多>" [ref=e563] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/688017.html
+          - list [ref=e566]:
+            - listitem [ref=e567]:
+              - link "绿的谐波:2025年年度股东会会议资料" [ref=e568] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/688017/AN202605061821991386.html
+              - generic [ref=e569]: 05-07
+            - listitem [ref=e570]:
+              - link "绿的谐波:会计师事务所履职情况评估报告" [ref=e571] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/688017/AN202604221821457820.html
+              - generic [ref=e572]: 04-23
+            - listitem [ref=e573]:
+              - link "绿的谐波:审计委员会履职情况报告" [ref=e574] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/688017/AN202604221821457808.html
+              - generic [ref=e575]: 04-23
+            - listitem [ref=e576]:
+              - link "绿的谐波:2025年度内部审计报告" [ref=e577] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/688017/AN202604221821456273.html
+              - generic [ref=e578]: 04-23
+            - listitem [ref=e579]:
+              - link "绿的谐波:董事会对独立董事独立性自查情况的专项报告" [ref=e580] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/688017/AN202604221821456277.html
+              - generic [ref=e581]: 04-23
+            - listitem [ref=e582]:
+              - link "绿的谐波:关于召开2025年年度股东会的通知" [ref=e583] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/688017/AN202604221821456258.html
+              - generic [ref=e584]: 04-23
+        - generic [ref=e586]:
+          - generic [ref=e587]:
+            - generic [ref=e588]:
+              - link [ref=e589] [cursor=pointer]:
+                - /url: //i.eastmoney.com/
+                - img [ref=e590]
+              - generic [ref=e592]:
+                - generic [ref=e593] [cursor=pointer]: 登录
+                - link "注册" [ref=e594] [cursor=pointer]:
+                  - /url: https://passport2.eastmoney.com/pub/reg
+            - generic [ref=e595]:
+              - generic [ref=e596]:
+                - textbox "请输入标题" [ref=e597]
+                - generic [ref=e598]: 0/40
+              - link "去创作中心看看" [ref=e601] [cursor=pointer]:
+                - /url: //mycaifuhao.eastmoney.com/public/article/publish
+              - textbox [ref=e602]
+              - generic [ref=e603]:
+                - generic [ref=e604]:
+                  - link "长文" [ref=e606] [cursor=pointer]:
+                    - /url: //mycaifuhao.eastmoney.com/public/article/publish
+                    - emphasis [ref=e607]
+                    - text: 长文
+                  - generic [ref=e609] [cursor=pointer]:
+                    - emphasis [ref=e610]
+                    - text: 草稿箱
+                - generic [ref=e611]:
+                  - generic [ref=e612] [cursor=pointer]:
+                    - text: 谁可评论：所有人
+                    - emphasis [ref=e613]
+                  - generic [ref=e614] [cursor=pointer]: 发布
+          - list
+        - generic [ref=e615]:
+          - generic [ref=e616]:
+            - list [ref=e618]:
+              - listitem [ref=e619] [cursor=pointer]: 全部
+              - listitem [ref=e620] [cursor=pointer]: 热门
+              - listitem [ref=e621] [cursor=pointer]:
+                - link "问董秘" [ref=e622]:
+                  - /url: //guba.eastmoney.com/qa/qa_search.aspx?company=688017&qatype=1
+              - listitem [ref=e623] [cursor=pointer]: 视频
+            - generic [ref=e624]:
+              - list [ref=e625]:
+                - listitem [ref=e626] [cursor=pointer]: 最新评论
+                - listitem [ref=e627] [cursor=pointer]: 最新发帖
+              - textbox "搜索该股票相关信息" [ref=e629]
+            - list [ref=e630]:
+              - listitem [ref=e631]:
+                - generic [ref=e632]:
+                  - list [ref=e633]:
+                    - listitem [ref=e634]:
+                      - link "avator" [ref=e636] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4279057307990722
+                        - img "avator" [ref=e637]
+                      - generic [ref=e638]:
+                        - link "仁财齐进" [ref=e640] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4279057307990722
+                        - generic [ref=e641]: 更新于 05-10 00:58
+                        - link "两台Figure AI人形机器人大秀新技能：不到两分钟铺好一张床" [ref=e643] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260510005815254666420
+                        - link "$兆威机电(SZ003021)$$绿的谐波(SH688017)$$长盈精密(SZ300115)$ （来源：IT之家） IT之家5月9日消息，当地时间5月8日，FigureAI公布了一段视频：两台人形机器人走进一间极简风格卧室，开始协作整理房间。一台机器人挂起外套，另一台合上笔记本电脑并挂好耳机。随后，两台机器人分别来到床的两侧，调整枕头，把被子拉平铺好。两台机器人通过点头配合，协同完成抬被子、铺放..." [ref=e645] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260510005815254666420
+                          - generic [ref=e646]:
+                            - link "$兆威机电(SZ003021)$" [ref=e647]:
+                              - /url: //quote.eastmoney.com/unify/r/0.003021
+                              - emphasis [ref=e648]: $兆威机电(SZ003021)$
+                            - link "$绿的谐波(SH688017)$" [ref=e649]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e650]: $绿的谐波(SH688017)$
+                            - link "$长盈精密(SZ300115)$" [ref=e651]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300115
+                              - emphasis [ref=e652]: $长盈精密(SZ300115)$
+                            - text: （来源：IT之家） IT之家5月9日消息，当地时间5月8日，FigureAI公布了一段视频：两台人形机器人走进一间极简风格卧室，开始协作整理房间。一台机器人挂起外套，另一台合上笔记本电脑并挂好耳机。随后，两台机器人分别来到床的两侧，调整枕头，把被子拉平铺好。两台机器人通过点头配合，协同完成抬被子、铺放...
+                        - list [ref=e653]:
+                          - link "正文图片" [ref=e654] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260510/size500/7AE3F8279A2FFFA6C5A2701BE22C739D_w660h392.jpg
+                            - img "正文图片" [ref=e655]
+                          - link "正文图片" [ref=e656] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260510/size500/36574E11A010A2C46B4EEEF4C736E095_w660h395.jpg
+                            - img "正文图片" [ref=e657]
+                          - link "正文图片" [ref=e658] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260510/size500/A3CA26B1DEEBA5CEF4144D769D0B7802_w660h385.jpg
+                            - img "正文图片" [ref=e659]
+                        - list [ref=e660]:
+                          - listitem [ref=e661] [cursor=pointer]:
+                            - link "62" [ref=e662]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260510005815254666420
+                              - emphasis [ref=e663]
+                              - text: "62"
+                          - listitem [ref=e665] [cursor=pointer]:
+                            - emphasis [ref=e666]
+                            - text: 评论
+                          - listitem [ref=e668] [cursor=pointer]:
+                            - emphasis [ref=e669]
+                            - text: 点赞
+                          - listitem [ref=e671] [cursor=pointer]:
+                            - emphasis [ref=e672]
+                            - text: 分享
+                          - listitem [ref=e674] [cursor=pointer]:
+                            - emphasis [ref=e675]
+                            - text: 收藏
+                    - listitem [ref=e676]:
+                      - link "avator" [ref=e678] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4636027777140144
+                        - img "avator" [ref=e679]
+                      - generic [ref=e680]:
+                        - link "股友57095Ye755" [ref=e682] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4636027777140144
+                        - generic [ref=e683]: 更新于 05-10 00:14
+                        - link "我赚钱了见好就收周一开盘我就清仓" [ref=e685] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704978158.html
+                        - link "出来得资金我去买进山东路桥去了。" [ref=e687] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704978158.html
+                        - list [ref=e688]:
+                          - listitem [ref=e689] [cursor=pointer]:
+                            - link "48" [ref=e690]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704978158.html
+                              - emphasis [ref=e691]
+                              - text: "48"
+                          - listitem [ref=e693] [cursor=pointer]:
+                            - emphasis [ref=e694]
+                            - text: 评论
+                          - listitem [ref=e696] [cursor=pointer]:
+                            - emphasis [ref=e697]
+                            - text: "2"
+                          - listitem [ref=e699] [cursor=pointer]:
+                            - emphasis [ref=e700]
+                            - text: 分享
+                          - listitem [ref=e702] [cursor=pointer]:
+                            - emphasis [ref=e703]
+                            - text: 收藏
+                    - listitem [ref=e704]:
+                      - link "avator" [ref=e706] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1171077387345134
+                        - img "avator" [ref=e707]
+                      - generic [ref=e708]:
+                        - link "太极解码局" [ref=e710] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1171077387345134
+                        - generic [ref=e711]: 更新于 05-10 00:00
+                        - link "机器关节在开派对？绿的谐波靠\"具身智能\"一年狂赚121%，这哪是卖零件，分明是印钞票！" [ref=e713] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260510000034631791920
+                        - link "\"造个机器人膝盖，怎么比炒比特币还暴利？\"2025年财报一出，绿的谐波直接炸场：净利润1.24亿，同比暴增121%！一季度续飙61%！当你还在琢磨机器人是不是在跳广场舞时，人家靠\"具身智能\"把冷门赛道玩成了印钞流水线。 一、关节里的印钞术：减速器销量狂飙72% 全年卖出42.52万台谐波减速器——这玩意儿是机器人的\"黄金膝盖\"，没它机器人走路都像卡顿的PPT。营收占比83%，毛利率还稳在36.77..." [ref=e715] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260510000034631791920
+                        - list [ref=e716]:
+                          - link "正文图片" [ref=e717] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/iimage/20260509/size500/5756E85684735690337DD41F466BD11B_w979h521.png
+                            - img "正文图片" [ref=e718]
+                          - link "正文图片" [ref=e719] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/iimage/20260509/size500/E0BB3F7B7EAD9F6BAD6EA94031BCD103_w915h551.png
+                            - img "正文图片" [ref=e720]
+                        - list [ref=e721]:
+                          - listitem [ref=e722] [cursor=pointer]:
+                            - link "117" [ref=e723]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260510000034631791920
+                              - emphasis [ref=e724]
+                              - text: "117"
+                          - listitem [ref=e726] [cursor=pointer]:
+                            - emphasis [ref=e727]
+                            - text: 评论
+                          - listitem [ref=e729] [cursor=pointer]:
+                            - emphasis [ref=e730]
+                            - text: 点赞
+                          - listitem [ref=e732] [cursor=pointer]:
+                            - emphasis [ref=e733]
+                            - text: 分享
+                          - listitem [ref=e735] [cursor=pointer]:
+                            - emphasis [ref=e736]
+                            - text: 收藏
+                    - listitem [ref=e737]:
+                      - link "avator" [ref=e739] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8121496813786346
+                        - img "avator" [ref=e740]
+                      - generic [ref=e741]:
+                        - link "清新淡688" [ref=e743] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8121496813786346
+                        - generic [ref=e744]: 更新于 05-09 23:49
+                        - link "三部门联合印发《智能体规范应用与创新发展实施意见》直接利好机器人板块！" [ref=e746] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,603667,1704947739.html
+                        - link "$绿的谐波(SH688017)$$雷赛智能(SZ002979)$$拓普集团(SH601689)$" [ref=e748] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,603667,1704947739.html
+                          - generic [ref=e749]:
+                            - link "$绿的谐波(SH688017)$" [ref=e750]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e751]: $绿的谐波(SH688017)$
+                            - link "$雷赛智能(SZ002979)$" [ref=e752]:
+                              - /url: //quote.eastmoney.com/unify/r/0.002979
+                              - emphasis [ref=e753]: $雷赛智能(SZ002979)$
+                            - link "$拓普集团(SH601689)$" [ref=e754]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601689
+                              - emphasis [ref=e755]: $拓普集团(SH601689)$
+                        - list [ref=e756]:
+                          - link "正文图片" [ref=e757] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260508/size500/8445D8FC82C7D22B53B3994FD73DEB6D_w780h1731.jpg
+                            - img "正文图片" [ref=e758]
+                          - link "正文图片" [ref=e759] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260508/size500/2D166BADA75EFBE4427B5C13723EAF8A_w1068h1659.jpg
+                            - img "正文图片" [ref=e760]
+                          - link "正文图片" [ref=e761] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260508/size500/77D18718ABF9CCA23826643A949468F5_w1059h1354.jpg
+                            - img "正文图片" [ref=e762]
+                        - list [ref=e763]:
+                          - listitem [ref=e764] [cursor=pointer]:
+                            - link "1547" [ref=e765]:
+                              - /url: https://guba.eastmoney.com/news,603667,1704947739.html
+                              - emphasis [ref=e766]
+                              - text: "1547"
+                          - listitem [ref=e768] [cursor=pointer]:
+                            - emphasis [ref=e769]
+                            - text: "7"
+                          - listitem [ref=e771] [cursor=pointer]:
+                            - emphasis [ref=e772]
+                            - text: "7"
+                          - listitem [ref=e774] [cursor=pointer]:
+                            - emphasis [ref=e775]
+                            - text: "4"
+                          - listitem [ref=e777] [cursor=pointer]:
+                            - emphasis [ref=e778]
+                            - text: 收藏
+                    - listitem [ref=e779]:
+                      - link "avator" [ref=e781] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2817306250364912
+                        - img "avator" [ref=e782]
+                      - generic [ref=e783]:
+                        - link "一生要强的风傲天" [ref=e785] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2817306250364912
+                        - generic [ref=e786]: 更新于 05-09 23:46
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1705033777.html
+                        - link "$绿的谐波(SH688017)$埋伏一个月，终于等到大阳。" [ref=e788] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1705033777.html
+                          - generic [ref=e789]:
+                            - link "$绿的谐波(SH688017)$" [ref=e790]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e791]: $绿的谐波(SH688017)$
+                            - text: 埋伏一个月，终于等到大阳。
+                        - list [ref=e792]:
+                          - listitem [ref=e793] [cursor=pointer]:
+                            - link "173" [ref=e794]:
+                              - /url: https://guba.eastmoney.com/news,688017,1705033777.html
+                              - emphasis [ref=e795]
+                              - text: "173"
+                          - listitem [ref=e797] [cursor=pointer]:
+                            - emphasis [ref=e798]
+                            - text: "10"
+                          - listitem [ref=e800] [cursor=pointer]:
+                            - emphasis [ref=e801]
+                            - text: "4"
+                          - listitem [ref=e803] [cursor=pointer]:
+                            - emphasis [ref=e804]
+                            - text: 分享
+                          - listitem [ref=e806] [cursor=pointer]:
+                            - emphasis [ref=e807]
+                            - text: 收藏
+                    - listitem [ref=e808]:
+                      - link "avator" [ref=e810] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,688017.html
+                        - img "avator" [ref=e811]
+                      - generic [ref=e812]:
+                        - link "绿的谐波资讯" [ref=e814] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,688017.html
+                        - generic [ref=e815]: 更新于 05-09 22:30
+                        - link "资讯 7.5万亿“终极蓝海”！中国机器人赛道或复刻“电车奇迹”(附股)" [ref=e817] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704610708.html
+                          - generic [ref=e818]: 资讯
+                          - text: 7.5万亿“终极蓝海”！中国机器人赛道或复刻“电车奇迹”(附股)
+                        - link "【7.5万亿“终极蓝海”！中国机器人赛道或复刻“电车奇迹”(附股)】摩根士丹利预测：到2036年，全球人形机器人采用量将达到2440万台。到2040年，采用量将激增至1.379亿台。到2050年，全球人形机器人保有量将达到10亿台（1 billion），假设6年的更换周期，全球人形机器人市场年收入将达到惊人的7.5万亿美元。" [ref=e820] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704610708.html
+                        - list [ref=e821]:
+                          - listitem [ref=e822] [cursor=pointer]:
+                            - link "26.0万" [ref=e823]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704610708.html
+                              - emphasis [ref=e824]
+                              - text: 26.0万
+                          - listitem [ref=e826] [cursor=pointer]:
+                            - emphasis [ref=e827]
+                            - text: "522"
+                          - listitem [ref=e829] [cursor=pointer]:
+                            - emphasis [ref=e830]
+                            - text: "555"
+                          - listitem [ref=e832] [cursor=pointer]:
+                            - emphasis [ref=e833]
+                            - text: "1952"
+                          - listitem [ref=e835] [cursor=pointer]:
+                            - emphasis [ref=e836]
+                            - text: 收藏
+                    - listitem [ref=e837]:
+                      - link "avator" [ref=e839] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8998113760014946
+                        - img "avator" [ref=e840]
+                      - generic [ref=e841]:
+                        - link "新派诗人" [ref=e843] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8998113760014946
+                        - generic [ref=e844]: 更新于 05-09 22:23
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1705063239.html
+                        - link "周五卖了，买入601696，周一来看是不是操作错误。" [ref=e846] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1705063239.html
+                        - list [ref=e847]:
+                          - listitem [ref=e848] [cursor=pointer]:
+                            - link "32" [ref=e849]:
+                              - /url: https://guba.eastmoney.com/news,688017,1705063239.html
+                              - emphasis [ref=e850]
+                              - text: "32"
+                          - listitem [ref=e852] [cursor=pointer]:
+                            - emphasis [ref=e853]
+                            - text: 评论
+                          - listitem [ref=e855] [cursor=pointer]:
+                            - emphasis [ref=e856]
+                            - text: 点赞
+                          - listitem [ref=e858] [cursor=pointer]:
+                            - emphasis [ref=e859]
+                            - text: 分享
+                          - listitem [ref=e861] [cursor=pointer]:
+                            - emphasis [ref=e862]
+                            - text: 收藏
+                    - listitem [ref=e863]:
+                      - link "avator" [ref=e865] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5682346014509036
+                        - img "avator" [ref=e866]
+                      - generic [ref=e867]:
+                        - link "红v河" [ref=e869] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5682346014509036
+                        - generic [ref=e870]: 更新于 05-09 22:05
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1702708415.html
+                        - link "怎么样，我说这是好股吧！快创新高了，具身智能除了三瑞智能就是绿的谐波了。" [ref=e872] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1702708415.html
+                        - list [ref=e873]:
+                          - listitem [ref=e874] [cursor=pointer]:
+                            - link "96" [ref=e875]:
+                              - /url: https://guba.eastmoney.com/news,688017,1702708415.html
+                              - emphasis [ref=e876]
+                              - text: "96"
+                          - listitem [ref=e878] [cursor=pointer]:
+                            - emphasis [ref=e879]
+                            - text: "1"
+                          - listitem [ref=e881] [cursor=pointer]:
+                            - emphasis [ref=e882]
+                            - text: 点赞
+                          - listitem [ref=e884] [cursor=pointer]:
+                            - emphasis [ref=e885]
+                            - text: 分享
+                          - listitem [ref=e887] [cursor=pointer]:
+                            - emphasis [ref=e888]
+                            - text: 收藏
+                    - listitem [ref=e889]:
+                      - link "avator" [ref=e891] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6397013706668916
+                        - img "avator" [ref=e892]
+                      - generic [ref=e893]:
+                        - link "花老虎_包工头" [ref=e895] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6397013706668916
+                        - generic [ref=e896]: 更新于 05-09 21:59
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,002050,1702470917.html
+                        - link "$三花智控(SZ002050)$$拓普集团(SH601689)$$绿的谐波(SH688017)$好文分享。" [ref=e898] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,002050,1702470917.html
+                          - generic [ref=e899]:
+                            - link "$三花智控(SZ002050)$" [ref=e900]:
+                              - /url: //quote.eastmoney.com/unify/r/0.002050
+                              - emphasis [ref=e901]: $三花智控(SZ002050)$
+                            - link "$拓普集团(SH601689)$" [ref=e902]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601689
+                              - emphasis [ref=e903]: $拓普集团(SH601689)$
+                            - link "$绿的谐波(SH688017)$" [ref=e904]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e905]: $绿的谐波(SH688017)$
+                            - text: 好文分享。
+                        - list [ref=e906]:
+                          - link "正文图片" [ref=e907] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260430/size500/D014B36D24FDE91CF8B4A4D5129048C9_w768h1669.jpg
+                            - img "正文图片" [ref=e908]
+                        - list [ref=e909]:
+                          - listitem [ref=e910] [cursor=pointer]:
+                            - link "5012" [ref=e911]:
+                              - /url: https://guba.eastmoney.com/news,002050,1702470917.html
+                              - emphasis [ref=e912]
+                              - text: "5012"
+                          - listitem [ref=e914] [cursor=pointer]:
+                            - emphasis [ref=e915]
+                            - text: "13"
+                          - listitem [ref=e917] [cursor=pointer]:
+                            - emphasis [ref=e918]
+                            - text: "4"
+                          - listitem [ref=e920] [cursor=pointer]:
+                            - emphasis [ref=e921]
+                            - text: "6"
+                          - listitem [ref=e923] [cursor=pointer]:
+                            - emphasis [ref=e924]
+                            - text: 收藏
+                    - listitem [ref=e925]:
+                      - link "avator" [ref=e927] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5682346014509036
+                        - img "avator" [ref=e928]
+                      - generic [ref=e929]:
+                        - link "红v河" [ref=e931] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5682346014509036
+                        - generic [ref=e932]: 更新于 05-09 21:42
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1697978884.html
+                        - link "$绿的谐波(SH688017)$全球人形机器人出货量排名第一" [ref=e934] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1697978884.html
+                          - generic [ref=e935]:
+                            - link "$绿的谐波(SH688017)$" [ref=e936]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e937]: $绿的谐波(SH688017)$
+                            - text: 全球人形机器人出货量排名第一
+                        - list [ref=e938]:
+                          - link "正文图片" [ref=e939] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260423/size500/5C541C2B591A473A4ED0F38A165DB759_w1080h2244.jpg
+                            - img "正文图片" [ref=e940]
+                          - link "正文图片" [ref=e941] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260423/size500/BACF0964B0D0A46BD4AC26D6A47BCB63_w1080h2244.jpg
+                            - img "正文图片" [ref=e942]
+                        - list [ref=e943]:
+                          - listitem [ref=e944] [cursor=pointer]:
+                            - link "550" [ref=e945]:
+                              - /url: https://guba.eastmoney.com/news,688017,1697978884.html
+                              - emphasis [ref=e946]
+                              - text: "550"
+                          - listitem [ref=e948] [cursor=pointer]:
+                            - emphasis [ref=e949]
+                            - text: "8"
+                          - listitem [ref=e951] [cursor=pointer]:
+                            - emphasis [ref=e952]
+                            - text: 点赞
+                          - listitem [ref=e954] [cursor=pointer]:
+                            - emphasis [ref=e955]
+                            - text: 分享
+                          - listitem [ref=e957] [cursor=pointer]:
+                            - emphasis [ref=e958]
+                            - text: 收藏
+                    - listitem [ref=e959]:
+                      - link "avator" [ref=e961] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2520077781377100
+                        - img "avator" [ref=e962]
+                      - generic [ref=e963]:
+                        - link "瑞气的封琦" [ref=e965] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2520077781377100
+                        - generic [ref=e966]: 更新于 05-09 21:23
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1705058353.html
+                        - link "$绿的谐波(SH688017)$绿的谐波止盈止损建议现价262.99元以上为技术位建议，不构成投资建议。高估值波动大，务必严控仓位" [ref=e968] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1705058353.html
+                          - generic [ref=e969]:
+                            - link "$绿的谐波(SH688017)$" [ref=e970]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e971]: $绿的谐波(SH688017)$
+                            - text: 绿的谐波止盈止损建议现价262.99元以上为技术位建议，不构成投资建议。高估值波动大，务必严控仓位
+                        - list [ref=e972]:
+                          - link "正文图片" [ref=e973] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/6F4E266CD4C52CDFC9BFC6C250DCC9AF_w1080h581.jpg
+                            - img "正文图片" [ref=e974]
+                        - list [ref=e975]:
+                          - listitem [ref=e976] [cursor=pointer]:
+                            - link "142" [ref=e977]:
+                              - /url: https://guba.eastmoney.com/news,688017,1705058353.html
+                              - emphasis [ref=e978]
+                              - text: "142"
+                          - listitem [ref=e980] [cursor=pointer]:
+                            - emphasis [ref=e981]
+                            - text: 评论
+                          - listitem [ref=e983] [cursor=pointer]:
+                            - emphasis [ref=e984]
+                            - text: "1"
+                          - listitem [ref=e986] [cursor=pointer]:
+                            - emphasis [ref=e987]
+                            - text: 分享
+                          - listitem [ref=e989] [cursor=pointer]:
+                            - emphasis [ref=e990]
+                            - text: 收藏
+                    - listitem [ref=e991]:
+                      - link "avator" [ref=e993] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2799013312531018
+                        - img "avator" [ref=e994]
+                      - generic [ref=e995]:
+                        - link "信就是传奇" [ref=e997] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2799013312531018
+                        - generic [ref=e998]: 更新于 05-09 19:55
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704880955.html
+                        - link "机器人真正具有投资价值的还是绿的谐波，他是唯一不可替代和具有最强竞争力的" [ref=e1000] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704880955.html
+                        - list [ref=e1001]:
+                          - listitem [ref=e1002] [cursor=pointer]:
+                            - link "483" [ref=e1003]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704880955.html
+                              - emphasis [ref=e1004]
+                              - text: "483"
+                          - listitem [ref=e1006] [cursor=pointer]:
+                            - emphasis [ref=e1007]
+                            - text: "7"
+                          - listitem [ref=e1009] [cursor=pointer]:
+                            - emphasis [ref=e1010]
+                            - text: "4"
+                          - listitem [ref=e1012] [cursor=pointer]:
+                            - emphasis [ref=e1013]
+                            - text: 分享
+                          - listitem [ref=e1015] [cursor=pointer]:
+                            - emphasis [ref=e1016]
+                            - text: 收藏
+                    - listitem [ref=e1017]:
+                      - link "avator" [ref=e1019] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1692476739297036
+                        - img "avator" [ref=e1020]
+                      - generic [ref=e1021]:
+                        - link "FH5768" [ref=e1023] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1692476739297036
+                        - generic [ref=e1024]: 更新于 05-09 19:53
+                        - link "机器人赛道你上车了吗？" [ref=e1026] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508184153167026670
+                        - link "#股民日常#投资有风险，入市须谨慎，切忌追涨杀跌。#盘逻辑：深度解析，理清投资思路# $绿的谐波(SH688017)$这只股票的涨幅在今天的A股中表现十分亮眼，难道大风要吹到机器人了？ 首先简单介绍下好的方面：绿的谐波深耕机器人核心部件赛道，是国内谐波减速器绝对龙头，还是特斯拉Optimus人形机器人供应链核心成员，凭借..." [ref=e1028] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508184153167026670
+                          - generic [ref=e1029]:
+                            - text: "#股民日常#投资有风险，入市须谨慎，切忌追涨杀跌。#盘逻辑：深度解析，理清投资思路#"
+                            - link "$绿的谐波(SH688017)$" [ref=e1030]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1031]: $绿的谐波(SH688017)$
+                            - text: 这只股票的涨幅在今天的A股中表现十分亮眼，难道大风要吹到机器人了？ 首先简单介绍下好的方面：绿的谐波深耕机器人核心部件赛道，是国内谐波减速器绝对龙头，还是特斯拉Optimus人形机器人供应链核心成员，凭借...
+                        - list [ref=e1032]:
+                          - listitem [ref=e1033] [cursor=pointer]:
+                            - link "430" [ref=e1034]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260508184153167026670
+                              - emphasis [ref=e1035]
+                              - text: "430"
+                          - listitem [ref=e1037] [cursor=pointer]:
+                            - emphasis [ref=e1038]
+                            - text: "2"
+                          - listitem [ref=e1040] [cursor=pointer]:
+                            - emphasis [ref=e1041]
+                            - text: 点赞
+                          - listitem [ref=e1043] [cursor=pointer]:
+                            - emphasis [ref=e1044]
+                            - text: 分享
+                          - listitem [ref=e1046] [cursor=pointer]:
+                            - emphasis [ref=e1047]
+                            - text: 收藏
+                    - listitem [ref=e1048]:
+                      - link "avator" [ref=e1050] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2799013312531018
+                        - img "avator" [ref=e1051]
+                      - generic [ref=e1052]:
+                        - link "信就是传奇" [ref=e1054] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2799013312531018
+                        - generic [ref=e1055]: 更新于 05-09 19:52
+                        - link "绿的谐波下周逢调整建议低吸，但不要一单子就满仓赌" [ref=e1057] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704898126.html
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704898126.html
+                        - list [ref=e1058]:
+                          - link "正文图片" [ref=e1059] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260508/size500/E45D4CBCF8941074422E697D7354D83B_w557h379.png
+                            - img "正文图片" [ref=e1060]
+                          - link "正文图片" [ref=e1061] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260508/size500/972DAA80AC36E25E277C0BF931866FF0_w569h675.png
+                            - img "正文图片" [ref=e1062]
+                        - list [ref=e1063]:
+                          - listitem [ref=e1064] [cursor=pointer]:
+                            - link "663" [ref=e1065]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704898126.html
+                              - emphasis [ref=e1066]
+                              - text: "663"
+                          - listitem [ref=e1068] [cursor=pointer]:
+                            - emphasis [ref=e1069]
+                            - text: "8"
+                          - listitem [ref=e1071] [cursor=pointer]:
+                            - emphasis [ref=e1072]
+                            - text: "3"
+                          - listitem [ref=e1074] [cursor=pointer]:
+                            - emphasis [ref=e1075]
+                            - text: 分享
+                          - listitem [ref=e1077] [cursor=pointer]:
+                            - emphasis [ref=e1078]
+                            - text: 收藏
+                    - listitem [ref=e1079]:
+                      - link "avator" [ref=e1081] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6397013706668916
+                        - img "avator" [ref=e1082]
+                      - generic [ref=e1083]:
+                        - link "花老虎_包工头" [ref=e1085] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6397013706668916
+                        - generic [ref=e1086]: 更新于 05-09 19:51
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704988484.html
+                        - link "$绿的谐波(SH688017)$$汉宇集团(SZ300403)$$中国软件(SH600536)$今天转爽文！" [ref=e1088] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704988484.html
+                          - generic [ref=e1089]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1090]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1091]: $绿的谐波(SH688017)$
+                            - link "$汉宇集团(SZ300403)$" [ref=e1092]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300403
+                              - emphasis [ref=e1093]: $汉宇集团(SZ300403)$
+                            - link "$中国软件(SH600536)$" [ref=e1094]:
+                              - /url: //quote.eastmoney.com/unify/r/1.600536
+                              - emphasis [ref=e1095]: $中国软件(SH600536)$
+                            - text: 今天转爽文！
+                        - list [ref=e1096]:
+                          - link "正文图片" [ref=e1097] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/B350AF14EFE5D0596195D0767038F6D7_w768h1669.jpg
+                            - img "正文图片" [ref=e1098]
+                        - list [ref=e1099]:
+                          - listitem [ref=e1100] [cursor=pointer]:
+                            - link "1274" [ref=e1101]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704988484.html
+                              - emphasis [ref=e1102]
+                              - text: "1274"
+                          - listitem [ref=e1104] [cursor=pointer]:
+                            - emphasis [ref=e1105]
+                            - text: "1"
+                          - listitem [ref=e1107] [cursor=pointer]:
+                            - emphasis [ref=e1108]
+                            - text: "1"
+                          - listitem [ref=e1110] [cursor=pointer]:
+                            - emphasis [ref=e1111]
+                            - text: 分享
+                          - listitem [ref=e1113] [cursor=pointer]:
+                            - emphasis [ref=e1114]
+                            - text: 收藏
+                    - listitem [ref=e1115]:
+                      - link "avator" [ref=e1117] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9980212734726726
+                        - img "avator" [ref=e1118]
+                      - generic [ref=e1119]:
+                        - link "说真话的小散" [ref=e1121] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9980212734726726
+                        - generic [ref=e1122]: 更新于 05-09 19:50
+                        - link "对标绿的谐波估值：昊志机电ABB+蓝箭加持，3个月最低看100元" [ref=e1124] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260509102232912719570
+                        - link "$昊志机电(SZ300503)$ 证券之星消息，2026年5月8日昊志机电(300503)发布公告称公司于2026年5月8日召开业绩说明会。 一、本次业绩说明会信息真实性核验（全部官方实锤，信息可靠） 根据昊志机电2026年5月8日业绩说明会官方实录、深交所披露内容，你整理的全部信息真实有效，核心要点确认： 1.主业增长可持续：一季报高增长为行业景气驱动，非业绩脉冲，订单可维持高增速；PCB主轴2..." [ref=e1126] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260509102232912719570
+                          - generic [ref=e1127]:
+                            - link "$昊志机电(SZ300503)$" [ref=e1128]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300503
+                              - emphasis [ref=e1129]: $昊志机电(SZ300503)$
+                            - text: 证券之星消息，2026年5月8日昊志机电(300503)发布公告称公司于2026年5月8日召开业绩说明会。 一、本次业绩说明会信息真实性核验（全部官方实锤，信息可靠） 根据昊志机电2026年5月8日业绩说明会官方实录、深交所披露内容，你整理的全部信息真实有效，核心要点确认： 1.主业增长可持续：一季报高增长为行业景气驱动，非业绩脉冲，订单可维持高增速；PCB主轴2...
+                        - list [ref=e1130]:
+                          - listitem [ref=e1131] [cursor=pointer]:
+                            - link "1056" [ref=e1132]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260509102232912719570
+                              - emphasis [ref=e1133]
+                              - text: "1056"
+                          - listitem [ref=e1135] [cursor=pointer]:
+                            - emphasis [ref=e1136]
+                            - text: "6"
+                          - listitem [ref=e1138] [cursor=pointer]:
+                            - emphasis [ref=e1139]
+                            - text: "7"
+                          - listitem [ref=e1141] [cursor=pointer]:
+                            - emphasis [ref=e1142]
+                            - text: "3"
+                          - listitem [ref=e1144] [cursor=pointer]:
+                            - emphasis [ref=e1145]
+                            - text: 收藏
+                    - listitem [ref=e1146]:
+                      - link "avator" [ref=e1148] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8733094540474030
+                        - img "avator" [ref=e1149]
+                      - generic [ref=e1150]:
+                        - link "香橙上校" [ref=e1152] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8733094540474030
+                        - generic [ref=e1153]: 更新于 05-09 19:46
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704998321.html
+                        - link "$绿的谐波(SH688017)$减速器爆发投资逻辑是什么？相关概念股一网打尽" [ref=e1155] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704998321.html
+                          - generic [ref=e1156]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1157]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1158]: $绿的谐波(SH688017)$
+                            - text: 减速器爆发投资逻辑是什么？相关概念股一网打尽
+                        - list [ref=e1159]:
+                          - link "正文图片" [ref=e1160] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/7077B18524AAC55A3DB3A54DE0DC147E_w1002h5304.jpg
+                            - img "正文图片" [ref=e1161]
+                        - list [ref=e1162]:
+                          - listitem [ref=e1163] [cursor=pointer]:
+                            - link "474" [ref=e1164]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704998321.html
+                              - emphasis [ref=e1165]
+                              - text: "474"
+                          - listitem [ref=e1167] [cursor=pointer]:
+                            - emphasis [ref=e1168]
+                            - text: "1"
+                          - listitem [ref=e1170] [cursor=pointer]:
+                            - emphasis [ref=e1171]
+                            - text: "1"
+                          - listitem [ref=e1173] [cursor=pointer]:
+                            - emphasis [ref=e1174]
+                            - text: "3"
+                          - listitem [ref=e1176] [cursor=pointer]:
+                            - emphasis [ref=e1177]
+                            - text: 收藏
+                    - listitem [ref=e1178]:
+                      - link "avator" [ref=e1180] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6379336423223164
+                        - img "avator" [ref=e1181]
+                      - generic [ref=e1182]:
+                        - link "不忘初心fdsz" [ref=e1184] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6379336423223164
+                        - generic [ref=e1185]: 更新于 05-09 19:45
+                        - generic:
+                          - link:
+                            - /url: https://caifuhao.eastmoney.com/news/20260509141910037841450
+                        - link "周末复盘绿的谐波：周五回顾与下周一展望 周五回顾：早盘230.50元开盘，最高270.99元，最低228.58元，收盘262.99元，涨跌幅+14.11%，单日振幅18.40%。当日成交量16.48万手，成交额41.89亿，换手率8.99%，量比2.33，资金活跃度较前日提升；委比+76.67%，多头占优，内盘68651万手，外盘96150万手。所属减速器板块强势上涨，个股走势强于板块，消息面平稳..." [ref=e1187] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260509141910037841450
+                        - list [ref=e1188]:
+                          - listitem [ref=e1189] [cursor=pointer]:
+                            - link "275" [ref=e1190]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260509141910037841450
+                              - emphasis [ref=e1191]
+                              - text: "275"
+                          - listitem [ref=e1193] [cursor=pointer]:
+                            - emphasis [ref=e1194]
+                            - text: "1"
+                          - listitem [ref=e1196] [cursor=pointer]:
+                            - emphasis [ref=e1197]
+                            - text: "3"
+                          - listitem [ref=e1199] [cursor=pointer]:
+                            - emphasis [ref=e1200]
+                            - text: 分享
+                          - listitem [ref=e1202] [cursor=pointer]:
+                            - emphasis [ref=e1203]
+                            - text: 收藏
+                    - listitem [ref=e1204]:
+                      - link "avator" [ref=e1206] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8370486872276540
+                        - img "avator" [ref=e1207]
+                      - generic [ref=e1208]:
+                        - link "聪慧的兰儿" [ref=e1210] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8370486872276540
+                        - generic [ref=e1211]: 更新于 05-09 19:44
+                        - generic:
+                          - link:
+                            - /url: https://caifuhao.eastmoney.com/news/20260509194006129968230
+                        - link "$绿的谐波(SH688017)$Vs汉宇集团（300403） 机器人核心零部件供应商同川科技完成A+轮融资 机器人大讲堂获悉，机器人核心零部件供应商同川科技近日完成A+轮融资，投资方为江门市高质量创业投资基金合伙企业（有限合伙）。 据机器人大讲堂了解，同川科技（全称：深圳市同川科技有限公司）成立于2012年，是一家专注于机器人核心部件的国家级高新技术企业。公司旗下拥有以谐波减速器、机器人关节、机电..." [ref=e1213] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260509194006129968230
+                          - generic [ref=e1214]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1215]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1216]: $绿的谐波(SH688017)$
+                            - text: Vs汉宇集团（300403） 机器人核心零部件供应商同川科技完成A+轮融资 机器人大讲堂获悉，机器人核心零部件供应商同川科技近日完成A+轮融资，投资方为江门市高质量创业投资基金合伙企业（有限合伙）。 据机器人大讲堂了解，同川科技（全称：深圳市同川科技有限公司）成立于2012年，是一家专注于机器人核心部件的国家级高新技术企业。公司旗下拥有以谐波减速器、机器人关节、机电...
+                        - list [ref=e1217]:
+                          - link "正文图片" [ref=e1218] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/70927BD990D8E51294701087B78C5B29_w1220h2712.jpg
+                            - img "正文图片" [ref=e1219]
+                          - link "正文图片" [ref=e1220] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/85D04448874AC165BD41A5A8A8873C31_w1220h2712.jpg
+                            - img "正文图片" [ref=e1221]
+                          - link "正文图片" [ref=e1222] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/F9921623A1373F86779C318DFCCE2D0F_w1220h2712.jpg
+                            - img "正文图片" [ref=e1223]
+                        - list [ref=e1224]:
+                          - listitem [ref=e1225] [cursor=pointer]:
+                            - link "134" [ref=e1226]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260509194006129968230
+                              - emphasis [ref=e1227]
+                              - text: "134"
+                          - listitem [ref=e1229] [cursor=pointer]:
+                            - emphasis [ref=e1230]
+                            - text: "1"
+                          - listitem [ref=e1232] [cursor=pointer]:
+                            - emphasis [ref=e1233]
+                            - text: 点赞
+                          - listitem [ref=e1235] [cursor=pointer]:
+                            - emphasis [ref=e1236]
+                            - text: 分享
+                          - listitem [ref=e1238] [cursor=pointer]:
+                            - emphasis [ref=e1239]
+                            - text: 收藏
+                    - listitem [ref=e1240]:
+                      - link "avator" [ref=e1242] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7014027761671050
+                        - img "avator" [ref=e1243]
+                      - generic [ref=e1244]:
+                        - link "钱小助" [ref=e1246] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7014027761671050
+                        - generic [ref=e1247]: 更新于 05-09 19:27
+                        - link "芯片光模块还能追吗？我换个方向" [ref=e1249] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260507212001177590930
+                        - link "盘面就不分析了，也没啥好分析的，强的依然强，弱的依然弱。今天就挑个机器人叠加大科技的方向，记一下自己的思路，主要是给明天的盘做点准备。 芯片、半导体、光模块这些前期大涨的核心抱团板块，现在确实处于高位，短线再去接力，性价比不高，容易接到最后一棒。我自己前面在大科技里拿了几只票，有点利润，昨天陆续做些了结。这个位置再死扛着，不太划算。 钱出来了总要找地方，我看了一圈，觉得机器人这个方向值得琢磨一下，..." [ref=e1251] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260507212001177590930
+                        - list [ref=e1252]:
+                          - listitem [ref=e1253] [cursor=pointer]:
+                            - link "1061" [ref=e1254]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260507212001177590930
+                              - emphasis [ref=e1255]
+                              - text: "1061"
+                          - listitem [ref=e1257] [cursor=pointer]:
+                            - emphasis [ref=e1258]
+                            - text: "5"
+                          - listitem [ref=e1260] [cursor=pointer]:
+                            - emphasis [ref=e1261]
+                            - text: "11"
+                          - listitem [ref=e1263] [cursor=pointer]:
+                            - emphasis [ref=e1264]
+                            - text: "2"
+                          - listitem [ref=e1266] [cursor=pointer]:
+                            - emphasis [ref=e1267]
+                            - text: 收藏
+                    - listitem [ref=e1268]:
+                      - link "avator" [ref=e1270] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9711513598389114
+                        - img "avator" [ref=e1271]
+                      - generic [ref=e1272]:
+                        - link "东财网友9711513598389114" [ref=e1274] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9711513598389114
+                        - generic [ref=e1275]: 更新于 05-09 19:01
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704247348.html
+                        - link "$绿的谐波(SH688017)$连着三个季度，股东人数逐步增加，股价走势疲弱不是没有道理的，现在各大汽配商都开发的谐波减速器，行星滚珠丝杠等等绿的的机器人产品，价格从几千卷成了几百的白菜价，公司目前价格，估值高企，相对其他公司毫无性价比可言啊滴汗" [ref=e1277] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704247348.html
+                          - generic [ref=e1278]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1279]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1280]: $绿的谐波(SH688017)$
+                            - text: 连着三个季度，股东人数逐步增加，股价走势疲弱不是没有道理的，现在各大汽配商都开发的谐波减速器，行星滚珠丝杠等等绿的的机器人产品，价格从几千卷成了几百的白菜价，公司目前价格，估值高企，相对其他公司毫无性价比可言啊
+                            - img "滴汗" [ref=e1281]
+                        - list [ref=e1282]:
+                          - listitem [ref=e1283] [cursor=pointer]:
+                            - link "289" [ref=e1284]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704247348.html
+                              - emphasis [ref=e1285]
+                              - text: "289"
+                          - listitem [ref=e1287] [cursor=pointer]:
+                            - emphasis [ref=e1288]
+                            - text: "2"
+                          - listitem [ref=e1290] [cursor=pointer]:
+                            - emphasis [ref=e1291]
+                            - text: "1"
+                          - listitem [ref=e1293] [cursor=pointer]:
+                            - emphasis [ref=e1294]
+                            - text: 分享
+                          - listitem [ref=e1296] [cursor=pointer]:
+                            - emphasis [ref=e1297]
+                            - text: 收藏
+                    - listitem [ref=e1298]:
+                      - link "avator" [ref=e1300] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1507077772869632
+                        - img "avator" [ref=e1301]
+                      - generic [ref=e1302]:
+                        - link "诸葛L351246" [ref=e1304] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1507077772869632
+                        - generic [ref=e1305]: 更新于 05-09 18:41
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1705029713.html
+                        - 'link "A股向来是“顺势者昌，逆势者亡”。看懂政策风向，看清资金轨迹，避开垃圾坑，方能在接下来的博弈中把握先机、规避凶险，实现稳健盈利。#强势机会#$绿的谐波(SH688017)$$行云科技(SZ300209)$$航天发展(SZ000547)$ #商业航天再度活跃，行情持续性几何？#" [ref=e1307] [cursor=pointer]':
+                          - /url: https://guba.eastmoney.com/news,688017,1705029713.html
+                          - generic [ref=e1308]:
+                            - text: A股向来是“顺势者昌，逆势者亡”。看懂政策风向，看清资金轨迹，避开垃圾坑，方能在接下来的博弈中把握先机、规避凶险，实现稳健盈利。#强势机会#
+                            - link "$绿的谐波(SH688017)$" [ref=e1309]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1310]: $绿的谐波(SH688017)$
+                            - link "$行云科技(SZ300209)$" [ref=e1311]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300209
+                              - emphasis [ref=e1312]: $行云科技(SZ300209)$
+                            - link "$航天发展(SZ000547)$" [ref=e1313]:
+                              - /url: //quote.eastmoney.com/unify/r/0.000547
+                              - emphasis [ref=e1314]: $航天发展(SZ000547)$
+                            - text: "#商业航天再度活跃，行情持续性几何？#"
+                        - list [ref=e1315]:
+                          - link "正文图片" [ref=e1316] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/75CD41595DA87B2E0A9F9CEA2B512072_w660h888.jpg
+                            - img "正文图片" [ref=e1317]
+                        - list [ref=e1318]:
+                          - listitem [ref=e1319] [cursor=pointer]:
+                            - link "550" [ref=e1320]:
+                              - /url: https://guba.eastmoney.com/news,688017,1705029713.html
+                              - emphasis [ref=e1321]
+                              - text: "550"
+                          - listitem [ref=e1323] [cursor=pointer]:
+                            - emphasis [ref=e1324]
+                            - text: "1"
+                          - listitem [ref=e1326] [cursor=pointer]:
+                            - emphasis [ref=e1327]
+                            - text: "3"
+                          - listitem [ref=e1329] [cursor=pointer]:
+                            - emphasis [ref=e1330]
+                            - text: 分享
+                          - listitem [ref=e1332] [cursor=pointer]:
+                            - emphasis [ref=e1333]
+                            - text: 收藏
+                    - listitem [ref=e1334]:
+                      - link "avator" [ref=e1336] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6823386400777976
+                        - img "avator" [ref=e1337]
+                      - generic [ref=e1338]:
+                        - link "文博士小伙" [ref=e1340] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6823386400777976
+                        - generic [ref=e1341]: 更新于 05-09 16:18
+                        - link "雷赛智能涨停，手上持仓轮流发疯！" [ref=e1343] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508173201240746560
+                        - link "$雷赛智能(SZ002979)$ 这人世间的快乐，向来简单直白。 一半在账户红盘，一半在人间风月。 今天城里风很软，不冷不燥。午后出门随便溜达一圈，街边奶茶店靠窗位置，坐着一个干净姑娘。长发散着，眉眼清淡，我擦肩而过那一秒，她忽然抬头，轻轻对我笑了一下。 没有缘由，不带试探，就是简简单单、干干净净一个笑。 我这人向来冷淡，常年混迹股市，看多了人心贪嗔，本以为早就练就一副铁石心肠。可就那一瞬间，春风..." [ref=e1345] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508173201240746560
+                          - generic [ref=e1346]:
+                            - link "$雷赛智能(SZ002979)$" [ref=e1347]:
+                              - /url: //quote.eastmoney.com/unify/r/0.002979
+                              - emphasis [ref=e1348]: $雷赛智能(SZ002979)$
+                            - text: 这人世间的快乐，向来简单直白。 一半在账户红盘，一半在人间风月。 今天城里风很软，不冷不燥。午后出门随便溜达一圈，街边奶茶店靠窗位置，坐着一个干净姑娘。长发散着，眉眼清淡，我擦肩而过那一秒，她忽然抬头，轻轻对我笑了一下。 没有缘由，不带试探，就是简简单单、干干净净一个笑。 我这人向来冷淡，常年混迹股市，看多了人心贪嗔，本以为早就练就一副铁石心肠。可就那一瞬间，春风...
+                        - list [ref=e1349]:
+                          - listitem [ref=e1350] [cursor=pointer]:
+                            - link "857" [ref=e1351]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260508173201240746560
+                              - emphasis [ref=e1352]
+                              - text: "857"
+                          - listitem [ref=e1354] [cursor=pointer]:
+                            - emphasis [ref=e1355]
+                            - text: "6"
+                          - listitem [ref=e1357] [cursor=pointer]:
+                            - emphasis [ref=e1358]
+                            - text: "9"
+                          - listitem [ref=e1360] [cursor=pointer]:
+                            - emphasis [ref=e1361]
+                            - text: "2"
+                          - listitem [ref=e1363] [cursor=pointer]:
+                            - emphasis [ref=e1364]
+                            - text: 收藏
+                    - listitem [ref=e1365]:
+                      - link "avator" [ref=e1367] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2265336354755200
+                        - img "avator" [ref=e1368]
+                        - generic:
+                          - emphasis [ref=e1369]
+                          - emphasis [ref=e1370]
+                      - generic [ref=e1371]:
+                        - link "大咖演播厅" [ref=e1373] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2265336354755200
+                        - generic [ref=e1374]: 更新于 05-09 15:25
+                        - link "机器人ETF五连阳！28只概念股集体涨停，年初高位站岗的股民要迎来翻身时刻了？#机器人ETF#机器人" [ref=e1376] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260509152528993494020
+                        - link "邀您观看：机器人ETF五连阳！28只概念股集体涨停，年初高位站岗的股民要迎来翻身时刻了？#机器人ETF#机器人#绿的谐波#五洲新春" [ref=e1378] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260509152528993494020
+                        - list [ref=e1379]:
+                          - listitem [ref=e1380] [cursor=pointer]:
+                            - link "3911" [ref=e1381]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260509152528993494020
+                              - emphasis [ref=e1382]
+                              - text: "3911"
+                          - listitem [ref=e1384] [cursor=pointer]:
+                            - emphasis [ref=e1385]
+                            - text: 评论
+                          - listitem [ref=e1387] [cursor=pointer]:
+                            - emphasis [ref=e1388]
+                            - text: "4"
+                          - listitem [ref=e1390] [cursor=pointer]:
+                            - emphasis [ref=e1391]
+                            - text: "1"
+                          - listitem [ref=e1393] [cursor=pointer]:
+                            - emphasis [ref=e1394]
+                            - text: 收藏
+                    - listitem [ref=e1395]:
+                      - link "avator" [ref=e1397] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,688017.html
+                        - img "avator" [ref=e1398]
+                      - generic [ref=e1399]:
+                        - link "绿的谐波资讯" [ref=e1401] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,688017.html
+                        - generic [ref=e1402]: 更新于 05-09 15:07
+                        - link "资讯 人形机器人概念股震荡走高" [ref=e1404] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704500177.html
+                          - generic [ref=e1405]: 资讯
+                          - text: 人形机器人概念股震荡走高
+                        - link "人形机器人概念股震荡走高" [ref=e1407] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704500177.html
+                        - list [ref=e1408]:
+                          - listitem [ref=e1409] [cursor=pointer]:
+                            - link "1011" [ref=e1410]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704500177.html
+                              - emphasis [ref=e1411]
+                              - text: "1011"
+                          - listitem [ref=e1413] [cursor=pointer]:
+                            - emphasis [ref=e1414]
+                            - text: "1"
+                          - listitem [ref=e1416] [cursor=pointer]:
+                            - emphasis [ref=e1417]
+                            - text: "3"
+                          - listitem [ref=e1419] [cursor=pointer]:
+                            - emphasis [ref=e1420]
+                            - text: "3"
+                          - listitem [ref=e1422] [cursor=pointer]:
+                            - emphasis [ref=e1423]
+                            - text: 收藏
+                    - listitem [ref=e1424]:
+                      - link "avator" [ref=e1426] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6682213369917102
+                        - img "avator" [ref=e1427]
+                      - generic [ref=e1428]:
+                        - link "时间的考验" [ref=e1430] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6682213369917102
+                        - generic [ref=e1431]: 更新于 05-09 14:17
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1705021294.html
+                        - link "$绿的谐波(SH688017)$抓住机器人机遇，人生只要富一次足够了" [ref=e1433] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1705021294.html
+                          - generic [ref=e1434]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1435]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1436]: $绿的谐波(SH688017)$
+                            - text: 抓住机器人机遇，人生只要富一次足够了
+                        - list [ref=e1437]:
+                          - listitem [ref=e1438] [cursor=pointer]:
+                            - link "51" [ref=e1439]:
+                              - /url: https://guba.eastmoney.com/news,688017,1705021294.html
+                              - emphasis [ref=e1440]
+                              - text: "51"
+                          - listitem [ref=e1442] [cursor=pointer]:
+                            - emphasis [ref=e1443]
+                            - text: 评论
+                          - listitem [ref=e1445] [cursor=pointer]:
+                            - emphasis [ref=e1446]
+                            - text: 点赞
+                          - listitem [ref=e1448] [cursor=pointer]:
+                            - emphasis [ref=e1449]
+                            - text: 分享
+                          - listitem [ref=e1451] [cursor=pointer]:
+                            - emphasis [ref=e1452]
+                            - text: 收藏
+                    - listitem [ref=e1453]:
+                      - link "avator" [ref=e1455] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5122055064098194
+                        - img "avator" [ref=e1456]
+                      - generic [ref=e1457]:
+                        - link "风来抱住" [ref=e1459] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5122055064098194
+                        - generic [ref=e1460]: 更新于 05-09 12:39
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1705012352.html
+                        - link "300看到了" [ref=e1462] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1705012352.html
+                        - list [ref=e1463]:
+                          - listitem [ref=e1464] [cursor=pointer]:
+                            - link "37" [ref=e1465]:
+                              - /url: https://guba.eastmoney.com/news,688017,1705012352.html
+                              - emphasis [ref=e1466]
+                              - text: "37"
+                          - listitem [ref=e1468] [cursor=pointer]:
+                            - emphasis [ref=e1469]
+                            - text: 评论
+                          - listitem [ref=e1471] [cursor=pointer]:
+                            - emphasis [ref=e1472]
+                            - text: "1"
+                          - listitem [ref=e1474] [cursor=pointer]:
+                            - emphasis [ref=e1475]
+                            - text: 分享
+                          - listitem [ref=e1477] [cursor=pointer]:
+                            - emphasis [ref=e1478]
+                            - text: 收藏
+                    - listitem [ref=e1479]:
+                      - link "avator" [ref=e1481] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1684057175716100
+                        - img "avator" [ref=e1482]
+                      - generic [ref=e1483]:
+                        - link "一首凉凉送给主力" [ref=e1485] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1684057175716100
+                        - generic [ref=e1486]: 更新于 05-09 12:26
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704924451.html
+                        - link "$绿的谐波(SH688017)$啥也不说了" [ref=e1488] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704924451.html
+                          - generic [ref=e1489]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1490]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1491]: $绿的谐波(SH688017)$
+                            - text: 啥也不说了
+                        - list [ref=e1492]:
+                          - link "正文图片" [ref=e1493] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260508/size500/7AA2FFFF64263257BA090DD3E56B7CAE_w768h1663.jpg
+                            - img "正文图片" [ref=e1494]
+                        - list [ref=e1495]:
+                          - listitem [ref=e1496] [cursor=pointer]:
+                            - link "760" [ref=e1497]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704924451.html
+                              - emphasis [ref=e1498]
+                              - text: "760"
+                          - listitem [ref=e1500] [cursor=pointer]:
+                            - emphasis [ref=e1501]
+                            - text: "3"
+                          - listitem [ref=e1503] [cursor=pointer]:
+                            - emphasis [ref=e1504]
+                            - text: 点赞
+                          - listitem [ref=e1506] [cursor=pointer]:
+                            - emphasis [ref=e1507]
+                            - text: 分享
+                          - listitem [ref=e1509] [cursor=pointer]:
+                            - emphasis [ref=e1510]
+                            - text: 收藏
+                    - listitem [ref=e1511]:
+                      - link "avator" [ref=e1513] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1129095321388378
+                        - img "avator" [ref=e1514]
+                      - generic [ref=e1515]:
+                        - link "我是正能量导师" [ref=e1517] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1129095321388378
+                        - generic [ref=e1518]: 更新于 05-09 12:18
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704927179.html
+                        - link "昨天卖飞了的不要后悔，这些机器人股就是浪费行情，你买了cpo.pcb比这股性强多了，几天就翻倍！！！" [ref=e1520] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704927179.html
+                        - list [ref=e1521]:
+                          - listitem [ref=e1522] [cursor=pointer]:
+                            - link "190" [ref=e1523]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704927179.html
+                              - emphasis [ref=e1524]
+                              - text: "190"
+                          - listitem [ref=e1526] [cursor=pointer]:
+                            - emphasis [ref=e1527]
+                            - text: "5"
+                          - listitem [ref=e1529] [cursor=pointer]:
+                            - emphasis [ref=e1530]
+                            - text: 点赞
+                          - listitem [ref=e1532] [cursor=pointer]:
+                            - emphasis [ref=e1533]
+                            - text: 分享
+                          - listitem [ref=e1535] [cursor=pointer]:
+                            - emphasis [ref=e1536]
+                            - text: 收藏
+                    - listitem [ref=e1537]:
+                      - link "avator" [ref=e1539] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9512087781373948
+                        - img "avator" [ref=e1540]
+                      - generic [ref=e1541]:
+                        - link "控全局" [ref=e1543] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9512087781373948
+                        - generic [ref=e1544]: 更新于 05-09 12:05
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1705009132.html
+                        - link "$绿的谐波(SH688017)$结合板块强势情绪和周五放量上涨的走势来看，周一大概率会在255-270元区间震荡消化获利盘，偏强震荡概率更高，直接走弱的概率较低，操作上以关键价位为信号，守住255-258元支撑就持有，冲高到270元附近可做减仓或做T，跌破支撑则优先减仓保住利润，不盲目追高或猜涨跌。" [ref=e1546] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1705009132.html
+                          - generic [ref=e1547]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1548]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1549]: $绿的谐波(SH688017)$
+                            - text: 结合板块强势情绪和周五放量上涨的走势来看，周一大概率会在255-270元区间震荡消化获利盘，偏强震荡概率更高，直接走弱的概率较低，操作上以关键价位为信号，守住255-258元支撑就持有，冲高到270元附近可做减仓或做T，跌破支撑则优先减仓保住利润，不盲目追高或猜涨跌。
+                        - list [ref=e1550]:
+                          - link "正文图片" [ref=e1551] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/BFDE5B641ACD15C014D215CD54FD8719_w1067h1371.jpg
+                            - img "正文图片" [ref=e1552]
+                        - list [ref=e1553]:
+                          - listitem [ref=e1554] [cursor=pointer]:
+                            - link "180" [ref=e1555]:
+                              - /url: https://guba.eastmoney.com/news,688017,1705009132.html
+                              - emphasis [ref=e1556]
+                              - text: "180"
+                          - listitem [ref=e1558] [cursor=pointer]:
+                            - emphasis [ref=e1559]
+                            - text: 评论
+                          - listitem [ref=e1561] [cursor=pointer]:
+                            - emphasis [ref=e1562]
+                            - text: 点赞
+                          - listitem [ref=e1564] [cursor=pointer]:
+                            - emphasis [ref=e1565]
+                            - text: 分享
+                          - listitem [ref=e1567] [cursor=pointer]:
+                            - emphasis [ref=e1568]
+                            - text: 收藏
+                    - listitem [ref=e1569]:
+                      - link "avator" [ref=e1571] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4896615203352990
+                        - img "avator" [ref=e1572]
+                        - generic:
+                          - emphasis [ref=e1573]
+                          - emphasis [ref=e1574]
+                      - generic [ref=e1575]:
+                        - link "评研阁" [ref=e1577] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4896615203352990
+                        - generic [ref=e1578]: 更新于 05-09 11:41
+                        - link "牛市小调整，下一个爆发点是谁？" [ref=e1580] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508185542637821840
+                        - link "今天A股一整天都在小调整，三大指数全部收跌，不过成交量依然还在3万亿之上，属于健康范围，个股也不错，涨多跌少，接近3600只飘红。 板块上，开始出现轮动，航天装备、机器人、航运港口、军工电子等大涨，能源金属、电池板块领跌。 其他没啥好说的，涨涨停停是比较正常的节奏，机器人今天异动，多聊几句。 引爆机器人板块的消息是马斯克确认Optimus机器人将在7月下旬或8月在弗里蒙特投产。 也就是说，Mode..." [ref=e1582] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508185542637821840
+                        - list [ref=e1583]:
+                          - link "正文图片" [ref=e1584] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/iimage/20260508/size500/3B2EFEB011C34778872B04E468FC5223_w432h520.png
+                            - img "正文图片" [ref=e1585]
+                        - list [ref=e1586]:
+                          - listitem [ref=e1587] [cursor=pointer]:
+                            - link "9802" [ref=e1588]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260508185542637821840
+                              - emphasis [ref=e1589]
+                              - text: "9802"
+                          - listitem [ref=e1591] [cursor=pointer]:
+                            - emphasis [ref=e1592]
+                            - text: "13"
+                          - listitem [ref=e1594] [cursor=pointer]:
+                            - emphasis [ref=e1595]
+                            - text: "46"
+                          - listitem [ref=e1597] [cursor=pointer]:
+                            - emphasis [ref=e1598]
+                            - text: "14"
+                          - listitem [ref=e1600] [cursor=pointer]:
+                            - emphasis [ref=e1601]
+                            - text: 收藏
+                    - listitem [ref=e1602]:
+                      - link "avator" [ref=e1604] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9927396333569572
+                        - img "avator" [ref=e1605]
+                      - generic [ref=e1606]:
+                        - link "人的贪欲与恐惧" [ref=e1608] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9927396333569572
+                        - generic [ref=e1609]: 更新于 05-09 09:48
+                        - link "520，春色满园关不住，一枝绿杏出墙来" [ref=e1611] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704986687.html
+                        - link "$绿的谐波(SH688017)$要想生活过得去，就得头上带点绿的谐波。真不是哥们跟你们吹，就这个思维逻辑放到现实生活中早晚被人打亖！但是放到市场上，就得这么玩！！" [ref=e1613] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704986687.html
+                          - generic [ref=e1614]:
+                            - link "$绿的谐波(SH688017)$" [ref=e1615]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1616]: $绿的谐波(SH688017)$
+                            - text: 要想生活过得去，就得头上带点绿的谐波。真不是哥们跟你们吹，就这个思维逻辑放到现实生活中早晚被人打亖！但是放到市场上，就得这么玩！！
+                        - list [ref=e1617]:
+                          - link "正文图片" [ref=e1618] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260509/size500/9A8866535B506BCBD076F19A39CA0C59_w1440h696.jpg
+                            - img "正文图片" [ref=e1619]
+                        - list [ref=e1620]:
+                          - listitem [ref=e1621] [cursor=pointer]:
+                            - link "320" [ref=e1622]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704986687.html
+                              - emphasis [ref=e1623]
+                              - text: "320"
+                          - listitem [ref=e1625] [cursor=pointer]:
+                            - emphasis [ref=e1626]
+                            - text: "3"
+                          - listitem [ref=e1628] [cursor=pointer]:
+                            - emphasis [ref=e1629]
+                            - text: "1"
+                          - listitem [ref=e1631] [cursor=pointer]:
+                            - emphasis [ref=e1632]
+                            - text: "1"
+                          - listitem [ref=e1634] [cursor=pointer]:
+                            - emphasis [ref=e1635]
+                            - text: 收藏
+                    - listitem [ref=e1636]:
+                      - link "avator" [ref=e1638] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7894013768763754
+                        - img "avator" [ref=e1639]
+                      - generic [ref=e1640]:
+                        - link "东方经典故事" [ref=e1642] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7894013768763754
+                        - generic [ref=e1643]: 更新于 05-09 08:18
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704980011.html
+                        - link "什么机器，没有动能都是扯蛋，别说什么谐波了！ 只能工作一两个小时的机器人。 国内人形机器人最大短板是电池能效太短北京机器人大赛，超过七成没有完成比赛。 说明机器人最大短板是电池，除了荣耀机器人能效五小时，其它机器人电池能效都在两小时以内。" [ref=e1645] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704980011.html
+                        - list [ref=e1646]:
+                          - listitem [ref=e1647] [cursor=pointer]:
+                            - link "193" [ref=e1648]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704980011.html
+                              - emphasis [ref=e1649]
+                              - text: "193"
+                          - listitem [ref=e1651] [cursor=pointer]:
+                            - emphasis [ref=e1652]
+                            - text: 评论
+                          - listitem [ref=e1654] [cursor=pointer]:
+                            - emphasis [ref=e1655]
+                            - text: "1"
+                          - listitem [ref=e1657] [cursor=pointer]:
+                            - emphasis [ref=e1658]
+                            - text: 分享
+                          - listitem [ref=e1660] [cursor=pointer]:
+                            - emphasis [ref=e1661]
+                            - text: 收藏
+                    - listitem [ref=e1662]:
+                      - link "avator" [ref=e1664] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,688017.html
+                        - img "avator" [ref=e1665]
+                      - generic [ref=e1666]:
+                        - link "绿的谐波资讯" [ref=e1668] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,688017.html
+                        - generic [ref=e1669]: 更新于 05-09 07:42
+                        - link "资讯 绿的谐波：融资净买入1.33亿元，融资余额16.19亿元" [ref=e1671] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704975758.html
+                          - generic [ref=e1672]: 资讯
+                          - text: 绿的谐波：融资净买入1.33亿元，融资余额16.19亿元
+                        - link "交易所最新数据显示，绿的谐波于2026年5月8日获融资买入5.67亿元，融资偿还4.34亿元，当日融资净买入1.33亿元。目前，该股融资余额16.19亿，占流通市值比例为3.36%。该股当日融券卖出7500股，融券偿还1500股，融券净卖出6000股。目前，该股融券余量4.89万股，融券余额1285.28万元。" [ref=e1674] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704975758.html
+                        - list [ref=e1675]:
+                          - listitem [ref=e1676] [cursor=pointer]:
+                            - link "83" [ref=e1677]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704975758.html
+                              - emphasis [ref=e1678]
+                              - text: "83"
+                          - listitem [ref=e1680] [cursor=pointer]:
+                            - emphasis [ref=e1681]
+                            - text: 评论
+                          - listitem [ref=e1683] [cursor=pointer]:
+                            - emphasis [ref=e1684]
+                            - text: 点赞
+                          - listitem [ref=e1686] [cursor=pointer]:
+                            - emphasis [ref=e1687]
+                            - text: 分享
+                          - listitem [ref=e1689] [cursor=pointer]:
+                            - emphasis [ref=e1690]
+                            - text: 收藏
+                    - listitem [ref=e1691]:
+                      - link "avator" [ref=e1693] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8857047505856304
+                        - img "avator" [ref=e1694]
+                      - generic [ref=e1695]:
+                        - link "价值成长18" [ref=e1697] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8857047505856304
+                        - generic [ref=e1698]: 更新于 05-09 01:42
+                        - generic:
+                          - link:
+                            - /url: https://caifuhao.eastmoney.com/news/20260509014210973672070
+                        - link "—————【黄金赛道】AI产业链应用链诞生大牛G！机器人！绿的谐波------------- ——————————————————————————————————— ======================================================== ==AI+算力+数据+芯片+软件+游戏+稳定币+机器人+AI应用未来黄金赛道！== ==================..." [ref=e1700] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260509014210973672070
+                        - list [ref=e1701]:
+                          - listitem [ref=e1702] [cursor=pointer]:
+                            - link "303" [ref=e1703]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260509014210973672070
+                              - emphasis [ref=e1704]
+                              - text: "303"
+                          - listitem [ref=e1706] [cursor=pointer]:
+                            - emphasis [ref=e1707]
+                            - text: 评论
+                          - listitem [ref=e1709] [cursor=pointer]:
+                            - emphasis [ref=e1710]
+                            - text: 点赞
+                          - listitem [ref=e1712] [cursor=pointer]:
+                            - emphasis [ref=e1713]
+                            - text: 分享
+                          - listitem [ref=e1715] [cursor=pointer]:
+                            - emphasis [ref=e1716]
+                            - text: 收藏
+                    - listitem [ref=e1717]:
+                      - link "avator" [ref=e1719] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6397013706668916
+                        - img "avator" [ref=e1720]
+                      - generic [ref=e1721]:
+                        - link "花老虎_包工头" [ref=e1723] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6397013706668916
+                        - generic [ref=e1724]: 更新于 05-09 00:47
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300124,1704132831.html
+                        - link "$汇川技术(SZ300124)$$绿的谐波(SH688017)$$汉宇集团(SZ300403)$好文分享！" [ref=e1726] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300124,1704132831.html
+                          - generic [ref=e1727]:
+                            - link "$汇川技术(SZ300124)$" [ref=e1728]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300124
+                              - emphasis [ref=e1729]: $汇川技术(SZ300124)$
+                            - link "$绿的谐波(SH688017)$" [ref=e1730]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688017
+                              - emphasis [ref=e1731]: $绿的谐波(SH688017)$
+                            - link "$汉宇集团(SZ300403)$" [ref=e1732]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300403
+                              - emphasis [ref=e1733]: $汉宇集团(SZ300403)$
+                            - text: 好文分享！
+                        - list [ref=e1734]:
+                          - link "正文图片" [ref=e1735] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260507/size500/6EC0DC870AAB99297C275465B04A6480_w768h1669.jpg
+                            - img "正文图片" [ref=e1736]
+                        - list [ref=e1737]:
+                          - listitem [ref=e1738] [cursor=pointer]:
+                            - link "3011" [ref=e1739]:
+                              - /url: https://guba.eastmoney.com/news,300124,1704132831.html
+                              - emphasis [ref=e1740]
+                              - text: "3011"
+                          - listitem [ref=e1742] [cursor=pointer]:
+                            - emphasis [ref=e1743]
+                            - text: "13"
+                          - listitem [ref=e1745] [cursor=pointer]:
+                            - emphasis [ref=e1746]
+                            - text: "8"
+                          - listitem [ref=e1748] [cursor=pointer]:
+                            - emphasis [ref=e1749]
+                            - text: "5"
+                          - listitem [ref=e1751] [cursor=pointer]:
+                            - emphasis [ref=e1752]
+                            - text: 收藏
+                    - listitem [ref=e1753]:
+                      - link "avator" [ref=e1755] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5630316065751128
+                        - img "avator" [ref=e1756]
+                      - generic [ref=e1757]:
+                        - link "海贝1118" [ref=e1759] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5630316065751128
+                        - generic [ref=e1760]: 更新于 05-09 00:23
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704940027.html
+                        - link "一旦机器人量产，绿的谐波就得向中旭看齐" [ref=e1762] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704940027.html
+                        - list [ref=e1763]:
+                          - listitem [ref=e1764] [cursor=pointer]:
+                            - link "122" [ref=e1765]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704940027.html
+                              - emphasis [ref=e1766]
+                              - text: "122"
+                          - listitem [ref=e1768] [cursor=pointer]:
+                            - emphasis [ref=e1769]
+                            - text: "1"
+                          - listitem [ref=e1771] [cursor=pointer]:
+                            - emphasis [ref=e1772]
+                            - text: "6"
+                          - listitem [ref=e1774] [cursor=pointer]:
+                            - emphasis [ref=e1775]
+                            - text: "1"
+                          - listitem [ref=e1777] [cursor=pointer]:
+                            - emphasis [ref=e1778]
+                            - text: 收藏
+                    - listitem [ref=e1779]:
+                      - link "avator" [ref=e1781] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6770385844242292
+                        - img "avator" [ref=e1782]
+                      - generic [ref=e1783]:
+                        - link "正派之金钏" [ref=e1785] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6770385844242292
+                        - generic [ref=e1786]: 更新于 05-08 23:37
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,688017,1704603373.html
+                        - link "这么高的pe还一堆人买真看不懂 30pe的话我也买点" [ref=e1788] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704603373.html
+                        - list [ref=e1789]:
+                          - listitem [ref=e1790] [cursor=pointer]:
+                            - link "97" [ref=e1791]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704603373.html
+                              - emphasis [ref=e1792]
+                              - text: "97"
+                          - listitem [ref=e1794] [cursor=pointer]:
+                            - emphasis [ref=e1795]
+                            - text: "3"
+                          - listitem [ref=e1797] [cursor=pointer]:
+                            - emphasis [ref=e1798]
+                            - text: 点赞
+                          - listitem [ref=e1800] [cursor=pointer]:
+                            - emphasis [ref=e1801]
+                            - text: 分享
+                          - listitem [ref=e1803] [cursor=pointer]:
+                            - emphasis [ref=e1804]
+                            - text: 收藏
+                    - listitem [ref=e1805]:
+                      - link "avator" [ref=e1807] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1507077772869632
+                        - img "avator" [ref=e1808]
+                      - generic [ref=e1809]:
+                        - link "诸葛L351246" [ref=e1811] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1507077772869632
+                        - generic [ref=e1812]: 更新于 05-08 23:35
+                        - link "A股：大家坐稳扶好了，从下周一起，大牛市或将再次重演历史了！" [ref=e1814] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508223824094569380
+                        - link "各位股民朋友们，周末愉快！ 我是诸葛。今天的A股，用一个词形容就是——“分化”。 两市成交依然维持在3万亿以上的天量，连续三天突破这个关口，这说明什么？说明市场里全是钱，大家交易的热情一点没减！但是，指数却出现了调整，创业板指跌了近1%。很多兄弟可能有点慌，觉得是不是行情要结束了？ 猎人今天必须给大家吃颗定心丸：别慌！这不是行情的结束，而是典型的“牛市换挡”。 先看数据：虽然指数绿了，但全市场有超..." [ref=e1816] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260508223824094569380
+                        - list [ref=e1817]:
+                          - link "正文图片" [ref=e1818] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260508/size500/75CD41595DA87B2E0A9F9CEA2B512072_w660h888.jpg
+                            - img "正文图片" [ref=e1819]
+                        - list [ref=e1820]:
+                          - listitem [ref=e1821] [cursor=pointer]:
+                            - link "2341" [ref=e1822]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260508223824094569380
+                              - emphasis [ref=e1823]
+                              - text: "2341"
+                          - listitem [ref=e1825] [cursor=pointer]:
+                            - emphasis [ref=e1826]
+                            - text: "1"
+                          - listitem [ref=e1828] [cursor=pointer]:
+                            - emphasis [ref=e1829]
+                            - text: "10"
+                          - listitem [ref=e1831] [cursor=pointer]:
+                            - emphasis [ref=e1832]
+                            - text: "5"
+                          - listitem [ref=e1834] [cursor=pointer]:
+                            - emphasis [ref=e1835]
+                            - text: 收藏
+                    - listitem [ref=e1836]:
+                      - link "avator" [ref=e1838] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7782027779789892
+                        - img "avator" [ref=e1839]
+                      - generic [ref=e1840]:
+                        - link "股友192T33p330" [ref=e1842] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7782027779789892
+                        - generic [ref=e1843]: 更新于 05-08 23:12
+                        - link "赚钱了主要开盘我先清仓" [ref=e1845] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704945068.html
+                        - link "出来的资金我去买进山东路桥去。" [ref=e1847] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688017,1704945068.html
+                        - list [ref=e1848]:
+                          - listitem [ref=e1849] [cursor=pointer]:
+                            - link "42" [ref=e1850]:
+                              - /url: https://guba.eastmoney.com/news,688017,1704945068.html
+                              - emphasis [ref=e1851]
+                              - text: "42"
+                          - listitem [ref=e1853] [cursor=pointer]:
+                            - emphasis [ref=e1854]
+                            - text: 评论
+                          - listitem [ref=e1856] [cursor=pointer]:
+                            - emphasis [ref=e1857]
+                            - text: 点赞
+                          - listitem [ref=e1859] [cursor=pointer]:
+                            - emphasis [ref=e1860]
+                            - text: 分享
+                          - listitem [ref=e1862] [cursor=pointer]:
+                            - emphasis [ref=e1863]
+                            - text: 收藏
+                  - generic [ref=e1864] [cursor=pointer]: 点击加载更多
+          - generic [ref=e1865]:
+            - text: 郑重声明：用户在本社区发表的所有资料、言论等仅代表个人观点，与本网站立场无关，不对您构成任何投资建议。用户应基于自己的独立判断，自行决定证券投资并承担相应风险。
+            - link "《东方财富社区管理规定》" [ref=e1866] [cursor=pointer]:
+              - /url: //guba.eastmoney.com/gltl.aspx
+          - list
+      - generic [ref=e1867]:
+        - generic [ref=e1868]:
+          - link "公司资料" [ref=e1870] [cursor=pointer]:
+            - /url: "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/gsgk\t"
+          - generic [ref=e1872]:
+            - generic [ref=e1873]:
+              - generic [ref=e1874]:
+                - emphasis [ref=e1875]: 公司名称
+                - text: 苏州绿的谐波传动科技股份有限公司
+              - generic [ref=e1876]:
+                - emphasis [ref=e1877]: 所属区域
+                - text: 江苏省
+              - generic [ref=e1878]:
+                - emphasis [ref=e1879]: 所属行业
+                - text: 机械设备-通用设备-其他通用机械
+              - generic [ref=e1880]:
+                - emphasis [ref=e1881]: 主营业务
+                - text: 精密传动装置的研发、设计、生产和销售
+            - generic [ref=e1882]:
+              - generic [ref=e1883]:
+                - generic [ref=e1884]: 收入构成（2025年报）
+                - table [ref=e1888]:
+                  - rowgroup [ref=e1889]:
+                    - row "按产品 营业收入(元) 占比" [ref=e1890]:
+                      - columnheader "按产品" [ref=e1891]
+                      - columnheader "营业收入(元)" [ref=e1892]
+                      - columnheader "占比" [ref=e1893]
+                  - rowgroup [ref=e1894]:
+                    - row "谐波减速器及金属件 4.76亿 83.49%" [ref=e1895]:
+                      - cell "谐波减速器及金属件" [ref=e1896]: 谐波减速器及金属件
+                      - cell "4.76亿" [ref=e1898]
+                      - cell "83.49%" [ref=e1899]
+                    - row "机电一体化产品 7430.34万 13.02%" [ref=e1900]:
+                      - cell "机电一体化产品" [ref=e1901]: 机电一体化产品
+                      - cell "7430.34万" [ref=e1903]
+                      - cell "13.02%" [ref=e1904]
+                    - row "智能自动化装备 1488.91万 2.61%" [ref=e1905]:
+                      - cell "智能自动化装备" [ref=e1906]: 智能自动化装备
+                      - cell "1488.91万" [ref=e1908]
+                      - cell "2.61%" [ref=e1909]
+                    - row "其他(补充) 503.48万 0.88%" [ref=e1910]:
+                      - cell "其他(补充)" [ref=e1911]: 其他(补充)
+                      - cell "503.48万" [ref=e1913]
+                      - cell "0.88%" [ref=e1914]
+              - link "点击查看更多" [ref=e1916] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/jyfx
+        - generic [ref=e1917]:
+          - link "公司核心数据" [ref=e1919] [cursor=pointer]:
+            - /url: //data.eastmoney.com/stockdata/688017.html
+          - table [ref=e1923]:
+            - rowgroup [ref=e1924]:
+              - 'row "收益(-): - ROE: - 同比: -" [ref=e1925]':
+                - cell "收益(-):" [ref=e1926]
+                - cell "-" [ref=e1927]
+                - cell "ROE:" [ref=e1928]
+                - cell "-" [ref=e1929]
+                - cell "同比:" [ref=e1930]
+                - cell "-" [ref=e1931]
+              - 'row "净资产: - 总股本: - 净利率: -" [ref=e1932]':
+                - cell "净资产:" [ref=e1933]
+                - cell "-" [ref=e1934]
+                - cell "总股本:" [ref=e1935]
+                - cell "-" [ref=e1936]
+                - cell "净利率:" [ref=e1937]
+                - cell "-" [ref=e1938]
+              - 'row "总营收: - 流通股: - 负债率: -" [ref=e1939]':
+                - cell "总营收:" [ref=e1940]
+                - cell "-" [ref=e1941]
+                - cell "流通股:" [ref=e1942]
+                - cell "-" [ref=e1943]
+                - cell "负债率:" [ref=e1944]
+                - cell "-" [ref=e1945]
+              - 'row "净利润: - PE(动): - 总值: -" [ref=e1946]':
+                - cell "净利润:" [ref=e1947]
+                - cell "-" [ref=e1948]
+                - cell "PE(动):" [ref=e1949]
+                - cell "-" [ref=e1950]
+                - cell "总值:" [ref=e1951]
+                - cell "-" [ref=e1952]
+              - 'row "毛利率: - 市净率: - 流值: -" [ref=e1953]':
+                - cell "毛利率:" [ref=e1954]
+                - cell "-" [ref=e1955]
+                - cell "市净率:" [ref=e1956]
+                - cell "-" [ref=e1957]
+                - cell "流值:" [ref=e1958]
+                - cell "-" [ref=e1959]
+              - 'row "每股未分配利润: -元 上市时间: -" [ref=e1960]':
+                - 'cell "每股未分配利润: -元" [ref=e1961]'
+                - 'cell "上市时间: -" [ref=e1962]'
+        - generic [ref=e1963]:
+          - generic [ref=e1964]: 所属板块
+          - generic [ref=e1967]:
+            - generic [ref=e1968]:
+              - link "机器人" [ref=e1969] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK1408
+              - generic [ref=e1970]: 3.60%
+              - link "雷赛智能" [ref=e1972] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002979
+            - generic [ref=e1973]:
+              - link "自动化设备" [ref=e1974] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK1237
+              - generic [ref=e1975]: 1.72%
+              - link "雷赛智能" [ref=e1977] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002979
+            - generic [ref=e1978]:
+              - link "机械设备" [ref=e1979] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK1205
+              - generic [ref=e1980]: 1.51%
+              - link "泰坦股份" [ref=e1982] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.003036
+            - generic [ref=e1983]:
+              - link "江苏板块" [ref=e1984] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0159
+              - generic [ref=e1985]: 1.09%
+              - link "江苏国泰" [ref=e1987] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002091
+            - generic [ref=e1988]:
+              - link "新能源" [ref=e1989] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0493
+              - generic [ref=e1990]: 0.50%
+              - link "润建股份" [ref=e1992] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002929
+            - generic [ref=e1993]:
+              - link "基金重仓" [ref=e1994] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0536
+              - generic [ref=e1995]: "-0.28%"
+              - link "绿的谐波" [ref=e1997] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.688017
+            - generic [ref=e1998]:
+              - link "融资融券" [ref=e1999] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0596
+              - generic [ref=e2000]: 0.86%
+              - link "福达合金" [ref=e2002] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.603045
+            - generic [ref=e2003]:
+              - link "医疗器械概念" [ref=e2004] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0668
+              - generic [ref=e2005]: 1.01%
+              - link "达安基因" [ref=e2007] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002030
+            - generic [ref=e2008]:
+              - link "中证500" [ref=e2009] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0701
+              - generic [ref=e2010]: 0.12%
+              - link "完美世界" [ref=e2012] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002624
+            - generic [ref=e2013]:
+              - link "上证380" [ref=e2014] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0705
+              - generic [ref=e2015]: 0.23%
+              - link "中国软件" [ref=e2017] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.600536
+        - generic [ref=e2018]:
+          - generic [ref=e2019]:
+            - link "股本结构" [ref=e2020] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/gbjg
+            - generic [ref=e2021]: 单位：万股
+          - generic [ref=e2023]:
+            - table [ref=e2024]:
+              - rowgroup [ref=e2025]:
+                - row "日期 总股本 已上市流通A股 限售流通A股" [ref=e2026]:
+                  - columnheader "日期" [ref=e2027]
+                  - columnheader "总股本" [ref=e2028]
+                  - columnheader "已上市流通A股" [ref=e2029]
+                  - columnheader "限售流通A股" [ref=e2030]
+              - rowgroup [ref=e2031]:
+                - row "2025-08-06 18333.01 18333.01 -" [ref=e2032]:
+                  - cell "2025-08-06" [ref=e2033]
+                  - cell "18333.01" [ref=e2034]
+                  - cell "18333.01" [ref=e2035]
+                  - cell "-" [ref=e2036]
+                - row "2025-07-07 18321.27 18321.27 -" [ref=e2037]:
+                  - cell "2025-07-07" [ref=e2038]
+                  - cell "18321.27" [ref=e2039]
+                  - cell "18321.27" [ref=e2040]
+                  - cell "-" [ref=e2041]
+                - row "2025-01-06 18321.27 16876.39 1444.89" [ref=e2042]:
+                  - cell "2025-01-06" [ref=e2043]
+                  - cell "18321.27" [ref=e2044]
+                  - cell "16876.39" [ref=e2045]
+                  - cell "1444.89" [ref=e2046]
+                - row "2024-08-08 16876.39 16876.39 -" [ref=e2047]:
+                  - cell "2024-08-08" [ref=e2048]
+                  - cell "16876.39" [ref=e2049]
+                  - cell "16876.39" [ref=e2050]
+                  - cell "-" [ref=e2051]
+            - link "点击查看更多" [ref=e2053] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017&color=b#/gbjg
+        - link "资金流向" [ref=e2056] [cursor=pointer]:
+          - /url: //data.eastmoney.com/zjlx/688017.html
+        - link "[自动化设备]相关个股" [ref=e2061] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/bk/90.BK1237.html
+        - link "利润趋势" [ref=e2067] [cursor=pointer]:
+          - /url: //data.eastmoney.com/stockdata/688017.html#cwsj
+        - generic [ref=e2075]:
+          - generic [ref=e2076]: 阶段涨幅
+          - table [ref=e2080]:
+            - rowgroup [ref=e2081]:
+              - row "阶段 绿的谐波 机器人 机械设备 自动化设备" [ref=e2082]:
+                - columnheader "阶段" [ref=e2083]
+                - columnheader "绿的谐波" [ref=e2084]
+                - columnheader "机器人" [ref=e2085]
+                - columnheader "机械设备" [ref=e2086]
+                - columnheader "自动化设备" [ref=e2087]
+            - rowgroup [ref=e2088]:
+              - row "今日 14.11% 3.60% 1.51% 1.72%" [ref=e2089]:
+                - cell "今日" [ref=e2090]
+                - cell "14.11%" [ref=e2091]
+                - cell "3.60%" [ref=e2092]
+                - cell "1.51%" [ref=e2093]
+                - cell "1.72%" [ref=e2094]
+              - row "3日 17.34% 9.58% 5.01% 6.83%" [ref=e2095]:
+                - cell "3日" [ref=e2096]
+                - cell "17.34%" [ref=e2097]
+                - cell "9.58%" [ref=e2098]
+                - cell "5.01%" [ref=e2099]
+                - cell "6.83%" [ref=e2100]
+              - row "5日 26.65% 13.42% 7.39% 10.66%" [ref=e2101]:
+                - cell "5日" [ref=e2102]
+                - cell "26.65%" [ref=e2103]
+                - cell "13.42%" [ref=e2104]
+                - cell "7.39%" [ref=e2105]
+                - cell "10.66%" [ref=e2106]
+              - row "6日 23.01% 10.14% 5.86% 8.18%" [ref=e2107]:
+                - cell "6日" [ref=e2108]
+                - cell "23.01%" [ref=e2109]
+                - cell "10.14%" [ref=e2110]
+                - cell "5.86%" [ref=e2111]
+                - cell "8.18%" [ref=e2112]
+              - row "10日 23.28% 12.15% 5.13% 7.87%" [ref=e2113]:
+                - cell "10日" [ref=e2114]
+                - cell "23.28%" [ref=e2115]
+                - cell "12.15%" [ref=e2116]
+                - cell "5.13%" [ref=e2117]
+                - cell "7.87%" [ref=e2118]
+  - generic [ref=e2120]:
+    - generic [ref=e2121]:
+      - generic [ref=e2122]:
+        - link "东方财富" [ref=e2124] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+        - link [ref=e2125] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+          - emphasis [ref=e2126]
+        - text: 扫一扫下载APP
+      - generic [ref=e2127]:
+        - generic [ref=e2128]: 东方财富产品
+        - list [ref=e2129]:
+          - listitem [ref=e2130]:
+            - link "东方财富免费版" [ref=e2131] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+          - listitem [ref=e2132]:
+            - link "东方财富Level-2" [ref=e2133] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+          - listitem [ref=e2134]:
+            - link "东方财富策略版" [ref=e2135] [cursor=pointer]:
+              - /url: https://www.dfcfw.com/CLB/
+          - listitem [ref=e2136]:
+            - link "妙想投研助理" [ref=e2137] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+          - listitem [ref=e2138]:
+            - link "Choice金融终端" [ref=e2139] [cursor=pointer]:
+              - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+      - generic [ref=e2140]:
+        - generic [ref=e2141]: 证券交易
+        - list [ref=e2142]:
+          - listitem [ref=e2143]:
+            - link "东方财富证券开户" [ref=e2144] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+          - listitem [ref=e2145]:
+            - link "东方财富在线交易" [ref=e2146] [cursor=pointer]:
+              - /url: https://jywg.18.cn/Trade/Buy
+          - listitem [ref=e2147]:
+            - link "东方财富证券交易" [ref=e2148] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+      - generic [ref=e2149]:
+        - generic [ref=e2150]: 关注东方财富
+        - list [ref=e2151]:
+          - listitem [ref=e2152]:
+            - link "东方财富网微博" [ref=e2153] [cursor=pointer]:
+              - /url: http://weibo.com/dfcfw
+              - emphasis [ref=e2154]
+              - text: 东方财富网微博
+          - listitem [ref=e2155]:
+            - link "东方财富网微信" [ref=e2156] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e2157]
+              - text: 东方财富网微信
+          - listitem [ref=e2158]:
+            - link "意见与建议" [ref=e2159] [cursor=pointer]:
+              - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+              - emphasis [ref=e2160]
+              - text: 意见与建议
+      - generic [ref=e2161]:
+        - link "天天基金" [ref=e2163] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+        - link [ref=e2164] [cursor=pointer]:
+          - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+          - emphasis [ref=e2165]
+        - text: 扫一扫下载APP
+      - generic [ref=e2166]:
+        - generic [ref=e2167]: 基金交易
+        - list [ref=e2168]:
+          - listitem [ref=e2169]:
+            - link "基金开户" [ref=e2170] [cursor=pointer]:
+              - /url: https://trade6.1234567.com.cn/reg/step1
+          - listitem [ref=e2171]:
+            - link "基金交易" [ref=e2172] [cursor=pointer]:
+              - /url: https://trade.1234567.com.cn/login
+          - listitem [ref=e2173]:
+            - link "活期宝" [ref=e2174] [cursor=pointer]:
+              - /url: http://huoqibao.1234567.com.cn/
+          - listitem [ref=e2175]:
+            - link "基金产品" [ref=e2176] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/trade/default.html
+          - listitem [ref=e2177]:
+            - link "稳健理财" [ref=e2178] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/gslc/
+      - generic [ref=e2179]:
+        - generic [ref=e2180]: 关注天天基金
+        - list [ref=e2181]:
+          - listitem [ref=e2182]:
+            - link "天天基金网微博" [ref=e2183] [cursor=pointer]:
+              - /url: http://weibo.com/ttfund
+              - emphasis [ref=e2184]
+              - text: 天天基金网微博
+          - listitem [ref=e2185]:
+            - link "天天基金网微信" [ref=e2186] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e2187]
+              - text: 天天基金网微信
+      - generic [ref=e2188]:
+        - link "东方财富期货" [ref=e2190] [cursor=pointer]:
+          - /url: https://qs.dfcfw.com/1605
+        - link [ref=e2191] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+          - emphasis [ref=e2192]
+        - text: 扫一扫下载APP
+      - generic [ref=e2193]:
+        - generic [ref=e2194]: 期货交易
+        - list [ref=e2195]:
+          - listitem [ref=e2196]:
+            - link "期货手机开户" [ref=e2197] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1606
+          - listitem [ref=e2198]:
+            - link "期货电脑开户" [ref=e2199] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1607
+          - listitem [ref=e2200]:
+            - link "期货官方网站" [ref=e2201] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1608
+    - generic [ref=e2202]:
+      - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+      - link "jubao@eastmoney.com" [ref=e2203] [cursor=pointer]:
+        - /url: mailto:jubao@eastmoney.com
+    - generic [ref=e2204]:
+      - emphasis [ref=e2205]
+      - text: 沪ICP证:沪B2-20070217
+      - link "网站备案号:沪ICP备05006054号-11" [ref=e2206] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+      - link "沪公网安备 31010402000120号" [ref=e2207] [cursor=pointer]:
+        - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+        - emphasis [ref=e2208]
+        - text: 沪公网安备 31010402000120号
+      - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+    - generic [ref=e2209]:
+      - link "关于我们" [ref=e2210] [cursor=pointer]:
+        - /url: http://about.eastmoney.com
+      - link "可持续发展" [ref=e2211] [cursor=pointer]:
+        - /url: https://about.eastmoney.com/about/sdindex
+      - link "广告服务" [ref=e2212] [cursor=pointer]:
+        - /url: http://emhd2.eastmoney.com/market
+      - link "供应商平台" [ref=e2213] [cursor=pointer]:
+        - /url: https://srm.eastmoney.com/official-site/
+      - link "联系我们" [ref=e2214] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/contact
+      - link "诚聘英才" [ref=e2215] [cursor=pointer]:
+        - /url: https://zhaopin.eastmoney.com/
+      - link "法律声明" [ref=e2216] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/legal
+      - link "隐私保护" [ref=e2217] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/conceal
+      - link "征稿启事" [ref=e2218] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/parper
+      - link "友情链接" [ref=e2219] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/links
+    - generic [ref=e2220]:
+      - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e2221]
+      - generic "上海网警网络110" [ref=e2222]
+      - generic "网络社会征信网" [ref=e2223]
+      - link "上海违法和违规信息举报中心" [ref=e2224] [cursor=pointer]:
+        - /url: http://www.shjbzx.cn/
+      - link "中国互联网违法和不良信息举报中心" [ref=e2225] [cursor=pointer]:
+        - /url: http://www.12377.cn
+  - generic [ref=e2226]:
+    - generic:
+      - generic [ref=e2227]:
+        - link "网站首页" [ref=e2228] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e2229] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e2231] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e2233] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e2235] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e2237] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e2239] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e2241] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e2243] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e2245] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e2246]:
+        - link "登录" [ref=e2248] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//quote.eastmoney.com/concept/sh688017.html
+        - link "我的菜单" [ref=e2250] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e2252] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e2254] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e2255]:
+    - link "自选股" [ref=e2256] [cursor=pointer]:
+      - /url: "#"
+    - link "意见反馈" [ref=e2257] [cursor=pointer]:
+      - /url: //corp.eastmoney.com/liuyan.html
+    - link "功能引导" [ref=e2258] [cursor=pointer]:
+      - /url: "#"
+  - iframe [ref=e2260]:
+    - generic [ref=f5e4]:
+      - generic [ref=f5e6]: 拖动下方滑块完成拼图
+      - generic [ref=f5e119]: 拖动左边滑块完成上方拼图

@@ -1,0 +1,61 @@
+[     610ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     945ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/stock/get?invt=2&fltt=1&cb=jQuery3510999913918461227_1778506566101&fields=f58%2Cf107%2Cf57%2Cf43%2Cf59%2Cf169%2Cf170%2Cf152%2Cf46%2Cf60%2Cf44%2Cf45%2Cf47%2Cf48%2Cf19%2Cf532%2Cf39%2Cf161%2Cf49%2Cf171%2Cf50%2Cf86%2Cf600%2Cf601%2Cf154%2Cf84%2Cf85%2Cf168%2Cf108%2Cf116%2Cf167%2Cf164%2Cf92%2Cf71%2Cf117%2Cf292%2Cf113%2Cf114%2Cf115%2Cf119%2Cf120%2Cf121%2Cf122%2Cf296&secid=1.000300&ut=fa5fd1943c7b386f172d6893dbfba10b&wbp2u=%7C0%7C0%7C0%7Cweb&dect=1&_=1778506566102:0
+[     949ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&cb=jQuery3510999913918461227_1778506566115&fs=m%3A90%2Bt%3A2&fields=f14%2Cf12%2Cf13%2Cf3%2Cf152%2Cf4%2Cf128%2Cf140%2Cf141%2Cf207%2Cf208%2Cf209&fid=f3&pn=1&pz=5&po=1&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb&_=1778506566116:0
+[     950ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/stock/get?invt=2&fltt=1&cb=jQuery3510999913918461227_1778506566126&fields=f135%2Cf136%2Cf137%2Cf138%2Cf139%2Cf140%2Cf141%2Cf142%2Cf143%2Cf144%2Cf145%2Cf146%2Cf147%2Cf148%2Cf149&secid=1.000001&ut=fa5fd1943c7b386f172d6893dbfba10b&wbp2u=%7C0%7C0%7C0%7Cweb&dect=1&_=1778506566127:0
+[     950ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/stock/get?invt=2&fltt=1&cb=jQuery3510999913918461227_1778506566113&fields=f58%2Cf57%2Cf107%2Cf43%2Cf59%2Cf169%2Cf170%2Cf152&secid=1.000001&ut=fa5fd1943c7b386f172d6893dbfba10b&wbp2u=%7C0%7C0%7C0%7Cweb&dect=1&_=1778506566114:0
+[     950ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&cb=jQuery3510999913918461227_1778506566128&fs=b%3ABK0500%2Bf%3A!50&fields=f14%2Cf12%2Cf13%2Cf1%2Cf2%2Cf4%2Cf3%2Cf152&fid=f3&pn=1&pz=15&po=1&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb&_=1778506566129:0
+[     950ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&cb=jQuery3510999913918461227_1778506566130&fs=m%3A90%2Bt%3A2&fields=f14%2Cf12%2Cf13%2Cf62%2Cf204%2Cf205%2Cf206&fid=f62&pn=1&pz=5&po=1&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb&_=1778506566131:0
+[     951ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&cb=jQuery3510999913918461227_1778506566117&fs=m%3A90%2Bt%3A3&fields=f14%2Cf12%2Cf13%2Cf3%2Cf152%2Cf4%2Cf128%2Cf140%2Cf141%2Cf207%2Cf208%2Cf209&fid=f3&pn=1&pz=5&po=1&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb&_=1778506566118:0
+[     951ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&cb=jQuery3510999913918461227_1778506566136&fs=m%3A90%2Bt%3A3&fields=f14%2Cf12%2Cf13%2Cf62%2Cf204%2Cf205%2Cf206&fid=f62&pn=1&pz=5&po=1&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb&_=1778506566137:0
+[     951ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&cb=jQuery3510999913918461227_1778506566141&fs=m%3A90%2Bt%3A2&fields=f12%2Cf13%2Cf104%2Cf105%2Cf128%2Cf140%2Cf141%2Cf136&fid=f3&pn=1&pz=2&po=1&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb&_=1778506566142:0
+[     980ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&cb=jQuery3510999913918461227_1778506566145&fs=m%3A90%2Bs%3A4&fields=f14%2Cf12%2Cf13%2Cf62&fid=f62&pn=1&pz=38&po=1&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb&_=1778506566146:0
+[     980ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2his.eastmoney.com/api/qt/stock/kline/get?cb=jQuery3510999913918461227_1778506566122&secid=1.000300&ut=fa5fd1943c7b386f172d6893dbfba10b&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&beg=0&end=20500101&smplmt=460&lmt=1000000&_=1778506566123:0
+[    1088ms] Object
+[    1101ms] Object
+[    1101ms] Object
+[    1101ms] Object
+[    1106ms] Object
+[    1106ms] Object
+[    1106ms] Object
+[    1107ms] Object
+[    1143ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://54.push2.eastmoney.com/api/qt/stock/trends2/sse?fields1=f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13,f17&fields2=f51,f52,f53,f54,f55,f56,f57,f58&mpi=1000&ut=fa5fd1943c7b386f172d6893dbfba10b&secid=1.000300&ndays=1&iscr=0&iscca=0&wbp2u=|0|0|0|web:0
+[    1143ms] Object
+[    1144ms] Object
+[    1144ms] Object
+[    1148ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1151ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1182ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000300&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778506566710_zd8vibob6o @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1431ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/stock/get?cb=jQuery3510999913918461227_1778506566147&ut=bd1d9ddb04089700cf9c27f6f7426281&_=1778506566149:0
+[    1431ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2.eastmoney.com/api/qt/stock/get?cb=quotedelaytip0:0
+[    1437ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1438ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000300, view_more_url: http://guba.eastmoney.com/list,zssh000300.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000300,f.html, view_more_ba_name: 沪深300} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1438ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1439ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1440ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1440ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1441ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1441ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1441ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1441ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:凡是趋势，皆为抱团！A股“抓主线”的终极奥义 reply:9 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:科技成长基金赚翻了，要不要退出？先问自己三个问题 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:重磅消息，特朗普本周三访华，高盛把沪深300目标 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:本波牛市专涨高价股，股价最低50元起步，小散只有 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:4200点之后，A股真正的考验或许明天才开始 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:突破前高，账户钱少了一半 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:2026年4月30日，大A调整！早上基金没交易， reply:12 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:震有科技（688418.SH）：卫星互联网核心网 reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1442ms] [LOG] post_title:买天孚通位，反包 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:我是一个坚守价值投资多年的普通小散，从好几年前就 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:下午十米高台跳水 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:何时创十年新高？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:不服不行 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:白酒光伏真厉害 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:股市赢利的最佳策略是寻找被市场严重低估的潜力冷门 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:【 基金购买 葱白甜版 | 敲黑板了】 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:别再盲目定投基金了！当下买沪深300其实是在碰运 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:下周所有大盘中阴线 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:他说：“少爷是不担心变化的，因为你已经不是生活在 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1443ms] [LOG] post_title:高盛哭了，股价低至2元，高盛刚刚新进，股价直接跌 reply:255 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1477ms] Object

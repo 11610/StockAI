@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-04-29T15:35:54.939415",
+  "code": "002738",
+  "start_date": "20200101",
+  "data_start": "2020-01-02 00:00:00",
+  "data_end": "2025-12-12 00:00:00",
+  "data_points": 1442,
+  "strategies": {
+    "终极策略(价值路径)": {
+      "strategy": "终极策略(价值路径)",
+      "total_return": 17.65,
+      "annual_return": 3.15,
+      "max_drawdown": -20.41,
+      "sharpe": 0.3,
+      "hit_rate": 54.5,
+      "total_trades": 77,
+      "final_capital": 1.1765
+    },
+    "终极策略(情绪路径)": {
+      "strategy": "终极策略(情绪路径)",
+      "total_return": 0.0,
+      "annual_return": 0.0,
+      "max_drawdown": 0.0,
+      "sharpe": 0.0,
+      "hit_rate": 0.0,
+      "total_trades": 0,
+      "final_capital": 1.0
+    },
+    "周期分位基准": {
+      "strategy": "周期分位基准",
+      "total_return": 0.0,
+      "annual_return": 0.0,
+      "max_drawdown": 0.0,
+      "sharpe": 0.0,
+      "hit_rate": 0.0,
+      "total_trades": 1,
+      "final_capital": 1.0
+    },
+    "买入持有(基准)": {
+      "strategy": "买入持有(基准)",
+      "total_return": 254.87,
+      "annual_return": 27.31,
+      "max_drawdown": "N/A",
+      "sharpe": "N/A",
+      "hit_rate": "N/A",
+      "total_trades": 1
+    }
+  },
+  "funnel": {
+    "total_days": 1322,
+    "pass_macro": "1322/1322 (100.0%)",
+    "pass_industry": "948/1322 (71.7%)",
+    "pass_tech": "159/1322 (12.0%)",
+    "pass_fundamental": "159/1322 (12.0%)",
+    "final_signal_rate": "159/1322 (12.0%)"
+  }
+}

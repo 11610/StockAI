@@ -1,0 +1,35 @@
+[     345ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     467ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     470ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     484ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000001&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778770588989_mb43sf706ir @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     578ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     589ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000001, view_more_url: http://guba.eastmoney.com/list,zssh000001.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000001,f.html, view_more_ba_name: 上证指数} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     589ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     590ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     591ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     591ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     592ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     592ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     592ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     593ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     593ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     593ms] [LOG] post_title:全世界暴涨 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     593ms] [LOG] post_title:明天会向下回补4120缺口吗 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     593ms] [LOG] post_title:今天-5417目前一共持有108只个股吃肉赶不上 reply:78 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     593ms] [LOG] post_title:老卢卡5月14日复盘航天电子+航天动力+通富微电 reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:完成Xa浪 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:散户做多就杀，不买就做多，只要是正常人都应该知道 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:【顶部确立】大盘调整来临 reply:57 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:查 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:大A骗局 属实悲剧 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:请问今天为什么大跌，就想知道为什么 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:炒谷亏吗？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:卧槽，明天反包了 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:明天暴力反弹吧 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:评论区踏空的不少 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:飞机着落，调整来袭，没毛病 reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:来趟北京，市值增加10000亿美元，英伟达市值即 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:中，美会晤，为什么今天A股还下跌？ reply:15 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:5.14收盘：爱是极度的克制、而交易需要重仓的勇 reply:42 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:三年多看空白酒，如今企稳信号明确，反弹机会已至 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     594ms] [LOG] post_title:【95后女 ，小股民 锁仓躺平！】！三只重仓死死 reply:22 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

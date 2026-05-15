@@ -1,0 +1,36 @@
+[     478ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     777ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     779ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     988ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000001&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778769768920_6f7tg5v2twp @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1034ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1034ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000001, view_more_url: http://guba.eastmoney.com/list,zssh000001.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000001,f.html, view_more_ba_name: 上证指数} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1035ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1036ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1036ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1037ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1037ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1037ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1037ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1037ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:中，美会晤，为什么今天A股还下跌？ reply:13 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:5.14收盘：爱是极度的克制、而交易需要重仓的勇 reply:36 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:请问今天为什么大跌，就想知道为什么 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:飞机着落，调整来袭，没毛病 reply:11 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:白跌了！A股不对劲！咱们怎么办？ reply:20 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:不知道明天是知耻而后勇还是恬不知耻。 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:科技股何时见顶？盯紧3个关键信号！ reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:聊聊我为什么在中国长城跌停买进 reply:25 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1038ms] [LOG] post_title:完了，高点获利了结。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:明天反包，真的顶部不得折腾个三回 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:散户做多就杀，不买就做多，只要是正常人都应该知道 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:明天半导体能走就走 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:的市场。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:A股：主力不装了，资金大幅出逃，明天大盘，会再度 reply:41 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:今天-5417目前一共持有108只个股吃肉赶不上 reply:63 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:今天还没有清仓的股友们，明天会不会很惨 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:致长城汽车董事长魏建军，兼告全体股友 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:能不能涨涨那些一直没涨过的 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1039ms] [LOG] post_title:我的牛呢 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1040ms] [LOG] post_title:人性真坏，就扣穷人的钱，高价股都不跌还红 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[   51582ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=0&end=20500101&lmt=30:0

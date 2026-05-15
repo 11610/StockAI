@@ -1,0 +1,341 @@
+{
+  "analysis_date": "2026-05-10",
+  "generated_at": "2026-05-10T19:35:18.315103",
+  "macro": {
+    "alpha": 0.26,
+    "macro_score": 0.0,
+    "liquidity_signals": 0,
+    "emotion_stage": "soft",
+    "emotion_multiplier": 0.85,
+    "bullish_prob": 0.0,
+    "details": {
+      "sh_index_realtime": 4179.952,
+      "financing_balance_bn": 14047.7,
+      "sealed_zt_count": 98,
+      "sealed_dt_count": 2,
+      "vol_ratio": 1.11
+    }
+  },
+  "cycle": {
+    "phase": "unknown",
+    "phase_name": "未知",
+    "score": 50.0,
+    "position_range": [
+      0.3,
+      0.3
+    ],
+    "confidence": 0.0,
+    "suggestion": "周期分析模块缺失，使用保守 fallback",
+    "signal_scores": {}
+  },
+  "signals": {
+    "total_count": 2,
+    "signal_counts": {
+      "strong_buy": 0,
+      "buy": 0,
+      "hold": 2,
+      "reduce": 0,
+      "sell": 0
+    },
+    "cycle_phase": "unknown",
+    "cycle_phase_name": "未知",
+    "suggested_total_position": [
+      0.3,
+      0.3
+    ],
+    "top_buys": [
+      {
+        "code": "601615",
+        "name": "明阳智能",
+        "signal": "hold",
+        "score": 55.5,
+        "cycle_score": 55.0,
+        "valuation_score": 50.0,
+        "technical_score": 56.0,
+        "fundamental_score": 50.0,
+        "suggested_position": 0.052,
+        "price": 16.66,
+        "reason": "未指定板块 | 筑底观察 | 观望",
+        "details": {
+          "target_price": 19.66,
+          "stop_loss_price": 16.06,
+          "rr": 1.0,
+          "ma20": 16.39,
+          "falsification": "收盘跌破 MA20=16.39 且次日无法收复"
+        },
+        "created_at": "2026-05-10T19:35:18.315103",
+        "discovery_price": 16.66,
+        "expected_return_pct": 2.0,
+        "target_price": 19.66,
+        "stop_loss_price": 16.06,
+        "valuation_analysis": {
+          "valuation_score": 50.0,
+          "technical_score": 56.0,
+          "fundamental_score": 50.0,
+          "cycle_score": 55.0
+        }
+      },
+      {
+        "code": "002310",
+        "name": "东方新能",
+        "signal": "hold",
+        "score": 60.0,
+        "cycle_score": 75.0,
+        "valuation_score": 50.0,
+        "technical_score": 60.8,
+        "fundamental_score": 50.0,
+        "suggested_position": 0.052,
+        "price": 3.22,
+        "reason": "未指定板块 | 复苏早期 | 观望",
+        "details": {
+          "target_price": 3.8,
+          "stop_loss_price": 3.0,
+          "rr": 1.0,
+          "ma20": 3.06,
+          "falsification": "收盘跌破 MA20=3.06 且次日无法收复"
+        },
+        "created_at": "2026-05-10T19:35:18.315103",
+        "discovery_price": 3.22,
+        "expected_return_pct": 2.0,
+        "target_price": 3.8,
+        "stop_loss_price": 3.0,
+        "valuation_analysis": {
+          "valuation_score": 50.0,
+          "technical_score": 60.8,
+          "fundamental_score": 50.0,
+          "cycle_score": 75.0
+        }
+      }
+    ],
+    "updated_at": "2026-05-10T19:35:18.315103",
+    "source": "multi_agent_pipeline"
+  },
+  "risk": {
+    "total_alerts": 6,
+    "critical_count": 0,
+    "warning_count": 0,
+    "alerts": [
+      {
+        "code": "002176",
+        "name": "江特电机",
+        "reason": "A轨过热，启动天数=0，20日涨幅=44.4% 。"
+      },
+      {
+        "code": "600105",
+        "name": "永鼎股份",
+        "reason": "A轨过热，启动天数=3，20日涨幅=50.3% 。"
+      },
+      {
+        "code": "002990",
+        "name": "盛视科技",
+        "reason": "A轨过热，启动天数=0，20日涨幅=92.3% 。"
+      },
+      {
+        "code": "688017",
+        "name": "绿的谐波",
+        "reason": "A轨过热，启动天数=5，20日涨幅=29.3% 。"
+      },
+      {
+        "code": "603667",
+        "name": "五洲新春",
+        "reason": "A轨过热，启动天数=5，20日涨幅=12.0% 。"
+      },
+      {
+        "code": "002896",
+        "name": "中大力德",
+        "reason": "A轨过热，启动天数=5，20日涨幅=2.4% 。"
+      }
+    ]
+  },
+  "forecast": {
+    "market_bias": "bearish",
+    "bias_score": 21.7,
+    "expected_direction": {
+      "1": "down",
+      "5": "down",
+      "20": "down"
+    },
+    "focus_codes": [
+      "601615",
+      "002310"
+    ],
+    "focus_sectors": [
+      "未指定板块"
+    ],
+    "benchmark_symbol": "sh000001",
+    "suggested_position_base": 0.08,
+    "suggested_position_corrected": 0.06,
+    "correction_notes": [
+      "bearish 仓位缩放已按回测修正为 x0.80"
+    ],
+    "reference_prices": {
+      "sh_index_realtime": 4179.952,
+      "focus_prices": {
+        "601615": 16.66,
+        "002310": 3.22
+      }
+    }
+  },
+  "feedback_context": {
+    "adjustments_generated_at": "2026-04-30T21:03:39.476166",
+    "samples_used": 0,
+    "notes": [
+      "可回测样本少于 5 条，暂时只保守修正仓位，不调整核心判断逻辑。"
+    ]
+  },
+  "recommendations": [
+    {
+      "analysis_date": "2026-05-10",
+      "created_at": "2026-05-10T19:35:18.315103",
+      "code": "601615",
+      "name": "明阳智能",
+      "signal": "hold",
+      "suggested_position": 0.052,
+      "discovery_price": 16.66,
+      "target_price": 19.66,
+      "stop_loss_price": 16.06,
+      "expected_return_pct": 2.0,
+      "reason": "未指定板块 | 筑底观察 | 观望",
+      "valuation_analysis": {
+        "valuation_score": 50.0,
+        "technical_score": 56.0,
+        "fundamental_score": 50.0,
+        "cycle_score": 55.0
+      }
+    },
+    {
+      "analysis_date": "2026-05-10",
+      "created_at": "2026-05-10T19:35:18.315103",
+      "code": "002310",
+      "name": "东方新能",
+      "signal": "hold",
+      "suggested_position": 0.052,
+      "discovery_price": 3.22,
+      "target_price": 3.8,
+      "stop_loss_price": 3.0,
+      "expected_return_pct": 2.0,
+      "reason": "未指定板块 | 复苏早期 | 观望",
+      "valuation_analysis": {
+        "valuation_score": 50.0,
+        "technical_score": 60.8,
+        "fundamental_score": 50.0,
+        "cycle_score": 75.0
+      }
+    }
+  ],
+  "eliminated": [
+    {
+      "code": "002176",
+      "name": "江特电机",
+      "reason": "A轨过热，启动天数=0，20日涨幅=44.4% 。"
+    },
+    {
+      "code": "600105",
+      "name": "永鼎股份",
+      "reason": "A轨过热，启动天数=3，20日涨幅=50.3% 。"
+    },
+    {
+      "code": "002990",
+      "name": "盛视科技",
+      "reason": "A轨过热，启动天数=0，20日涨幅=92.3% 。"
+    },
+    {
+      "code": "688017",
+      "name": "绿的谐波",
+      "reason": "A轨过热，启动天数=5，20日涨幅=29.3% 。"
+    },
+    {
+      "code": "603667",
+      "name": "五洲新春",
+      "reason": "A轨过热，启动天数=5，20日涨幅=12.0% 。"
+    },
+    {
+      "code": "002896",
+      "name": "中大力德",
+      "reason": "A轨过热，启动天数=5，20日涨幅=2.4% 。"
+    }
+  ],
+  "errors": [
+    "cycle_failed: No module named analysis.cycle_analyzer_v2"
+  ],
+  "router_report": {
+    "macro": {
+      "macro_rating": "中性",
+      "alpha": 0.26,
+      "macro_score": 0.0,
+      "liquidity_signals": 0,
+      "emotion_stage": "soft",
+      "emotion_multiplier": 0.85,
+      "bullish_prob": 0.0,
+      "details": {
+        "sh_index_realtime": 4179.952,
+        "financing_balance_bn": 14047.7,
+        "sealed_zt_count": 98,
+        "sealed_dt_count": 2,
+        "vol_ratio": 1.11
+      }
+    },
+    "cycle": {
+      "phase": "unknown",
+      "phase_name": "未知",
+      "score": 50.0,
+      "position_range": [
+        0.3,
+        0.3
+      ]
+    },
+    "stock_picker": {
+      "candidates_analyzed": 8,
+      "passed_count": 2,
+      "eliminated_count": 6
+    },
+    "stock_reviewer": {
+      "decisions": [
+        {
+          "code": "601615",
+          "name": "明阳智能",
+          "action": "hold",
+          "passed": true,
+          "final_position_pct": 0.052,
+          "hard_flags": [],
+          "soft_flags": []
+        },
+        {
+          "code": "002310",
+          "name": "东方新能",
+          "action": "hold",
+          "passed": true,
+          "final_position_pct": 0.052,
+          "hard_flags": [],
+          "soft_flags": []
+        }
+      ]
+    },
+    "source_reconciliation": {
+      "macro_source": "Agent: 宏观分析师 (afcd9cd75)",
+      "picker_source": "Agent: 个股筛选员 (a63dc4aea)",
+      "reviewer_source": "Agent: 风险审核员 (a91db0d69)",
+      "总指挥": "当前会话汇总落盘"
+    }
+  },
+  "_meta": {
+    "pipeline_version": "multi_agent_v1",
+    "agent_invocations": [
+      {
+        "role": "macro_analyst",
+        "agent_id": "afcd9cd75",
+        "status": "completed"
+      },
+      {
+        "role": "stock_picker",
+        "agent_id": "a63dc4aea",
+        "status": "completed"
+      },
+      {
+        "role": "stock_reviewer",
+        "agent_id": "a91db0d69",
+        "status": "completed"
+      }
+    ]
+  }
+}

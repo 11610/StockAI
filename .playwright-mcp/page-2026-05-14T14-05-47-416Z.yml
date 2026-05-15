@@ -1,0 +1,2779 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "东方财富网" [ref=e7] [cursor=pointer]:
+          - /url: https://www.eastmoney.com/
+          - img "东方财富网" [ref=e8]
+        - link "行情中心" [ref=e10] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+        - generic [ref=e13]:
+          - generic [ref=e14]: 概念版
+          - link "经典版" [ref=e15] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/unify/r/1.601318
+        - generic [ref=e18]:
+          - textbox "输入股票代码、名称、简拼或关键字" [ref=e19]
+          - button "Submit" [ref=e20] [cursor=pointer]
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - link "上证指数 4177.92 -64.65-1.52%" [ref=e25] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - generic [ref=e26]: 上证指数
+              - generic [ref=e27]: "4177.92"
+              - generic [ref=e28]:
+                - generic [ref=e29]: "-64.65"
+                - generic [ref=e30]: "-1.52%"
+            - link [ref=e32] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - img [ref=e33]
+          - generic [ref=e34]:
+            - link "深证成指 15745.74 -344.01-2.14%" [ref=e36] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - generic [ref=e37]: 深证成指
+              - generic [ref=e38]: "15745.74"
+              - generic [ref=e39]:
+                - generic [ref=e40]: "-344.01"
+                - generic [ref=e41]: "-2.14%"
+            - link [ref=e43] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - img [ref=e44]
+          - generic [ref=e45]:
+            - link "创业板指 3951.14 -87.19-2.16%" [ref=e47] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399006
+              - generic [ref=e48]: 创业板指
+              - generic [ref=e49]: "3951.14"
+              - generic [ref=e50]:
+                - generic [ref=e51]: "-87.19"
+                - generic [ref=e52]: "-2.16%"
+            - link [ref=e54] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399006
+              - img [ref=e55]
+          - generic [ref=e56]:
+            - link "北证50 1384.78 -53.68-3.73%" [ref=e58] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.899050
+              - generic [ref=e59]: 北证50
+              - generic [ref=e60]: "1384.78"
+              - generic [ref=e61]:
+                - generic [ref=e62]: "-53.68"
+                - generic [ref=e63]: "-3.73%"
+            - link [ref=e65] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.899050
+              - img [ref=e66]
+          - generic [ref=e67]:
+            - link "保险Ⅱ 1341.64 -25.30-1.85%" [ref=e69] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/90.BK0474
+              - generic [ref=e70]: 保险Ⅱ
+              - generic [ref=e71]: "1341.64"
+              - generic [ref=e72]:
+                - generic [ref=e73]: "-25.30"
+                - generic [ref=e74]: "-1.85%"
+            - link [ref=e76] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/90.BK0474
+              - img [ref=e77]
+        - generic [ref=e78]:
+          - generic "设置行情指数" [ref=e79] [cursor=pointer]
+          - generic "收起" [ref=e80] [cursor=pointer]
+      - generic [ref=e81]:
+        - link "盘口异动" [ref=e83] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/changes/
+        - generic [ref=e85]:
+          - link "14:55:43 同花顺 60日大幅下跌 -5.26%" [ref=e86] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300033.html
+            - text: 14:55:43 同花顺
+            - generic [ref=e87]: 60日大幅下跌 -5.26%
+          - link "14:55:43 新莱应材 有大卖盘 1999手" [ref=e88] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300260.html
+            - text: 14:55:43 新莱应材
+            - generic [ref=e89]: 有大卖盘 1999手
+          - link "14:55:45 山东路桥 60日新低 5.46元" [ref=e90] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000498.html
+            - text: 14:55:45 山东路桥
+            - generic [ref=e91]: 60日新低 5.46元
+          - link "14:55:45 电光科技 有大买盘 3138手" [ref=e92] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz002730.html
+            - text: 14:55:45 电光科技
+            - generic [ref=e93]: 有大买盘 3138手
+          - link "14:55:45 陆家嘴 60日大幅下跌 -3.60%" [ref=e94] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh600663.html
+            - text: 14:55:45 陆家嘴
+            - generic [ref=e95]: 60日大幅下跌 -3.60%
+          - link "14:55:46 锐科激光 有大卖盘 3086手" [ref=e96] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300747.html
+            - text: 14:55:46 锐科激光
+            - generic [ref=e97]: 有大卖盘 3086手
+          - link "14:55:48 万泰生物 60日大幅下跌 -4.62%" [ref=e98] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603392.html
+            - text: 14:55:48 万泰生物
+            - generic [ref=e99]: 60日大幅下跌 -4.62%
+          - link "15:00:00 ST西王 封跌停板 1.64元" [ref=e100] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000639.html
+            - text: 15:00:00 ST西王
+            - generic [ref=e101]: 封跌停板 1.64元
+          - link "15:00:00 正帆科技 打开涨停 46.15元" [ref=e102] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688596.html
+            - text: 15:00:00 正帆科技
+            - generic [ref=e103]: 打开涨停 46.15元
+          - link "15:00:00 长盈通 打开涨停 91.60元" [ref=e104] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688143.html
+            - text: 15:00:00 长盈通
+            - generic [ref=e105]: 打开涨停 91.60元
+          - link "14:55:43 同花顺 60日大幅下跌 -5.26%" [ref=e106] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300033.html
+            - text: 14:55:43 同花顺
+            - generic [ref=e107]: 60日大幅下跌 -5.26%
+          - link "14:55:43 新莱应材 有大卖盘 1999手" [ref=e108] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300260.html
+            - text: 14:55:43 新莱应材
+            - generic [ref=e109]: 有大卖盘 1999手
+          - link "14:55:45 山东路桥 60日新低 5.46元" [ref=e110] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000498.html
+            - text: 14:55:45 山东路桥
+            - generic [ref=e111]: 60日新低 5.46元
+          - link "14:55:45 电光科技 有大买盘 3138手" [ref=e112] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz002730.html
+            - text: 14:55:45 电光科技
+            - generic [ref=e113]: 有大买盘 3138手
+          - link "14:55:45 陆家嘴 60日大幅下跌 -3.60%" [ref=e114] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh600663.html
+            - text: 14:55:45 陆家嘴
+            - generic [ref=e115]: 60日大幅下跌 -3.60%
+          - link "14:55:46 锐科激光 有大卖盘 3086手" [ref=e116] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz300747.html
+            - text: 14:55:46 锐科激光
+            - generic [ref=e117]: 有大卖盘 3086手
+          - link "14:55:48 万泰生物 60日大幅下跌 -4.62%" [ref=e118] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh603392.html
+            - text: 14:55:48 万泰生物
+            - generic [ref=e119]: 60日大幅下跌 -4.62%
+          - link "15:00:00 ST西王 封跌停板 1.64元" [ref=e120] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sz000639.html
+            - text: 15:00:00 ST西王
+            - generic [ref=e121]: 封跌停板 1.64元
+          - link "15:00:00 正帆科技 打开涨停 46.15元" [ref=e122] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688596.html
+            - text: 15:00:00 正帆科技
+            - generic [ref=e123]: 打开涨停 46.15元
+          - link "15:00:00 长盈通 打开涨停 91.60元" [ref=e124] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/changes/stocks/sh688143.html
+            - text: 15:00:00 长盈通
+            - generic [ref=e125]: 打开涨停 91.60元
+      - generic [ref=e126]:
+        - link "沪深港通" [ref=e128] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/hsgt.html
+        - table [ref=e131]:
+          - rowgroup [ref=e132]:
+            - row "沪股通 收盘当日额度充足 深股通 收盘当日额度充足 港股通(沪) 收盘净买额-56.36亿 港股通(深) 收盘净买额-40.77亿" [ref=e133]:
+              - cell "沪股通 收盘当日额度充足" [ref=e134]:
+                - link "沪股通" [ref=e135] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sh_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e137] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "深股通 收盘当日额度充足" [ref=e138]:
+                - link "深股通" [ref=e139] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#sz_hk_board
+                - text: 收盘
+                - link "当日额度充足" [ref=e141] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(沪) 收盘净买额-56.36亿" [ref=e142]:
+                - link "港股通(沪)" [ref=e143] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sh_stocks
+                - text: 收盘
+                - link "净买额" [ref=e145] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "-56.36亿" [ref=e146] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+              - cell "港股通(深) 收盘净买额-40.77亿" [ref=e147]:
+                - link "港股通(深)" [ref=e148] [cursor=pointer]:
+                  - /url: //quote.eastmoney.com/center/gridlist.html#hk_sz_stocks
+                - text: 收盘
+                - link "净买额" [ref=e150] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+                - link "-40.77亿" [ref=e151] [cursor=pointer]:
+                  - /url: http://data.eastmoney.com/hsgt/index.html
+      - generic [ref=e152]:
+        - link "数据中心" [ref=e154] [cursor=pointer]:
+          - /url: //data.eastmoney.com/center/
+        - generic [ref=e155]:
+          - link "资金流向" [ref=e156] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/
+          - link "主力排名" [ref=e157] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/list.html
+          - link "板块资金" [ref=e158] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bkzj/hy.html
+          - link "个股研报" [ref=e159] [cursor=pointer]:
+            - /url: //data.eastmoney.com/report/
+          - link "新股申购" [ref=e160] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/xg/default.html
+          - link "转债申购" [ref=e161] [cursor=pointer]:
+            - /url: //data.eastmoney.com/kzz/
+          - link "北交所申购" [ref=e162] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/xg/?mkt=bjs
+          - link "AH股比价" [ref=e163] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/center/gridlist.html#ah_comparison
+          - link "年报大全" [ref=e164] [cursor=pointer]:
+            - /url: //data.eastmoney.com/bbsj/
+          - link "融资融券" [ref=e165] [cursor=pointer]:
+            - /url: //data.eastmoney.com/rzrq/
+          - link "龙虎榜" [ref=e166] [cursor=pointer]:
+            - /url: //data.eastmoney.com/stock/lhb.html
+          - link "限售解禁" [ref=e167] [cursor=pointer]:
+            - /url: //data.eastmoney.com/dxf/
+          - link "注册审批" [ref=e168] [cursor=pointer]:
+            - /url: //data.eastmoney.com/xg/ipo/
+          - link "大宗交易" [ref=e169] [cursor=pointer]:
+            - /url: //data.eastmoney.com/dzjy/
+          - link "估值分析" [ref=e170] [cursor=pointer]:
+            - /url: //data.eastmoney.com/gzfx/
+    - generic [ref=e171]:
+      - link "自选股列表" [ref=e173] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e176]:
+        - generic [ref=e177]: 最近访问：
+        - link "中国平安" [ref=e178] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.601318
+          - generic [ref=e179]: 中国平安
+        - link "长江电力" [ref=e180] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.600900
+          - generic [ref=e181]: 长江电力
+        - link "恒生指数" [ref=e182] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/100.HSI
+          - generic [ref=e183]: 恒生指数
+        - link "中证500" [ref=e184] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.000905
+          - generic [ref=e185]: 中证500
+        - link "沪深300" [ref=e186] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.000300
+          - generic [ref=e187]: 沪深300
+        - link "深证成指" [ref=e188] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/0.399001
+          - generic [ref=e189]: 深证成指
+        - link "创业板指" [ref=e190] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/0.399006
+          - generic [ref=e191]: 创业板指
+        - link "上证指数" [ref=e192] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/1.000001
+          - generic [ref=e193]: 上证指数
+        - link "中文在线" [ref=e194] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/0.300364
+          - generic [ref=e195]: 中文在线
+        - link "金陵体育" [ref=e196] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/unify/cr/0.300651
+          - generic [ref=e197]: 金陵体育
+    - generic [ref=e198]:
+      - generic [ref=e199]:
+        - generic [ref=e200]:
+          - text: 中国平安601318
+          - generic [ref=e202]:
+            - link "两融" [ref=e203] [cursor=pointer]:
+              - /url: //data.eastmoney.com/rzrq/detail/601318.html
+            - link "沪主板" [ref=e204] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html#sh_a_board
+            - link "沪股通" [ref=e205] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/gridlist.html#sh_hk_board
+            - link "H股" [ref=e206] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/116.02318
+          - link "＋加自选" [ref=e207] [cursor=pointer]:
+            - /url: ""
+        - generic [ref=e208]:
+          - generic [ref=e209]: 2026-05-14 16:11:57
+          - generic [ref=e210]: 已收盘
+          - link "模拟交易" [ref=e211] [cursor=pointer]:
+            - /url: "#"
+          - link "实盘交易" [ref=e212] [cursor=pointer]:
+            - /url: https://jy.xzsec.com/Trade/Buy
+      - generic [ref=e213]:
+        - generic [ref=e214]:
+          - generic [ref=e216]: "56.90"
+          - generic [ref=e218]:
+            - generic [ref=e220]: "-1.14"
+            - generic [ref=e222]: "-1.96%"
+        - table [ref=e224]:
+          - rowgroup [ref=e225]:
+            - row "今开 58.26 昨收 58.04 最高价 58.52 最低价 56.85 涨停价 63.84 跌停价 52.24" [ref=e226]:
+              - cell "今开 58.26" [ref=e227]:
+                - generic:
+                  - generic [ref=e228]: 今开
+                  - generic [ref=e230]: "58.26"
+              - cell "昨收 58.04" [ref=e231]:
+                - generic:
+                  - generic [ref=e232]: 昨收
+                  - generic [ref=e234]: "58.04"
+              - cell "最高价 58.52" [ref=e235]:
+                - generic:
+                  - generic [ref=e236]: 最高价
+                  - generic [ref=e238]: "58.52"
+              - cell "最低价 56.85" [ref=e239]:
+                - generic:
+                  - generic [ref=e240]: 最低价
+                  - generic [ref=e242]: "56.85"
+              - cell "涨停价 63.84" [ref=e243]:
+                - generic:
+                  - generic [ref=e244]: 涨停价
+                  - generic [ref=e246]: "63.84"
+              - cell "跌停价 52.24" [ref=e247]:
+                - generic:
+                  - generic [ref=e248]: 跌停价
+                  - generic [ref=e250]: "52.24"
+            - row "换手率 0.85% 量比 0.96 成交量 90.72万 成交额 52.12亿 动态市盈率 10.29 市净率 1.01" [ref=e251]:
+              - cell "换手率 0.85%" [ref=e252]:
+                - generic:
+                  - generic [ref=e253]: 换手率
+                  - generic [ref=e255]: 0.85%
+              - cell "量比 0.96" [ref=e256]:
+                - generic:
+                  - generic [ref=e257]: 量比
+                  - generic [ref=e259]: "0.96"
+              - cell "成交量 90.72万" [ref=e260]:
+                - generic:
+                  - generic [ref=e261]: 成交量
+                  - generic [ref=e263]: 90.72万
+              - cell "成交额 52.12亿" [ref=e264]:
+                - generic:
+                  - generic [ref=e265]: 成交额
+                  - generic [ref=e267]: 52.12亿
+              - cell "动态市盈率 10.29" [ref=e268]:
+                - generic:
+                  - generic [ref=e269]: 动态市盈率
+                  - generic [ref=e271]: "10.29"
+              - cell "市净率 1.01" [ref=e272]:
+                - generic:
+                  - generic [ref=e273]: 市净率
+                  - generic [ref=e275]: "1.01"
+            - row "总市值 1.030万亿 流通市值 6066亿 振幅 2.88% 内盘 53.12万 外盘 37.60万 设置行情数据" [ref=e276]:
+              - cell "总市值 1.030万亿" [ref=e277]:
+                - generic:
+                  - generic [ref=e278]: 总市值
+                  - generic [ref=e280]: 1.030万亿
+              - cell "流通市值 6066亿" [ref=e281]:
+                - generic:
+                  - generic [ref=e282]: 流通市值
+                  - generic [ref=e284]: 6066亿
+              - cell "振幅 2.88%" [ref=e285]:
+                - generic:
+                  - generic [ref=e286]: 振幅
+                  - generic [ref=e288]: 2.88%
+              - cell "内盘 53.12万" [ref=e289]:
+                - generic:
+                  - generic [ref=e290]: 内盘
+                  - generic [ref=e292]: 53.12万
+              - cell "外盘 37.60万" [ref=e293]:
+                - generic:
+                  - generic [ref=e294]: 外盘
+                  - generic [ref=e296]: 37.60万
+              - cell "设置行情数据" [ref=e297]:
+                - generic "设置行情数据" [ref=e299] [cursor=pointer]
+        - generic [ref=e300]:
+          - list:
+            - listitem [ref=e301]:
+              - link "操盘必读" [ref=e302] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/cpbd
+            - listitem [ref=e303]:
+              - link "公司概况" [ref=e304] [cursor=pointer]:
+                - /url: "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/gsgk\t"
+            - listitem [ref=e305]:
+              - link "经营分析" [ref=e306] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/jyfx
+            - listitem [ref=e307]:
+              - link "财务分析" [ref=e308] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/cwfx
+            - listitem [ref=e309]:
+              - link "股东研究" [ref=e310] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/gdyj
+            - listitem [ref=e311]:
+              - link "核心题材" [ref=e312] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/hxtc
+            - listitem [ref=e313]:
+              - link "分红融资" [ref=e314] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/fhrz
+            - listitem [ref=e315]:
+              - link "公司大事" [ref=e316] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/gsds
+            - listitem [ref=e317]:
+              - link "查看更多>" [ref=e318] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/cpbd
+        - generic [ref=e320]:
+          - link "中国平安" [ref=e321] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/unify/r/116.02318
+          - generic [ref=e322]: "63.500"
+          - generic [ref=e323]: "-0.600"
+          - generic [ref=e324]: "-0.94%"
+          - generic [ref=e325]: (A/H)比价：1.03
+          - generic [ref=e326]: (A/H)溢价：3.44%
+    - generic [ref=e327]:
+      - generic [ref=e329]:
+        - link "个股日历":
+          - /url: //data.eastmoney.com/stockcalendar/601318.html
+        - generic [ref=e333]:
+          - generic [ref=e334]:
+            - text: 股东大会：
+            - link "于2026-05-20召开2025年年度股东大会" [ref=e335] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gddh/list/601318.html
+          - generic [ref=e336]:
+            - text: 公告：
+            - link "2026年05月15日发布《中国平安:中国平安H股公告(董事名单与其角色和职能)》等5条公告" [ref=e337] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/601318.html
+          - generic [ref=e338]:
+            - text: 大宗交易：
+            - link "2026年05月13日共有1笔大宗交易，成交量4.1万股，成交额237.96万元" [ref=e339] [cursor=pointer]:
+              - /url: //data.eastmoney.com/dzjy/detail/601318.html
+          - generic [ref=e340]:
+            - text: 股权质押：
+            - link "截止2026年05月08日质押总比例0.12%，质押总股数1227.34万股，质押总笔数12笔" [ref=e341] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gpzy/detail/601318.html
+          - generic [ref=e342]:
+            - text: 公告：
+            - link "2026年05月01日发布《中国平安:中国平安H股公告》" [ref=e343] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/601318.html
+          - generic [ref=e344]:
+            - text: 研报：
+            - link "2026年04月30日发布《营运利润增速好于预期，新业务价值率和投资收益率阶段性承压》研报" [ref=e345] [cursor=pointer]:
+              - /url: //data.eastmoney.com/report/601318.html
+          - generic [ref=e346]:
+            - text: 股权质押：
+            - link "截止2026年04月30日质押总比例0.12%，质押总股数1227.34万股，质押总笔数12笔" [ref=e347] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gpzy/detail/601318.html
+          - generic [ref=e348]:
+            - text: 股东户数：
+            - link "2026年04月29日公布截止2026年03月31日股东户数681091户，比上期增加61271户" [ref=e349] [cursor=pointer]:
+              - /url: //data.eastmoney.com/gdhs/detail/601318.html
+          - generic [ref=e350]:
+            - text: 公告：
+            - link "2026年04月29日发布《中国平安:中国平安2025年年度股东会资料》等5条公告" [ref=e351] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/601318.html
+          - generic [ref=e352]:
+            - text: 预约披露日：
+            - link "2026年第一季度季报预约2026年04月29日披露" [ref=e353] [cursor=pointer]:
+              - /url: //data.eastmoney.com/bbsj/601318.html
+      - iframe [ref=e358]:
+        - generic [ref=f7e2]:
+          - link [ref=f7e3] [cursor=pointer]:
+            - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=471&cg=98&c=1747&ci=1&or=3841&l=17109&bg=17110&b=19628&u=https%3A%2F%2Fmarketing.dfcfs.com%2Fviews%2Faghdhtml%2Factivity2.html
+            - img [ref=f7e4]
+          - img [ref=f7e6]
+    - generic [ref=e359]:
+      - generic [ref=e361]:
+        - generic [ref=e362]:
+          - list:
+            - listitem [ref=e363] [cursor=pointer]: 盘前
+            - listitem [ref=e364] [cursor=pointer]: 分时
+            - listitem [ref=e365] [cursor=pointer]: 5日
+            - listitem [ref=e367] [cursor=pointer]: 日K
+            - listitem [ref=e368] [cursor=pointer]: 周K
+            - listitem [ref=e369] [cursor=pointer]: 月K
+            - listitem [ref=e370] [cursor=pointer]: 5分钟
+            - listitem [ref=e371] [cursor=pointer]: 15分钟
+            - listitem [ref=e372] [cursor=pointer]: 30分钟
+            - listitem [ref=e373] [cursor=pointer]: 60分钟
+          - link "全屏" [ref=e375] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e385]:
+          - generic [ref=e387]: 指标
+          - list [ref=e389]:
+            - listitem [ref=e390] [cursor=pointer]: 关闭
+            - listitem [ref=e391] [cursor=pointer]: RSI
+            - listitem [ref=e392] [cursor=pointer]: KDJ
+            - listitem [ref=e393] [cursor=pointer]: MACD
+            - listitem [ref=e394] [cursor=pointer]: WR
+            - listitem [ref=e395] [cursor=pointer]: DMI
+            - listitem [ref=e396] [cursor=pointer]: BIAS
+            - listitem [ref=e397] [cursor=pointer]: OBV
+            - listitem [ref=e398] [cursor=pointer]: CCI
+            - listitem [ref=e399] [cursor=pointer]: ROC
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - generic [ref=e404]:
+              - text: 委比：
+              - emphasis [ref=e405]:
+                - generic [ref=e406]: 5.40%
+            - generic [ref=e407]:
+              - text: 委差：
+              - emphasis [ref=e408]:
+                - generic [ref=e409]: "247"
+          - table [ref=e411]:
+            - rowgroup [ref=e412]:
+              - row "涨停 63.84 闪电买入" [ref=e413]:
+                - cell "涨停" [ref=e414]
+                - cell "63.84" [ref=e415]:
+                  - generic [ref=e416]: "63.84"
+                - cell "闪电买入" [ref=e417]:
+                  - generic [ref=e418] [cursor=pointer]: 闪电买入
+              - row "卖五 56.94 33" [ref=e419]:
+                - cell "卖五" [ref=e420]
+                - cell "56.94" [ref=e421]:
+                  - generic [ref=e422]: "56.94"
+                - cell [ref=e423]
+                - cell "33" [ref=e425]:
+                  - generic [ref=e426]: "33"
+                - cell [ref=e427]
+              - row "卖四 56.93 149" [ref=e428]:
+                - cell "卖四" [ref=e429]
+                - cell "56.93" [ref=e430]:
+                  - generic [ref=e431]: "56.93"
+                - cell [ref=e432]
+                - cell "149" [ref=e434]:
+                  - generic [ref=e435]: "149"
+                - cell [ref=e436]
+              - row "卖三 56.92 831" [ref=e437]:
+                - cell "卖三" [ref=e438]
+                - cell "56.92" [ref=e439]:
+                  - generic [ref=e440]: "56.92"
+                - cell [ref=e441]
+                - cell "831" [ref=e443]:
+                  - generic [ref=e444]: "831"
+                - cell [ref=e445]
+              - row "卖二 56.91 68" [ref=e446]:
+                - cell "卖二" [ref=e447]
+                - cell "56.91" [ref=e448]:
+                  - generic [ref=e449]: "56.91"
+                - cell [ref=e450]
+                - cell "68" [ref=e452]:
+                  - generic [ref=e453]: "68"
+                - cell [ref=e454]
+              - row "卖一 56.90 1080" [ref=e455]:
+                - cell "卖一" [ref=e456]
+                - cell "56.90" [ref=e457]:
+                  - generic [ref=e458]: "56.90"
+                - cell [ref=e459]
+                - cell "1080" [ref=e461]:
+                  - generic [ref=e462]: "1080"
+                - cell [ref=e463]
+              - row "买一 56.89 430" [ref=e464]:
+                - cell "买一" [ref=e465]
+                - cell "56.89" [ref=e466]:
+                  - generic [ref=e467]: "56.89"
+                - cell [ref=e468]
+                - cell "430" [ref=e470]:
+                  - generic [ref=e471]: "430"
+                - cell [ref=e472]
+              - row "买二 56.88 936" [ref=e473]:
+                - cell "买二" [ref=e474]
+                - cell "56.88" [ref=e475]:
+                  - generic [ref=e476]: "56.88"
+                - cell [ref=e477]
+                - cell "936" [ref=e479]:
+                  - generic [ref=e480]: "936"
+                - cell [ref=e481]
+              - row "买三 56.87 121" [ref=e482]:
+                - cell "买三" [ref=e483]
+                - cell "56.87" [ref=e484]:
+                  - generic [ref=e485]: "56.87"
+                - cell [ref=e486]
+                - cell "121" [ref=e488]:
+                  - generic [ref=e489]: "121"
+                - cell [ref=e490]
+              - row "买四 56.86 440" [ref=e491]:
+                - cell "买四" [ref=e492]
+                - cell "56.86" [ref=e493]:
+                  - generic [ref=e494]: "56.86"
+                - cell [ref=e495]
+                - cell "440" [ref=e497]:
+                  - generic [ref=e498]: "440"
+                - cell [ref=e499]
+              - row "买五 56.85 481" [ref=e500]:
+                - cell "买五" [ref=e501]
+                - cell "56.85" [ref=e502]:
+                  - generic [ref=e503]: "56.85"
+                - cell [ref=e504]
+                - cell "481" [ref=e506]:
+                  - generic [ref=e507]: "481"
+                - cell [ref=e508]
+              - row "跌停 52.24 闪电卖出" [ref=e509]:
+                - cell "跌停" [ref=e510]
+                - cell "52.24" [ref=e511]:
+                  - generic [ref=e512]: "52.24"
+                - cell "闪电卖出" [ref=e513]:
+                  - generic [ref=e514] [cursor=pointer]: 闪电卖出
+        - table [ref=e516]:
+          - rowgroup [ref=e517]:
+            - row "总手： 90.72万 金额： 52.12亿" [ref=e518]:
+              - cell "总手：" [ref=e519]
+              - cell "90.72万" [ref=e520]:
+                - generic [ref=e521]: 90.72万
+              - cell "金额：" [ref=e522]
+              - cell "52.12亿" [ref=e523]:
+                - generic [ref=e524]: 52.12亿
+            - row "换手： 0.85% 量比： 0.96" [ref=e525]:
+              - cell "换手：" [ref=e526]
+              - cell "0.85%" [ref=e527]:
+                - generic [ref=e528]: 0.85%
+              - cell "量比：" [ref=e529]
+              - cell "0.96" [ref=e530]:
+                - generic [ref=e531]: "0.96"
+            - row "外盘： 37.60万 内盘： 53.12万" [ref=e532]:
+              - cell "外盘：" [ref=e533]
+              - cell "37.60万" [ref=e534]:
+                - generic [ref=e535]: 37.60万
+              - cell "内盘：" [ref=e536]
+              - cell "53.12万" [ref=e537]:
+                - generic [ref=e538]: 53.12万
+        - generic [ref=e539]:
+          - table [ref=e540]:
+            - rowgroup [ref=e541]:
+              - row "大于20万内盘 大于20万外盘" [ref=e542]:
+                - cell "大于20万内盘 大于20万外盘" [ref=e543]:
+                  - text: 大于20万内盘
+                  - text: 大于20万外盘
+            - rowgroup [ref=e546]:
+              - row "15:00:00 56.90 12405" [ref=e547]:
+                - cell "15:00:00" [ref=e548]
+                - cell "56.90" [ref=e549]:
+                  - generic [ref=e550]: "56.90"
+                - cell "12405" [ref=e553]:
+                  - generic [ref=e554]: "12405"
+              - row "14:57:00 56.92 99" [ref=e555]:
+                - cell "14:57:00" [ref=e556]
+                - cell "56.92" [ref=e557]:
+                  - generic [ref=e558]: "56.92"
+                - cell "99" [ref=e559]:
+                  - generic [ref=e560]: "99"
+              - row "14:56:57 56.92 263" [ref=e561]:
+                - cell "14:56:57" [ref=e562]
+                - cell "56.92" [ref=e563]:
+                  - generic [ref=e564]: "56.92"
+                - cell "263" [ref=e567]:
+                  - generic [ref=e568]: "263"
+              - row "14:56:54 56.90 157" [ref=e569]:
+                - cell "14:56:54" [ref=e570]
+                - cell "56.90" [ref=e571]:
+                  - generic [ref=e572]: "56.90"
+                - cell "157" [ref=e575]:
+                  - generic [ref=e576]: "157"
+              - row "14:56:51 56.93 211" [ref=e577]:
+                - cell "14:56:51" [ref=e578]
+                - cell "56.93" [ref=e579]:
+                  - generic [ref=e580]: "56.93"
+                - cell "211" [ref=e583]:
+                  - generic [ref=e584]: "211"
+              - row "14:56:48 56.90 215" [ref=e585]:
+                - cell "14:56:48" [ref=e586]
+                - cell "56.90" [ref=e587]:
+                  - generic [ref=e588]: "56.90"
+                - cell "215" [ref=e591]:
+                  - generic [ref=e592]: "215"
+              - row "14:56:45 56.92 96" [ref=e593]:
+                - cell "14:56:45" [ref=e594]
+                - cell "56.92" [ref=e595]:
+                  - generic [ref=e596]: "56.92"
+                - cell "96" [ref=e599]:
+                  - generic [ref=e600]: "96"
+              - row "14:56:42 56.90 341" [ref=e601]:
+                - cell "14:56:42" [ref=e602]
+                - cell "56.90" [ref=e603]:
+                  - generic [ref=e604]: "56.90"
+                - cell "341" [ref=e605]:
+                  - generic [ref=e606]: "341"
+          - link "点击查看更多分时成交" [ref=e608] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/f1.html?newcode=1.601318
+    - iframe [ref=e610]:
+      - list [ref=f8e5]:
+        - listitem [ref=f8e6]:
+          - link [ref=f8e7] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f8e8]
+        - listitem [ref=f8e9]:
+          - link [ref=f8e10] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f8e11]
+        - listitem [ref=f8e12]:
+          - link [ref=f8e13] [cursor=pointer]:
+            - /url: https://same.eastmoney.com/c?z=eastmoney&la=4&si=1&cg=5&c=1746&ci=1&or=3841&l=17103&bg=17104&b=19618&u=https%3A%2F%2Fzqhd.18.cn%2Findex.html%3Fad_id%3Dweb_kh_dcsy_jysykh_01_01_02_0%26dlrandom%3D1265
+            - img [ref=f8e14]
+    - generic [ref=e611]:
+      - generic [ref=e612]:
+        - generic [ref=e614]:
+          - generic [ref=e615]:
+            - text: 资讯
+            - link "更多>" [ref=e616] [cursor=pointer]:
+              - /url: //so.eastmoney.com/news/s?keyword=%E4%B8%AD%E5%9B%BD%E5%B9%B3%E5%AE%89
+          - list [ref=e618]:
+            - listitem [ref=e619]:
+              - link "个股资讯" [ref=e620] [cursor=pointer]:
+                - /url: //so.eastmoney.com/news/s?keyword=%E4%B8%AD%E5%9B%BD%E5%B9%B3%E5%AE%89
+            - listitem [ref=e621]:
+              - link "行业资讯" [ref=e622] [cursor=pointer]:
+                - /url: //stock.eastmoney.com/hangye/hy0474.html
+          - list [ref=e625]:
+            - listitem [ref=e626]:
+              - link "中国平安：蔡方方辞任执行董事" [ref=e627] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605143737714725.html
+              - generic [ref=e628]: 05-14
+            - listitem [ref=e629]:
+              - link "中国平安：蔡方方辞任第十三届董事会执行董事等职务" [ref=e630] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605143737619395.html
+              - generic [ref=e631]: 05-14
+            - listitem [ref=e632]:
+              - link "中国平安不再设立监事会" [ref=e633] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605143737619592.html
+              - generic [ref=e634]: 05-14
+            - listitem [ref=e635]:
+              - link "中国平安：蔡方方因工作安排辞任执行董事" [ref=e636] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605143737622067.html
+              - generic [ref=e637]: 05-14
+            - listitem [ref=e638]:
+              - link "中国平安：执行董事蔡方方辞任" [ref=e639] [cursor=pointer]:
+                - /url: http://finance.eastmoney.com/a/202605143737599213.html
+              - generic [ref=e640]: 05-14
+        - generic [ref=e642]:
+          - generic [ref=e643]:
+            - list [ref=e644]:
+              - listitem [ref=e645]: 公告
+              - listitem [ref=e646]: 研报
+            - link "更多>" [ref=e647] [cursor=pointer]:
+              - /url: //data.eastmoney.com/notices/stock/601318.html
+          - list [ref=e650]:
+            - listitem [ref=e651]:
+              - link "中国平安:中国平安H股公告(董事名单与其角色和职能)" [ref=e652] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/601318/AN202605141822320598.html
+              - generic [ref=e653]: 05-15
+            - listitem [ref=e654]:
+              - link "中国平安:中国平安执行董事辞任公告" [ref=e655] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/601318/AN202605141822320572.html
+              - generic [ref=e656]: 05-15
+            - listitem [ref=e657]:
+              - link "中国平安:中国平安关于公司章程获国家金融监督管理总局核准及不再设立监事会的公告" [ref=e658] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/601318/AN202605141822320571.html
+              - generic [ref=e659]: 05-15
+            - listitem [ref=e660]:
+              - link "中国平安:中国平安公司章程" [ref=e661] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/601318/AN202605141822320570.html
+              - generic [ref=e662]: 05-15
+            - listitem [ref=e663]:
+              - link "中国平安:中国平安H股公告" [ref=e664] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/601318/AN202605141822320597.html
+              - generic [ref=e665]: 05-15
+            - listitem [ref=e666]:
+              - link "中国平安:中国平安H股公告" [ref=e667] [cursor=pointer]:
+                - /url: //data.eastmoney.com/notices/detail/601318/AN202604301821844781.html
+              - generic [ref=e668]: 05-01
+        - generic [ref=e670]:
+          - generic [ref=e671]:
+            - generic [ref=e672]:
+              - link [ref=e673] [cursor=pointer]:
+                - /url: //i.eastmoney.com/
+                - img [ref=e674]
+              - generic [ref=e676]:
+                - generic [ref=e677] [cursor=pointer]: 登录
+                - link "注册" [ref=e678] [cursor=pointer]:
+                  - /url: https://passport2.eastmoney.com/pub/reg
+            - generic [ref=e679]:
+              - generic [ref=e680]:
+                - textbox "请输入标题" [ref=e681]
+                - generic [ref=e682]: 0/40
+              - generic [ref=e683]:
+                - generic [ref=e687]:
+                  - listitem "表情" [ref=e688]:
+                    - button [ref=e689] [cursor=pointer]:
+                      - img [ref=e692]
+                  - listitem "图片" [ref=e703]:
+                    - button [ref=e704] [cursor=pointer]:
+                      - img [ref=e707]
+                  - listitem "股票" [ref=e719]:
+                    - button [ref=e720] [cursor=pointer]:
+                      - img [ref=e723]
+                  - listitem "添加话题" [ref=e731]:
+                    - button [ref=e732] [cursor=pointer]:
+                      - img [ref=e735]
+                  - listitem "at人" [ref=e744]:
+                    - button [ref=e745] [cursor=pointer]:
+                      - img [ref=e748]
+                  - listitem "投票" [ref=e750]:
+                    - button [ref=e751] [cursor=pointer]:
+                      - img [ref=e754]
+                  - listitem "添加超链" [ref=e771]:
+                    - button "超链接" [ref=e772] [cursor=pointer]:
+                      - img "超链接" [ref=e775]
+                  - listitem "粗体" [ref=e783]:
+                    - button [ref=e784] [cursor=pointer]:
+                      - img [ref=e787]
+                  - listitem "斜体" [ref=e789]:
+                    - button [ref=e790] [cursor=pointer]:
+                      - img [ref=e793]
+                  - listitem "下划线" [ref=e795]:
+                    - button [ref=e796] [cursor=pointer]:
+                      - img [ref=e799]
+                  - listitem "颜色" [ref=e801]:
+                    - button [ref=e802] [cursor=pointer]:
+                      - img [ref=e805]
+                  - listitem "清除样式" [ref=e807]:
+                    - button [ref=e808] [cursor=pointer]:
+                      - img [ref=e811]
+                  - listitem "对齐方式" [ref=e813]:
+                    - button [ref=e814] [cursor=pointer]:
+                      - img [ref=e817]
+                  - listitem "更多" [ref=e819]:
+                    - button [ref=e820] [cursor=pointer]:
+                      - img [ref=e823]
+                - link "去创作中心看看" [ref=e826] [cursor=pointer]:
+                  - /url: //mycaifuhao.eastmoney.com/public/article/publish
+              - generic [ref=e827]:
+                - generic [ref=e828]:
+                  - paragraph [ref=e830]
+                  - generic: 随便说说...
+                - generic [ref=e832]: "0"
+              - generic [ref=e833]:
+                - generic [ref=e834]:
+                  - link "长文" [ref=e836] [cursor=pointer]:
+                    - /url: //mycaifuhao.eastmoney.com/public/article/publish
+                    - emphasis [ref=e837]
+                    - text: 长文
+                  - generic [ref=e839] [cursor=pointer]:
+                    - emphasis [ref=e840]
+                    - text: 草稿箱
+                - generic [ref=e841]:
+                  - generic [ref=e842] [cursor=pointer]:
+                    - text: 谁可评论：所有人
+                    - emphasis [ref=e843]
+                  - generic [ref=e844] [cursor=pointer]: 发布
+          - list
+        - generic [ref=e845]:
+          - generic [ref=e846]:
+            - list [ref=e848]:
+              - listitem [ref=e849] [cursor=pointer]: 全部
+              - listitem [ref=e850] [cursor=pointer]: 热门
+              - listitem [ref=e851] [cursor=pointer]:
+                - link "问董秘" [ref=e852]:
+                  - /url: //guba.eastmoney.com/qa/qa_search.aspx?company=601318&qatype=1
+              - listitem [ref=e853] [cursor=pointer]: 视频
+            - generic [ref=e854]:
+              - list [ref=e855]:
+                - listitem [ref=e856] [cursor=pointer]: 最新评论
+                - listitem [ref=e857] [cursor=pointer]: 最新发帖
+              - textbox "搜索该股票相关信息" [ref=e859]
+            - list [ref=e860]:
+              - listitem [ref=e861]:
+                - generic [ref=e862]:
+                  - list [ref=e863]:
+                    - listitem [ref=e864]:
+                      - link "avator" [ref=e866] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e867]
+                      - generic [ref=e868]:
+                        - link "中国平安资讯" [ref=e870] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e871]: 更新于 05-14 20:59
+                        - link "资讯 蝉联全球保险业品牌价值第一位！中国平安入选BrandZ“最具价值全球品牌百强榜”" [ref=e873] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708211775.html
+                          - generic [ref=e874]: 资讯
+                          - text: 蝉联全球保险业品牌价值第一位！中国平安入选BrandZ“最具价值全球品牌百强榜”
+                        - link "5月14日，2026年凯度BrandZ“最具价值全球品牌百强榜”发布，中国平安以超372亿美元的品牌价值蝉联全球保险业品牌价值第一位，品牌价值同比大幅增长41%，位列全球品牌价值百强榜第71位，较去年上升13位。此外，中国平安已连续十一年稳居中国保险行业品牌价值第一位。BrandZ认为，中国平安蝉联全球保险业品牌价值第一位，多年领跑行业。" [ref=e876] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708211775.html
+                        - list [ref=e877]:
+                          - listitem [ref=e878] [cursor=pointer]:
+                            - link "531" [ref=e879]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708211775.html
+                              - emphasis [ref=e880]
+                              - text: "531"
+                          - listitem [ref=e882] [cursor=pointer]:
+                            - emphasis [ref=e883]
+                            - text: "7"
+                          - listitem [ref=e885] [cursor=pointer]:
+                            - emphasis [ref=e886]
+                            - text: "4"
+                          - listitem [ref=e888] [cursor=pointer]:
+                            - emphasis [ref=e889]
+                            - text: 分享
+                          - listitem [ref=e891] [cursor=pointer]:
+                            - emphasis [ref=e892]
+                            - text: 收藏
+                    - listitem [ref=e893]:
+                      - link "avator" [ref=e895] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e896]
+                      - generic [ref=e897]:
+                        - link "中国平安资讯" [ref=e899] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e900]: 更新于 05-14 20:35
+                        - link "公告 中国平安:中国平安关于公司章程获国家金融监督管理总局核准及不再设立监事会的公告" [ref=e902] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220539.html
+                          - generic [ref=e903]: 公告
+                          - text: 中国平安:中国平安关于公司章程获国家金融监督管理总局核准及不再设立监事会的公告
+                        - link "公告日期：2026-05-15 证券代码：601318证券简称：中国平安公告编号：临2026-016 中国平安保险（集团）股份有限公司 关于公司章程获国家金融监督管理总局核准 及不再设立监事会的公告 中国平安保险（集团）股份有限公司（以下简称“本公司”）董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 本公司于2026年2月..." [ref=e905] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220539.html
+                        - list [ref=e906]:
+                          - listitem [ref=e907] [cursor=pointer]:
+                            - link "130" [ref=e908]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708220539.html
+                              - emphasis [ref=e909]
+                              - text: "130"
+                          - listitem [ref=e911] [cursor=pointer]:
+                            - emphasis [ref=e912]
+                            - text: "3"
+                          - listitem [ref=e914] [cursor=pointer]:
+                            - emphasis [ref=e915]
+                            - text: "1"
+                          - listitem [ref=e917] [cursor=pointer]:
+                            - emphasis [ref=e918]
+                            - text: "1"
+                          - listitem [ref=e920] [cursor=pointer]:
+                            - emphasis [ref=e921]
+                            - text: 收藏
+                    - listitem [ref=e922]:
+                      - link "avator" [ref=e924] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e925]
+                      - generic [ref=e926]:
+                        - link "中国平安资讯" [ref=e928] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e929]: 更新于 05-14 19:20
+                        - link "资讯 中国平安：执行董事蔡方方辞任" [ref=e931] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708222167.html
+                          - generic [ref=e932]: 资讯
+                          - text: 中国平安：执行董事蔡方方辞任
+                        - link "南财智讯5月14日电，中国平安公告，蔡方方女士因工作安排辞去公司第十三届董事会执行董事、董事会关联交易控制与消费者权益保护委员会委员职务，辞任自2026年5月13日生效。蔡方方女士辞任后将继续在公司及其控股子公司任职，担任公司副总经理，并在中国平安人寿保险股份有限公司、中国平安财产保险股份有限公司和平安银行股份有限公司等多家控股子公司担任非执行董事。" [ref=e934] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708222167.html
+                        - list [ref=e935]:
+                          - listitem [ref=e936] [cursor=pointer]:
+                            - link "459" [ref=e937]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708222167.html
+                              - emphasis [ref=e938]
+                              - text: "459"
+                          - listitem [ref=e940] [cursor=pointer]:
+                            - emphasis [ref=e941]
+                            - text: 评论
+                          - listitem [ref=e943] [cursor=pointer]:
+                            - emphasis [ref=e944]
+                            - text: 点赞
+                          - listitem [ref=e946] [cursor=pointer]:
+                            - emphasis [ref=e947]
+                            - text: "1"
+                          - listitem [ref=e949] [cursor=pointer]:
+                            - emphasis [ref=e950]
+                            - text: 收藏
+                    - listitem [ref=e951]:
+                      - link "avator" [ref=e953] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e954]
+                      - generic [ref=e955]:
+                        - link "中国平安资讯" [ref=e957] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e958]: 更新于 05-14 19:14
+                        - link "公告 中国平安:中国平安H股公告(董事名单与其角色和职能)" [ref=e960] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220937.html
+                          - generic [ref=e961]: 公告
+                          - text: 中国平安:中国平安H股公告(董事名单与其角色和职能)
+                        - link "公告日期：2026-05-15 董事名单与其角色和职能 中国平安保险（集团）股份有限公司第十三届董事会（「董事会」）成员与其角色和职能载列如下： 执行董事 马明哲（董事长） 谢永林（总经理、联席首席执行官） 郭晓涛（联席首席执行官、副总经理） 付欣（副总经理、首席财务官） 非执行董事 谢吉人 杨小平 何建锋 蔡浔 独立非执行董事 吴港平 金李 王广谦 洪小源 宋献中 陈晓峰 委员会审计与风险管理关..." [ref=e963] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220937.html
+                        - list [ref=e964]:
+                          - listitem [ref=e965] [cursor=pointer]:
+                            - link "69" [ref=e966]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708220937.html
+                              - emphasis [ref=e967]
+                              - text: "69"
+                          - listitem [ref=e969] [cursor=pointer]:
+                            - emphasis [ref=e970]
+                            - text: 评论
+                          - listitem [ref=e972] [cursor=pointer]:
+                            - emphasis [ref=e973]
+                            - text: "1"
+                          - listitem [ref=e975] [cursor=pointer]:
+                            - emphasis [ref=e976]
+                            - text: 分享
+                          - listitem [ref=e978] [cursor=pointer]:
+                            - emphasis [ref=e979]
+                            - text: 收藏
+                    - listitem [ref=e980]:
+                      - link "avator" [ref=e982] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e983]
+                      - generic [ref=e984]:
+                        - link "中国平安资讯" [ref=e986] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e987]: 更新于 05-14 19:14
+                        - link "公告 中国平安:中国平安H股公告" [ref=e989] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220914.html
+                          - generic [ref=e990]: 公告
+                          - text: 中国平安:中国平安H股公告
+                        - link "公告日期：2026-05-15 中国平安保险（集团）股份有限公司（以下称「公司」）董事会（以下称「董事会」）审计与风险管理委员会（以下简称「审计与风险管理委员会」或者「委员会」）的职权范围及运作模式如下：委员会的人员组成一委员会由三名以上（含本数）非执行董事组成，且其中独立非执行董事应过半数，委员应当具备财务、审计、会计或法律等某一方面的专业知识和工作经验并由董事会选举产生。二委员会设主任委员一名..." [ref=e992] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220914.html
+                        - list [ref=e993]:
+                          - listitem [ref=e994] [cursor=pointer]:
+                            - link "67" [ref=e995]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708220914.html
+                              - emphasis [ref=e996]
+                              - text: "67"
+                          - listitem [ref=e998] [cursor=pointer]:
+                            - emphasis [ref=e999]
+                            - text: 评论
+                          - listitem [ref=e1001] [cursor=pointer]:
+                            - emphasis [ref=e1002]
+                            - text: "1"
+                          - listitem [ref=e1004] [cursor=pointer]:
+                            - emphasis [ref=e1005]
+                            - text: 分享
+                          - listitem [ref=e1007] [cursor=pointer]:
+                            - emphasis [ref=e1008]
+                            - text: 收藏
+                    - listitem [ref=e1009]:
+                      - link "avator" [ref=e1011] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e1012]
+                      - generic [ref=e1013]:
+                        - link "中国平安资讯" [ref=e1015] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e1016]: 更新于 05-14 19:13
+                        - link "公告 中国平安:中国平安公司章程" [ref=e1018] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220580.html
+                          - generic [ref=e1019]: 公告
+                          - text: 中国平安:中国平安公司章程
+                        - link "公告日期：2026-05-15 中国平安保险（集团）股份有限公司 （于中华人民共和国注册成立之股份有限公司） 章程 （本章程根据《保险公司章程指引》、《上市公司章程指引》、《上海证券交易所股票上市规则》（“《上证所上市规则》”）以及《香港联合交易所有限公司证券上市规则》（“《联交所上市规则》”）等制定） 中国平安保险（集团）股份有限公司 章程修改记录 序号章程制定作出章程修改决会议名称监管机关的备..." [ref=e1021] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220580.html
+                        - list [ref=e1022]:
+                          - listitem [ref=e1023] [cursor=pointer]:
+                            - link "50" [ref=e1024]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708220580.html
+                              - emphasis [ref=e1025]
+                              - text: "50"
+                          - listitem [ref=e1027] [cursor=pointer]:
+                            - emphasis [ref=e1028]
+                            - text: 评论
+                          - listitem [ref=e1030] [cursor=pointer]:
+                            - emphasis [ref=e1031]
+                            - text: 点赞
+                          - listitem [ref=e1033] [cursor=pointer]:
+                            - emphasis [ref=e1034]
+                            - text: "1"
+                          - listitem [ref=e1036] [cursor=pointer]:
+                            - emphasis [ref=e1037]
+                            - text: 收藏
+                    - listitem [ref=e1038]:
+                      - link "avator" [ref=e1040] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e1041]
+                      - generic [ref=e1042]:
+                        - link "中国平安资讯" [ref=e1044] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e1045]: 更新于 05-14 19:13
+                        - link "公告 中国平安:中国平安执行董事辞任公告" [ref=e1047] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220541.html
+                          - generic [ref=e1048]: 公告
+                          - text: 中国平安:中国平安执行董事辞任公告
+                        - link "公告日期：2026-05-15 证券代码：601318证券简称：中国平安公告编号：临2026-017 中国平安保险（集团）股份有限公司 执行董事辞任公告 中国平安保险（集团）股份有限公司（以下简称“本公司”）董事会及全体董事 保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的 真实性、准确性和完整性承担法律责任。 本公司收到蔡方方女士的辞职信函，其因工作安排辞去本公司第十三届董..." [ref=e1050] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708220541.html
+                        - list [ref=e1051]:
+                          - listitem [ref=e1052] [cursor=pointer]:
+                            - link "64" [ref=e1053]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708220541.html
+                              - emphasis [ref=e1054]
+                              - text: "64"
+                          - listitem [ref=e1056] [cursor=pointer]:
+                            - emphasis [ref=e1057]
+                            - text: 评论
+                          - listitem [ref=e1059] [cursor=pointer]:
+                            - emphasis [ref=e1060]
+                            - text: "1"
+                          - listitem [ref=e1062] [cursor=pointer]:
+                            - emphasis [ref=e1063]
+                            - text: "1"
+                          - listitem [ref=e1065] [cursor=pointer]:
+                            - emphasis [ref=e1066]
+                            - text: 收藏
+                    - listitem [ref=e1067]:
+                      - link "avator" [ref=e1069] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5617077741804032
+                        - img "avator" [ref=e1070]
+                      - generic [ref=e1071]:
+                        - link "李老师玩价值投资" [ref=e1073] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5617077741804032
+                        - generic [ref=e1074]: 更新于 05-14 22:05
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708242479.html
+                        - link "$中国平安(SH601318)$平安已接近底部，打开60分钟k线图，下方还有缺口，缺口这次可能性补，也可能不补，取决于多空博弈谁占上风。不猜最低点，在相对低点买入就行，今天57.09已加仓。买定离手，耐心等待超跌反弹#收盘点评##炒股日记##复盘记录#..." [ref=e1076] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708242479.html
+                          - generic [ref=e1077]:
+                            - link "$中国平安(SH601318)$" [ref=e1078]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1079]: $中国平安(SH601318)$
+                            - text: 平安已接近底部，打开60分钟k线图，下方还有缺口，缺口这次可能性补，也可能不补，取决于多空博弈谁占上风。不猜最低点，在相对低点买入就行，今天57.09已加仓。买定离手，耐心等待超跌反弹#收盘点评##炒股日记##复盘记录#...
+                        - list [ref=e1080]:
+                          - listitem [ref=e1081] [cursor=pointer]:
+                            - link "146" [ref=e1082]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708242479.html
+                              - emphasis [ref=e1083]
+                              - text: "146"
+                          - listitem [ref=e1085] [cursor=pointer]:
+                            - emphasis [ref=e1086]
+                            - text: "5"
+                          - listitem [ref=e1088] [cursor=pointer]:
+                            - emphasis [ref=e1089]
+                            - text: "4"
+                          - listitem [ref=e1091] [cursor=pointer]:
+                            - emphasis [ref=e1092]
+                            - text: 分享
+                          - listitem [ref=e1094] [cursor=pointer]:
+                            - emphasis [ref=e1095]
+                            - text: 收藏
+                    - listitem [ref=e1096]:
+                      - link "avator" [ref=e1098] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5913014885404630
+                        - img "avator" [ref=e1099]
+                      - generic [ref=e1100]:
+                        - link "时间_de_朋友" [ref=e1102] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5913014885404630
+                        - generic [ref=e1103]: 更新于 05-14 22:01
+                        - link "简单对下两个“中字头”——中际旭创vs中国平安" [ref=e1105] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514194927682975200
+                        - link "1.简单对下两个“中字头” 中际旭创总市值1.20万亿元，净利润107.97亿元，股息率0.13%，今年上涨76.93%。 中国平安总市值1.03万亿元，净利润1347.78亿元，股息率4.75%，今年上涨-16.81%。中际今日成交318.35亿元，平安今日成交52.12亿元（A股），筹码派发阶段了吧？ 2.A股新晋“股王”源杰科技副总被刑拘 A股新晋“股王”源杰科技公告称，公司副总经理陈文君因..." [ref=e1107] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514194927682975200
+                        - list [ref=e1108]:
+                          - listitem [ref=e1109] [cursor=pointer]:
+                            - link "2129" [ref=e1110]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514194927682975200
+                              - emphasis [ref=e1111]
+                              - text: "2129"
+                          - listitem [ref=e1113] [cursor=pointer]:
+                            - emphasis [ref=e1114]
+                            - text: "14"
+                          - listitem [ref=e1116] [cursor=pointer]:
+                            - emphasis [ref=e1117]
+                            - text: "8"
+                          - listitem [ref=e1119] [cursor=pointer]:
+                            - emphasis [ref=e1120]
+                            - text: "8"
+                          - listitem [ref=e1122] [cursor=pointer]:
+                            - emphasis [ref=e1123]
+                            - text: 收藏
+                    - listitem [ref=e1124]:
+                      - link "avator" [ref=e1126] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2531067462384076
+                        - img "avator" [ref=e1127]
+                      - generic [ref=e1128]:
+                        - link "到20万改名" [ref=e1130] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2531067462384076
+                        - generic [ref=e1131]: 更新于 05-14 21:58
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708221241.html
+                        - 'link "$中国平安(SH601318)$ 今天操作： 1.买入100股中国平安 2.买入700元医疗器械 中国平安股数达到1200股，不错，股数稳步增长。 现金还剩7000元。 我发这个记录每次都有财友嘲笑我这点钱炒什么股，虽然我钱不多，但是我能坚持，三年五年后你在不在能不能看到我不知道，但我肯定还在这里发记录。 不信的三五年后来看看。 #收盘点评##炒股日记#..." [ref=e1133] [cursor=pointer]':
+                          - /url: https://guba.eastmoney.com/news,601318,1708221241.html
+                          - generic [ref=e1134]:
+                            - link "$中国平安(SH601318)$" [ref=e1135]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1136]: $中国平安(SH601318)$
+                            - text: "今天操作： 1.买入100股中国平安 2.买入700元医疗器械 中国平安股数达到1200股，不错，股数稳步增长。 现金还剩7000元。 我发这个记录每次都有财友嘲笑我这点钱炒什么股，虽然我钱不多，但是我能坚持，三年五年后你在不在能不能看到我不知道，但我肯定还在这里发记录。 不信的三五年后来看看。 #收盘点评##炒股日记#..."
+                        - list [ref=e1137]:
+                          - link "正文图片" [ref=e1138] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/726F3F59886D91120968F16C03155E6F_w1440h3200.jpg
+                            - img "正文图片" [ref=e1139]
+                        - list [ref=e1140]:
+                          - listitem [ref=e1141] [cursor=pointer]:
+                            - link "2516" [ref=e1142]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708221241.html
+                              - emphasis [ref=e1143]
+                              - text: "2516"
+                          - listitem [ref=e1145] [cursor=pointer]:
+                            - emphasis [ref=e1146]
+                            - text: "21"
+                          - listitem [ref=e1148] [cursor=pointer]:
+                            - emphasis [ref=e1149]
+                            - text: "12"
+                          - listitem [ref=e1151] [cursor=pointer]:
+                            - emphasis [ref=e1152]
+                            - text: "1"
+                          - listitem [ref=e1154] [cursor=pointer]:
+                            - emphasis [ref=e1155]
+                            - text: 收藏
+                    - listitem [ref=e1156]:
+                      - link "avator" [ref=e1158] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,688981.html
+                        - img "avator" [ref=e1159]
+                      - generic [ref=e1160]:
+                        - link "中芯国际资讯" [ref=e1162] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,688981.html
+                        - generic [ref=e1163]: 更新于 05-14 21:57
+                        - link "资讯 中芯国际等226股连续5日或5日以上获融资净买入" [ref=e1165] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688981,1707871470.html
+                          - generic [ref=e1166]: 资讯
+                          - text: 中芯国际等226股连续5日或5日以上获融资净买入
+                        - link "据iFinD统计，截至5月13日，沪深两市共有226股连续5日或5日以上获融资净买入。连续获融资净买入天数最多的股票是中芯国际、先导基电、东航物流，均已连续11个交易日获净买入；连续获融资净买入天数较多的还有安集科技、中国平安、海天味业、德展健康、蕾奥规划、捷邦科技、华天科技等股。" [ref=e1168] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,688981,1707871470.html
+                        - list [ref=e1169]:
+                          - listitem [ref=e1170] [cursor=pointer]:
+                            - link "5815" [ref=e1171]:
+                              - /url: https://guba.eastmoney.com/news,688981,1707871470.html
+                              - emphasis [ref=e1172]
+                              - text: "5815"
+                          - listitem [ref=e1174] [cursor=pointer]:
+                            - emphasis [ref=e1175]
+                            - text: "13"
+                          - listitem [ref=e1177] [cursor=pointer]:
+                            - emphasis [ref=e1178]
+                            - text: "9"
+                          - listitem [ref=e1180] [cursor=pointer]:
+                            - emphasis [ref=e1181]
+                            - text: "11"
+                          - listitem [ref=e1183] [cursor=pointer]:
+                            - emphasis [ref=e1184]
+                            - text: 收藏
+                    - listitem [ref=e1185]:
+                      - link "avator" [ref=e1187] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2893486850650296
+                        - img "avator" [ref=e1188]
+                      - generic [ref=e1189]:
+                        - link "模拟晒豆被主力强" [ref=e1191] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2893486850650296
+                        - generic [ref=e1192]: 更新于 05-14 21:53
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708265320.html
+                        - link "$中国平安(SH601318)$都说了保险行业要赔给猪公司七千个亿，真有不听话的蠢奸笑奸笑奸笑奸笑奸笑奸笑奸笑奸笑奸笑奸笑奸笑奸笑奸笑奸笑" [ref=e1194] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708265320.html
+                          - generic [ref=e1195]:
+                            - link "$中国平安(SH601318)$" [ref=e1196]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1197]: $中国平安(SH601318)$
+                            - text: 都说了保险行业要赔给猪公司七千个亿，真有不听话的蠢
+                            - img "奸笑" [ref=e1198]
+                            - img "奸笑" [ref=e1199]
+                            - img "奸笑" [ref=e1200]
+                            - img "奸笑" [ref=e1201]
+                            - img "奸笑" [ref=e1202]
+                            - img "奸笑" [ref=e1203]
+                            - img "奸笑" [ref=e1204]
+                            - img "奸笑" [ref=e1205]
+                            - img "奸笑" [ref=e1206]
+                            - img "奸笑" [ref=e1207]
+                            - img "奸笑" [ref=e1208]
+                            - img "奸笑" [ref=e1209]
+                            - img "奸笑" [ref=e1210]
+                            - img "奸笑" [ref=e1211]
+                        - list [ref=e1212]:
+                          - link "正文图片" [ref=e1213] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/DA7D73A65C0E71A2FBF4FF304589CFB1_w1220h2712.jpg
+                            - img "正文图片" [ref=e1214]
+                          - link "正文图片" [ref=e1215] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/A74338389712B51E06CFCB175DF274FF_w1220h2712.jpg
+                            - img "正文图片" [ref=e1216]
+                        - list [ref=e1217]:
+                          - listitem [ref=e1218] [cursor=pointer]:
+                            - link "32" [ref=e1219]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708265320.html
+                              - emphasis [ref=e1220]
+                              - text: "32"
+                          - listitem [ref=e1222] [cursor=pointer]:
+                            - emphasis [ref=e1223]
+                            - text: 评论
+                          - listitem [ref=e1225] [cursor=pointer]:
+                            - emphasis [ref=e1226]
+                            - text: "1"
+                          - listitem [ref=e1228] [cursor=pointer]:
+                            - emphasis [ref=e1229]
+                            - text: 分享
+                          - listitem [ref=e1231] [cursor=pointer]:
+                            - emphasis [ref=e1232]
+                            - text: 收藏
+                    - listitem [ref=e1233]:
+                      - link "avator" [ref=e1235] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7456345877241520
+                        - img "avator" [ref=e1236]
+                      - generic [ref=e1237]:
+                        - link "狼道之心" [ref=e1239] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7456345877241520
+                        - generic [ref=e1240]: 更新于 05-14 21:49
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708192746.html
+                        - 'link "$中国平安(SH601318)$ #投资随笔#学无止境，在曲折中前进想一下" [ref=e1242] [cursor=pointer]':
+                          - /url: https://guba.eastmoney.com/news,601318,1708192746.html
+                          - generic [ref=e1243]:
+                            - link "$中国平安(SH601318)$" [ref=e1244]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1245]: $中国平安(SH601318)$
+                            - text: "#投资随笔#学无止境，在曲折中前进"
+                            - img "想一下" [ref=e1246]
+                        - list [ref=e1247]:
+                          - link "正文图片" [ref=e1248] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/2FEB60D898BB5E1BD5BDD0AA71A8046B_w1220h1676.jpg
+                            - img "正文图片" [ref=e1249]
+                        - list [ref=e1250]:
+                          - listitem [ref=e1251] [cursor=pointer]:
+                            - link "268" [ref=e1252]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708192746.html
+                              - emphasis [ref=e1253]
+                              - text: "268"
+                          - listitem [ref=e1255] [cursor=pointer]:
+                            - emphasis [ref=e1256]
+                            - text: "2"
+                          - listitem [ref=e1258] [cursor=pointer]:
+                            - emphasis [ref=e1259]
+                            - text: "2"
+                          - listitem [ref=e1261] [cursor=pointer]:
+                            - emphasis [ref=e1262]
+                            - text: 分享
+                          - listitem [ref=e1264] [cursor=pointer]:
+                            - emphasis [ref=e1265]
+                            - text: 收藏
+                    - listitem [ref=e1266]:
+                      - link "avator" [ref=e1268] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/6203355888136678
+                        - img "avator" [ref=e1269]
+                      - generic [ref=e1270]:
+                        - link "富有大展地黄药师" [ref=e1272] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/6203355888136678
+                        - generic [ref=e1273]: 更新于 05-14 21:38
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708259858.html
+                        - link "$中国平安(SH601318)$低利率时代，中国平安分红和成长型还是潜力巨大！明天雄起收复三日跌幅" [ref=e1275] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708259858.html
+                          - generic [ref=e1276]:
+                            - link "$中国平安(SH601318)$" [ref=e1277]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1278]: $中国平安(SH601318)$
+                            - text: 低利率时代，中国平安分红和成长型还是潜力巨大！明天雄起收复三日跌幅
+                        - list [ref=e1279]:
+                          - listitem [ref=e1280] [cursor=pointer]:
+                            - link "31" [ref=e1281]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708259858.html
+                              - emphasis [ref=e1282]
+                              - text: "31"
+                          - listitem [ref=e1284] [cursor=pointer]:
+                            - emphasis [ref=e1285]
+                            - text: 评论
+                          - listitem [ref=e1287] [cursor=pointer]:
+                            - emphasis [ref=e1288]
+                            - text: "2"
+                          - listitem [ref=e1290] [cursor=pointer]:
+                            - emphasis [ref=e1291]
+                            - text: 分享
+                          - listitem [ref=e1293] [cursor=pointer]:
+                            - emphasis [ref=e1294]
+                            - text: 收藏
+                    - listitem [ref=e1295]:
+                      - link "avator" [ref=e1297] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/4311087131991090
+                        - img "avator" [ref=e1298]
+                      - generic [ref=e1299]:
+                        - link "股友36r919I153" [ref=e1301] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/4311087131991090
+                        - generic [ref=e1302]: 更新于 05-14 21:33
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708257600.html
+                        - link "监事会是为股东服务的，监督董事的机构，金融业不涉及监事会，只涉及监督部门，而这个监督部门是为董事服务的，失去了第三方监督的部门，说人话就是金融行业秘不发丧" [ref=e1304] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708257600.html
+                        - list [ref=e1305]:
+                          - listitem [ref=e1306] [cursor=pointer]:
+                            - link "32" [ref=e1307]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708257600.html
+                              - emphasis [ref=e1308]
+                              - text: "32"
+                          - listitem [ref=e1310] [cursor=pointer]:
+                            - emphasis [ref=e1311]
+                            - text: 评论
+                          - listitem [ref=e1313] [cursor=pointer]:
+                            - emphasis [ref=e1314]
+                            - text: "1"
+                          - listitem [ref=e1316] [cursor=pointer]:
+                            - emphasis [ref=e1317]
+                            - text: 分享
+                          - listitem [ref=e1319] [cursor=pointer]:
+                            - emphasis [ref=e1320]
+                            - text: 收藏
+                    - listitem [ref=e1321]:
+                      - link "avator" [ref=e1323] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/5968057442038884
+                        - img "avator" [ref=e1324]
+                      - generic [ref=e1325]:
+                        - link "股友227g80515k" [ref=e1327] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/5968057442038884
+                        - generic [ref=e1328]: 更新于 05-14 21:29
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708256326.html
+                        - link "搞价值投资就要拿得住" [ref=e1330] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708256326.html
+                        - list [ref=e1331]:
+                          - listitem [ref=e1332] [cursor=pointer]:
+                            - link "22" [ref=e1333]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708256326.html
+                              - emphasis [ref=e1334]
+                              - text: "22"
+                          - listitem [ref=e1336] [cursor=pointer]:
+                            - emphasis [ref=e1337]
+                            - text: 评论
+                          - listitem [ref=e1339] [cursor=pointer]:
+                            - emphasis [ref=e1340]
+                            - text: "2"
+                          - listitem [ref=e1342] [cursor=pointer]:
+                            - emphasis [ref=e1343]
+                            - text: 分享
+                          - listitem [ref=e1345] [cursor=pointer]:
+                            - emphasis [ref=e1346]
+                            - text: 收藏
+                    - listitem [ref=e1347]:
+                      - link "avator" [ref=e1349] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e1350]
+                      - generic [ref=e1351]:
+                        - link "中国平安资讯" [ref=e1353] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e1354]: 更新于 05-14 21:29
+                        - link "资讯 中国平安以超372亿美元蝉联全球保险业品牌价值第一位" [ref=e1356] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708188395.html
+                          - generic [ref=e1357]: 资讯
+                          - text: 中国平安以超372亿美元蝉联全球保险业品牌价值第一位
+                        - link "5月14日，2026年凯度BrandZ“最具价值全球品牌百强榜”发布，中国平安以超372亿美元的品牌价值蝉联全球保险业品牌价值第一位，品牌价值同比大幅增长41%，位列全球品牌价值百强榜第71位，较去年上升13位。据悉，中国平安已连续十一年稳居中国保险行业品牌价值第一位。" [ref=e1359] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708188395.html
+                        - list [ref=e1360]:
+                          - listitem [ref=e1361] [cursor=pointer]:
+                            - link "859" [ref=e1362]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708188395.html
+                              - emphasis [ref=e1363]
+                              - text: "859"
+                          - listitem [ref=e1365] [cursor=pointer]:
+                            - emphasis [ref=e1366]
+                            - text: "12"
+                          - listitem [ref=e1368] [cursor=pointer]:
+                            - emphasis [ref=e1369]
+                            - text: "5"
+                          - listitem [ref=e1371] [cursor=pointer]:
+                            - emphasis [ref=e1372]
+                            - text: "2"
+                          - listitem [ref=e1374] [cursor=pointer]:
+                            - emphasis [ref=e1375]
+                            - text: 收藏
+                    - listitem [ref=e1376]:
+                      - link "avator" [ref=e1378] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9669396333371370
+                        - img "avator" [ref=e1379]
+                      - generic [ref=e1380]:
+                        - link "野丫头三小姐" [ref=e1382] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9669396333371370
+                        - generic [ref=e1383]: 更新于 05-14 21:28
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1705151331.html
+                        - link "$中国平安(SH601318)$世问的感情，从来不只有\"在一起\"这一种结局。有些人，从你遇见的那一刻起，就已经写好了结尾。不能牵手走在人群里，不能参与彼此的日常生活，更不可能，以一个名正言顺的身份留在对方身边。可偏偏，就是这样一段\"没有结果\"的关系，反而最难忘的，祝母亲节快乐摊手" [ref=e1385] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1705151331.html
+                          - generic [ref=e1386]:
+                            - link "$中国平安(SH601318)$" [ref=e1387]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1388]: $中国平安(SH601318)$
+                            - text: 世问的感情，从来不只有"在一起"这一种结局。有些人，从你遇见的那一刻起，就已经写好了结尾。不能牵手走在人群里，不能参与彼此的日常生活，更不可能，以一个名正言顺的身份留在对方身边。可偏偏，就是这样一段"没有结果"的关系，反而最难忘的，祝母亲节快乐
+                            - img "摊手" [ref=e1389]
+                        - list [ref=e1390]:
+                          - link "正文图片" [ref=e1391] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260510/size500/AD6365EB7CA8C6EFF71C53C37DAB8143_w1080h1365.jpg
+                            - img "正文图片" [ref=e1392]
+                          - link "正文图片" [ref=e1393] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260511/size500/FBDD2F7924AACC9B389B02DC16D3BBCC_w720h861.jpg
+                            - img "正文图片" [ref=e1394]
+                          - link "正文图片" [ref=e1395] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260511/size500/540C28E120DD519896E47660EBE9A65A_w1440h1791.jpg
+                            - img "正文图片" [ref=e1396]
+                        - list [ref=e1397]:
+                          - listitem [ref=e1398] [cursor=pointer]:
+                            - link "757" [ref=e1399]:
+                              - /url: https://guba.eastmoney.com/news,601318,1705151331.html
+                              - emphasis [ref=e1400]
+                              - text: "757"
+                          - listitem [ref=e1402] [cursor=pointer]:
+                            - emphasis [ref=e1403]
+                            - text: "37"
+                          - listitem [ref=e1405] [cursor=pointer]:
+                            - emphasis [ref=e1406]
+                            - text: "12"
+                          - listitem [ref=e1408] [cursor=pointer]:
+                            - emphasis [ref=e1409]
+                            - text: "13"
+                          - listitem [ref=e1411] [cursor=pointer]:
+                            - emphasis [ref=e1412]
+                            - text: 收藏
+                    - listitem [ref=e1413]:
+                      - link "avator" [ref=e1415] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3759094446966984
+                        - img "avator" [ref=e1416]
+                      - generic [ref=e1417]:
+                        - link "zzm2517" [ref=e1419] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3759094446966984
+                        - generic [ref=e1420]: 更新于 05-14 21:27
+                        - generic:
+                          - link:
+                            - /url: https://caifuhao.eastmoney.com/news/20260514151212914740600
+                        - link "$中国平安(SH601318)$原先我还是挺有信心一直持有平安的，哪怕之前被套五年，今年初到74终于盈利十几二十个点，也没想过要抛。但现在逻辑变了，权益资产不断加大，投资收益波动对整体利润影响也不断加大，大A牛短熊长的尿性，平安未来的业绩利润会上上下下，无法保持稳健增长，随之股价也会上窜下跳，无法保持东北角缓慢向上，那我持有它的意义是什么，难道是所谓的股息，问题发的股息也是我自己的钱，我感觉再持有..." [ref=e1422] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514151212914740600
+                          - generic [ref=e1423]:
+                            - link "$中国平安(SH601318)$" [ref=e1424]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1425]: $中国平安(SH601318)$
+                            - text: 原先我还是挺有信心一直持有平安的，哪怕之前被套五年，今年初到74终于盈利十几二十个点，也没想过要抛。但现在逻辑变了，权益资产不断加大，投资收益波动对整体利润影响也不断加大，大A牛短熊长的尿性，平安未来的业绩利润会上上下下，无法保持稳健增长，随之股价也会上窜下跳，无法保持东北角缓慢向上，那我持有它的意义是什么，难道是所谓的股息，问题发的股息也是我自己的钱，我感觉再持有...
+                        - list [ref=e1426]:
+                          - listitem [ref=e1427] [cursor=pointer]:
+                            - link "795" [ref=e1428]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514151212914740600
+                              - emphasis [ref=e1429]
+                              - text: "795"
+                          - listitem [ref=e1431] [cursor=pointer]:
+                            - emphasis [ref=e1432]
+                            - text: "4"
+                          - listitem [ref=e1434] [cursor=pointer]:
+                            - emphasis [ref=e1435]
+                            - text: "2"
+                          - listitem [ref=e1437] [cursor=pointer]:
+                            - emphasis [ref=e1438]
+                            - text: 分享
+                          - listitem [ref=e1440] [cursor=pointer]:
+                            - emphasis [ref=e1441]
+                            - text: 收藏
+                    - listitem [ref=e1442]:
+                      - link "avator" [ref=e1444] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e1445]
+                      - generic [ref=e1446]:
+                        - link "中国平安资讯" [ref=e1448] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e1449]: 更新于 05-14 21:23
+                        - link "资讯 中国平安：蔡方方辞任执行董事" [ref=e1451] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708254871.html
+                          - generic [ref=e1452]: 资讯
+                          - text: 中国平安：蔡方方辞任执行董事
+                        - link "中国平安5月14日公告，公司收到蔡方方的辞职信函，其因工作安排辞去本公司第十三届董事会执行董事、董事会关联交易控制与消费者权益保护委员会委员职务。蔡方方的辞任自2026年5月13日生效。蔡方方的离任不会导致本公司董事会成员低于法定人数。蔡方方已确认与本公司董事会并无任何意见分歧，亦无任何与其辞任有关而须提请本公司股东注意的事项，并将按照本公司董事离职相关管理制度做好交接工作。" [ref=e1454] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708254871.html
+                        - list [ref=e1455]:
+                          - listitem [ref=e1456] [cursor=pointer]:
+                            - link "243" [ref=e1457]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708254871.html
+                              - emphasis [ref=e1458]
+                              - text: "243"
+                          - listitem [ref=e1460] [cursor=pointer]:
+                            - emphasis [ref=e1461]
+                            - text: 评论
+                          - listitem [ref=e1463] [cursor=pointer]:
+                            - emphasis [ref=e1464]
+                            - text: "1"
+                          - listitem [ref=e1466] [cursor=pointer]:
+                            - emphasis [ref=e1467]
+                            - text: 分享
+                          - listitem [ref=e1469] [cursor=pointer]:
+                            - emphasis [ref=e1470]
+                            - text: 收藏
+                    - listitem [ref=e1471]:
+                      - link "avator" [ref=e1473] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8226094490239464
+                        - img "avator" [ref=e1474]
+                      - generic [ref=e1475]:
+                        - link "放下去" [ref=e1477] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8226094490239464
+                        - generic [ref=e1478]: 更新于 05-14 21:15
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708229172.html
+                        - link "跌，是因为市盈率太高，还是股息率太高？还是其他未知原因。是因为公司基本面变化，还是人为的，涨的时候不跟，跌的时候带头，我认知不到位，有没有认知到位的大神，给我指点一下，为什么啊？" [ref=e1480] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708229172.html
+                        - list [ref=e1481]:
+                          - listitem [ref=e1482] [cursor=pointer]:
+                            - link "95" [ref=e1483]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708229172.html
+                              - emphasis [ref=e1484]
+                              - text: "95"
+                          - listitem [ref=e1486] [cursor=pointer]:
+                            - emphasis [ref=e1487]
+                            - text: "3"
+                          - listitem [ref=e1489] [cursor=pointer]:
+                            - emphasis [ref=e1490]
+                            - text: "4"
+                          - listitem [ref=e1492] [cursor=pointer]:
+                            - emphasis [ref=e1493]
+                            - text: 分享
+                          - listitem [ref=e1495] [cursor=pointer]:
+                            - emphasis [ref=e1496]
+                            - text: 收藏
+                    - listitem [ref=e1497]:
+                      - link "avator" [ref=e1499] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7116094357268958
+                        - img "avator" [ref=e1500]
+                      - generic [ref=e1501]:
+                        - link "aB清秋0373" [ref=e1503] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7116094357268958
+                        - generic [ref=e1504]: 更新于 05-14 21:14
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708148028.html
+                        - link "$中国平安(SH601318)$对杠杆融资限制，至科技炒作降温.许多高点市值大的需要钱去撑价.基金缺钱卖300百中的老登.拿钱去护！但普遍高高在上.只有少数会护价至高点区域荡.多数下跌空间大，去看看有色.金银股，近期不少跌了50%以上了！平安8倍市盈率.5%红利.下打空间有限的，拿红利等！后期转换必是老登涨！" [ref=e1506] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708148028.html
+                          - generic [ref=e1507]:
+                            - link "$中国平安(SH601318)$" [ref=e1508]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1509]: $中国平安(SH601318)$
+                            - text: 对杠杆融资限制，至科技炒作降温.许多高点市值大的需要钱去撑价.基金缺钱卖300百中的老登.拿钱去护！但普遍高高在上.只有少数会护价至高点区域荡.多数下跌空间大，去看看有色.金银股，近期不少跌了50%以上了！平安8倍市盈率.5%红利.下打空间有限的，拿红利等！后期转换必是老登涨！
+                        - list [ref=e1510]:
+                          - listitem [ref=e1511] [cursor=pointer]:
+                            - link "475" [ref=e1512]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708148028.html
+                              - emphasis [ref=e1513]
+                              - text: "475"
+                          - listitem [ref=e1515] [cursor=pointer]:
+                            - emphasis [ref=e1516]
+                            - text: "4"
+                          - listitem [ref=e1518] [cursor=pointer]:
+                            - emphasis [ref=e1519]
+                            - text: "4"
+                          - listitem [ref=e1521] [cursor=pointer]:
+                            - emphasis [ref=e1522]
+                            - text: 分享
+                          - listitem [ref=e1524] [cursor=pointer]:
+                            - emphasis [ref=e1525]
+                            - text: 收藏
+                    - listitem [ref=e1526]:
+                      - link "avator" [ref=e1528] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8824055334457082
+                        - img "avator" [ref=e1529]
+                      - generic [ref=e1530]:
+                        - link "湘零道人001禁用" [ref=e1532] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8824055334457082
+                        - generic [ref=e1533]: 更新于 05-14 21:07
+                        - link "A股牛市的天时地利人和" [ref=e1535] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514080238601795780
+                        - link "$中际旭创(SZ300308)$$源杰科技(SH688498)$$东山精密(SZ002384)$ 自从有了Ai，资讯平权，行业达人，技术高手，券商研报都可Ai到，因此市场交易趋同，极至抱团，这是英雄所见略同的高度一致。在利用Ai挖呀挖，挖到的是大家最想要的高景气涨价的最上游铲子公司，无非就是这三样，材料，设备，芯片，这三样再向上抱到原生矿，化学元素分子式，芯片用材料。所谓结构性牛市就结构在这三个方..." [ref=e1537] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514080238601795780
+                          - generic [ref=e1538]:
+                            - link "$中际旭创(SZ300308)$" [ref=e1539]:
+                              - /url: //quote.eastmoney.com/unify/r/0.300308
+                              - emphasis [ref=e1540]: $中际旭创(SZ300308)$
+                            - link "$源杰科技(SH688498)$" [ref=e1541]:
+                              - /url: //quote.eastmoney.com/unify/r/1.688498
+                              - emphasis [ref=e1542]: $源杰科技(SH688498)$
+                            - link "$东山精密(SZ002384)$" [ref=e1543]:
+                              - /url: //quote.eastmoney.com/unify/r/0.002384
+                              - emphasis [ref=e1544]: $东山精密(SZ002384)$
+                            - text: 自从有了Ai，资讯平权，行业达人，技术高手，券商研报都可Ai到，因此市场交易趋同，极至抱团，这是英雄所见略同的高度一致。在利用Ai挖呀挖，挖到的是大家最想要的高景气涨价的最上游铲子公司，无非就是这三样，材料，设备，芯片，这三样再向上抱到原生矿，化学元素分子式，芯片用材料。所谓结构性牛市就结构在这三个方...
+                        - list [ref=e1545]:
+                          - listitem [ref=e1546] [cursor=pointer]:
+                            - link "958" [ref=e1547]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514080238601795780
+                              - emphasis [ref=e1548]
+                              - text: "958"
+                          - listitem [ref=e1550] [cursor=pointer]:
+                            - emphasis [ref=e1551]
+                            - text: "11"
+                          - listitem [ref=e1553] [cursor=pointer]:
+                            - emphasis [ref=e1554]
+                            - text: "6"
+                          - listitem [ref=e1556] [cursor=pointer]:
+                            - emphasis [ref=e1557]
+                            - text: "6"
+                          - listitem [ref=e1559] [cursor=pointer]:
+                            - emphasis [ref=e1560]
+                            - text: 收藏
+                    - listitem [ref=e1561]:
+                      - link "avator" [ref=e1563] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7135346349771324
+                        - img "avator" [ref=e1564]
+                      - generic [ref=e1565]:
+                        - link "苍苍嘉對" [ref=e1567] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7135346349771324
+                        - generic [ref=e1568]: 更新于 05-14 20:45
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708201597.html
+                        - link "$中国平安(SH601318)$丧心病狂" [ref=e1570] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708201597.html
+                          - generic [ref=e1571]:
+                            - link "$中国平安(SH601318)$" [ref=e1572]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1573]: $中国平安(SH601318)$
+                            - text: 丧心病狂
+                        - list [ref=e1574]:
+                          - listitem [ref=e1575] [cursor=pointer]:
+                            - link "35" [ref=e1576]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708201597.html
+                              - emphasis [ref=e1577]
+                              - text: "35"
+                          - listitem [ref=e1579] [cursor=pointer]:
+                            - emphasis [ref=e1580]
+                            - text: "1"
+                          - listitem [ref=e1582] [cursor=pointer]:
+                            - emphasis [ref=e1583]
+                            - text: "3"
+                          - listitem [ref=e1585] [cursor=pointer]:
+                            - emphasis [ref=e1586]
+                            - text: 分享
+                          - listitem [ref=e1588] [cursor=pointer]:
+                            - emphasis [ref=e1589]
+                            - text: 收藏
+                    - listitem [ref=e1590]:
+                      - link "avator" [ref=e1592] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/2259336354755202
+                        - img "avator" [ref=e1593]
+                        - generic:
+                          - emphasis [ref=e1594]
+                          - emphasis [ref=e1595]
+                      - generic [ref=e1596]:
+                        - link "大A翻译官" [ref=e1598] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/2259336354755202
+                        - generic [ref=e1599]: 更新于 05-14 20:41
+                        - link "绳子一拉就打电话的“吊坠”、是手机也是电视的平板，来看看最近上新的适老设备" [ref=e1601] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514204111263655470
+                        - link "邀您观看：绳子一拉就打电话的“吊坠”、是手机也是电视的平板，来看看最近上新的适老设备" [ref=e1603] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514204111263655470
+                        - list [ref=e1604]:
+                          - listitem [ref=e1605] [cursor=pointer]:
+                            - link "694" [ref=e1606]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514204111263655470
+                              - emphasis [ref=e1607]
+                              - text: "694"
+                          - listitem [ref=e1609] [cursor=pointer]:
+                            - emphasis [ref=e1610]
+                            - text: 评论
+                          - listitem [ref=e1612] [cursor=pointer]:
+                            - emphasis [ref=e1613]
+                            - text: "1"
+                          - listitem [ref=e1615] [cursor=pointer]:
+                            - emphasis [ref=e1616]
+                            - text: 分享
+                          - listitem [ref=e1618] [cursor=pointer]:
+                            - emphasis [ref=e1619]
+                            - text: 收藏
+                    - listitem [ref=e1620]:
+                      - link "avator" [ref=e1622] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8780385804714048
+                        - img "avator" [ref=e1623]
+                        - generic:
+                          - emphasis [ref=e1624]
+                          - emphasis [ref=e1625]
+                      - generic [ref=e1626]:
+                        - link "二马由之" [ref=e1628] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8780385804714048
+                        - generic [ref=e1629]: 更新于 05-14 20:33
+                        - link "错过科技牛市，伤心欲绝？" [ref=e1631] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514110945673740980
+                        - link "邀您观看：错过科技牛市，伤心欲绝？" [ref=e1633] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514110945673740980
+                        - list [ref=e1634]:
+                          - listitem [ref=e1635] [cursor=pointer]:
+                            - link "3423" [ref=e1636]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514110945673740980
+                              - emphasis [ref=e1637]
+                              - text: "3423"
+                          - listitem [ref=e1639] [cursor=pointer]:
+                            - emphasis [ref=e1640]
+                            - text: "2"
+                          - listitem [ref=e1642] [cursor=pointer]:
+                            - emphasis [ref=e1643]
+                            - text: "12"
+                          - listitem [ref=e1645] [cursor=pointer]:
+                            - emphasis [ref=e1646]
+                            - text: "3"
+                          - listitem [ref=e1648] [cursor=pointer]:
+                            - emphasis [ref=e1649]
+                            - text: 收藏
+                    - listitem [ref=e1650]:
+                      - link "avator" [ref=e1652] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3138027273127646
+                        - img "avator" [ref=e1653]
+                      - generic [ref=e1654]:
+                        - link "割肉就是捐款" [ref=e1656] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3138027273127646
+                        - generic [ref=e1657]: 更新于 05-14 20:20
+                        - generic:
+                          - link:
+                            - /url: https://caifuhao.eastmoney.com/news/20260514174438026776390
+                        - link "中国平安最新权威榜单解读 这张资讯截图来自东方财富，内容是中国平安在2026年5月14日斩获的两大重磅行业认可，结合官方与机构信息，我帮你拆解核心要点： 1.凯度BrandZ全球保险业品牌价值「三连冠」 •核心数据：品牌价值超372亿美元，同比大幅增长41%，蝉联全球保险业品牌价值第一；位列全球百强榜第71位，较去年上升13位。 •行业地位：已连续十一年稳居中国保险行业品牌价值第一位，是唯一一家同..." [ref=e1659] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514174438026776390
+                        - list [ref=e1660]:
+                          - listitem [ref=e1661] [cursor=pointer]:
+                            - link "207" [ref=e1662]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514174438026776390
+                              - emphasis [ref=e1663]
+                              - text: "207"
+                          - listitem [ref=e1665] [cursor=pointer]:
+                            - emphasis [ref=e1666]
+                            - text: "1"
+                          - listitem [ref=e1668] [cursor=pointer]:
+                            - emphasis [ref=e1669]
+                            - text: "2"
+                          - listitem [ref=e1671] [cursor=pointer]:
+                            - emphasis [ref=e1672]
+                            - text: 分享
+                          - listitem [ref=e1674] [cursor=pointer]:
+                            - emphasis [ref=e1675]
+                            - text: 收藏
+                    - listitem [ref=e1676]:
+                      - link "avator" [ref=e1678] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e1679]
+                      - generic [ref=e1680]:
+                        - link "中国平安资讯" [ref=e1682] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e1683]: 更新于 05-14 20:16
+                        - link "资讯 中国平安：蔡方方辞任第十三届董事会执行董事等职务" [ref=e1685] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708228479.html
+                          - generic [ref=e1686]: 资讯
+                          - text: 中国平安：蔡方方辞任第十三届董事会执行董事等职务
+                        - link "上证报中国证券网讯（记者何奎）中国平安14日发布公告称，该公司收到蔡方方的辞职信函，蔡方方因工作安排辞去该公司第十三届董事会执行董事、董事会关联交易控制与消费者权益保护委员会委员职务。蔡方方的辞任自2026年5月13日生效。" [ref=e1688] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708228479.html
+                        - list [ref=e1689]:
+                          - listitem [ref=e1690] [cursor=pointer]:
+                            - link "364" [ref=e1691]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708228479.html
+                              - emphasis [ref=e1692]
+                              - text: "364"
+                          - listitem [ref=e1694] [cursor=pointer]:
+                            - emphasis [ref=e1695]
+                            - text: "1"
+                          - listitem [ref=e1697] [cursor=pointer]:
+                            - emphasis [ref=e1698]
+                            - text: 点赞
+                          - listitem [ref=e1700] [cursor=pointer]:
+                            - emphasis [ref=e1701]
+                            - text: 分享
+                          - listitem [ref=e1703] [cursor=pointer]:
+                            - emphasis [ref=e1704]
+                            - text: 收藏
+                    - listitem [ref=e1705]:
+                      - link "avator" [ref=e1707] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/7549094170572354
+                        - img "avator" [ref=e1708]
+                      - generic [ref=e1709]:
+                        - link "清逸灵动的谷飞文" [ref=e1711] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/7549094170572354
+                        - generic [ref=e1712]: 更新于 05-14 19:55
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708142749.html
+                        - link "$中国平安(SH601318)$坚持不住了，还是去芯片吧" [ref=e1714] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708142749.html
+                          - generic [ref=e1715]:
+                            - link "$中国平安(SH601318)$" [ref=e1716]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1717]: $中国平安(SH601318)$
+                            - text: 坚持不住了，还是去芯片吧
+                        - list [ref=e1718]:
+                          - link "正文图片" [ref=e1719] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/sharepic/7549094170572354/size500/10767384D31B7E48CC83CACCD9E1A964_w612h859.jpg
+                            - img "正文图片" [ref=e1720]
+                        - list [ref=e1721]:
+                          - listitem [ref=e1722] [cursor=pointer]:
+                            - link "549" [ref=e1723]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708142749.html
+                              - emphasis [ref=e1724]
+                              - text: "549"
+                          - listitem [ref=e1726] [cursor=pointer]:
+                            - emphasis [ref=e1727]
+                            - text: "4"
+                          - listitem [ref=e1729] [cursor=pointer]:
+                            - emphasis [ref=e1730]
+                            - text: "5"
+                          - listitem [ref=e1732] [cursor=pointer]:
+                            - emphasis [ref=e1733]
+                            - text: "1"
+                          - listitem [ref=e1735] [cursor=pointer]:
+                            - emphasis [ref=e1736]
+                            - text: 收藏
+                    - listitem [ref=e1737]:
+                      - link "avator" [ref=e1739] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1070025030604270
+                        - img "avator" [ref=e1740]
+                      - generic [ref=e1741]:
+                        - link "满仓进场2025s" [ref=e1743] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1070025030604270
+                        - generic [ref=e1744]: 更新于 05-14 19:53
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708230264.html
+                        - link "妈妈的，重仓不涨!" [ref=e1746] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708230264.html
+                        - list [ref=e1747]:
+                          - listitem [ref=e1748] [cursor=pointer]:
+                            - link "23" [ref=e1749]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708230264.html
+                              - emphasis [ref=e1750]
+                              - text: "23"
+                          - listitem [ref=e1752] [cursor=pointer]:
+                            - emphasis [ref=e1753]
+                            - text: 评论
+                          - listitem [ref=e1755] [cursor=pointer]:
+                            - emphasis [ref=e1756]
+                            - text: "3"
+                          - listitem [ref=e1758] [cursor=pointer]:
+                            - emphasis [ref=e1759]
+                            - text: 分享
+                          - listitem [ref=e1761] [cursor=pointer]:
+                            - emphasis [ref=e1762]
+                            - text: 收藏
+                    - listitem [ref=e1763]:
+                      - link "avator" [ref=e1765] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e1766]
+                      - generic [ref=e1767]:
+                        - link "中国平安资讯" [ref=e1769] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e1770]: 更新于 05-14 19:49
+                        - link "资讯 中国平安不再设立监事会" [ref=e1772] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708228474.html
+                          - generic [ref=e1773]: 资讯
+                          - text: 中国平安不再设立监事会
+                        - link "上证报中国证券网讯（记者何奎）中国平安14日发布公告称，自2026年5月13日起，该公司不再设立监事会，由该公司董事会审计与风险管理委员会行使规定的监事会职权。" [ref=e1775] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708228474.html
+                        - list [ref=e1776]:
+                          - listitem [ref=e1777] [cursor=pointer]:
+                            - link "468" [ref=e1778]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708228474.html
+                              - emphasis [ref=e1779]
+                              - text: "468"
+                          - listitem [ref=e1781] [cursor=pointer]:
+                            - emphasis [ref=e1782]
+                            - text: "1"
+                          - listitem [ref=e1784] [cursor=pointer]:
+                            - emphasis [ref=e1785]
+                            - text: "1"
+                          - listitem [ref=e1787] [cursor=pointer]:
+                            - emphasis [ref=e1788]
+                            - text: 分享
+                          - listitem [ref=e1790] [cursor=pointer]:
+                            - emphasis [ref=e1791]
+                            - text: 收藏
+                    - listitem [ref=e1792]:
+                      - link "avator" [ref=e1794] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601318.html
+                        - img "avator" [ref=e1795]
+                      - generic [ref=e1796]:
+                        - link "中国平安资讯" [ref=e1798] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601318.html
+                        - generic [ref=e1799]: 更新于 05-14 19:48
+                        - link "资讯 中国平安：蔡方方因工作安排辞任执行董事" [ref=e1801] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708229049.html
+                          - generic [ref=e1802]: 资讯
+                          - text: 中国平安：蔡方方因工作安排辞任执行董事
+                        - link "5月14日，中国平安（601318/02318/82318）发布公告，蔡方方因工作安排辞去公司第十三届董事会执行董事及董事会关联交易控制与消费者权益保护委员会委员职务，辞任自2026年5月13日生效。蔡方方将继续担任公司副总经理及多家控股公司的非执行董事。公司将按照相关规定选举产生一名职工董事以补齐董事会空缺。" [ref=e1804] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708229049.html
+                        - list [ref=e1805]:
+                          - listitem [ref=e1806] [cursor=pointer]:
+                            - link "279" [ref=e1807]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708229049.html
+                              - emphasis [ref=e1808]
+                              - text: "279"
+                          - listitem [ref=e1810] [cursor=pointer]:
+                            - emphasis [ref=e1811]
+                            - text: 评论
+                          - listitem [ref=e1813] [cursor=pointer]:
+                            - emphasis [ref=e1814]
+                            - text: "1"
+                          - listitem [ref=e1816] [cursor=pointer]:
+                            - emphasis [ref=e1817]
+                            - text: 分享
+                          - listitem [ref=e1819] [cursor=pointer]:
+                            - emphasis [ref=e1820]
+                            - text: 收藏
+                    - listitem [ref=e1821]:
+                      - link "avator" [ref=e1823] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1433087066194160
+                        - img "avator" [ref=e1824]
+                      - generic [ref=e1825]:
+                        - link "ABC791DEF43" [ref=e1827] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1433087066194160
+                        - generic [ref=e1828]: 更新于 05-14 18:58
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,300033,1708213752.html
+                        - link "指数明天会回到4150点下方，这几天都在文档里面给大家讲了指数下方的支撑位是4100点，而且给大家说到这个地方，大家要打起12分精神，这个地方不能开新仓，只卖不买，今天指数跌了60多个点，说了这两天会见到这波反弹的高点。大盘的走势可以参考下面的图片。 现在券商指数和软件服务指数又回到了布林线的中轨位置，券商和软件服务他们都是低位的板块，这波反弹当中他们根本就没涨，这种板块才是我们要关注的，明天券商..." [ref=e1830] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,300033,1708213752.html
+                        - list [ref=e1831]:
+                          - link "正文图片" [ref=e1832] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/3B96BF4A450FB5A53818F6986C3C02ED_w1387h633.jpg
+                            - img "正文图片" [ref=e1833]
+                          - link "正文图片" [ref=e1834] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/A97E79138B83B5569AC87BC4DFA4EEC1_w1885h783.jpg
+                            - img "正文图片" [ref=e1835]
+                          - link "正文图片" [ref=e1836] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/picture/20260514/size500/015BD7DA24252181CA390E63558FB701_w1435h598.jpg
+                            - img "正文图片" [ref=e1837]
+                        - list [ref=e1838]:
+                          - listitem [ref=e1839] [cursor=pointer]:
+                            - link "891" [ref=e1840]:
+                              - /url: https://guba.eastmoney.com/news,300033,1708213752.html
+                              - emphasis [ref=e1841]
+                              - text: "891"
+                          - listitem [ref=e1843] [cursor=pointer]:
+                            - emphasis [ref=e1844]
+                            - text: "3"
+                          - listitem [ref=e1846] [cursor=pointer]:
+                            - emphasis [ref=e1847]
+                            - text: "17"
+                          - listitem [ref=e1849] [cursor=pointer]:
+                            - emphasis [ref=e1850]
+                            - text: "4"
+                          - listitem [ref=e1852] [cursor=pointer]:
+                            - emphasis [ref=e1853]
+                            - text: 收藏
+                    - listitem [ref=e1854]:
+                      - link "avator" [ref=e1856] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1114097739511172
+                        - img "avator" [ref=e1857]
+                      - generic [ref=e1858]:
+                        - link "守拙与时间为伴" [ref=e1860] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1114097739511172
+                        - generic [ref=e1861]: 更新于 05-14 18:55
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708187345.html
+                        - link "$中国平安(SH601318)$涨没有它，跌有它，不涨就算了，也不抗跌，要它何用？" [ref=e1863] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708187345.html
+                          - generic [ref=e1864]:
+                            - link "$中国平安(SH601318)$" [ref=e1865]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1866]: $中国平安(SH601318)$
+                            - text: 涨没有它，跌有它，不涨就算了，也不抗跌，要它何用？
+                        - list [ref=e1867]:
+                          - listitem [ref=e1868] [cursor=pointer]:
+                            - link "52" [ref=e1869]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708187345.html
+                              - emphasis [ref=e1870]
+                              - text: "52"
+                          - listitem [ref=e1872] [cursor=pointer]:
+                            - emphasis [ref=e1873]
+                            - text: "1"
+                          - listitem [ref=e1875] [cursor=pointer]:
+                            - emphasis [ref=e1876]
+                            - text: "6"
+                          - listitem [ref=e1878] [cursor=pointer]:
+                            - emphasis [ref=e1879]
+                            - text: 分享
+                          - listitem [ref=e1881] [cursor=pointer]:
+                            - emphasis [ref=e1882]
+                            - text: 收藏
+                    - listitem [ref=e1883]:
+                      - link "avator" [ref=e1885] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/8597094349443944
+                        - img "avator" [ref=e1886]
+                      - generic [ref=e1887]:
+                        - link "价投傻鱼" [ref=e1889] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/8597094349443944
+                        - generic [ref=e1890]: 更新于 05-14 18:55
+                        - link "热门股有熄火迹象，牛市也是普通投资者亏损主要原因" [ref=e1892] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514180327303978830
+                        - link "今日（2026年5月14日）A股市场呈现“高开低走、震荡调整”的态势，三大核心指数集体收跌，市场分化极致，个股亏钱效应显著扩散，但结构性机会仍有凸显，整体呈现“权重虹吸、题材分化”的核心特征。 一、整体市场表现（核心指数与成交数据） 今日A股三大指数全线高开后震荡下行，最终集体收跌，上证指数失守4200点整数关口，多空博弈胶着，资金博弈激烈且量能维持高位。截止收盘，沪指跌1.52%，收报4177...." [ref=e1894] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260514180327303978830
+                        - list [ref=e1895]:
+                          - listitem [ref=e1896] [cursor=pointer]:
+                            - link "265" [ref=e1897]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260514180327303978830
+                              - emphasis [ref=e1898]
+                              - text: "265"
+                          - listitem [ref=e1900] [cursor=pointer]:
+                            - emphasis [ref=e1901]
+                            - text: "1"
+                          - listitem [ref=e1903] [cursor=pointer]:
+                            - emphasis [ref=e1904]
+                            - text: "3"
+                          - listitem [ref=e1906] [cursor=pointer]:
+                            - emphasis [ref=e1907]
+                            - text: "1"
+                          - listitem [ref=e1909] [cursor=pointer]:
+                            - emphasis [ref=e1910]
+                            - text: 收藏
+                    - listitem [ref=e1911]:
+                      - link "avator" [ref=e1913] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9504013776889226
+                        - img "avator" [ref=e1914]
+                      - generic [ref=e1915]:
+                        - link "小小石片" [ref=e1917] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9504013776889226
+                        - generic [ref=e1918]: 更新于 05-14 18:51
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708214678.html
+                        - link "$中国平安(SH601318)$按今天的收盘价计算。中国平安的年股息率高达百分之四点七五，很知足了，周五择机加仓。" [ref=e1920] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708214678.html
+                          - generic [ref=e1921]:
+                            - link "$中国平安(SH601318)$" [ref=e1922]:
+                              - /url: //quote.eastmoney.com/unify/r/1.601318
+                              - emphasis [ref=e1923]: $中国平安(SH601318)$
+                            - text: 按今天的收盘价计算。中国平安的年股息率高达百分之四点七五，很知足了，周五择机加仓。
+                        - list [ref=e1924]:
+                          - listitem [ref=e1925] [cursor=pointer]:
+                            - link "83" [ref=e1926]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708214678.html
+                              - emphasis [ref=e1927]
+                              - text: "83"
+                          - listitem [ref=e1929] [cursor=pointer]:
+                            - emphasis [ref=e1930]
+                            - text: 评论
+                          - listitem [ref=e1932] [cursor=pointer]:
+                            - emphasis [ref=e1933]
+                            - text: "6"
+                          - listitem [ref=e1935] [cursor=pointer]:
+                            - emphasis [ref=e1936]
+                            - text: 分享
+                          - listitem [ref=e1938] [cursor=pointer]:
+                            - emphasis [ref=e1939]
+                            - text: 收藏
+                    - listitem [ref=e1940]:
+                      - link "avator" [ref=e1942] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/1293355905586186
+                        - img "avator" [ref=e1943]
+                      - generic [ref=e1944]:
+                        - link "坚毅不拔的舒兰芳" [ref=e1946] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/1293355905586186
+                        - generic [ref=e1947]: 更新于 05-14 18:40
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708211761.html
+                        - link "基金和散户都去挣快钱了" [ref=e1949] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708211761.html
+                        - list [ref=e1950]:
+                          - listitem [ref=e1951] [cursor=pointer]:
+                            - link "22" [ref=e1952]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708211761.html
+                              - emphasis [ref=e1953]
+                              - text: "22"
+                          - listitem [ref=e1955] [cursor=pointer]:
+                            - emphasis [ref=e1956]
+                            - text: 评论
+                          - listitem [ref=e1958] [cursor=pointer]:
+                            - emphasis [ref=e1959]
+                            - text: "3"
+                          - listitem [ref=e1961] [cursor=pointer]:
+                            - emphasis [ref=e1962]
+                            - text: 分享
+                          - listitem [ref=e1964] [cursor=pointer]:
+                            - emphasis [ref=e1965]
+                            - text: 收藏
+                    - listitem [ref=e1966]:
+                      - link "avator" [ref=e1968] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/9152325892107858
+                        - img "avator" [ref=e1969]
+                      - generic [ref=e1970]:
+                        - link "HENG智" [ref=e1972] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/9152325892107858
+                        - generic [ref=e1973]: 更新于 05-14 18:20
+                        - generic:
+                          - link:
+                            - /url: https://guba.eastmoney.com/news,601318,1708206150.html
+                        - link "月线死叉了" [ref=e1975] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601318,1708206150.html
+                        - list [ref=e1976]:
+                          - listitem [ref=e1977] [cursor=pointer]:
+                            - link "24" [ref=e1978]:
+                              - /url: https://guba.eastmoney.com/news,601318,1708206150.html
+                              - emphasis [ref=e1979]
+                              - text: "24"
+                          - listitem [ref=e1981] [cursor=pointer]:
+                            - emphasis [ref=e1982]
+                            - text: 评论
+                          - listitem [ref=e1984] [cursor=pointer]:
+                            - emphasis [ref=e1985]
+                            - text: "3"
+                          - listitem [ref=e1987] [cursor=pointer]:
+                            - emphasis [ref=e1988]
+                            - text: 分享
+                          - listitem [ref=e1990] [cursor=pointer]:
+                            - emphasis [ref=e1991]
+                            - text: 收藏
+                    - listitem [ref=e1992]:
+                      - link "avator" [ref=e1994] [cursor=pointer]:
+                        - /url: //guba.eastmoney.com/list,601601.html
+                        - img "avator" [ref=e1995]
+                      - generic [ref=e1996]:
+                        - link "中国太保资讯" [ref=e1998] [cursor=pointer]:
+                          - /url: //guba.eastmoney.com/list,601601.html
+                        - generic [ref=e1999]: 更新于 05-14 18:17
+                        - link "资讯 人形机器人规模化元年：保险如何破解用户“不敢用”困局？" [ref=e2001] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601601,1708180879.html
+                          - generic [ref=e2002]: 资讯
+                          - text: 人形机器人规模化元年：保险如何破解用户“不敢用”困局？
+                        - link "作为当下“炙手可热”的赛道，人形机器人的应用正从“舞台炫技”逐步走向真实应用场景，保险也在这一进程中发挥着金融支持作用。近日，界面新闻记者实地走访位于宁波的浙江人形机器人创新中心，参观了人形机器人在工业场景、商超场景、家庭场景等不同场景的应用演示。但据了解，人形机器人技术复杂度高、应用场景新的特性，导致用户产生了“不敢用、怕用坏、赔不起”的顾虑，成为产业规模化发展的现实瓶颈。" [ref=e2004] [cursor=pointer]:
+                          - /url: https://guba.eastmoney.com/news,601601,1708180879.html
+                        - list [ref=e2005]:
+                          - listitem [ref=e2006] [cursor=pointer]:
+                            - link "368" [ref=e2007]:
+                              - /url: https://guba.eastmoney.com/news,601601,1708180879.html
+                              - emphasis [ref=e2008]
+                              - text: "368"
+                          - listitem [ref=e2010] [cursor=pointer]:
+                            - emphasis [ref=e2011]
+                            - text: "2"
+                          - listitem [ref=e2013] [cursor=pointer]:
+                            - emphasis [ref=e2014]
+                            - text: "1"
+                          - listitem [ref=e2016] [cursor=pointer]:
+                            - emphasis [ref=e2017]
+                            - text: 分享
+                          - listitem [ref=e2019] [cursor=pointer]:
+                            - emphasis [ref=e2020]
+                            - text: 收藏
+                    - listitem [ref=e2021]:
+                      - link "avator" [ref=e2023] [cursor=pointer]:
+                        - /url: //i.eastmoney.com/3738113772867614
+                        - img "avator" [ref=e2024]
+                        - generic:
+                          - emphasis [ref=e2025]
+                          - emphasis [ref=e2026]
+                      - generic [ref=e2027]:
+                        - link "滇南王" [ref=e2029] [cursor=pointer]:
+                          - /url: //i.eastmoney.com/3738113772867614
+                        - generic [ref=e2030]: 更新于 05-14 18:15
+                        - link "滇南王2026年一季度投资总结---守住利润，藏股权！" [ref=e2032] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260401140632666047330
+                        - link "2020年初，疫情发生的时候，周围经历了好多生死，感觉世事无常，经过深思熟虑，决定把自己所有的持仓公开给大家！2020年1月1日起始资金1073W，计划十年的时间做到一个亿，公开让大家一起见证未来十年十倍的投资之路！投资之路很艰难，希望用文字记录投资中的点点滴滴，让后来者少走一些弯路，早日回归价值，一起慢慢成长！ 下面是2026年一季度的总结！ 2026一季度，很多人会觉得新的一年才开始，其实已经..." [ref=e2034] [cursor=pointer]:
+                          - /url: https://caifuhao.eastmoney.com/news/20260401140632666047330
+                        - list [ref=e2035]:
+                          - link "正文图片" [ref=e2036] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/iimage/20260401/size500/11FEC678385889851553BB55FECB193E_w1080h541.webp
+                            - img "正文图片" [ref=e2037]
+                          - link "正文图片" [ref=e2038] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/iimage/20260401/size500/6B3D150648D3C79A195B08AA01C13E87_w1080h543.webp
+                            - img "正文图片" [ref=e2039]
+                          - link "正文图片" [ref=e2040] [cursor=pointer]:
+                            - /url: https://gbres.dfcfw.com/Files/iimage/20260401/size500/0DC512FFDBEFCFF423C2691067BD2959_w1080h618.webp
+                            - img "正文图片" [ref=e2041]
+                        - list [ref=e2042]:
+                          - listitem [ref=e2043] [cursor=pointer]:
+                            - link "4825" [ref=e2044]:
+                              - /url: https://caifuhao.eastmoney.com/news/20260401140632666047330
+                              - emphasis [ref=e2045]
+                              - text: "4825"
+                          - listitem [ref=e2047] [cursor=pointer]:
+                            - emphasis [ref=e2048]
+                            - text: "40"
+                          - listitem [ref=e2050] [cursor=pointer]:
+                            - emphasis [ref=e2051]
+                            - text: "161"
+                          - listitem [ref=e2053] [cursor=pointer]:
+                            - emphasis [ref=e2054]
+                            - text: "62"
+                          - listitem [ref=e2056] [cursor=pointer]:
+                            - emphasis [ref=e2057]
+                            - text: 收藏
+                  - generic [ref=e2058] [cursor=pointer]: 点击加载更多
+          - generic [ref=e2059]:
+            - text: 郑重声明：用户在本社区发表的所有资料、言论等仅代表个人观点，与本网站立场无关，不对您构成任何投资建议。用户应基于自己的独立判断，自行决定证券投资并承担相应风险。
+            - link "《东方财富社区管理规定》" [ref=e2060] [cursor=pointer]:
+              - /url: //guba.eastmoney.com/gltl.aspx
+          - list
+      - generic [ref=e2061]:
+        - generic [ref=e2062]:
+          - link "公司资料" [ref=e2064] [cursor=pointer]:
+            - /url: "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/gsgk\t"
+          - generic [ref=e2066]:
+            - generic [ref=e2067]:
+              - generic [ref=e2068]:
+                - emphasis [ref=e2069]: 公司名称
+                - text: 中国平安保险(集团)股份有限公司
+              - generic [ref=e2070]:
+                - emphasis [ref=e2071]: 所属区域
+                - text: 广东省
+              - generic [ref=e2072]:
+                - emphasis [ref=e2073]: 所属行业
+                - text: 金融-非银行金融-保险
+              - generic [ref=e2074]:
+                - emphasis [ref=e2075]: 主营业务
+                - text: 从事金融业,提供多元化的金融产品及服务
+            - generic [ref=e2076]:
+              - generic [ref=e2077]:
+                - generic [ref=e2078]: 收入构成（2025年报）
+                - table [ref=e2082]:
+                  - rowgroup [ref=e2083]:
+                    - row "按产品 营业收入(元) 占比" [ref=e2084]:
+                      - columnheader "按产品" [ref=e2085]
+                      - columnheader "营业收入(元)" [ref=e2086]
+                      - columnheader "占比" [ref=e2087]
+                  - rowgroup [ref=e2088]:
+                    - row "寿险及健康险 5021.71亿 47.80%" [ref=e2089]:
+                      - cell "寿险及健康险" [ref=e2090]: 寿险及健康险
+                      - cell "5021.71亿" [ref=e2092]
+                      - cell "47.80%" [ref=e2093]
+                    - row "财产保险 3532.72亿 33.63%" [ref=e2094]:
+                      - cell "财产保险" [ref=e2095]: 财产保险
+                      - cell "3532.72亿" [ref=e2097]
+                      - cell "33.63%" [ref=e2098]
+                    - row "银行 1314.42亿 12.51%" [ref=e2099]:
+                      - cell "银行" [ref=e2100]: 银行
+                      - cell "1314.42亿" [ref=e2102]
+                      - cell "12.51%" [ref=e2103]
+                    - row "其他 636.21亿 6.06%" [ref=e2104]:
+                      - cell "其他" [ref=e2105]: 其他
+                      - cell "636.21亿" [ref=e2107]
+                      - cell "6.06%" [ref=e2108]
+              - link "点击查看更多" [ref=e2110] [cursor=pointer]:
+                - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/jyfx
+        - generic [ref=e2111]:
+          - link "公司核心数据" [ref=e2113] [cursor=pointer]:
+            - /url: //data.eastmoney.com/stockdata/601318.html
+          - table [ref=e2117]:
+            - rowgroup [ref=e2118]:
+              - 'row "收益(一): 1.382 ROE: 2.50% 同比: -7.38%" [ref=e2119]':
+                - cell "收益(一):" [ref=e2120]
+                - cell "1.382" [ref=e2121]
+                - cell "ROE:" [ref=e2122]
+                - cell "2.50%" [ref=e2123]
+                - cell "同比:" [ref=e2124]
+                - cell "-7.38%" [ref=e2125]
+              - 'row "净资产: 56.24 总股本: 181.1亿 净利率: 15.23%" [ref=e2126]':
+                - cell "净资产:" [ref=e2127]
+                - cell "56.24" [ref=e2128]
+                - cell "总股本:" [ref=e2129]
+                - cell "181.1亿" [ref=e2130]
+                - cell "净利率:" [ref=e2131]
+                - cell "15.23%" [ref=e2132]
+              - 'row "总营收: 2184亿 流通股: 106.6亿 负债率: 89.88%" [ref=e2133]':
+                - cell "总营收:" [ref=e2134]
+                - cell "2184亿" [ref=e2135]
+                - cell "流通股:" [ref=e2136]
+                - cell "106.6亿" [ref=e2137]
+                - cell "负债率:" [ref=e2138]
+                - cell "89.88%" [ref=e2139]
+              - 'row "净利润: 250.2亿 PE(动): 10.29 总值: 1.030万亿" [ref=e2140]':
+                - cell "净利润:" [ref=e2141]
+                - cell "250.2亿" [ref=e2142]
+                - cell "PE(动):" [ref=e2143]
+                - cell "10.29" [ref=e2144]
+                - cell "总值:" [ref=e2145]
+                - cell "1.030万亿" [ref=e2146]
+              - 'row "毛利率: 0.00% 市净率: 1.01 流值: 6066亿" [ref=e2147]':
+                - cell "毛利率:" [ref=e2148]
+                - cell "0.00%" [ref=e2149]
+                - cell "市净率:" [ref=e2150]
+                - cell "1.01" [ref=e2151]
+                - cell "流值:" [ref=e2152]
+                - cell "6066亿" [ref=e2153]
+              - 'row "每股未分配利润: 43.73元 上市时间: 2007-03-01" [ref=e2154]':
+                - 'cell "每股未分配利润: 43.73元" [ref=e2155]'
+                - 'cell "上市时间: 2007-03-01" [ref=e2156]'
+        - generic [ref=e2157]:
+          - generic [ref=e2158]: 所属板块
+          - generic [ref=e2161]:
+            - generic [ref=e2162]:
+              - link "保险Ⅱ" [ref=e2163] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0474
+              - generic [ref=e2164]: "-1.85%"
+              - link "中国人寿" [ref=e2166] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.601628
+            - generic [ref=e2167]:
+              - link "保险Ⅲ" [ref=e2168] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK1358
+              - generic [ref=e2169]: "-1.85%"
+              - link "中国人寿" [ref=e2171] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.601628
+            - generic [ref=e2172]:
+              - link "非银金融" [ref=e2173] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK1203
+              - generic [ref=e2174]: "-1.94%"
+              - link "南华期货" [ref=e2176] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.603093
+            - generic [ref=e2177]:
+              - link "广东板块" [ref=e2178] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0153
+              - generic [ref=e2179]: "-1.63%"
+              - link "金富科技" [ref=e2181] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.003018
+            - generic [ref=e2182]:
+              - link "AH股" [ref=e2183] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0499
+              - generic [ref=e2184]: "-1.58%"
+              - link "南华期货" [ref=e2186] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.603093
+            - generic [ref=e2187]:
+              - link "HS300_" [ref=e2188] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0500
+              - generic [ref=e2189]: "-1.72%"
+              - link "卓胜微" [ref=e2191] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.300782
+            - generic [ref=e2192]:
+              - link "参股券商" [ref=e2193] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0514
+              - generic [ref=e2194]: "-2.09%"
+              - link "百联股份" [ref=e2196] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.600827
+            - generic [ref=e2197]:
+              - link "参股银行" [ref=e2198] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0525
+              - generic [ref=e2199]: "-1.84%"
+              - link "友阿股份" [ref=e2201] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/0.002277
+            - generic [ref=e2202]:
+              - link "深圳特区" [ref=e2203] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0549
+              - generic [ref=e2204]: "-1.59%"
+              - link "共进股份" [ref=e2206] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.603118
+            - generic [ref=e2207]:
+              - link "融资融券" [ref=e2208] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/r/90.BK0596
+              - generic [ref=e2209]: "-1.94%"
+              - link "华秦科技" [ref=e2211] [cursor=pointer]:
+                - /url: //quote.eastmoney.com/unify/cr/1.688281
+        - generic [ref=e2212]:
+          - generic [ref=e2213]:
+            - link "股本结构" [ref=e2214] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/gbjg
+            - generic [ref=e2215]: 单位：万股
+          - generic [ref=e2217]:
+            - table [ref=e2218]:
+              - rowgroup [ref=e2219]:
+                - row "日期 总股本 已上市流通A股 限售流通A股" [ref=e2220]:
+                  - columnheader "日期" [ref=e2221]
+                  - columnheader "总股本" [ref=e2222]
+                  - columnheader "已上市流通A股" [ref=e2223]
+                  - columnheader "限售流通A股" [ref=e2224]
+              - rowgroup [ref=e2225]:
+                - row "2025-09-03 1810764.20 1810764.20 -" [ref=e2226]:
+                  - cell "2025-09-03" [ref=e2227]
+                  - cell "1810764.20" [ref=e2228]
+                  - cell "1810764.20" [ref=e2229]
+                  - cell "-" [ref=e2230]
+                - row "2023-06-16 1821023.46 1821023.46 -" [ref=e2231]:
+                  - cell "2023-06-16" [ref=e2232]
+                  - cell "1821023.46" [ref=e2233]
+                  - cell "1821023.46" [ref=e2234]
+                  - cell "-" [ref=e2235]
+                - row "2015-07-27 1828024.14 1828024.14 -" [ref=e2236]:
+                  - cell "2015-07-27" [ref=e2237]
+                  - cell "1828024.14" [ref=e2238]
+                  - cell "1828024.14" [ref=e2239]
+                  - cell "-" [ref=e2240]
+                - row "2015-01-09 914012.07 914012.07 -" [ref=e2241]:
+                  - cell "2015-01-09" [ref=e2242]
+                  - cell "914012.07" [ref=e2243]
+                  - cell "914012.07" [ref=e2244]
+                  - cell "-" [ref=e2245]
+            - link "点击查看更多" [ref=e2247] [cursor=pointer]:
+              - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH601318&color=b#/gbjg
+        - generic [ref=e2248]:
+          - link "资金流向" [ref=e2250] [cursor=pointer]:
+            - /url: //data.eastmoney.com/zjlx/601318.html
+          - generic [ref=e2253]:
+            - generic [ref=e2254]:
+              - table [ref=e2255]:
+                - rowgroup [ref=e2256]:
+                  - row "主力流入 22.95亿" [ref=e2257]:
+                    - cell "主力流入" [ref=e2258]
+                    - cell "22.95亿" [ref=e2259]
+                  - row "主力流出 32.79亿" [ref=e2260]:
+                    - cell "主力流出" [ref=e2261]
+                    - cell "32.79亿" [ref=e2262]
+                  - row "主力净流入 -9.839亿" [ref=e2263]:
+                    - cell "主力净流入" [ref=e2264]
+                    - cell "-9.839亿" [ref=e2265]
+              - table [ref=e2266]:
+                - rowgroup [ref=e2267]:
+                  - row "(元) 流入 流出" [ref=e2268]:
+                    - columnheader "(元)" [ref=e2269]
+                    - columnheader "流入" [ref=e2270]
+                    - columnheader "流出" [ref=e2271]
+                - rowgroup [ref=e2272]:
+                  - row "超大 9.263亿 16.88亿" [ref=e2273]:
+                    - cell "超大" [ref=e2274]
+                    - cell "9.263亿" [ref=e2275]
+                    - cell "16.88亿" [ref=e2276]
+                  - row "大单 13.68亿 15.91亿" [ref=e2277]:
+                    - cell "大单" [ref=e2278]
+                    - cell "13.68亿" [ref=e2279]
+                    - cell "15.91亿" [ref=e2280]
+                  - row "中单 16.52亿 11.83亿" [ref=e2281]:
+                    - cell "中单" [ref=e2282]
+                    - cell "16.52亿" [ref=e2283]
+                    - cell "11.83亿" [ref=e2284]
+                  - row "小单 11.49亿 6.343亿" [ref=e2285]:
+                    - cell "小单" [ref=e2286]
+                    - cell "11.49亿" [ref=e2287]
+                    - cell "6.343亿" [ref=e2288]
+            - generic [ref=e2289]:
+              - generic [ref=e2290]: 当日实时资金流
+              - table [ref=e2292]:
+                - rowgroup [ref=e2293]:
+                  - row "-7.61亿 -2.23亿" [ref=e2294]:
+                    - cell "-7.61亿" [ref=e2295]:
+                      - generic [ref=e2296]: "-7.61亿"
+                    - cell "-2.23亿" [ref=e2297]:
+                      - generic [ref=e2298]: "-2.23亿"
+                    - cell [ref=e2299]
+                    - cell [ref=e2301]
+                  - row "4.693亿 5.146亿" [ref=e2303]:
+                    - cell [ref=e2304]
+                    - cell [ref=e2306]
+                    - cell "4.693亿" [ref=e2308]:
+                      - generic [ref=e2309]: 4.693亿
+                    - cell "5.146亿" [ref=e2310]:
+                      - generic [ref=e2311]: 5.146亿
+                  - row "净超大 净大单 净中单 净小单" [ref=e2312]:
+                    - cell "净超大" [ref=e2313]
+                    - cell "净大单" [ref=e2314]
+                    - cell "净中单" [ref=e2315]
+                    - cell "净小单" [ref=e2316]
+        - generic [ref=e2317]:
+          - link "[保险Ⅱ]相关个股" [ref=e2319] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/bk/90.BK0474.html
+          - generic [ref=e2322]:
+            - table [ref=e2324]:
+              - rowgroup [ref=e2325]:
+                - row "名称 最新价 涨跌幅" [ref=e2326]:
+                  - columnheader "名称" [ref=e2327]
+                  - columnheader "最新价" [ref=e2328]
+                  - columnheader "涨跌幅" [ref=e2329]
+              - rowgroup [ref=e2330]:
+                - row "中国人寿 35.99 -1.34%" [ref=e2331]:
+                  - cell "中国人寿" [ref=e2332]:
+                    - link "中国人寿" [ref=e2333] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.601628
+                  - cell "35.99" [ref=e2334]
+                  - cell "-1.34%" [ref=e2335]
+                - row "中国太保 35.18 -1.57%" [ref=e2336]:
+                  - cell "中国太保" [ref=e2337]:
+                    - link "中国太保" [ref=e2338] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.601601
+                  - cell "35.18" [ref=e2339]
+                  - cell "-1.57%" [ref=e2340]
+                - row "中国人保 7.20 -1.77%" [ref=e2341]:
+                  - cell "中国人保" [ref=e2342]:
+                    - link "中国人保" [ref=e2343] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.601319
+                  - cell "7.20" [ref=e2344]
+                  - cell "-1.77%" [ref=e2345]
+                - row "中国平安 56.90 -1.96%" [ref=e2346]:
+                  - cell "中国平安" [ref=e2347]:
+                    - link "中国平安" [ref=e2348] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.601318
+                  - cell "56.90" [ref=e2349]
+                  - cell "-1.96%" [ref=e2350]
+                - row "新华保险 62.38 -2.61%" [ref=e2351]:
+                  - cell "新华保险" [ref=e2352]:
+                    - link "新华保险" [ref=e2353] [cursor=pointer]:
+                      - /url: //quote.eastmoney.com/unify/cr/1.601336
+                  - cell "62.38" [ref=e2354]
+                  - cell "-2.61%" [ref=e2355]
+            - link "点击查看更多" [ref=e2357] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/center/boardlist.html#boards2-90.BK0474
+        - link "利润趋势" [ref=e2360] [cursor=pointer]:
+          - /url: //data.eastmoney.com/stockdata/601318.html#cwsj
+        - generic [ref=e2368]:
+          - generic [ref=e2369]: 阶段涨幅
+          - table [ref=e2373]:
+            - rowgroup [ref=e2374]:
+              - row "阶段 中国平安 保险Ⅱ 非银金融 保险Ⅲ" [ref=e2375]:
+                - columnheader "阶段" [ref=e2376]
+                - columnheader "中国平安" [ref=e2377]
+                - columnheader "保险Ⅱ" [ref=e2378]
+                - columnheader "非银金融" [ref=e2379]
+                - columnheader "保险Ⅲ" [ref=e2380]
+            - rowgroup [ref=e2381]:
+              - row "今日 -1.96% -1.85% -1.94% -1.85%" [ref=e2382]:
+                - cell "今日" [ref=e2383]
+                - cell "-1.96%" [ref=e2384]
+                - cell "-1.85%" [ref=e2385]
+                - cell "-1.94%" [ref=e2386]
+                - cell "-1.85%" [ref=e2387]
+              - row "3日 -5.32% -4.82% -2.02% -4.82%" [ref=e2388]:
+                - cell "3日" [ref=e2389]
+                - cell "-5.32%" [ref=e2390]
+                - cell "-4.82%" [ref=e2391]
+                - cell "-2.02%" [ref=e2392]
+                - cell "-4.82%" [ref=e2393]
+              - row "5日 -5.23% -4.05% -1.04% -4.05%" [ref=e2394]:
+                - cell "5日" [ref=e2395]
+                - cell "-5.23%" [ref=e2396]
+                - cell "-4.05%" [ref=e2397]
+                - cell "-1.04%" [ref=e2398]
+                - cell "-4.05%" [ref=e2399]
+              - row "6日 -4.14% -2.81% -0.97% -2.81%" [ref=e2400]:
+                - cell "6日" [ref=e2401]
+                - cell "-4.14%" [ref=e2402]
+                - cell "-2.81%" [ref=e2403]
+                - cell "-0.97%" [ref=e2404]
+                - cell "-2.81%" [ref=e2405]
+              - row "10日 -1.13% -1.03% 1.79% -1.03%" [ref=e2406]:
+                - cell "10日" [ref=e2407]
+                - cell "-1.13%" [ref=e2408]
+                - cell "-1.03%" [ref=e2409]
+                - cell "1.79%" [ref=e2410]
+                - cell "-1.03%" [ref=e2411]
+  - generic [ref=e2413]:
+    - generic [ref=e2414]:
+      - generic [ref=e2415]:
+        - link "东方财富" [ref=e2417] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+        - link [ref=e2418] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+          - emphasis [ref=e2419]
+        - text: 扫一扫下载APP
+      - generic [ref=e2420]:
+        - generic [ref=e2421]: 东方财富产品
+        - list [ref=e2422]:
+          - listitem [ref=e2423]:
+            - link "东方财富免费版" [ref=e2424] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+          - listitem [ref=e2425]:
+            - link "东方财富Level-2" [ref=e2426] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+          - listitem [ref=e2427]:
+            - link "东方财富策略版" [ref=e2428] [cursor=pointer]:
+              - /url: https://www.dfcfw.com/CLB/
+          - listitem [ref=e2429]:
+            - link "妙想投研助理" [ref=e2430] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+          - listitem [ref=e2431]:
+            - link "Choice金融终端" [ref=e2432] [cursor=pointer]:
+              - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+      - generic [ref=e2433]:
+        - generic [ref=e2434]: 证券交易
+        - list [ref=e2435]:
+          - listitem [ref=e2436]:
+            - link "东方财富证券开户" [ref=e2437] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+          - listitem [ref=e2438]:
+            - link "东方财富在线交易" [ref=e2439] [cursor=pointer]:
+              - /url: https://jywg.18.cn/Trade/Buy
+          - listitem [ref=e2440]:
+            - link "东方财富证券交易" [ref=e2441] [cursor=pointer]:
+              - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+      - generic [ref=e2442]:
+        - generic [ref=e2443]: 关注东方财富
+        - list [ref=e2444]:
+          - listitem [ref=e2445]:
+            - link "东方财富网微博" [ref=e2446] [cursor=pointer]:
+              - /url: http://weibo.com/dfcfw
+              - emphasis [ref=e2447]
+              - text: 东方财富网微博
+          - listitem [ref=e2448]:
+            - link "东方财富网微信" [ref=e2449] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e2450]
+              - text: 东方财富网微信
+          - listitem [ref=e2451]:
+            - link "意见与建议" [ref=e2452] [cursor=pointer]:
+              - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+              - emphasis [ref=e2453]
+              - text: 意见与建议
+      - generic [ref=e2454]:
+        - link "天天基金" [ref=e2456] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+        - link [ref=e2457] [cursor=pointer]:
+          - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+          - emphasis [ref=e2458]
+        - text: 扫一扫下载APP
+      - generic [ref=e2459]:
+        - generic [ref=e2460]: 基金交易
+        - list [ref=e2461]:
+          - listitem [ref=e2462]:
+            - link "基金开户" [ref=e2463] [cursor=pointer]:
+              - /url: https://trade6.1234567.com.cn/reg/step1
+          - listitem [ref=e2464]:
+            - link "基金交易" [ref=e2465] [cursor=pointer]:
+              - /url: https://trade.1234567.com.cn/login
+          - listitem [ref=e2466]:
+            - link "活期宝" [ref=e2467] [cursor=pointer]:
+              - /url: http://huoqibao.1234567.com.cn/
+          - listitem [ref=e2468]:
+            - link "基金产品" [ref=e2469] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/trade/default.html
+          - listitem [ref=e2470]:
+            - link "稳健理财" [ref=e2471] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/gslc/
+      - generic [ref=e2472]:
+        - generic [ref=e2473]: 关注天天基金
+        - list [ref=e2474]:
+          - listitem [ref=e2475]:
+            - link "天天基金网微博" [ref=e2476] [cursor=pointer]:
+              - /url: http://weibo.com/ttfund
+              - emphasis [ref=e2477]
+              - text: 天天基金网微博
+          - listitem [ref=e2478]:
+            - link "天天基金网微信" [ref=e2479] [cursor=pointer]:
+              - /url: javascript:;
+              - emphasis [ref=e2480]
+              - text: 天天基金网微信
+      - generic [ref=e2481]:
+        - link "东方财富期货" [ref=e2483] [cursor=pointer]:
+          - /url: https://qs.dfcfw.com/1605
+        - link [ref=e2484] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+          - emphasis [ref=e2485]
+        - text: 扫一扫下载APP
+      - generic [ref=e2486]:
+        - generic [ref=e2487]: 期货交易
+        - list [ref=e2488]:
+          - listitem [ref=e2489]:
+            - link "期货手机开户" [ref=e2490] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1606
+          - listitem [ref=e2491]:
+            - link "期货电脑开户" [ref=e2492] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1607
+          - listitem [ref=e2493]:
+            - link "期货官方网站" [ref=e2494] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1608
+    - generic [ref=e2495]:
+      - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+      - link "jubao@eastmoney.com" [ref=e2496] [cursor=pointer]:
+        - /url: mailto:jubao@eastmoney.com
+    - generic [ref=e2497]:
+      - emphasis [ref=e2498]
+      - text: 沪ICP证:沪B2-20070217
+      - link "网站备案号:沪ICP备05006054号-11" [ref=e2499] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+      - link "沪公网安备 31010402000120号" [ref=e2500] [cursor=pointer]:
+        - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+        - emphasis [ref=e2501]
+        - text: 沪公网安备 31010402000120号
+      - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+    - generic [ref=e2502]:
+      - link "关于我们" [ref=e2503] [cursor=pointer]:
+        - /url: http://about.eastmoney.com
+      - link "可持续发展" [ref=e2504] [cursor=pointer]:
+        - /url: https://about.eastmoney.com/about/sdindex
+      - link "广告服务" [ref=e2505] [cursor=pointer]:
+        - /url: http://emhd2.eastmoney.com/market
+      - link "供应商平台" [ref=e2506] [cursor=pointer]:
+        - /url: https://srm.eastmoney.com/official-site/
+      - link "联系我们" [ref=e2507] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/contact
+      - link "诚聘英才" [ref=e2508] [cursor=pointer]:
+        - /url: https://zhaopin.eastmoney.com/
+      - link "法律声明" [ref=e2509] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/legal
+      - link "隐私保护" [ref=e2510] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/conceal
+      - link "征稿启事" [ref=e2511] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/parper
+      - link "友情链接" [ref=e2512] [cursor=pointer]:
+        - /url: http://about.eastmoney.com/home/links
+    - generic [ref=e2513]:
+      - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e2514]
+      - generic "上海网警网络110" [ref=e2515]
+      - generic "网络社会征信网" [ref=e2516]
+      - link "上海违法和违规信息举报中心" [ref=e2517] [cursor=pointer]:
+        - /url: http://www.shjbzx.cn/
+      - link "中国互联网违法和不良信息举报中心" [ref=e2518] [cursor=pointer]:
+        - /url: http://www.12377.cn
+  - generic [ref=e2519]:
+    - generic:
+      - generic [ref=e2520]:
+        - link "网站首页" [ref=e2521] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e2522] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e2524] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e2526] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e2528] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e2530] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e2532] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e2534] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e2536] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e2538] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e2539]:
+        - link "登录" [ref=e2541] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//quote.eastmoney.com/concept/sh601318.html
+        - link "我的菜单" [ref=e2543] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e2545] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e2547] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e2548]:
+    - link "自选股" [ref=e2549] [cursor=pointer]:
+      - /url: "#"
+    - link "意见反馈" [ref=e2550] [cursor=pointer]:
+      - /url: //corp.eastmoney.com/liuyan.html
+    - link "功能引导" [ref=e2551] [cursor=pointer]:
+      - /url: "#"

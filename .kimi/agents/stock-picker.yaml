@@ -1,0 +1,18 @@
+version: 1
+agent:
+  name: stock-picker
+  description: "A股个股筛选专家。先按技术面和宏观周期初筛，再对入围公司做财报/公告深读、利润预测和目标市值测算，筛选出真正值得买入的个股。可作为独立Agent由用户直接调用，也可由Router调度。"
+  extend: default
+  system_prompt_path: ../prompts/stock-picker.md
+  tools:
+    - "kimi_cli.tools.todo:SetTodoList"
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.agent:Agent"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:StrReplaceFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"
+    - "kimi_cli.tools.ask_user:AskUserQuestion"

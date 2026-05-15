@@ -1,0 +1,6 @@
+﻿分析日期: 2026-05-11
+
+你的唯一任务：运行以下命令执行回测修正
+  python agent_runtime/wrappers/run_agent.py feedback --date 2026-05-11
+
+该命令会自动读取历史快照并输出修正参数。

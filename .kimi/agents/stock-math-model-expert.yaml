@@ -1,0 +1,14 @@
+version: 1
+agent:
+  name: stock-math-model-expert
+  description: "机器学习与深度学习领域的数学专家。用于宏观回测设计、因子模型公式审阅、参数与权重确认、统计检验、非线性建模、机器学习可行性评估与可解释性审稿。仅作为总指挥在审核稿完善流程中的子Agent调用。"
+  extend: default
+  system_prompt_path: ../prompts/stock-math-model-expert.md
+  tools:
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"
+    - "kimi_cli.tools.web:SearchWeb"
+    - "kimi_cli.tools.web:FetchURL"

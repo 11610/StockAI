@@ -1,0 +1,223 @@
+{
+  "analysis_date": "2026-04-30",
+  "generated_at": "2026-04-30T15:00:00",
+  "macro": {
+    "alpha": 0.26,
+    "macro_score": 0.0,
+    "liquidity_signals": 0,
+    "emotion_stage": "soft",
+    "emotion_multiplier": 0.85,
+    "bullish_prob": 0.0,
+    "details": {
+      "m2_growth": NaN,
+      "ppi": NaN,
+      "sh_index_realtime": 4112.16,
+      "sh_index_pct": 0.11,
+      "index_data_source": "manual_reconciled_eastmoney_quote_cls",
+      "index_data_note": "2026-04-30 收盘后人工对账修正；原先的快照值 4112.63/+0.12% 不应视为最终收盘。",
+      "vol_ratio": 1.08,
+      "margin_total_bn": 27038.92,
+      "financing_balance_bn": 27038.92,
+      "financing_balance_trade_date": "2026-04-29",
+      "financing_balance_scope": "sse_szse_financing_balance_only",
+      "financing_balance_note": "该值为两市融资余额合计，不含融券余额；不可直接表述为两融余额。",
+      "zt_count": 98,
+      "dt_count": 52,
+      "sealed_zt_count": 100,
+      "sealed_dt_count": 13,
+      "limit_stats_source": "manual_reconciled_market_close_recap",
+      "limit_stats_metric": "market_close_recap_counts",
+      "limit_stats_requested_trade_date": "20260429",
+      "limit_stats_actual_trade_date": "20260430",
+      "limit_stats_publishable": true,
+      "limit_stats_note": "2026-04-30 人工对账后，收盘复盘口径为涨停98/跌停52；Eastmoney topic pool 返回的 100/13 仅是当前封板池计数，不能当作收盘复盘统计。"
+    }
+  },
+  "cycle": {
+    "phase": "unknown",
+    "phase_name": "未知",
+    "score": 50.0,
+    "confidence": 0.0,
+    "position_range": [
+      0.3,
+      0.3
+    ],
+    "suggestion": "周期分析模块缺失，使用保守 fallback",
+    "signal_scores": {},
+    "updated_at": null
+  },
+  "signals": {
+    "total_count": 0,
+    "signal_counts": {
+      "strong_buy": 0,
+      "buy": 0,
+      "hold": 0,
+      "reduce": 0,
+      "sell": 0
+    },
+    "cycle_phase": null,
+    "cycle_phase_name": null,
+    "suggested_total_position": [
+      0.3,
+      0.3
+    ],
+    "top_buys": [],
+    "updated_at": null,
+    "source": "fallback_empty"
+  },
+  "risk": {
+    "total_alerts": 0,
+    "critical_count": 0,
+    "warning_count": 0,
+    "alerts": []
+  },
+  "forecast": {
+    "market_bias": "bearish",
+    "bias_score": 21.7,
+    "expected_direction": {
+      "1": "down",
+      "5": "down",
+      "20": "down"
+    },
+    "focus_codes": [],
+    "benchmark_symbol": "sh000001",
+    "suggested_position_base": 0.08,
+    "suggested_position_corrected": 0.06,
+    "correction_notes": [
+      "bearish 仓位缩放已按回测修正为 x0.80"
+    ],
+    "reference_prices": {
+      "sh_index_realtime": 4112.63,
+      "focus_prices": {}
+    }
+  },
+  "feedback_context": {
+    "adjustments_generated_at": "2026-04-30T11:42:08.610011",
+    "samples_used": 0,
+    "notes": [
+      "可回测样本少于 5 条，暂时只保守修正仓位，不调整核心判断逻辑。"
+    ]
+  },
+  "errors": [],
+  "router_report": {
+    "generated_at": "2026-04-30T22:19:48.166303",
+    "analysis_mode": "daily_commander",
+    "macro": {
+      "macro_rating": "偏空",
+      "position_coefficient": 0.25,
+      "emotion_stage": "回软",
+      "operation_advice": "维持0.2-0.3中低仓位，仅做政策或业绩可验证的结构性强势方向，不追高。",
+      "probabilities_3_to_6m": {
+        "bull": "20%-25%",
+        "sideways": "50%-60%",
+        "bear": "20%-30%"
+      },
+      "key_drivers": [
+        "国内PPI、CPI和制造业PMI修复仍弱，盈利和内需修复不强。",
+        "两融余额维持在2.68万亿元上方且近5个交易日小幅回升，杠杆资金未明显撤退。",
+        "美联储利率已降至3.50%-3.75%，但原油走强抬升输入型成本压力。"
+      ]
+    },
+    "source_reconciliation": {
+      "cpi_reference": {
+        "period": "2026-03",
+        "index_value": 101.0,
+        "yoy_pct": 1.0,
+        "mom_pct": -0.7,
+        "source": "eastmoney_cpi_page",
+        "note": "CPI 页面中的 101 是指数值（上年同月=100），不是同比 0%。"
+      },
+      "index_close": {
+        "close": 4112.16,
+        "pct": 0.11,
+        "source": "eastmoney_quote_page_cls_homepage"
+      },
+      "financing_balance": {
+        "trade_date": "2026-04-29",
+        "sse_bn": 13784.54,
+        "szse_bn": 13254.38,
+        "total_bn": 27038.92,
+        "source": "cls_20260430_news",
+        "note": "该值是两市融资余额，不是两融余额。"
+      },
+      "market_breadth_close_recap": {
+        "limit_up": 98,
+        "limit_down": 52,
+        "source": "user_verified",
+        "note": "与封板池即时计数 100/13 口径不同。"
+      },
+      "board_cross_check": {
+        "board_name": "集成电路封测",
+        "code": "884228",
+        "close": 9337.13,
+        "pct": 3.91,
+        "source": "user_verified_eastmoney",
+        "note": "此前答复使用了代理概念板块，不应与 884228 视为同一口径。"
+      },
+      "energy_metal_note": "此前 10 日累涨 16.37% 采用的是最近 10 个交易日日K涨跌幅算术求和；后续需并列展示日K、周线、月线窗口，便于人工复核。"
+    },
+    "sectors": {
+      "recommended": [
+        {
+          "sector_name": "半导体",
+          "today_change_pct": "+3.37%",
+          "persistence_score": 74.2,
+          "launch_stage": "第2天启动",
+          "action": "观察",
+          "risk": "缺少同日已验证催化，若次日高开超过2%不追。"
+        },
+        {
+          "sector_name": "集成电路封测",
+          "today_change_pct": "+2.00%",
+          "persistence_score": 68.2,
+          "launch_stage": "第2天启动",
+          "action": "观察",
+          "risk": "概念代理口径且量能不足，只适合跟踪。"
+        }
+      ],
+      "excluded": [
+        {
+          "sector_name": "能源金属",
+          "reason": "10日累涨16.37%，接盘风险高。"
+        },
+        {
+          "sector_name": "风电整机",
+          "reason": "未达到偏空环境下的强势门槛。"
+        }
+      ],
+      "overall_takeaway": "今日无合适直接入场板块。"
+    },
+    "stock_selection": {
+      "today_recommendation": "今日无推荐标的",
+      "observe_only": [
+        {
+          "code": "688605",
+          "name": "先锋精科",
+          "sector": "半导体",
+          "decision": "观察后送审",
+          "composite_score": 57.3,
+          "odds_ratio": 0.38,
+          "notes": "技术面处复苏早期，但缺少同日催化且赔率不足。"
+        }
+      ],
+      "rejected_count": 7
+    },
+    "review": {
+      "final_today_recommendation": "今日无推荐标的",
+      "eliminated": [
+        {
+          "code": "688605",
+          "name": "先锋精科",
+          "final_decision": "淘汰",
+          "review_score": 31,
+          "reason": "一季报基本面转弱、PE约136倍估值过热、近3日主力持续净流出、缺少可验证催化。"
+        }
+      ]
+    },
+    "final_conclusion": {
+      "actual_position_suggestion": 0.0,
+      "discipline": "空仓或仅做观察，不强行出手。",
+      "snapshot_ready_for_backtest": true
+    }
+  }
+}

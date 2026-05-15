@@ -1,0 +1,2 @@
+- 分析快照已保存: D:\StockAI\backtest\results\daily_analysis\2026-05-10.json
+- HTML/PDF 日报已导出

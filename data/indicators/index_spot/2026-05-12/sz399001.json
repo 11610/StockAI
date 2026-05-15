@@ -1,0 +1,15 @@
+{
+  "data": {
+    "close": 15745.74,
+    "change_pct": -2.14,
+    "name": "深证成指"
+  },
+  "meta": {
+    "source": "browser_verified",
+    "is_realtime": false,
+    "fetched_at": "2026-05-14T21:59:04.173451",
+    "run_id": "macro_analyst_215904_b7b6",
+    "task_name": "macro_analyst",
+    "data_hash": "c943e7b97a8e3af2"
+  }
+}

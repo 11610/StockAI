@@ -1,0 +1,15 @@
+{
+  "data": {
+    "date": "2026-05-14",
+    "close": 4177.92,
+    "change_pct": -1.52
+  },
+  "meta": {
+    "source": "browser_verified",
+    "is_realtime": false,
+    "fetched_at": "2026-05-14T23:07:08.448466",
+    "run_id": "backtest_feedback_230708_32cc",
+    "task_name": "backtest_feedback",
+    "data_hash": "18ad07adfab46bf4"
+  }
+}

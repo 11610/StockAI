@@ -1,0 +1,27 @@
+[     172ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     343ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     346ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     502ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zsgjhsi&sorttype=1&ps=24&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778766716598_b9hiq3c2rpq @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     534ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     535ms] [LOG] tempData {data: Array(12), stockbar_code: zsgjhsi, view_more_url: http://guba.eastmoney.com/list,zsgjhsi.html, view_more_url_f: http://guba.eastmoney.com/list,zsgjhsi,f.html, view_more_ba_name: 恒生指数} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     535ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     536ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     537ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     537ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     538ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     538ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     538ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     538ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     539ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     539ms] [LOG] post_title:港股怎么对散户这样对待 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     539ms] [LOG] post_title:4.14周四老刘恒指，纳指。实时在线分析 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     539ms] [LOG] post_title:老 A：300附近建议多单进场 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     539ms] [LOG] post_title:周生：5.14晚间纳指直冲30000点！ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:5.13晚间实时策略分享（黄金、纳指、恒指） reply:9 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:鬼股子:恒指周四今晚更新 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:看着昨晚美国中概大涨，早盘犹豫一下，又一直向下走 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:巨轮智能002031：国防军工+减速器+航空发动 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:昨晚充血兴奋半天，结果最后就大涨0.6 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:5.14周四晚间恒指操作建议参考 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:5.14周四晚评恒指最新分析策略 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     540ms] [LOG] post_title:好可怕的大阴线，好久没见过这么饱满的大阴线。逃命 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-05-11 A股每日行情分析日报</title>
+  <style>
+    :root {
+      --bg: #f4f0e7;
+      --paper: #fffdf9;
+      --ink: #182126;
+      --muted: #59646b;
+      --line: #d9cfba;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: linear-gradient(180deg, #eee5d2 0%, #f8f5ee 100%); color: var(--ink); font-family: "Microsoft YaHei", "PingFang SC", sans-serif; line-height: 1.65; }
+    .page { width: 210mm; min-height: 297mm; margin: 0 auto; background: var(--paper); padding: 16mm 15mm 18mm; }
+    .hero { border: 1px solid var(--line); padding: 14px 16px; background: radial-gradient(circle at top right, #f2ece0 0%, #fffdf9 70%); }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: 26px; letter-spacing: 1px; }
+    .subtitle { margin-top: 6px; color: var(--muted); font-size: 14px; }
+    section { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 12px; }
+    h2 { font-size: 18px; margin-bottom: 10px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .card { border: 1px solid var(--line); padding: 10px 12px; background: #fffefa; }
+    .label { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+    .value { font-size: 20px; font-weight: 700; }
+    .note { color: var(--muted); font-size: 12px; margin-top: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    th, td { border: 1px solid var(--line); padding: 8px 9px; text-align: left; vertical-align: top; }
+    th { background: #f3ede0; font-weight: 700; }
+    ul { margin: 8px 0 0 18px; padding: 0; }
+    li { margin: 4px 0; }
+    .empty { color: var(--muted); }
+    pre { margin: 0; white-space: pre-wrap; word-break: break-word; background: #f8f4ea; border: 1px solid var(--line); padding: 12px; font-family: "Consolas", "Courier New", monospace; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      <h1>2026-05-11 A股每日行情分析日报</h1>
+      <p class="subtitle">自动导出时间：2026-05-11T22:20:30.586679 | 保存快照后固定生成 HTML/PDF</p>
+    </div>
+
+    <section>
+      <h2>概览</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="label">宏观评级 / 情绪阶段</div>
+          <div class="value">中性 / 回软</div>
+          <div class="note">alpha=0.55，牛市概率=0.35</div>
+        </div>
+        <div class="card">
+          <div class="label">市场偏向 / 建议仓位</div>
+          <div class="value">neutral / 0.55</div>
+          <div class="note">原始=0.55，修正说明见下文</div>
+        </div>
+        <div class="card">
+          <div class="label">指数快照</div>
+          <div class="value">- / -%</div>
+          <div class="note">来源：-</div>
+        </div>
+        <div class="card">
+          <div class="label">融资余额 / 收盘宽度</div>
+          <div class="value">- / ---</div>
+          <div class="note">融资日期：-；封板池：- / -</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>快照摘要</h2>
+      <pre>================================================================================
+A股每日行情分析总指挥 | 2026-05-11 22:20:30
+================================================================================
+
+[1/5] 宏观环境
+评级系数(alpha): 0.55
+情绪阶段: 回软
+牛市概率: 0.35
+指数数据源: None
+上证快照: None  涨跌幅: None
+融资余额(两市合计): None  日期: None
+封板池计数(非收盘涨跌停复盘): None / None
+
+[2/5] 行业周期
+阶段: 基于Agent产物构建  评分: 50.0
+建议仓位区间: [0.55, 0.55]
+
+[3/5] 交易信号
+总信号数: 6  买入信号: 0
+关注标的: 无
+
+[4/5] 风控审计
+风险预警数: 0
+
+[5/5] 回测修正
+市场偏向: neutral  评分: 0
+建议仓位(原始/修正): 0.55 / 0.55
+修正说明: 基于Agent产物构建，由orchestrator自动组装
+
+================================================================================
+日报生成完成：分析快照已可用于未来回测验真与反馈修正。
+================================================================================</pre>
+    </section>
+
+    <section>
+      <h2>关键信息</h2>
+      <table>
+        <thead><tr><th>项目</th><th>内容</th></tr></thead>
+        <tbody>
+          <tr><td>周期阶段</td><td>基于Agent产物构建 / score=50.0</td></tr>
+          <tr><td>信号统计</td><td>总信号 6；买入类 0</td></tr>
+          <tr><td>关注标的</td><td>无</td></tr>
+          <tr><td>风险预警</td><td>0 条；critical=0，warning=0</td></tr>
+          <tr><td>反馈上下文</td><td>samples=0；notes=无</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>推荐记录</h2>
+      <table><thead><tr><th>代码</th><th>名称</th><th>信号</th><th>发现价</th><th>目标价</th><th>止损价</th></tr></thead><tbody><tr><td>300592</td><td>华凯易佰</td><td>-</td><td>13.01</td><td>[None, None]</td><td>12.89</td></tr><tr><td>600366</td><td>宁波韵升</td><td>-</td><td>13.27</td><td>[None, None]</td><td>12.35</td></tr><tr><td>688261</td><td>东微半导</td><td>-</td><td>73.46</td><td>[None, None]</td><td>71.41</td></tr><tr><td>002194</td><td>武汉凡谷</td><td>-</td><td>11.03</td><td>[None, None]</td><td>10.63</td></tr><tr><td>300831</td><td>派瑞股份</td><td>-</td><td>20.22</td><td>[None, None]</td><td>17.25</td></tr><tr><td>002796</td><td>世嘉科技</td><td>-</td><td>55.07</td><td>[None, None]</td><td>51.97</td></tr></tbody></table>
+      <div class="note">Top buys：300592 华凯易佰，600366 宁波韵升，688261 东微半导，002194 武汉凡谷，300831 派瑞股份，002796 世嘉科技</div>
+    </section>
+
+    <section><h2>来源对账</h2><table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>宏观数据</td><td><strong>source</strong>: agent_macro<br><strong>status</strong>: ok</td></tr><tr><td>板块数据</td><td><strong>source</strong>: agent_sector<br><strong>status</strong>: ok</td></tr><tr><td>个股数据</td><td><strong>source</strong>: agent_stock<br><strong>status</strong>: ok</td></tr><tr><td>审核数据</td><td><strong>source</strong>: agent_review<br><strong>status</strong>: ok</td></tr></tbody></table></section>
+
+    <section>
+      <h2>修正说明</h2>
+      <ul><li>基于Agent产物构建，由orchestrator自动组装</li></ul>
+    </section>
+  </div>
+</body>
+</html>

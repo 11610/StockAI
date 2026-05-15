@@ -1,0 +1,35 @@
+[      25ms] [INFO] sse connect error: //87.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f301,f60,f170,f152,f177,f111,f46,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f269,f270,f256,f257,f285,f286,f748,f747&mpi=1000&invt=2&fltt=1&secid=0.000558&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[      25ms] [INFO] sse connect error: //87.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=0.000558&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[      99ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     220ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     221ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     255ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300651&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778770720761_e03hlof63 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     302ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     308ms] [LOG] tempData {data: Array(18), stockbar_code: 300651, view_more_url: http://guba.eastmoney.com/list,300651.html, view_more_url_f: http://guba.eastmoney.com/list,300651,f.html, view_more_ba_name: 金陵体育} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     308ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     309ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     309ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] post_title:尾盘没有接回来 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     310ms] [LOG] post_title:5.14消息中央财经继续安排5亿资金，推动校园足 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:【十倍美畅股份：太空光伏马斯克来了｜先上60元长 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:金陵岂是池中物，遇世界杯飞上天。 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:$金陵体育(SZ300651)近日，中央财政继续 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:5月15马前炮，持续新高后的回调把握节奏。有预期 reply:37 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:救救孩子吧，周线月线太难了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:五亿到金陵手里可能只剩5千了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:每天冲高下跌，每天都有人相信涨停，哈哈哈哈 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:$金陵体育(SZ300651)$ reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:主力控的不错15分钟线收敛60分钟线kdjmac reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:明天29可以接了。。舒服 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:世界杯是预期，国家政策也是很不错的 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:世界杯上热搜头条 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:世界杯概念预热了，金陵跟上 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:今天小跌明天该大跌了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:今天20%，明天二板，世界杯前上80元 reply:11 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     311ms] [LOG] post_title:丢人哦，金陵体育，哈哈哈，每天一样的套路，开盘冲 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

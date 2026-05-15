@@ -1,0 +1,35 @@
+[     322ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     740ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     742ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     764ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000001&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778574882101_6dus7mb1hla @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     907ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     908ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000001, view_more_url: http://guba.eastmoney.com/list,zssh000001.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000001,f.html, view_more_ba_name: 上证指数} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     908ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     910ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     910ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     910ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     910ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     911ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     911ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     911ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:收盘之后感觉人都空虚了 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:条条都是兴国之策，事事带有 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:给股友提个醒也给自己提个醒，如果这波科技股拉升没 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:周一收评：放量5000亿，指数成功创出近十年新高 reply:120 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:凤凰花开红五月 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:买在分歧卖在一致！这里是买点啦！……瞧你们，一个 reply:30 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:劝大家生活中吃素慢慢等 reply:48 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:主力明牌喊话｜广汇能源 直接摊牌，敞开做多！ reply:22 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:5/12周二收盘总结持仓 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:今日收获满满，华电辽能，下车吃肉，津药药业，上车 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:5.12午盘：可转债指数剧烈调整、如何应对是好！ reply:118 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:累不累 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:致所有还在唧唧歪歪的喷子：华银电力、广汇能源，这 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:大盘走势分析，部分板块分析和我个人的持仓 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:大盘昨天涨45点，我赚23块钱，今天跌10点，我 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:拉尾盘，基本确认是主力短期出货 reply:17 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:今天，光模块领涨。今天，我继续加仓光模板 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:5.12六百万操作|确定了！大龙今天A股有新动作 reply:11 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:突破了，看能持续多久了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     912ms] [LOG] post_title:开始日期：26年1月1日；初始资金：68万；今日 reply:188 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

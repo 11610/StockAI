@@ -1,0 +1,34 @@
+[      22ms] [INFO] sse connect error: //30.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f107,f57,f43,f59,f169,f170,f152,f46,f60,f44,f45,f47,f48,f19,f532,f39,f161,f49,f171,f50,f86,f600,f601,f154,f84,f85,f168,f108,f116,f167,f164,f92,f71,f117,f292,f113,f114,f115,f119,f120,f121,f122,f296&mpi=1000&invt=2&fltt=1&secid=0.399001&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/zs2.js:0
+[     204ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[     315ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     315ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     333ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300413&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778770702640_yhovx2fhhn8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     649ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     649ms] [LOG] tempData {data: Array(18), stockbar_code: 300413, view_more_url: http://guba.eastmoney.com/list,300413.html, view_more_url_f: http://guba.eastmoney.com/list,300413,f.html, view_more_ba_name: 芒果超媒} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     649ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     650ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     650ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] post_title:其实不用慌，芒果超媒从2021年跌到现在，已经跌 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] post_title:6家平台将投入超60亿元 支持优秀真人微短剧创作 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     651ms] [LOG] post_title:看趋势图，从9月开始一路跌，再怎么洗也改变不了趋 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:核心信息（2026-05-14）一、国家广电总局 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:这是奔18块去了？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:$芒果超媒(SZ300413)$ reply:23 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:月线上有二次赚钱的机会。一但过了便是受苦受难的穷 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:又创新低了哈哈哈哈 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:都是大厂，准备着 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:歌手2026七家客户独家冠名：美团影像技术合作伙 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:17.85不能做双底，就真可能要奔14、15去了 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:看看月底能不能起来虽然今天芒果超媒的股价出现了小 reply:10 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:上次1962割肉去了伊利，转了一圈你还在原地 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:25的时候说可以抄底了，22的时候又说可以抄底了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:如果19.37不是低点那么这日线下跌22一22. reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:当然下波低点15、5起码到10月份底或11月份底 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:也许跌47到18、5那也得涨到24或235 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[     652ms] [LOG] post_title:张家界摘帽了，明天开始停牌，歌手2026也要开始 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

@@ -1,0 +1,35 @@
+[     761ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    2060ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2066ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2081ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000001&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778766584785_8jcgur3igmb @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2328ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2330ms] [LOG] tempData {data: Array(20), stockbar_code: zssh000001, view_more_url: http://guba.eastmoney.com/list,zssh000001.html, view_more_url_f: http://guba.eastmoney.com/list,zssh000001,f.html, view_more_ba_name: 上证指数} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2331ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2335ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2336ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2338ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2339ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2339ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2340ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2340ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2341ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2341ms] [LOG] post_title:周三收评：周三收到外围普跌的影响，直接顺势低开洗 reply:144 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2341ms] [LOG] post_title:白跌了！A股不对劲！咱们怎么办？ reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:现在中东这么乱，先进军中亚 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:开始日期：26年1月1日；初始资金：80万；今日 reply:145 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:【95后女 ，小股民 锁仓躺平！】！三只重仓死死 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:大盘长阴包阳杀跌，何去何从？ reply:49 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:夏虫岂敢语冰？ reply:66 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:A股大阴跳水，次日规律早已定型 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:中，美会晤，为什么今天A股还下跌？ reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:上升通道中每根大阴视为机会，直到转势。 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:都去买美股 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:【3.3万滚雪球！】坚守波段节奏：持仓兑现止盈， reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:创新药龙头迎来长线布局和波段买点 reply:124 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2342ms] [LOG] post_title:别人恐惧我贪婪，尾盘满仓了美股拉升了哈哈，我就是 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2343ms] [LOG] post_title:今天的走势其实是突破前期平台的回抽确认！ reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2343ms] [LOG] post_title:致长城汽车董事长魏建军，兼告全体股友 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2343ms] [LOG] post_title:这个拧巴的市场你们怎么看 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2343ms] [LOG] post_title:冲高还是跑路时 reply:12 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2343ms] [LOG] post_title:飞机着落，调整来袭，没毛病 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    2343ms] [LOG] post_title:A股新股王。源杰科技副总经理被行政拘留。沃格光电 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

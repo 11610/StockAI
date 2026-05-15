@@ -1,0 +1,35 @@
+[     444ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1006ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1010ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1072ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssz399001&sorttype=1&ps=40&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1778766609630_0w3bgilwvu3r @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1527ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1529ms] [LOG] tempData {data: Array(20), stockbar_code: zssz399001, view_more_url: http://guba.eastmoney.com/list,zssz399001.html, view_more_url_f: http://guba.eastmoney.com/list,zssz399001,f.html, view_more_ba_name: 深证成指} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1529ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1533ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1534ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1534ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1535ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1535ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1536ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1536ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1537ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1537ms] [LOG] post_title:A股大阴跳水，次日规律早已定型 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:不知道为什么会杀成这样，外围一片火红，刚刚开盘的 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:会谈正酣，主力依旧任性，咬定青山不放松，看清谁是 reply:71 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:【重仓进入，火箭发射！】高位获利圆满清仓，兑现大 reply:8 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:【顶部确立】大盘调整来临 reply:47 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:费城半导体起飞，明天半导体材料板块涨停 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:A股：主力不装了，资金大幅出逃，明天大盘，会再度 reply:37 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:短线情绪修复分化，拥抱趋势辨识度，警惕纯情绪小盘 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:冰火两重天：情绪骤变下的防守与切换 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1538ms] [LOG] post_title:《股道剑心-实盘日记：2026.05.14》今日 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:华谊会是下一个吉药吗？ reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:换手率到底怎么看？是主力在吸筹，还是在出货？如果 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:老头来了，下的全跑了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:要习惯在别人叽笑、嘲讽和谩骂声坚定你的持股信心！ reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:冬炒煤炭夏炒电！每年夏季必炒电力股，电力板块个股 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:这波不知道会跌到哪个位置 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:都在跑 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:机构都在出货 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:牛市刚起步，CPO历史大底 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1539ms] [LOG] post_title:金融强国 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

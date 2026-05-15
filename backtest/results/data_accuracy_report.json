@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-04-29T18:12:34.631584",
+  "database_path": "D:\\StockAI\\data\\stockai.db",
+  "results": [
+    {
+      "name": "database_schema",
+      "status": "pass",
+      "detail": "数据库表结构完整",
+      "metrics": {
+        "tables": [
+          "cycle_signals",
+          "financial_data",
+          "lithium_price",
+          "sqlite_sequence",
+          "stock_daily",
+          "trade_signals"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "stock_cache_roundtrip",
+      "status": "pass",
+      "detail": "股票日线从源数据写入 SQLite 后读取一致",
+      "metrics": {
+        "source_date": "2025-12-12",
+        "cache_date": "2025-12-12",
+        "close_diff": 0.0
+      }
+    },
+    {
+      "name": "lithium_cache_roundtrip",
+      "status": "pass",
+      "detail": "锂价从源数据写入 SQLite 后读取一致",
+      "metrics": {
+        "source_date": "2025-12-30",
+        "cache_date": "2025-12-30",
+        "price_diff": 0.0
+      }
+    },
+    {
+      "name": "stock_api_vs_local",
+      "status": "warn",
+      "detail": "股票 API 测试跳过: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "metrics": {}
+    },
+    {
+      "name": "lithium_futures_api_vs_local",
+      "status": "warn",
+      "detail": "锂期货 API 测试跳过: 调用超时 (45s)",
+      "metrics": {}
+    },
+    {
+      "name": "lithium_etf_api_vs_local",
+      "status": "warn",
+      "detail": "锂 ETF API 测试跳过: 调用超时 (45s)",
+      "metrics": {}
+    }
+  ],
+  "status_count": {
+    "pass": 3,
+    "warn": 3,
+    "fail": 0
+  }
+}

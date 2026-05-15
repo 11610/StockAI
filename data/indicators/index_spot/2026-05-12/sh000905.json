@@ -1,0 +1,15 @@
+{
+  "data": {
+    "close": 8670.16,
+    "change_pct": -2.78,
+    "name": "中证500"
+  },
+  "meta": {
+    "source": "browser_verified",
+    "is_realtime": false,
+    "fetched_at": "2026-05-14T21:59:04.175451",
+    "run_id": "macro_analyst_215904_b7b6",
+    "task_name": "macro_analyst",
+    "data_hash": "332984be1208884c"
+  }
+}
