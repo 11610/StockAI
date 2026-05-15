@@ -92,16 +92,18 @@
 
 ## 第一阶段：数据风险核查
 
+> **阈值配置引用**：以下所有硬编码阈值均来自统一配置中心 `.kimi/config/thresholds.json`，修改时请同步更新该文件。
+
 ### 硬性淘汰（任一触发 -> 直接淘汰）
 - H1：股票名称含 "ST" 或 "*ST"
-- H2：近 5 日有跌停记录（涨跌幅 <= -9.5%）
+- H2：近 5 日有跌停记录（涨跌幅 `<= -9.5%`）`[thresholds.json:reviewer.drop_limit_pct]`
 - H3：近 7 日新闻含 立案调查 / 退市 / 债务违约 / 业绩大幅下滑 / 财务造假 / 实控人减持 / 质押 / 失联 / 被立案 / 行政处罚
-- H4：近 5 日主力资金连续走弱（>=4 日净流出，且最后一日流出明显加速）
+- H4：近 5 日主力资金连续走弱（`>=4` 日净流出，且最后一日流出明显加速）
 
-### 软性降级（触发 -> 仓位减半或风险提示升级）
-- S1：近 20 日累计涨幅 > 25%
-- S2：今日换手率 > 12%
-- S3：融资余额趋势明显转弱（近端回退后 margin_trend <= -3）
+### 软性降级（触发 -> 仓位减半或风险提示升级）`[thresholds.json:reviewer]`
+- S1：近 20 日累计涨幅 `> 25%` `[thresholds.json:reviewer.gain_20d_soft_threshold]`
+- S2：今日换手率 `> 12%` `[thresholds.json:reviewer.turnover_warn]`
+- S3：融资余额趋势明显转弱（近端回退后 `margin_trend <= -3`）`[thresholds.json:reviewer.margin_trend_warn]`
 - S4：MA5 在近 3 个交易日内死叉 MA20
 
 ---

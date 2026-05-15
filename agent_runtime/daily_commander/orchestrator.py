@@ -310,6 +310,33 @@ def wait_for_product(agent_type: str, analysis_date: str, timeout: int = 2700, h
             if not product_file.exists():
                 return None
 
+        # 进程健康检查：日志文件超过N分钟未更新，可能hang住
+        if not proc_exited:
+            log_file = _agent_log_files.get(agent_type)
+            if log_file and log_file.exists():
+                log_mtime = log_file.stat().st_mtime
+                log_stale_minutes = (time.time() - log_mtime) / 60
+                if log_stale_minutes > 30:
+                    _safe_print(f"  ⚠️ Agent日志 {log_stale_minutes:.0f} 分钟未更新，判定为hang住，强制终止")
+                    proc = _agent_processes.get(agent_type)
+                    if proc is not None:
+                        try:
+                            proc.kill()
+                            proc.wait(timeout=5)
+                        except Exception:
+                            pass
+                        del _agent_processes[agent_type]
+                        _agent_log_files.pop(agent_type, None)
+                    # 清除可能不完整的产物，避免下次读到错误产物
+                    if product_file.exists():
+                        try:
+                            product_file.unlink()
+                        except Exception:
+                            pass
+                    return None
+                elif log_stale_minutes > 20:
+                    _safe_print(f"  ⚠️ Agent日志 {log_stale_minutes:.0f} 分钟未更新，可能hang住")
+
         if product_file.exists():
             time.sleep(2)
             try:

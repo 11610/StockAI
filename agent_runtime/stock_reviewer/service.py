@@ -11,6 +11,7 @@ import numpy as np
 import pandas as pd
 
 from agent_runtime.analysis_logging import log_reasoning_event, record_error_event, resolve_analysis_date, ProcessContext, ProcessComplianceError
+from agent_runtime.config_loader import THRESHOLDS
 from analysis.trading_calendar import get_previous_trade_day
 from analysis.ultimate_strategy import MacroFilter, RiskAuditor, StockCandidate
 
@@ -21,6 +22,9 @@ class _RiskControllerFallback:
 
     def audit_candidate(self, code: str, technical: Dict[str, Any], analysis: Dict[str, Any]) -> Dict[str, Any]:
         """基于项目已有阈值常量的 fallback 风控检查。"""
+        _r = THRESHOLDS["reviewer"]
+        _f = THRESHOLDS["fundamental"]
+        _risk = THRESHOLDS["risk"]
         current_price = float(technical.get("current_price", 0))
         ma20 = float(technical.get("ma20", 9999))
         cum_20d = float(technical.get("cum_20d", 0))
@@ -28,9 +32,9 @@ class _RiskControllerFallback:
         pe = float(analysis.get("valuation", {}).get("pe", 0))
         debt_ratio = float(analysis.get("quality", {}).get("debt_ratio", 0))
 
-        stop_loss_immediate = current_price > 0 and current_price <= ma20 * 0.95
-        overheat_warning = cum_20d > 25 or launch_days >= 5
-        fundamental_risk = pe > 80 or debt_ratio > 70
+        stop_loss_immediate = current_price > 0 and current_price <= ma20 * _risk["stop_loss_ma20_ratio"]
+        overheat_warning = cum_20d > _r["gain_20d_soft_threshold"] * 100 or launch_days >= _r["launch_days_soft"]
+        fundamental_risk = pe > _r["pe_hard_limit"] or debt_ratio > _f["debt_ratio"]["max"] * 100
 
         # 仓位建议综合判断
         if stop_loss_immediate or fundamental_risk:
@@ -67,21 +71,21 @@ class _RiskControllerFallback:
 risk_controller = _RiskControllerFallback()
 
 # === 历史行情参数 ===
-PRICE_HISTORY_DAYS = 90
-NEWS_TITLE_LIMIT = 15
+PRICE_HISTORY_DAYS = THRESHOLDS["reviewer"]["price_history_days"]
+NEWS_TITLE_LIMIT = THRESHOLDS["reviewer"]["news_title_limit"]
 
 # === 硬性淘汰与软性降级阈值 ===
-DROP_LIMIT_PCT = -9.5
-GAIN_20D_SOFT_THRESHOLD = 0.25
-TURNOVER_WARN_THRESHOLD = 12.0
-MARGIN_TREND_WARN_THRESHOLD = -3
+DROP_LIMIT_PCT = THRESHOLDS["reviewer"]["drop_limit_pct"]
+GAIN_20D_SOFT_THRESHOLD = THRESHOLDS["reviewer"]["gain_20d_soft_threshold"]
+TURNOVER_WARN_THRESHOLD = THRESHOLDS["reviewer"]["turnover_warn"]
+MARGIN_TREND_WARN_THRESHOLD = THRESHOLDS["reviewer"]["margin_trend_warn"]
 
 # === 波动率参数 ===
-VOLATILITY_SIGMA_MULTIPLIER = 1.5
+VOLATILITY_SIGMA_MULTIPLIER = THRESHOLDS["reviewer"]["volatility_sigma_multiplier"]
 VOLATILITY_DAYS = 10
 
 # === 频率控制 ===
-API_RATE_LIMIT_SLEEP = 1.0
+API_RATE_LIMIT_SLEEP = THRESHOLDS["api"]["rate_limit_sleep"]
 
 
 HARD_NEWS_KEYWORDS = [

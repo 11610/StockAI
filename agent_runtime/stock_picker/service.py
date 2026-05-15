@@ -14,121 +14,124 @@ import pandas as pd
 
 from agent_runtime.analysis_logging import log_reasoning_event, record_error_event, resolve_analysis_date, ProcessContext, ProcessComplianceError
 from agent_runtime.browser_scraper import fetch_stock_history_playwright, fetch_stock_news_playwright, fetch_sector_boards_playwright
+from agent_runtime.config_loader import THRESHOLDS
 from analysis.fundamental import fundamental_analyzer
 from analysis.ultimate_strategy import StockCandidate
 
 
 # === 轨道分轨阈值 ===
-TRACK_A_PCT_MIN = 1.0
-TRACK_A_PCT_MAX = 3.0
-TRACK_B_PCT_MAX = 1.0  # B轨: today_pct < 1.0
+TRACK_A_PCT_MIN = THRESHOLDS["track"]["A"]["pct_min"]
+TRACK_A_PCT_MAX = THRESHOLDS["track"]["A"]["pct_max"]
+TRACK_B_PCT_MAX = THRESHOLDS["track"]["B"]["pct_max"]
 
 # === 历史行情参数 ===
-PRICE_HISTORY_DAYS = 180
-MIN_KLINE_DAYS = 20
+PRICE_HISTORY_DAYS = THRESHOLDS["technical"]["price_history_days"]
+MIN_KLINE_DAYS = THRESHOLDS["technical"]["min_kline_days"]
 
 # === MA参数 ===
-MA5_DAYS = 5
-MA20_DAYS = 20
-MA60_DAYS = 60
+MA5_DAYS = THRESHOLDS["technical"]["ma"]["short"]
+MA20_DAYS = THRESHOLDS["technical"]["ma"]["medium"]
+MA60_DAYS = THRESHOLDS["technical"]["ma"]["long"]
 
 # === 启动与过热阈值 ===
-LAUNCH_DAYS_OVERHEAT = 5
-CUM_20D_OVERHEAT = 20.0
+LAUNCH_DAYS_OVERHEAT = THRESHOLDS["technical"]["overheat"]["launch_days"]
+CUM_20D_OVERHEAT = THRESHOLDS["technical"]["overheat"]["cum_20d_pct"]
 
 # === MA评分矩阵 ===
-MA_SCORE_BULL = 80
-MA_SCORE_BEAR = 15
-MA_SCORE_UP = 70
-MA_SCORE_ABOVE_MA20 = 55
-MA_SCORE_BELOW_MA20 = 35
+MA_SCORE_BULL = THRESHOLDS["technical"]["ma_score"]["bull"]
+MA_SCORE_BEAR = THRESHOLDS["technical"]["ma_score"]["bear"]
+MA_SCORE_UP = THRESHOLDS["technical"]["ma_score"]["up"]
+MA_SCORE_ABOVE_MA20 = THRESHOLDS["technical"]["ma_score"]["above_ma20"]
+MA_SCORE_BELOW_MA20 = THRESHOLDS["technical"]["ma_score"]["below_ma20"]
 
 # === 量比评分矩阵 ===
-VOL_RATIO_EXCELLENT = 1.5
-VOL_RATIO_GOOD = 1.2
-VOL_RATIO_LOW = 0.8
-TODAY_PCT_EXCELLENT = 2.0
-VOL_SCORE_EXCELLENT = 90
-VOL_SCORE_GOOD = 65
-VOL_SCORE_LOW = 40
-VOL_SCORE_BAD = 10
-VOL_SCORE_NEUTRAL = 50
+VOL_RATIO_EXCELLENT = THRESHOLDS["technical"]["vol_ratio"]["excellent"]
+VOL_RATIO_GOOD = THRESHOLDS["technical"]["vol_ratio"]["good"]
+VOL_RATIO_LOW = THRESHOLDS["technical"]["vol_ratio"]["low"]
+TODAY_PCT_EXCELLENT = THRESHOLDS["technical"]["today_pct_excellent"]
+_VOL = THRESHOLDS["technical"]["vol_score"]
+VOL_SCORE_EXCELLENT = _VOL["excellent"]
+VOL_SCORE_GOOD = _VOL["good"]
+VOL_SCORE_LOW = _VOL["low"]
+VOL_SCORE_BAD = _VOL["bad"]
+VOL_SCORE_NEUTRAL = _VOL["neutral"]
 
 # === 位置评分矩阵（相对于30日高点百分比） ===
-HIGH_30D_DAYS = 30
-POS_NEAR_HIGH_MIN = -5
-POS_NEAR_HIGH_MAX = 0
-POS_PULLBACK_MIN = -15
-POS_DEEP_MIN = -30
-POS_SCORE_NEAR_HIGH = 85
-POS_SCORE_PULLBACK = 70
-POS_SCORE_DEEP = 45
-POS_SCORE_FAR = 25
+HIGH_30D_DAYS = THRESHOLDS["technical"]["high_30d_days"]
+_POS = THRESHOLDS["technical"]["position_score"]
+POS_NEAR_HIGH_MIN = _POS["near_high_min"]
+POS_NEAR_HIGH_MAX = _POS["near_high_max"]
+POS_PULLBACK_MIN = _POS["pullback_min"]
+POS_DEEP_MIN = _POS["deep_min"]
+POS_SCORE_NEAR_HIGH = _POS["near_high"]
+POS_SCORE_PULLBACK = _POS["pullback"]
+POS_SCORE_DEEP = _POS["deep"]
+POS_SCORE_FAR = _POS["far"]
 
 # === 技术面评分权重 ===
-TECH_MA_WEIGHT = 0.40
-TECH_VOL_WEIGHT = 0.35
-TECH_POS_WEIGHT = 0.25
-B_TRACK_BONUS = 20
-B_TRACK_VOL_RATIO_THRESHOLD = 1.3
-B_TRACK_VOL_5D_RATIO = 0.8
+TECH_MA_WEIGHT = THRESHOLDS["technical"]["weights"]["ma"]
+TECH_VOL_WEIGHT = THRESHOLDS["technical"]["weights"]["volume"]
+TECH_POS_WEIGHT = THRESHOLDS["technical"]["weights"]["position"]
+B_TRACK_BONUS = THRESHOLDS["technical"]["b_track_bonus"]
+B_TRACK_VOL_RATIO_THRESHOLD = THRESHOLDS["technical"]["b_track_vol_ratio_threshold"]
+B_TRACK_VOL_5D_RATIO = THRESHOLDS["technical"]["b_track_vol_5d_ratio"]
 
 # === 周期阶段判断阈值 ===
-CYCLE_RECOVERY_LAUNCH_MAX = 2
-CYCLE_RECOVERY_CUM20D_MAX = 12.0
-CYCLE_EXPANSION_LAUNCH_MAX = 4
-CYCLE_EXPANSION_CUM20D_MAX = 20.0
-CYCLE_OVERHEAT_LAUNCH_MIN = 5
-CYCLE_OVERHEAT_CUM20D_MIN = 20.0
-CYCLE_CONFIDENCE_RECOVERY = 75
-CYCLE_CONFIDENCE_EXPANSION = 65
-CYCLE_CONFIDENCE_BASE = 55
-CYCLE_CONFIDENCE_OVERHEAT = 70
+_CYCLE = THRESHOLDS["cycle"]
+CYCLE_RECOVERY_LAUNCH_MAX = _CYCLE["recovery"]["launch_max"]
+CYCLE_RECOVERY_CUM20D_MAX = _CYCLE["recovery"]["cum20d_max"]
+CYCLE_EXPANSION_LAUNCH_MAX = _CYCLE["expansion"]["launch_max"]
+CYCLE_EXPANSION_CUM20D_MAX = _CYCLE["expansion"]["cum20d_max"]
+CYCLE_OVERHEAT_LAUNCH_MIN = _CYCLE["overheat"]["launch_min"]
+CYCLE_OVERHEAT_CUM20D_MIN = _CYCLE["overheat"]["cum20d_min"]
+CYCLE_CONFIDENCE_RECOVERY = _CYCLE["recovery"]["confidence"]
+CYCLE_CONFIDENCE_EXPANSION = _CYCLE["expansion"]["confidence"]
+CYCLE_CONFIDENCE_BASE = _CYCLE["base_confidence"]
+CYCLE_CONFIDENCE_OVERHEAT = _CYCLE["overheat"]["confidence"]
 
 # === 轨道技术分淘汰阈值 ===
-A_TRACK_TECH_MIN = 55
-B_TRACK_TECH_MIN = 50
+A_TRACK_TECH_MIN = THRESHOLDS["track_tech_min"]["A"]
+B_TRACK_TECH_MIN = THRESHOLDS["track_tech_min"]["B"]
 
 # === 综合评分权重 ===
-COMPOSITE_MACRO_WEIGHT = 0.30
-COMPOSITE_TECH_WEIGHT = 0.30
-COMPOSITE_FUNDAMENTAL_WEIGHT = 0.25
-COMPOSITE_CYCLE_WEIGHT = 0.15
+COMPOSITE_MACRO_WEIGHT = THRESHOLDS["composite_weights"]["macro"]
+COMPOSITE_TECH_WEIGHT = THRESHOLDS["composite_weights"]["technical"]
+COMPOSITE_FUNDAMENTAL_WEIGHT = THRESHOLDS["composite_weights"]["fundamental"]
+COMPOSITE_CYCLE_WEIGHT = THRESHOLDS["composite_weights"]["cycle"]
 
 # === 宏观基础分 ===
-MACRO_BASE_BULLISH = 80
-MACRO_BASE_NEUTRAL = 60
-MACRO_BASE_BEARISH = 40
+MACRO_BASE_BULLISH = THRESHOLDS["macro_base_score"]["bullish"]
+MACRO_BASE_NEUTRAL = THRESHOLDS["macro_base_score"]["neutral"]
+MACRO_BASE_BEARISH = THRESHOLDS["macro_base_score"]["bearish"]
 
 # === 基本面权重 ===
-FUNDAMENTAL_VALUATION_WEIGHT = 0.55
-FUNDAMENTAL_QUALITY_WEIGHT = 0.45
+FUNDAMENTAL_VALUATION_WEIGHT = THRESHOLDS["fundamental_weights"]["valuation"]
+FUNDAMENTAL_QUALITY_WEIGHT = THRESHOLDS["fundamental_weights"]["quality"]
 
 # === 叙事评分 ===
-NARRATIVE_SCORE_GOOD = 70.0
-NARRATIVE_SCORE_DEFAULT = 55.0
+NARRATIVE_SCORE_GOOD = THRESHOLDS["narrative"]["good"]
+NARRATIVE_SCORE_DEFAULT = THRESHOLDS["narrative"]["default"]
 
 # === 信号阈值 ===
-SIGNAL_STRONG_BUY_MIN = 80
-SIGNAL_BUY_MIN = 65
+SIGNAL_STRONG_BUY_MIN = THRESHOLDS["signal"]["strong_buy_min"]
+SIGNAL_BUY_MIN = THRESHOLDS["signal"]["buy_min"]
 
 # === 止损止盈 ===
-STOP_LOSS_MA20_RATIO = 0.98
-TAKE_PROFIT_A_RATIO = 1.18
-TAKE_PROFIT_B_RATIO = 1.12
-
-# === 建议仓位 ===
-POSITION_BULLISH = 0.10
-POSITION_BEARISH = 0.05
+_RISK = THRESHOLDS["risk"]
+STOP_LOSS_MA20_RATIO = _RISK["stop_loss_ma20_ratio"]
+TAKE_PROFIT_A_RATIO = _RISK["take_profit_A_ratio"]
+TAKE_PROFIT_B_RATIO = _RISK["take_profit_B_ratio"]
+POSITION_BULLISH = _RISK["position_bullish"]
+POSITION_BEARISH = _RISK["position_bearish"]
 
 # === 涨幅上限（排除） ===
-MAX_TODAY_PCT = 5.0
+MAX_TODAY_PCT = THRESHOLDS["track"]["exclude_today_pct_above"]
 
 # === 选股限制 ===
-DEFAULT_LIMIT_PER_TRACK = 3
+DEFAULT_LIMIT_PER_TRACK = THRESHOLDS["track"]["limit_per_track"]
 
 # === 频率控制 ===
-API_RATE_LIMIT_SLEEP = 1.0
+API_RATE_LIMIT_SLEEP = THRESHOLDS["api"]["rate_limit_sleep"]
 
 
 def _safe_float(value: Any, default: float = 0.0) -> float:

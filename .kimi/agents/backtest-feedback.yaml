@@ -5,6 +5,7 @@ agent:
   extend: default
   system_prompt_path: ../prompts/backtest-feedback.md
   tools:
+    - "kimi_cli.tools.todo:SetTodoList"
     - "kimi_cli.tools.shell:Shell"
     - "kimi_cli.tools.agent:Agent"
     - "kimi_cli.tools.file:ReadFile"
