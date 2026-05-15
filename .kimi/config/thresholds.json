@@ -131,5 +131,14 @@
   },
   "api": {
     "rate_limit_sleep": 1.0
+  },
+  "fallback": {
+    "position_coefficient": 0.3,
+    "macro_rating": "中性偏空",
+    "macro_rating_simple": "中性",
+    "emotion_stage": "冰点",
+    "bull_prob": "20%~30%",
+    "neutral_prob": "40%~50%",
+    "bear_prob": "25%~35%"
   }
 }

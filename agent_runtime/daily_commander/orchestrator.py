@@ -23,6 +23,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from agent_runtime.config_loader import THRESHOLDS
+
 # =============================================================================
 # 目录定义（新数据目录结构，不再使用 .github/process/）
 # =============================================================================
@@ -355,7 +357,8 @@ def wait_for_product(agent_type: str, analysis_date: str, timeout: int = 2700, h
                         other_errors = [e for e in errors if e not in schema_errors and e not in content_errors]
 
                         # 写入feedback文件，让Agent知道具体哪里不合格
-                        # 同时附带当前产物内容，避免新进程丢失上下文
+                        # previous_product 做瘦身，避免大数组导致feedback文件膨胀
+                        compact_data = _compact_product_for_feedback(data, agent_type)
                         feedback = {
                             "agent_type": agent_type,
                             "analysis_date": analysis_date,
@@ -368,13 +371,13 @@ def wait_for_product(agent_type: str, analysis_date: str, timeout: int = 2700, h
                                 "other_errors": other_errors,
                             },
                             "product_path": str(product_file),
-                            "previous_product": data,
+                            "previous_product": compact_data,
                             "instruction": (
                                 "你的产物双层校验未通过。\n"
                                 "- [Schema错误] = JSON结构/必填字段缺失，必须修复格式。\n"
                                 "- [内容错误] = 分析深度/输出格式不符合Prompt要求（如缺少五维评分、A/B分桶、Stage2审计等），必须补充内容。\n"
                                 "请根据上述错误列表修复产物后重新写入。\n"
-                                "previous_product 字段包含了你之前生成的产物内容，请在此基础上修改，不要从头开始。"
+                                "previous_product 字段包含了你之前产物的精简版（大型数组已截断），请在此基础上修改，不要从头开始。"
                             ),
                         }
                         try:
@@ -510,6 +513,56 @@ def load_product(agent_type: str, analysis_date: str) -> Optional[Dict[str, Any]
         return None
 
 
+def _compact_product_for_feedback(data: Dict[str, Any], agent_type: str) -> Dict[str, Any]:
+    """对产物做瘦身，保留元数据+前3条大型数组，避免feedback文件膨胀。"""
+    compact: Dict[str, Any] = {
+        "analysis_date": data.get("analysis_date"),
+        "agent": data.get("agent"),
+        "stage": data.get("stage"),
+        "status": data.get("status"),
+        "data_gaps": data.get("data_gaps", []),
+    }
+    # 按Agent类型保留关键字段（大型数组只保留前3条+数量提示）
+    if agent_type == "macro":
+        out = data.get("output", {})
+        compact["output"] = {
+            "rating": out.get("rating"),
+            "position_coefficient": out.get("position_coefficient"),
+            "emotion_stage": out.get("emotion_stage"),
+            "key_drivers": out.get("key_drivers", [])[:3],
+            "key_risks": out.get("key_risks", [])[:3],
+            "_index_forecasts_count": len(out.get("index_forecasts", {})),
+            "_five_dimensions_count": len(out.get("five_dimensions", {})),
+        }
+    elif agent_type == "sector":
+        sectors = data.get("sectors", [])
+        compact["sectors"] = sectors[:3]
+        compact["_sectors_total"] = len(sectors)
+        compact["excluded"] = data.get("excluded", [])[:3]
+        compact["_excluded_total"] = len(data.get("excluded", []))
+        compact["macro_input"] = data.get("macro_input", {})
+    elif agent_type == "stock":
+        stocks = data.get("stocks", [])
+        compact["stocks"] = stocks[:3]
+        compact["_stocks_total"] = len(stocks)
+        compact["excluded"] = data.get("excluded", [])[:3]
+        compact["_excluded_total"] = len(data.get("excluded", []))
+    elif agent_type == "review":
+        decisions = data.get("decisions", [])
+        compact["decisions"] = decisions[:3]
+        compact["_decisions_total"] = len(decisions)
+        compact["eliminated"] = data.get("eliminated", [])[:3]
+        compact["_eliminated_total"] = len(data.get("eliminated", []))
+    elif agent_type == "backtest":
+        compact["status"] = data.get("status")
+        compact["hit_rate"] = data.get("hit_rate")
+        adjs = data.get("key_adjustments", [])
+        compact["key_adjustments"] = adjs[:3]
+        compact["_adjustments_total"] = len(adjs)
+        compact["module_scores"] = data.get("module_scores", {})
+    return compact
+
+
 _FEEDBACK_ADJUSTMENTS_PATH = Path("backtest/results/daily_feedback/feedback_adjustments.json")
 
 
@@ -555,24 +608,28 @@ def _get_agent_relevant_adjustments(agent_type: str, all_adjustments: Dict[str, 
 # Fallback 数据
 # =============================================================================
 
+_FB = THRESHOLDS["fallback"]
+
+
 def get_macro_fallback(analysis_date: str) -> Dict[str, Any]:
+    pos = _FB["position_coefficient"]
     return {
         "agent": "macro_analyst",
         "stage": "macro",
         "analysis_date": analysis_date,
         "from_fallback": True,
         "output": {
-            "rating": "中性偏空",
-            "position_coefficient": 0.3,
-            "emotion_stage": "冰点",
-            "bull_prob": "20%~30%",
-            "neutral_prob": "40%~50%",
-            "bear_prob": "25%~35%",
+            "rating": _FB["macro_rating"],
+            "position_coefficient": pos,
+            "emotion_stage": _FB["emotion_stage"],
+            "bull_prob": _FB["bull_prob"],
+            "neutral_prob": _FB["neutral_prob"],
+            "bear_prob": _FB["bear_prob"],
             "key_drivers": ["宏观数据获取失败，使用保守fallback"],
             "key_risks": ["数据缺失，结论可靠性低"],
         },
         "data_sources": {},
-        "data_gaps": [{"field": "all_macro", "reason": "Agent执行失败或超时", "impact": "使用fallback仓位0.3，结论可靠性低"}],
+        "data_gaps": [{"field": "all_macro", "reason": "Agent执行失败或超时", "impact": f"使用fallback仓位{pos}，结论可靠性低"}],
     }
 
 
@@ -582,7 +639,7 @@ def get_sector_fallback(analysis_date: str) -> Dict[str, Any]:
         "stage": "sector",
         "analysis_date": analysis_date,
         "from_fallback": True,
-        "macro_input": {"rating": "中性偏空", "position_coefficient": 0.3},
+        "macro_input": {"rating": _FB["macro_rating_simple"], "position_coefficient": _FB["position_coefficient"]},
         "sectors": [],
         "excluded": [],
         "data_gaps": [{"field": "all_sectors", "reason": "Agent执行失败或超时", "impact": "无推荐板块"}],
@@ -680,6 +737,82 @@ def _write_agent_input(agent_type: str, analysis_date: str, context: Dict[str, A
     input_file = INPUTS_DIR / f"agent_input_{agent_type}_{analysis_date}.json"
     input_file.write_text(json.dumps(context, ensure_ascii=False, indent=2), encoding="utf-8")
     return input_file
+
+
+# Agent类型与任务名称映射（用于构建统一上下文）
+_AGENT_TYPE_MAP = {
+    "macro": "macro_analyst",
+    "sector": "sector_scout",
+    "stock": "stock_picker",
+    "review": "stock_reviewer",
+    "backtest": "backtest_feedback",
+}
+
+_TASK_MAP = {
+    "macro": "macro_analysis",
+    "sector": "sector_scan",
+    "stock": "stock_picking",
+    "review": "stock_review",
+    "backtest": "backtest_feedback",
+}
+
+
+# 通用 required_reads / scripts / data_sources（所有Agent共享）
+_BASE_REQUIRED_READS = [
+    {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
+    {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
+    {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
+]
+
+_BASE_SCRIPTS = {
+    "verify": "python -m agent_runtime.scripts.verify_cli",
+    "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
+}
+
+
+def _make_base_context(agent_type: str, analysis_date: str, **extra: Any) -> Dict[str, Any]:
+    """构建Agent通用上下文。extra中的字段会覆盖默认值。"""
+    ctx: Dict[str, Any] = {
+        "analysis_date": analysis_date,
+        "agent_type": _AGENT_TYPE_MAP.get(agent_type, agent_type),
+        "task": _TASK_MAP.get(agent_type, agent_type),
+        "output_file": str(PRODUCTS_DIR / f"{agent_type}_{analysis_date}.json"),
+        "required_reads": list(_BASE_REQUIRED_READS),
+        "scripts": dict(_BASE_SCRIPTS),
+        "data_sources": ["ai_inference", "browser_verified", "search_verified"],
+        "rate_limit_seconds": 2,
+    }
+    ctx.update(extra)
+    return ctx
+
+
+def _execute_stage_core(
+    agent_type: str,
+    analysis_date: str,
+    context: Dict[str, Any],
+    progress: ProgressMonitor,
+    heartbeat: HeartbeatMonitor,
+    fallback_data: Dict[str, Any],
+    stage_label: str,
+    on_success: Optional[Any] = None,
+) -> bool:
+    """统一执行Agent stage：启动进程、等待产物、异常处理、fallback。"""
+    try:
+        run_agent(agent_type, analysis_date, context)
+        product = wait_for_product(agent_type, analysis_date, heartbeat=heartbeat)
+        if product is None:
+            raise TimeoutError(f"{stage_label} Agent超时")
+        _safe_print(f"  ✅ {stage_label}完成")
+        if on_success is not None:
+            on_success(product)
+        progress.mark_complete(agent_type)
+        return True
+    except Exception as exc:
+        _safe_print(f"  ❌ {stage_label}失败: {exc}")
+        log_agent_error(agent_type, analysis_date, exc)
+        write_product(agent_type, analysis_date, fallback_data)
+        progress.mark_complete(agent_type)
+        return True
 
 
 # 全局进程跟踪表：agent_type -> subprocess.Popen
@@ -894,58 +1027,20 @@ def run_macro_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: He
     _safe_print("=" * 60)
     progress.update("macro", "宏观环境分析")
 
-    try:
-        context = {
-            "analysis_date": analysis_date,
-            "agent_type": "macro_analyst",
-            "task": "macro_analysis",
-            "output_file": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"),
-            "instructions": "分析A股宏观环境，输出宏观评级、仓位系数、牛熊概率、情绪阶段。",
-            "required_reads": [
-                {
-                    "path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md",
-                    "reason": "五阶段工作流通用规范"
-                },
-                {
-                    "path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md",
-                    "reason": "Agent通用执行规范"
-                },
-                {
-                    "path": "data/summary/repeated-error-playbook.md",
-                    "reason": "历史上本Agent曾犯过的错误"
-                },
-            ],
-            "downstream_contract": {
-                "required_fields": ["output.rating", "output.position_coefficient", "output.emotion_stage"],
-                "optional_fields": ["output.index_forecasts", "output.five_dimensions"],
-                "downstream_agent": "sector_scout",
-            },
-            "scripts": {
-                "verify": "python -m agent_runtime.scripts.verify_cli",
-                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
-            },
-            "data_sources": ["ai_inference", "browser_verified", "search_verified"],
-            "rate_limit_seconds": 2,
-        }
-        run_agent("macro", analysis_date, context)
-        product = wait_for_product("macro", analysis_date, heartbeat=heartbeat)
-        if product is None:
-            raise TimeoutError("宏观Agent超时")
-        _safe_print("  ✅ 宏观分析完成")
-        progress.mark_complete("macro")
-        return True
-    except (RuntimeError, OSError, subprocess.SubprocessError, ValueError) as exc:
-        _safe_print(f"  ❌ 宏观分析失败: {exc}")
-        log_agent_error("macro", analysis_date, exc)
-        write_product("macro", analysis_date, get_macro_fallback(analysis_date))
-        progress.mark_complete("macro")
-        return True
-    except Exception as exc:
-        _safe_print(f"  ❌ 宏观分析失败 (未预期错误): {exc}")
-        log_agent_error("macro", analysis_date, exc)
-        write_product("macro", analysis_date, get_macro_fallback(analysis_date))
-        progress.mark_complete("macro")
-        return True
+    context = _make_base_context(
+        "macro",
+        analysis_date,
+        instructions="分析A股宏观环境，输出宏观评级、仓位系数、牛熊概率、情绪阶段。",
+        downstream_contract={
+            "required_fields": ["output.rating", "output.position_coefficient", "output.emotion_stage"],
+            "optional_fields": ["output.index_forecasts", "output.five_dimensions"],
+            "downstream_agent": "sector_scout",
+        },
+    )
+    return _execute_stage_core(
+        "macro", analysis_date, context, progress, heartbeat,
+        get_macro_fallback(analysis_date), "宏观分析",
+    )
 
 
 def run_sector_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: HeartbeatMonitor) -> bool:
@@ -966,52 +1061,23 @@ def run_sector_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: H
         progress.mark_complete("sector")
         return True
 
-    try:
-        context = {
-            "analysis_date": analysis_date,
-            "agent_type": "sector_scout",
-            "task": "sector_scan",
-            "output_file": str(PRODUCTS_DIR / f"sector_{analysis_date}.json"),
-            "macro_rating": macro_rating,
-            "instructions": "扫描A股强势板块，五维评分过滤接盘风险。",
-            "required_reads": [
-                {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
-                {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
-                {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
-            ],
-            "upstream_products": [
-                {"agent": "macro_analyst", "path": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"), "contract": ["output.rating", "output.position_coefficient"]},
-            ],
-            "downstream_contract": {
-                "required_fields": ["sectors", "macro_input"],
-                "downstream_agent": "stock_picker",
-            },
-            "scripts": {
-                "verify": "python -m agent_runtime.scripts.verify_cli",
-                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
-            },
-            "data_sources": ["ai_inference", "browser_verified", "search_verified"],
-            "rate_limit_seconds": 2,
-        }
-        run_agent("sector", analysis_date, context)
-        product = wait_for_product("sector", analysis_date, heartbeat=heartbeat)
-        if product is None:
-            raise TimeoutError("板块Agent超时")
-        _safe_print("  ✅ 板块侦察完成")
-        progress.mark_complete("sector")
-        return True
-    except (RuntimeError, OSError, subprocess.SubprocessError, ValueError) as exc:
-        _safe_print(f"  ❌ 板块侦察失败: {exc}")
-        log_agent_error("sector", analysis_date, exc)
-        write_product("sector", analysis_date, get_sector_fallback(analysis_date))
-        progress.mark_complete("sector")
-        return True
-    except Exception as exc:
-        _safe_print(f"  ❌ 板块侦察失败 (未预期错误): {exc}")
-        log_agent_error("sector", analysis_date, exc)
-        write_product("sector", analysis_date, get_sector_fallback(analysis_date))
-        progress.mark_complete("sector")
-        return True
+    context = _make_base_context(
+        "sector",
+        analysis_date,
+        macro_rating=macro_rating,
+        instructions="扫描A股强势板块，五维评分过滤接盘风险。",
+        upstream_products=[
+            {"agent": "macro_analyst", "path": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"), "contract": ["output.rating", "output.position_coefficient"]},
+        ],
+        downstream_contract={
+            "required_fields": ["sectors", "macro_input"],
+            "downstream_agent": "stock_picker",
+        },
+    )
+    return _execute_stage_core(
+        "sector", analysis_date, context, progress, heartbeat,
+        get_sector_fallback(analysis_date), "板块侦察",
+    )
 
 
 def run_stock_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: HeartbeatMonitor) -> bool:
@@ -1053,54 +1119,25 @@ def run_stock_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: He
         )
         _safe_print(f"  🔄 {feedback_note}")
 
-    try:
-        context = {
-            "analysis_date": analysis_date,
-            "agent_type": "stock_picker",
-            "task": "stock_picking",
-            "output_file": str(PRODUCTS_DIR / f"stock_{analysis_date}.json"),
-            "sectors": sectors,
-            "macro_rating": macro_rating,
-            "instructions": "A/B轨分桶，技术面+基本面+估值锚测算。" + (" " + feedback_note if feedback_note else ""),
-            "required_reads": [
-                {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
-                {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
-                {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
-            ],
-            "upstream_products": [
-                {"agent": "macro_analyst", "path": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"), "contract": ["output.rating"]},
-                {"agent": "sector_scout", "path": str(PRODUCTS_DIR / f"sector_{analysis_date}.json"), "contract": ["sectors"]},
-            ],
-            "downstream_contract": {
-                "required_fields": ["stocks", "excluded"],
-                "downstream_agent": "stock_reviewer",
-            },
-            "scripts": {
-                "verify": "python -m agent_runtime.scripts.verify_cli",
-                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
-            },
-            "data_sources": ["ai_inference", "browser_verified", "search_verified"],
-            "rate_limit_seconds": 2,
-        }
-        run_agent("stock", analysis_date, context)
-        product = wait_for_product("stock", analysis_date, heartbeat=heartbeat)
-        if product is None:
-            raise TimeoutError("个股Agent超时")
-        _safe_print("  ✅ 个股筛选完成")
-        progress.mark_complete("stock")
-        return True
-    except (RuntimeError, OSError, subprocess.SubprocessError, ValueError) as exc:
-        _safe_print(f"  ❌ 个股筛选失败: {exc}")
-        log_agent_error("stock", analysis_date, exc)
-        write_product("stock", analysis_date, get_stock_fallback(analysis_date))
-        progress.mark_complete("stock")
-        return True
-    except Exception as exc:
-        _safe_print(f"  ❌ 个股筛选失败 (未预期错误): {exc}")
-        log_agent_error("stock", analysis_date, exc)
-        write_product("stock", analysis_date, get_stock_fallback(analysis_date))
-        progress.mark_complete("stock")
-        return True
+    context = _make_base_context(
+        "stock",
+        analysis_date,
+        sectors=sectors,
+        macro_rating=macro_rating,
+        instructions="A/B轨分桶，技术面+基本面+估值锚测算。" + (" " + feedback_note if feedback_note else ""),
+        upstream_products=[
+            {"agent": "macro_analyst", "path": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"), "contract": ["output.rating"]},
+            {"agent": "sector_scout", "path": str(PRODUCTS_DIR / f"sector_{analysis_date}.json"), "contract": ["sectors"]},
+        ],
+        downstream_contract={
+            "required_fields": ["stocks", "excluded"],
+            "downstream_agent": "stock_reviewer",
+        },
+    )
+    return _execute_stage_core(
+        "stock", analysis_date, context, progress, heartbeat,
+        get_stock_fallback(analysis_date), "个股筛选",
+    )
 
 
 def run_review_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: HeartbeatMonitor) -> bool:
@@ -1127,63 +1164,25 @@ def run_review_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: H
 
     _safe_print(f"  📋 候选个股数: {len(stocks)}")
 
-    try:
-        context = {
-            "analysis_date": analysis_date,
-            "agent_type": "stock_reviewer",
-            "task": "stock_review",
-            "output_file": str(PRODUCTS_DIR / f"review_{analysis_date}.json"),
-            "stocks": stocks,
-            "instructions": "Stage1硬性淘汰+Stage2 V4.0逻辑审计，输出通过/降级/淘汰。",
-            "required_reads": [
-                {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
-                {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
-                {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
-            ],
-            "upstream_products": [
-                {"agent": "stock_picker", "path": str(PRODUCTS_DIR / f"stock_{analysis_date}.json"), "contract": ["stocks", "excluded"]},
-            ],
-            "downstream_contract": {
-                "required_fields": ["decisions", "eliminated"],
-                "downstream_agent": "report",
-            },
-            "scripts": {
-                "verify": "python -m agent_runtime.scripts.verify_cli",
-                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
-            },
-            "data_sources": ["ai_inference", "browser_verified", "search_verified"],
-            "rate_limit_seconds": 2,
-        }
-        run_agent("review", analysis_date, context)
-        product = wait_for_product("review", analysis_date, heartbeat=heartbeat)
-        if product is None:
-            raise TimeoutError("审核Agent超时")
-        _safe_print("  ✅ 审核完成")
-        # 反向传播：计算淘汰率并写入反馈文件
-        # product 是 Path 对象，需先读取为 dict
-        review_data: Dict[str, Any] = {}
-        try:
-            review_data = json.loads(product.read_text(encoding="utf-8"))
-        except Exception as exc:
-            _safe_print(f"  ⚠️ 读取审核产物失败: {exc}")
-        _write_picker_feedback(analysis_date, review_data)
-        feedback = _load_picker_feedback()
-        if feedback and feedback.get("elimination_rate", 0) > 0.8:
-            _safe_print(f"  ⚠️ 上次淘汰率 {feedback['elimination_rate']:.0%}，建议放宽 picker 阈值")
-        progress.mark_complete("review")
-        return True
-    except (RuntimeError, OSError, subprocess.SubprocessError, ValueError) as exc:
-        _safe_print(f"  ❌ 审核失败: {exc}")
-        log_agent_error("review", analysis_date, exc)
-        write_product("review", analysis_date, get_review_fallback(analysis_date))
-        progress.mark_complete("review")
-        return True
-    except Exception as exc:
-        _safe_print(f"  ❌ 审核失败 (未预期错误): {exc}")
-        log_agent_error("review", analysis_date, exc)
-        write_product("review", analysis_date, get_review_fallback(analysis_date))
-        progress.mark_complete("review")
-        return True
+    context = _make_base_context(
+        "review",
+        analysis_date,
+        stocks=stocks,
+        instructions="Stage1硬性淘汰+Stage2 V4.0逻辑审计，输出通过/降级/淘汰。",
+        upstream_products=[
+            {"agent": "stock_picker", "path": str(PRODUCTS_DIR / f"stock_{analysis_date}.json"), "contract": ["stocks", "excluded"]},
+        ],
+        downstream_contract={
+            "required_fields": ["decisions", "eliminated"],
+            "downstream_agent": "report",
+        },
+    )
+    on_success = lambda product: _on_review_success(analysis_date, product)
+    return _execute_stage_core(
+        "review", analysis_date, context, progress, heartbeat,
+        get_review_fallback(analysis_date), "审核",
+        on_success=on_success,
+    )
 
 
 def _parse_prob(prob_str: str) -> float:
@@ -1548,7 +1547,6 @@ def run_backtest_stage(analysis_date: str, progress: ProgressMonitor, heartbeat:
         return True
 
     try:
-        snapshot_dir = Path("backtest/results/daily_analysis")
         context = {
             "analysis_date": analysis_date,
             "agent_type": "backtest_feedback",

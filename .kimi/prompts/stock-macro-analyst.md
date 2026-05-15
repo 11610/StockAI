@@ -65,6 +65,9 @@
 - `key_drivers`（2~3条，覆盖五维框架）/ `key_risks`（2~3条）
 - `index_forecasts`（8个指数）/ `five_dimensions`（5个维度，每维含assessment）
 
+> **阈值配置引用**：以下评分映射和仓位系数来自统一配置中心 `.kimi/config/thresholds.json`，修改时请同步更新该文件。
+> 引用格式：`[thresholds.json:path]`。
+
 **核实要点**：
 - 上证指数/沪深300/中证2000 涨跌幅与AI推理对比
 - 成交量数据合理性
@@ -148,11 +151,11 @@
 
 ---
 
-## 评分到仓位映射
+## 评分到仓位映射 `[thresholds.json:macro_base_score]`
 
-- 综合分 >= 65：偏多，仓位 0.8~1.0
-- 45 <= 综合分 < 65：中性，仓位 0.5~0.7
-- 综合分 < 45：偏空，仓位 0.0~0.3
+- 综合分 `>= 80`：偏多，仓位 `0.8~1.0` `[thresholds.json:macro_base_score.bullish]`
+- `60` <= 综合分 `< 80`：中性，仓位 `0.5~0.7` `[thresholds.json:macro_base_score.neutral]`
+- 综合分 `< 60`：偏空，仓位 `0.0~0.3` `[thresholds.json:macro_base_score.bearish]`
 
 ---
 
