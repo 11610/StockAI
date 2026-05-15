@@ -768,9 +768,33 @@ def run_macro_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: He
     try:
         context = {
             "analysis_date": analysis_date,
+            "agent_type": "macro_analyst",
             "task": "macro_analysis",
             "output_file": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"),
             "instructions": "分析A股宏观环境，输出宏观评级、仓位系数、牛熊概率、情绪阶段。",
+            "required_reads": [
+                {
+                    "path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md",
+                    "reason": "五阶段工作流通用规范"
+                },
+                {
+                    "path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md",
+                    "reason": "Agent通用执行规范"
+                },
+                {
+                    "path": "data/summary/repeated-error-playbook.md",
+                    "reason": "历史上本Agent曾犯过的错误"
+                },
+            ],
+            "downstream_contract": {
+                "required_fields": ["output.rating", "output.position_coefficient", "output.emotion_stage"],
+                "optional_fields": ["output.index_forecasts", "output.five_dimensions"],
+                "downstream_agent": "sector_scout",
+            },
+            "scripts": {
+                "verify": "python -m agent_runtime.scripts.verify_cli",
+                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
+            },
             "data_sources": ["ai_inference", "browser_verified", "search_verified"],
             "rate_limit_seconds": 2,
         }
@@ -816,10 +840,27 @@ def run_sector_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: H
     try:
         context = {
             "analysis_date": analysis_date,
+            "agent_type": "sector_scout",
             "task": "sector_scan",
             "output_file": str(PRODUCTS_DIR / f"sector_{analysis_date}.json"),
             "macro_rating": macro_rating,
             "instructions": "扫描A股强势板块，五维评分过滤接盘风险。",
+            "required_reads": [
+                {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
+                {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
+                {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
+            ],
+            "upstream_products": [
+                {"agent": "macro_analyst", "path": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"), "contract": ["output.rating", "output.position_coefficient"]},
+            ],
+            "downstream_contract": {
+                "required_fields": ["sectors", "macro_input"],
+                "downstream_agent": "stock_picker",
+            },
+            "scripts": {
+                "verify": "python -m agent_runtime.scripts.verify_cli",
+                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
+            },
             "data_sources": ["ai_inference", "browser_verified", "search_verified"],
             "rate_limit_seconds": 2,
         }
@@ -886,11 +927,29 @@ def run_stock_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: He
     try:
         context = {
             "analysis_date": analysis_date,
+            "agent_type": "stock_picker",
             "task": "stock_picking",
             "output_file": str(PRODUCTS_DIR / f"stock_{analysis_date}.json"),
             "sectors": sectors,
             "macro_rating": macro_rating,
             "instructions": "A/B轨分桶，技术面+基本面+估值锚测算。" + (" " + feedback_note if feedback_note else ""),
+            "required_reads": [
+                {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
+                {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
+                {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
+            ],
+            "upstream_products": [
+                {"agent": "macro_analyst", "path": str(PRODUCTS_DIR / f"macro_{analysis_date}.json"), "contract": ["output.rating"]},
+                {"agent": "sector_scout", "path": str(PRODUCTS_DIR / f"sector_{analysis_date}.json"), "contract": ["sectors"]},
+            ],
+            "downstream_contract": {
+                "required_fields": ["stocks", "excluded"],
+                "downstream_agent": "stock_reviewer",
+            },
+            "scripts": {
+                "verify": "python -m agent_runtime.scripts.verify_cli",
+                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
+            },
             "data_sources": ["ai_inference", "browser_verified", "search_verified"],
             "rate_limit_seconds": 2,
         }
@@ -942,10 +1001,27 @@ def run_review_stage(analysis_date: str, progress: ProgressMonitor, heartbeat: H
     try:
         context = {
             "analysis_date": analysis_date,
+            "agent_type": "stock_reviewer",
             "task": "stock_review",
             "output_file": str(PRODUCTS_DIR / f"review_{analysis_date}.json"),
             "stocks": stocks,
             "instructions": "Stage1硬性淘汰+Stage2 V4.0逻辑审计，输出通过/降级/淘汰。",
+            "required_reads": [
+                {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
+                {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
+                {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
+            ],
+            "upstream_products": [
+                {"agent": "stock_picker", "path": str(PRODUCTS_DIR / f"stock_{analysis_date}.json"), "contract": ["stocks", "excluded"]},
+            ],
+            "downstream_contract": {
+                "required_fields": ["decisions", "eliminated"],
+                "downstream_agent": "report",
+            },
+            "scripts": {
+                "verify": "python -m agent_runtime.scripts.verify_cli",
+                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
+            },
             "data_sources": ["ai_inference", "browser_verified", "search_verified"],
             "rate_limit_seconds": 2,
         }
@@ -1346,10 +1422,30 @@ def run_backtest_stage(analysis_date: str, progress: ProgressMonitor, heartbeat:
         snapshot_dir = Path("backtest/results/daily_analysis")
         context = {
             "analysis_date": analysis_date,
+            "agent_type": "backtest_feedback",
             "task": "backtest_feedback",
             "snapshot_dir": str(snapshot_dir),
             "output_file": str(PRODUCTS_DIR / f"backtest_{analysis_date}.json"),
             "instructions": "读取历史分析快照（backtest/results/daily_analysis/），按每日状态机跟踪推荐表现，输出修正建议。同时将关键修正建议摘要写入 data/products/backtest_YYYY-MM-DD.json。",
+            "required_reads": [
+                {"path": ".kimi/skills/workflow-discipline/FIVE_STAGE_TEMPLATE.md", "reason": "五阶段工作流通用规范"},
+                {"path": ".kimi/skills/workflow-discipline/AGENT_COMMON_TEMPLATE.md", "reason": "Agent通用执行规范"},
+                {"path": "data/summary/repeated-error-playbook.md", "reason": "历史上本Agent曾犯过的错误"},
+            ],
+            "upstream_products": [
+                {"agent": "stock_reviewer", "path": str(PRODUCTS_DIR / f"review_{analysis_date}.json"), "contract": ["decisions", "eliminated"]},
+            ],
+            "downstream_contract": {
+                "required_fields": ["key_adjustments", "module_scores"],
+                "optional_fields": ["hit_rate", "samples_used"],
+                "downstream_agent": "report",
+            },
+            "scripts": {
+                "verify": "python -m agent_runtime.scripts.verify_cli",
+                "save_verified": "python -m agent_runtime.scripts.save_verified_cli",
+            },
+            "data_sources": ["ai_inference", "browser_verified", "search_verified"],
+            "rate_limit_seconds": 2,
         }
         run_agent("backtest", analysis_date, context)
         product = wait_for_product("backtest", analysis_date, heartbeat=heartbeat)
