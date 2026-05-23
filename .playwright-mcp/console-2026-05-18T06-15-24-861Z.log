@@ -1,0 +1,35 @@
+[     129ms] [INFO] sse connect error: //19.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f170,f152,f177,f111,f46,f60,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f269,f270,f256,f257,f285,f286,f120,f121,f122,f55,f174,f175,f135,f136,f301,f803&mpi=1000&invt=2&fltt=1&secid=0.301306&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/concept.js:0
+[     129ms] [INFO] sse connect error: //19.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-9&secid=0.301306&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/concept.js:0
+[     528ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1235ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1241ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1267ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=301306&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1779084926127_do1bq9c3r0k @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1439ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1440ms] [LOG] tempData {data: Array(18), stockbar_code: 301306, view_more_url: http://guba.eastmoney.com/list,301306.html, view_more_url_f: http://guba.eastmoney.com/list,301306,f.html, view_more_ba_name: 西测测试} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1441ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1444ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1445ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1446ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1446ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1447ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1447ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1449ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1450ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1450ms] [LOG] post_title:西测测试：将于2026年05月18日召开2025 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:阳线底部反弹都无量，多半是弱 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:耐心等待大跌，别着急入 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:收盘估计在支撑位146.51 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:西测测试今年只中标了7.92万元… reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:放量拉升，标准大牛走势，拿稳不动 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:无语持有三个票还有一个你。。。早上脑子抽风加仓了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:我一卖就开始涨？ reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:短期波动无关大局，长线逻辑不变，拿住必有厚报 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:被套了，舒服了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:坑挖深一点。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1451ms] [LOG] post_title:头肩顶破位，均线粘合选择向下，如果见不到放量阳， reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1452ms] [LOG] post_title:挂145不知道能不能买到 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1452ms] [LOG] post_title:你假的存储芯片？都不跟板块？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1452ms] [LOG] post_title:陕西首富套利了吗？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1452ms] [LOG] post_title:会不会跟巨力一样，过几天来个消息，直接废了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1452ms] [LOG] post_title:已经缩量很多了，再怎么被套也不要在这种时候割。割 reply:3 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1452ms] [LOG] post_title:150大概率要破，不破不立 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

@@ -1,0 +1,2909 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - list:
+          - listitem [ref=e6]:
+            - link "财经" [ref=e7] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/
+          - listitem [ref=e8]: "|"
+          - listitem [ref=e9]:
+            - link "要闻" [ref=e10] [cursor=pointer]:
+              - /url: http://finance.eastmoney.com/yaowen.html
+          - listitem [ref=e11]: "|"
+          - listitem [ref=e12]:
+            - link "股票" [ref=e13] [cursor=pointer]:
+              - /url: http://stock.eastmoney.com/
+          - listitem [ref=e14]: "|"
+          - listitem [ref=e15]:
+            - link "新股" [ref=e17] [cursor=pointer]:
+              - /url: http://stock.eastmoney.com/newstock.html
+          - listitem [ref=e18]: "|"
+          - listitem [ref=e19]:
+            - link "期指" [ref=e20] [cursor=pointer]:
+              - /url: http://stock.eastmoney.com/gzqh.html
+          - listitem [ref=e21]: "|"
+          - listitem [ref=e22]:
+            - link "期权" [ref=e23] [cursor=pointer]:
+              - /url: http://option.eastmoney.com/
+          - listitem [ref=e24]: "|"
+          - listitem [ref=e25]:
+            - link "行情" [ref=e27] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/flash/SH688102.html
+          - listitem [ref=e28]: "|"
+          - listitem [ref=e29]:
+            - link "数据" [ref=e30] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/
+          - listitem [ref=e31]: "|"
+          - listitem [ref=e32]:
+            - link "全球" [ref=e33] [cursor=pointer]:
+              - /url: http://stock.eastmoney.com/global.html
+          - listitem [ref=e34]: "|"
+          - listitem [ref=e35]:
+            - link "美股" [ref=e36] [cursor=pointer]:
+              - /url: http://stock.eastmoney.com/america.html
+          - listitem [ref=e37]: "|"
+          - listitem [ref=e38]:
+            - link "港股" [ref=e39] [cursor=pointer]:
+              - /url: http://hk.eastmoney.com/
+          - listitem [ref=e40]: "|"
+          - listitem [ref=e41]:
+            - link "期货" [ref=e42] [cursor=pointer]:
+              - /url: http://futures.eastmoney.com/
+          - listitem [ref=e43]: "|"
+          - listitem [ref=e44]:
+            - link "外汇" [ref=e45] [cursor=pointer]:
+              - /url: http://forex.eastmoney.com/
+          - listitem [ref=e46]: "|"
+          - listitem [ref=e47]:
+            - link "黄金" [ref=e48] [cursor=pointer]:
+              - /url: http://gold.eastmoney.com
+          - listitem [ref=e49]: "|"
+          - listitem [ref=e50]:
+            - link "银行" [ref=e51] [cursor=pointer]:
+              - /url: http://bank.eastmoney.com/
+          - listitem [ref=e52]: "|"
+          - listitem [ref=e53]:
+            - link "基金" [ref=e54] [cursor=pointer]:
+              - /url: http://www.1234567.com.cn/
+          - listitem [ref=e55]: "|"
+          - listitem [ref=e56]:
+            - link "理财" [ref=e57] [cursor=pointer]:
+              - /url: http://money.eastmoney.com/
+          - listitem [ref=e58]: "|"
+          - listitem [ref=e59]:
+            - link "保险" [ref=e60] [cursor=pointer]:
+              - /url: http://insurance.eastmoney.com/
+          - listitem [ref=e61]: "|"
+          - listitem [ref=e62]:
+            - link "债券" [ref=e63] [cursor=pointer]:
+              - /url: http://bond.eastmoney.com/
+          - listitem [ref=e64]: "|"
+          - listitem [ref=e65]:
+            - link "视频" [ref=e66] [cursor=pointer]:
+              - /url: http://video.eastmoney.com/
+          - listitem [ref=e67]: "|"
+          - listitem [ref=e68]:
+            - link "股吧" [ref=e70] [cursor=pointer]:
+              - /url: http://guba.eastmoney.com/
+          - listitem [ref=e71]: "|"
+          - listitem [ref=e72]:
+            - link "基金吧" [ref=e73] [cursor=pointer]:
+              - /url: http://fund2.eastmoney.com/
+          - listitem [ref=e74]: "|"
+          - listitem [ref=e75]:
+            - link "博客" [ref=e76] [cursor=pointer]:
+              - /url: http://blog.eastmoney.com/
+          - listitem [ref=e77]: "|"
+          - listitem [ref=e78]:
+            - link "搜索" [ref=e79] [cursor=pointer]:
+              - /url: http://so.eastmoney.com/
+      - generic [ref=e80]:
+        - generic:
+          - list:
+            - listitem [ref=e82]:
+              - iframe [ref=e83]:
+                - link [ref=f50e3] [cursor=pointer]:
+                  - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=22&ci=1&or=47&l=12649&bg=12649&b=14340&u=http%3A%2F%2Ffund.eastmoney.com%2Ftg%2F
+                  - img [ref=f50e4]
+            - listitem [ref=e84]:
+              - iframe [ref=e85]:
+                - link [ref=f51e3] [cursor=pointer]:
+                  - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=174&ci=1&or=4140&l=17059&bg=17060&b=19572&u=https%3A%2F%2Fqs.dfcfw.com%2F4037
+                  - img [ref=f51e4]
+            - listitem [ref=e86]:
+              - iframe [ref=e87]:
+                - generic [ref=f52e2]:
+                  - link [ref=f52e3] [cursor=pointer]:
+                    - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=5&c=23&ci=1&or=47&l=11144&bg=11144&b=12449&u=http%3A%2F%2Facttg.eastmoney.com%2Fpub%2Fweb_jcb_hqsy_2ty1_01_01_01_0
+                    - img [ref=f52e4]
+                  - img [ref=f52e6]
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - link "东方财富网":
+            - /url: http://www.eastmoney.com
+            - generic "东方财富网" [ref=e92] [cursor=pointer]
+          - link "行情中心":
+            - /url: http://quote.eastmoney.com/center/
+            - generic "行情中心" [ref=e93] [cursor=pointer]
+        - generic [ref=e94]:
+          - list:
+            - listitem [ref=e95]:
+              - link "全球财经快讯" [ref=e97] [cursor=pointer]:
+                - /url: http://kuaixun.eastmoney.com/
+            - listitem [ref=e98]:
+              - link "数据中心" [ref=e100] [cursor=pointer]:
+                - /url: http://data.eastmoney.com/center/
+            - listitem [ref=e101]:
+              - link "手机站" [ref=e103] [cursor=pointer]:
+                - /url: http://wap.eastmoney.com/
+            - listitem [ref=e104]:
+              - link "客户端" [ref=e106] [cursor=pointer]:
+                - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_gfcgrj_01_01_01_0
+            - listitem [ref=e107]:
+              - link "Choice数据" [ref=e109] [cursor=pointer]:
+                - /url: http://choice.eastmoney.com/?adid=953
+            - listitem [ref=e110]:
+              - link "手机买基金 牛市赚不停>" [ref=e112] [cursor=pointer]:
+                - /url: http://fundact.eastmoney.com/app/?spm=100003.mjj
+      - generic [ref=e115]:
+        - link "行情中心" [ref=e120] [cursor=pointer]:
+          - /url: http://quote.eastmoney.com/center/
+        - generic [ref=e122]:
+          - list [ref=e124]:
+            - listitem [ref=e125]:
+              - link "指数" [ref=e126] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/index.html#zyzs_0_1
+            - listitem [ref=e127]: "|"
+            - listitem [ref=e128]:
+              - link "期指" [ref=e129] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=655
+            - listitem [ref=e130]: "|"
+            - listitem [ref=e131]:
+              - link "期权" [ref=e132] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/qiquan.html#1,510050,0_13_0
+            - listitem [ref=e133]: "|"
+            - listitem [ref=e134]:
+              - link "个股" [ref=e135] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/
+            - listitem [ref=e136]: "|"
+            - listitem [ref=e137]:
+              - link "板块" [ref=e138] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/BanKuai.html#_0_2
+            - listitem [ref=e139]: "|"
+            - listitem [ref=e140]:
+              - link "排行" [ref=e141] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/paihang.html#paihang_0_0
+            - listitem [ref=e142]: "|"
+            - listitem [ref=e143]:
+              - link "新股" [ref=e144] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/list.html#285001_0
+            - listitem [ref=e145]: "|"
+            - listitem [ref=e146]:
+              - link "基金" [ref=e147] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/fund.html#_4
+            - listitem [ref=e148]: "|"
+            - listitem [ref=e149]:
+              - link "港股" [ref=e150] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/hkstock.html#_1
+            - listitem [ref=e151]: "|"
+            - listitem [ref=e152]:
+              - link "美股" [ref=e153] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/usstock.html#_2
+            - listitem [ref=e154]: "|"
+            - listitem [ref=e155]:
+              - link "期货" [ref=e156] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/futures.html#_5
+            - listitem [ref=e157]: "|"
+            - listitem [ref=e158]:
+              - link "外汇" [ref=e159] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/forex.html#_6
+            - listitem [ref=e160]: "|"
+            - listitem [ref=e161]:
+              - link "黄金" [ref=e162] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/center/gold.html#_7
+            - listitem [ref=e163]: "|"
+            - listitem [ref=e164]:
+              - link "自选股" [ref=e165] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/favor/default.html
+            - listitem [ref=e166]: "|"
+            - listitem [ref=e167]:
+              - link "自选基金" [ref=e168] [cursor=pointer]:
+                - /url: http://favor.fund.eastmoney.com/
+          - generic [ref=e169]:
+            - generic [ref=e170]: "0"
+            - textbox "输入股票代码、名称、简拼或关键字" [ref=e171]
+            - button "搜索" [ref=e172] [cursor=pointer]
+      - generic [ref=e175]:
+        - link "全球股市" [ref=e179] [cursor=pointer]:
+          - /url: http://quote.eastmoney.com/center/global.html#global_3
+        - generic [ref=e180]:
+          - generic "下滚" [ref=e181] [cursor=pointer]
+          - generic "上滚" [ref=e182] [cursor=pointer]
+        - list [ref=e185]:
+          - listitem [ref=e186]:
+            - link "上证" [ref=e187] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/1.000001
+              - strong [ref=e188]: 上证
+            - text: ：
+            - generic [ref=e189]: 4116.46 ↓-18.93 -0.46% 11522.67
+            - text: "亿元(涨:"
+            - link "812" [ref=e190] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#10_0_0_u?sortType=C&sortRule=-1
+            - text: "平:36 跌:"
+            - link "1497" [ref=e191] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#10_0_0_d?sortType=C&sortRule=1
+            - text: )
+            - link "深证" [ref=e192] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.399001
+              - strong [ref=e193]: 深证
+            - text: ：
+            - generic [ref=e194]: 15470.17 ↓-91.20 -0.59% 13782.09
+            - text: "亿元(涨:"
+            - link "1072" [ref=e195] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#20_0_0_u?sortType=C&sortRule=-1
+            - text: "平:51 跌:"
+            - link "1797" [ref=e196] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#20_0_0_d?sortType=C&sortRule=1
+            - text: )
+      - generic [ref=e199]:
+        - link "数据中心" [ref=e203] [cursor=pointer]:
+          - /url: http://js1.eastmoney.com/tg.aspx?ID=517
+        - generic [ref=e204]:
+          - list:
+            - listitem [ref=e205]:
+              - link "新股申购" [ref=e206] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=520
+            - listitem [ref=e207]:
+              - link "新股日历" [ref=e208] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=522
+            - listitem [ref=e209]:
+              - link "资金流向" [ref=e210] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=525
+            - listitem [ref=e211]:
+              - link "AH股比价" [ref=e212] [cursor=pointer]:
+                - /url: "http://quote.eastmoney.com/center/list.html#ah_1\t"
+            - listitem [ref=e213]:
+              - link "主力排名" [ref=e214] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=540
+            - listitem [ref=e215]:
+              - link "板块资金" [ref=e216] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=615
+            - listitem [ref=e217]:
+              - link "个股研报" [ref=e218] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=616
+            - listitem [ref=e219]:
+              - link "行业研报" [ref=e220] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=631
+            - listitem [ref=e221]:
+              - link "盈利预测" [ref=e222] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=635
+            - listitem [ref=e223]:
+              - link "千股千评" [ref=e224] [cursor=pointer]:
+                - /url: http://data.eastmoney.com/stockcomment/
+            - listitem [ref=e225]:
+              - link "年报季报" [ref=e226] [cursor=pointer]:
+                - /url: http://data.eastmoney.com/bbsj/
+            - listitem [ref=e227]:
+              - link "龙虎榜单" [ref=e228] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=693
+            - listitem [ref=e229]:
+              - link "限售解禁" [ref=e230] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=695
+            - listitem [ref=e231]:
+              - link "大宗交易" [ref=e232] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=731
+            - listitem [ref=e233]:
+              - link "期指持仓" [ref=e234] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=748
+            - listitem [ref=e235]:
+              - link "融资融券" [ref=e236] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=609
+      - generic [ref=e239]:
+        - link "沪深港通" [ref=e243] [cursor=pointer]:
+          - /url: http://quote.eastmoney.com/center/hgtstock.html#_12
+        - generic [ref=e244]:
+          - generic [ref=e245]:
+            - link "沪股通" [ref=e246] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#28003707_12_2
+            - generic [ref=e247]: 有额度
+            - link "资金流入" [ref=e249] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/hsgt/index.html
+            - text: "-"
+            - generic [ref=e250]: "|"
+          - generic [ref=e251]:
+            - link "深股通" [ref=e252] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#28013804_12_3
+            - generic [ref=e253]: 有额度
+            - link "资金流入" [ref=e255] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/hsgt/index.html
+            - text: "-"
+            - generic [ref=e256]: "|"
+          - generic [ref=e257]:
+            - link "港股通(沪)" [ref=e258] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#mk0144_12
+            - generic [ref=e259]: 有额度
+            - link "资金流入" [ref=e261] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/hsgt/index.html
+            - generic [ref=e262]:
+              - link "420.00" [ref=e264] [cursor=pointer]:
+                - /url: http://data.eastmoney.com/hsgt/index.html
+              - text: 亿
+            - generic [ref=e265]: "|"
+          - generic [ref=e266]:
+            - link "港股通(深)" [ref=e267] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/center/list.html#mk0146_12
+            - generic [ref=e268]: 有额度
+            - link "资金流入" [ref=e270] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/hsgt/index.html
+            - generic [ref=e271]:
+              - link "420.00" [ref=e273] [cursor=pointer]:
+                - /url: http://data.eastmoney.com/hsgt/index.html
+              - text: 亿
+      - generic [ref=e276]:
+        - generic [ref=e277]: 最近访问：
+        - generic [ref=e278]:
+          - list:
+            - listitem [ref=e279]:
+              - link "浦发银行" [ref=e280] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sh600000.html
+            - listitem [ref=e281]:
+              - link "网宿科技" [ref=e282] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz300017.html
+            - listitem [ref=e283]:
+              - link "中原高速" [ref=e284] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sh600020.html
+            - listitem [ref=e285]:
+              - link "武钢股份" [ref=e286] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sh600005.html
+            - listitem [ref=e287]:
+              - link "白云机场" [ref=e288] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sh600004.html
+            - listitem [ref=e289]:
+              - link "景顺鼎益" [ref=e290] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz162605.html
+            - listitem [ref=e291]:
+              - link "深100ETF" [ref=e292] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz159901.html
+            - listitem [ref=e293]:
+              - link "华夏银行" [ref=e294] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sh600015.html
+            - listitem [ref=e295]:
+              - link "中恒电气" [ref=e296] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz002364.html
+            - listitem [ref=e297]:
+              - link "弘业股份" [ref=e298] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sh600128.html
+            - listitem [ref=e299]:
+              - link "富临运业" [ref=e300] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz002357.html
+            - listitem [ref=e301]:
+              - link "隆基机械" [ref=e302] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz002363.html
+            - listitem [ref=e303]:
+              - link "中国一重" [ref=e304] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sh601106.html
+            - listitem [ref=e305]:
+              - link "中航精机" [ref=e306] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz002013.html
+            - listitem [ref=e307]:
+              - link "江铃汽车" [ref=e308] [cursor=pointer]:
+                - /url: http://quote.eastmoney.com/sz000550.html
+      - generic [ref=e310]:
+        - generic [ref=e312]:
+          - paragraph [ref=e313]:
+            - link "斯瑞新材" [ref=e315] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/unify/r/1.688102
+            - link "688102" [ref=e316] [cursor=pointer]:
+              - /url: http://quote.eastmoney.com/unify/r/1.688102
+          - paragraph:
+            - link [ref=e317] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/zjlx/688102.html
+            - link [ref=e318] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/report/688102.html
+          - paragraph:
+            - link [ref=e319] [cursor=pointer]:
+              - /url: https://quote.eastmoney.com/zixuan/add.html?quotecode=1.688102
+            - link [ref=e320] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/stock/lhb/688102.html
+        - generic [ref=e321]:
+          - list [ref=e324]:
+            - listitem [ref=e325]:
+              - generic [ref=e326]: "42.98"
+            - listitem [ref=e327]:
+              - generic [ref=e329]: "1.21"
+            - listitem [ref=e330]:
+              - generic [ref=e331]: 2.90%
+            - listitem [ref=e332]: 成交量：241940(手)
+            - listitem [ref=e333]: 成交额：105779(万元)
+            - listitem [ref=e334]: 2026-05-18 14:18:37
+          - generic [ref=e336]:
+            - list:
+              - listitem [ref=e337]:
+                - text: "今开:"
+                - generic [ref=e338]: "41.66"
+              - listitem [ref=e339]:
+                - text: "昨收:"
+                - generic [ref=e340]: "41.77"
+              - listitem [ref=e341]:
+                - text: "最高:"
+                - generic [ref=e342]: "45.28"
+              - listitem [ref=e343]:
+                - text: "最低:"
+                - generic [ref=e344]: "41.66"
+              - listitem [ref=e345]: 换手:3.11%
+              - listitem [ref=e346]: 市盈:211.06
+              - listitem [ref=e347]: 量比:1.04
+              - listitem [ref=e348]: 振幅:8.67%
+      - generic [ref=e350]:
+        - list [ref=e351]:
+          - listitem [ref=e352]:
+            - link "操盘必读" [ref=e353] [cursor=pointer]:
+              - /url: ../OperationsRequired/Index?type=web&code=SH688102#
+          - listitem [ref=e354]:
+            - link "股东研究" [ref=e355] [cursor=pointer]:
+              - /url: ../ShareholderResearch/Index?type=web&code=SH688102#
+          - listitem [ref=e356]:
+            - link "经营分析" [ref=e357] [cursor=pointer]:
+              - /url: ../BusinessAnalysis/Index?type=web&code=SH688102#
+          - listitem [ref=e358]:
+            - link "核心题材" [ref=e359] [cursor=pointer]:
+              - /url: ../CoreConception/Index?type=web&code=SH688102#
+          - listitem [ref=e360]:
+            - link "资讯公告" [ref=e361] [cursor=pointer]:
+              - /url: ../NewsBulletin/Index?type=web&code=SH688102#
+          - listitem [ref=e362]:
+            - link "公司大事" [ref=e363] [cursor=pointer]:
+              - /url: ../CompanyBigNews/Index?type=web&code=SH688102#
+          - listitem [ref=e364]:
+            - link "公司概况" [ref=e365] [cursor=pointer]:
+              - /url: ../CompanySurvey/Index?type=web&code=SH688102#
+          - listitem [ref=e366]:
+            - link "同行比较" [ref=e367] [cursor=pointer]:
+              - /url: ../IndustryAnalysis/Index?type=web&code=SH688102#
+          - listitem [ref=e368]:
+            - link "盈利预测" [ref=e369] [cursor=pointer]:
+              - /url: ../ProfitForecast/Index?type=web&code=SH688102#
+          - listitem [ref=e370]:
+            - link "研究报告" [ref=e371] [cursor=pointer]:
+              - /url: ../ResearchReport/Index?type=web&code=SH688102#
+        - list [ref=e372]:
+          - listitem [ref=e373]:
+            - link "财务分析" [ref=e374] [cursor=pointer]:
+              - /url: ../NewFinanceAnalysis/Index?type=web&code=SH688102#
+          - listitem [ref=e375]:
+            - link "分红融资" [ref=e376] [cursor=pointer]:
+              - /url: ../BonusFinancing/Index?type=web&code=SH688102#
+          - listitem [ref=e377]:
+            - link "股本结构" [ref=e378] [cursor=pointer]:
+              - /url: ../CapitalStockStructure/Index?type=web&code=SH688102#
+          - listitem [ref=e379]:
+            - link "公司高管" [ref=e380] [cursor=pointer]:
+              - /url: ../CompanyManagement/Index?type=web&code=SH688102#
+          - listitem [ref=e381]:
+            - link "资本运作" [ref=e382] [cursor=pointer]:
+              - /url: ../CapitalOperation/Index?type=web&code=SH688102#
+          - listitem [ref=e383]:
+            - link "关联个股" [ref=e384] [cursor=pointer]:
+              - /url: ../StockRelationship/Index?type=web&code=SH688102#
+          - listitem [ref=e385]:
+            - link "资金流向" [ref=e386] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/zjlx/688102.html
+          - listitem [ref=e387]:
+            - link "龙虎榜单" [ref=e388] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/stock/lhb/688102.html
+          - listitem [ref=e389]:
+            - link "机构评级" [ref=e390] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/report/688102.html
+          - listitem [ref=e391]:
+            - link "智能点评" [ref=e392] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/stockcomment/688102.html
+    - generic [ref=e393]:
+      - generic [ref=e394]:
+        - link "主要指标" [ref=e395] [cursor=pointer]:
+          - /url: "#zyzb-0"
+        - text: "|"
+        - link "杜邦分析" [ref=e396] [cursor=pointer]:
+          - /url: "#dbfx-0"
+        - text: "|"
+        - link "资产负债表" [ref=e397] [cursor=pointer]:
+          - /url: "#zcfzb-0"
+        - text: "|"
+        - link "利润表" [ref=e398] [cursor=pointer]:
+          - /url: "#lrb-0"
+        - text: "|"
+        - link "现金流量表" [ref=e399] [cursor=pointer]:
+          - /url: "#xjllb-0"
+        - text: "|"
+        - link "百分比报表" [ref=e400] [cursor=pointer]:
+          - /url: "#bfbbb-0"
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - strong [ref=e404]: 主要指标
+          - paragraph [ref=e405]:
+            - generic [ref=e406]: NEW
+            - link "一图看懂最新财报数据2023三季报>>" [ref=e407] [cursor=pointer]:
+              - /url: https://bdstatics.eastmoney.com/web/prd/pcyearReport/eastmoney/index.html#/report?date=20230930&securityCode=688102
+        - generic [ref=e408]:
+          - generic [ref=e414]: 注：点击表格内的指标名称可切换图片查看该指标的历史趋势
+          - generic [ref=e415]:
+            - list:
+              - listitem [ref=e416] [cursor=pointer]: 按报告期
+              - listitem [ref=e417] [cursor=pointer]: 按年度
+              - listitem [ref=e418] [cursor=pointer]: 按单季度
+          - table [ref=e421]:
+            - rowgroup [ref=e422]:
+              - row "每股指标 26-03-31 25-12-31 25-09-30 25-06-30 25-03-31 24-12-31 24-09-30 24-06-30 24-03-31" [ref=e423]:
+                - columnheader "每股指标" [ref=e424]
+                - columnheader "26-03-31" [ref=e425]
+                - columnheader "25-12-31" [ref=e426]
+                - columnheader "25-09-30" [ref=e427]
+                - columnheader "25-06-30" [ref=e428]
+                - columnheader "25-03-31" [ref=e429]
+                - columnheader "24-12-31" [ref=e430]
+                - columnheader "24-09-30" [ref=e431]
+                - columnheader "24-06-30" [ref=e432]
+                - columnheader "24-03-31" [ref=e433]
+              - row "基本每股收益(元) 0.0557 0.2000 0.1483 0.1030 0.0446 0.1575 0.1079 0.0771 0.0338" [ref=e434]:
+                - cell "基本每股收益(元)" [ref=e435] [cursor=pointer]
+                - cell "0.0557" [ref=e436] [cursor=pointer]
+                - cell "0.2000" [ref=e437] [cursor=pointer]
+                - cell "0.1483" [ref=e438] [cursor=pointer]
+                - cell "0.1030" [ref=e439] [cursor=pointer]
+                - cell "0.0446" [ref=e440] [cursor=pointer]
+                - cell "0.1575" [ref=e441] [cursor=pointer]
+                - cell "0.1079" [ref=e442] [cursor=pointer]
+                - cell "0.0771" [ref=e443] [cursor=pointer]
+                - cell "0.0338" [ref=e444] [cursor=pointer]
+              - row "扣非每股收益(元) -- 0.1881 -- 0.0960 -- 0.1420 -- 0.0704 --" [ref=e445]:
+                - cell "扣非每股收益(元)" [ref=e446] [cursor=pointer]
+                - cell "--" [ref=e447] [cursor=pointer]
+                - cell "0.1881" [ref=e448] [cursor=pointer]
+                - cell "--" [ref=e449] [cursor=pointer]
+                - cell "0.0960" [ref=e450] [cursor=pointer]
+                - cell "--" [ref=e451] [cursor=pointer]
+                - cell "0.1420" [ref=e452] [cursor=pointer]
+                - cell "--" [ref=e453] [cursor=pointer]
+                - cell "0.0704" [ref=e454] [cursor=pointer]
+                - cell "--" [ref=e455] [cursor=pointer]
+              - row "稀释每股收益(元) 0.0552 0.1988 0.1476 0.1027 0.0446 0.1575 0.1079 0.0771 0.0338" [ref=e456]:
+                - cell "稀释每股收益(元)" [ref=e457] [cursor=pointer]
+                - cell "0.0552" [ref=e458] [cursor=pointer]
+                - cell "0.1988" [ref=e459] [cursor=pointer]
+                - cell "0.1476" [ref=e460] [cursor=pointer]
+                - cell "0.1027" [ref=e461] [cursor=pointer]
+                - cell "0.0446" [ref=e462] [cursor=pointer]
+                - cell "0.1575" [ref=e463] [cursor=pointer]
+                - cell "0.1079" [ref=e464] [cursor=pointer]
+                - cell "0.0771" [ref=e465] [cursor=pointer]
+                - cell "0.0338" [ref=e466] [cursor=pointer]
+              - row "每股净资产(元) 2.5112 2.4967 2.4774 1.6556 1.5366 1.5303 1.4747 1.8670 1.8909" [ref=e467]:
+                - cell "每股净资产(元)" [ref=e468] [cursor=pointer]
+                - cell "2.5112" [ref=e469] [cursor=pointer]
+                - cell "2.4967" [ref=e470] [cursor=pointer]
+                - cell "2.4774" [ref=e471] [cursor=pointer]
+                - cell "1.6556" [ref=e472] [cursor=pointer]
+                - cell "1.5366" [ref=e473] [cursor=pointer]
+                - cell "1.5303" [ref=e474] [cursor=pointer]
+                - cell "1.4747" [ref=e475] [cursor=pointer]
+                - cell "1.8670" [ref=e476] [cursor=pointer]
+                - cell "1.8909" [ref=e477] [cursor=pointer]
+              - row "每股公积金(元) 0.8850 0.8787 0.8793 0.1201 0.0661 0.0653 0.0649 0.3827 0.3815" [ref=e478]:
+                - cell "每股公积金(元)" [ref=e479] [cursor=pointer]
+                - cell "0.8850" [ref=e480] [cursor=pointer]
+                - cell "0.8787" [ref=e481] [cursor=pointer]
+                - cell "0.8793" [ref=e482] [cursor=pointer]
+                - cell "0.1201" [ref=e483] [cursor=pointer]
+                - cell "0.0661" [ref=e484] [cursor=pointer]
+                - cell "0.0653" [ref=e485] [cursor=pointer]
+                - cell "0.0649" [ref=e486] [cursor=pointer]
+                - cell "0.3827" [ref=e487] [cursor=pointer]
+                - cell "0.3815" [ref=e488] [cursor=pointer]
+              - row "每股未分配利润(元) 0.5122 0.4983 0.4920 0.4867 0.4311 0.4265 0.3931 0.4707 0.4944" [ref=e489]:
+                - cell "每股未分配利润(元)" [ref=e490] [cursor=pointer]
+                - cell "0.5122" [ref=e491] [cursor=pointer]
+                - cell "0.4983" [ref=e492] [cursor=pointer]
+                - cell "0.4920" [ref=e493] [cursor=pointer]
+                - cell "0.4867" [ref=e494] [cursor=pointer]
+                - cell "0.4311" [ref=e495] [cursor=pointer]
+                - cell "0.4265" [ref=e496] [cursor=pointer]
+                - cell "0.3931" [ref=e497] [cursor=pointer]
+                - cell "0.4707" [ref=e498] [cursor=pointer]
+                - cell "0.4944" [ref=e499] [cursor=pointer]
+              - row "每股经营现金流(元) -0.2985 0.1895 0.0046 -0.0107 -0.0449 0.2331 0.0470 0.0079 -0.0586" [ref=e500]:
+                - cell "每股经营现金流(元)" [ref=e501] [cursor=pointer]
+                - cell "-0.2985" [ref=e502] [cursor=pointer]
+                - cell "0.1895" [ref=e503] [cursor=pointer]
+                - cell "0.0046" [ref=e504] [cursor=pointer]
+                - cell "-0.0107" [ref=e505] [cursor=pointer]
+                - cell "-0.0449" [ref=e506] [cursor=pointer]
+                - cell "0.2331" [ref=e507] [cursor=pointer]
+                - cell "0.0470" [ref=e508] [cursor=pointer]
+                - cell "0.0079" [ref=e509] [cursor=pointer]
+                - cell "-0.0586" [ref=e510] [cursor=pointer]
+              - row "成长能力指标 26-03-31 25-12-31 25-09-30 25-06-30 25-03-31 24-12-31 24-09-30 24-06-30 24-03-31" [ref=e511]:
+                - columnheader "成长能力指标" [ref=e512]
+                - columnheader "26-03-31" [ref=e513]
+                - columnheader "25-12-31" [ref=e514]
+                - columnheader "25-09-30" [ref=e515]
+                - columnheader "25-06-30" [ref=e516]
+                - columnheader "25-03-31" [ref=e517]
+                - columnheader "24-12-31" [ref=e518]
+                - columnheader "24-09-30" [ref=e519]
+                - columnheader "24-06-30" [ref=e520]
+                - columnheader "24-03-31" [ref=e521]
+              - row "营业总收入(元) 4.430亿 15.72亿 11.74亿 7.722亿 3.441亿 13.30亿 9.643亿 6.240亿 2.872亿" [ref=e522]:
+                - cell "营业总收入(元)" [ref=e523] [cursor=pointer]
+                - cell "4.430亿" [ref=e524] [cursor=pointer]
+                - cell "15.72亿" [ref=e525] [cursor=pointer]
+                - cell "11.74亿" [ref=e526] [cursor=pointer]
+                - cell "7.722亿" [ref=e527] [cursor=pointer]
+                - cell "3.441亿" [ref=e528] [cursor=pointer]
+                - cell "13.30亿" [ref=e529] [cursor=pointer]
+                - cell "9.643亿" [ref=e530] [cursor=pointer]
+                - cell "6.240亿" [ref=e531] [cursor=pointer]
+                - cell "2.872亿" [ref=e532] [cursor=pointer]
+              - row "毛利润(元) 1.033亿 3.822亿 2.822亿 1.827亿 7781万 3.071亿 2.218亿 1.485亿 6656万" [ref=e533]:
+                - cell "毛利润(元)" [ref=e534] [cursor=pointer]
+                - cell "1.033亿" [ref=e535] [cursor=pointer]
+                - cell "3.822亿" [ref=e536] [cursor=pointer]
+                - cell "2.822亿" [ref=e537] [cursor=pointer]
+                - cell "1.827亿" [ref=e538] [cursor=pointer]
+                - cell "7781万" [ref=e539] [cursor=pointer]
+                - cell "3.071亿" [ref=e540] [cursor=pointer]
+                - cell "2.218亿" [ref=e541] [cursor=pointer]
+                - cell "1.485亿" [ref=e542] [cursor=pointer]
+                - cell "6656万" [ref=e543] [cursor=pointer]
+              - row "归属净利润(元) 4308万 1.476亿 1.078亿 7474万 3233万 1.142亿 7827万 5594万 2456万" [ref=e544]:
+                - cell "归属净利润(元)" [ref=e545] [cursor=pointer]
+                - cell "4308万" [ref=e546] [cursor=pointer]
+                - cell "1.476亿" [ref=e547] [cursor=pointer]
+                - cell "1.078亿" [ref=e548] [cursor=pointer]
+                - cell "7474万" [ref=e549] [cursor=pointer]
+                - cell "3233万" [ref=e550] [cursor=pointer]
+                - cell "1.142亿" [ref=e551] [cursor=pointer]
+                - cell "7827万" [ref=e552] [cursor=pointer]
+                - cell "5594万" [ref=e553] [cursor=pointer]
+                - cell "2456万" [ref=e554] [cursor=pointer]
+              - row "扣非净利润(元) 3961万 1.388亿 1.018亿 6968万 2715万 1.030亿 7201万 5108万 2127万" [ref=e555]:
+                - cell "扣非净利润(元)" [ref=e556] [cursor=pointer]
+                - cell "3961万" [ref=e557] [cursor=pointer]
+                - cell "1.388亿" [ref=e558] [cursor=pointer]
+                - cell "1.018亿" [ref=e559] [cursor=pointer]
+                - cell "6968万" [ref=e560] [cursor=pointer]
+                - cell "2715万" [ref=e561] [cursor=pointer]
+                - cell "1.030亿" [ref=e562] [cursor=pointer]
+                - cell "7201万" [ref=e563] [cursor=pointer]
+                - cell "5108万" [ref=e564] [cursor=pointer]
+                - cell "2127万" [ref=e565] [cursor=pointer]
+              - row "营业总收入同比增长(%) 28.75 18.19 21.74 23.74 19.79 12.73 10.98 11.48 14.26" [ref=e566]:
+                - cell "营业总收入同比增长(%)" [ref=e567] [cursor=pointer]
+                - cell "28.75" [ref=e568] [cursor=pointer]
+                - cell "18.19" [ref=e569] [cursor=pointer]
+                - cell "21.74" [ref=e570] [cursor=pointer]
+                - cell "23.74" [ref=e571] [cursor=pointer]
+                - cell "19.79" [ref=e572] [cursor=pointer]
+                - cell "12.73" [ref=e573] [cursor=pointer]
+                - cell "10.98" [ref=e574] [cursor=pointer]
+                - cell "11.48" [ref=e575] [cursor=pointer]
+                - cell "14.26" [ref=e576] [cursor=pointer]
+              - row "归属净利润同比增长(%) 33.24 29.20 37.74 33.61 31.62 16.17 14.36 6.28 13.49" [ref=e577]:
+                - cell "归属净利润同比增长(%)" [ref=e578] [cursor=pointer]
+                - cell "33.24" [ref=e579] [cursor=pointer]
+                - cell "29.20" [ref=e580] [cursor=pointer]
+                - cell "37.74" [ref=e581] [cursor=pointer]
+                - cell "33.61" [ref=e582] [cursor=pointer]
+                - cell "31.62" [ref=e583] [cursor=pointer]
+                - cell "16.17" [ref=e584] [cursor=pointer]
+                - cell "14.36" [ref=e585] [cursor=pointer]
+                - cell "6.28" [ref=e586] [cursor=pointer]
+                - cell "13.49" [ref=e587] [cursor=pointer]
+              - row "扣非净利润同比增长(%) 45.91 34.74 41.39 36.43 27.64 26.88 30.34 27.18 13.73" [ref=e588]:
+                - cell "扣非净利润同比增长(%)" [ref=e589] [cursor=pointer]
+                - cell "45.91" [ref=e590] [cursor=pointer]
+                - cell "34.74" [ref=e591] [cursor=pointer]
+                - cell "41.39" [ref=e592] [cursor=pointer]
+                - cell "36.43" [ref=e593] [cursor=pointer]
+                - cell "27.64" [ref=e594] [cursor=pointer]
+                - cell "26.88" [ref=e595] [cursor=pointer]
+                - cell "30.34" [ref=e596] [cursor=pointer]
+                - cell "27.18" [ref=e597] [cursor=pointer]
+                - cell "13.73" [ref=e598] [cursor=pointer]
+              - row "营业总收入滚动环比增长(%) 6.30 2.10 4.16 6.58 4.28 4.29 2.51 2.34 3.04" [ref=e599]:
+                - cell "营业总收入滚动环比增长(%)" [ref=e600] [cursor=pointer]
+                - cell "6.30" [ref=e601] [cursor=pointer]
+                - cell "2.10" [ref=e602] [cursor=pointer]
+                - cell "4.16" [ref=e603] [cursor=pointer]
+                - cell "6.58" [ref=e604] [cursor=pointer]
+                - cell "4.28" [ref=e605] [cursor=pointer]
+                - cell "4.29" [ref=e606] [cursor=pointer]
+                - cell "2.51" [ref=e607] [cursor=pointer]
+                - cell "2.34" [ref=e608] [cursor=pointer]
+                - cell "3.04" [ref=e609] [cursor=pointer]
+              - row "归属净利润滚动环比增长(%) 7.28 2.66 8.07 9.04 6.80 5.62 6.41 0.38 2.97" [ref=e610]:
+                - cell "归属净利润滚动环比增长(%)" [ref=e611] [cursor=pointer]
+                - cell "7.28" [ref=e612] [cursor=pointer]
+                - cell "2.66" [ref=e613] [cursor=pointer]
+                - cell "8.07" [ref=e614] [cursor=pointer]
+                - cell "9.04" [ref=e615] [cursor=pointer]
+                - cell "6.80" [ref=e616] [cursor=pointer]
+                - cell "5.62" [ref=e617] [cursor=pointer]
+                - cell "6.41" [ref=e618] [cursor=pointer]
+                - cell "0.38" [ref=e619] [cursor=pointer]
+                - cell "2.97" [ref=e620] [cursor=pointer]
+              - row "扣非净利润滚动环比增长(%) 8.98 4.50 9.21 11.69 5.71 5.17 6.35 9.97 3.16" [ref=e621]:
+                - cell "扣非净利润滚动环比增长(%)" [ref=e622] [cursor=pointer]
+                - cell "8.98" [ref=e623] [cursor=pointer]
+                - cell "4.50" [ref=e624] [cursor=pointer]
+                - cell "9.21" [ref=e625] [cursor=pointer]
+                - cell "11.69" [ref=e626] [cursor=pointer]
+                - cell "5.71" [ref=e627] [cursor=pointer]
+                - cell "5.17" [ref=e628] [cursor=pointer]
+                - cell "6.35" [ref=e629] [cursor=pointer]
+                - cell "9.97" [ref=e630] [cursor=pointer]
+                - cell "3.16" [ref=e631] [cursor=pointer]
+              - row "盈利能力指标 26-03-31 25-12-31 25-09-30 25-06-30 25-03-31 24-12-31 24-09-30 24-06-30 24-03-31" [ref=e632]:
+                - columnheader "盈利能力指标" [ref=e633]
+                - columnheader "26-03-31" [ref=e634]
+                - columnheader "25-12-31" [ref=e635]
+                - columnheader "25-09-30" [ref=e636]
+                - columnheader "25-06-30" [ref=e637]
+                - columnheader "25-03-31" [ref=e638]
+                - columnheader "24-12-31" [ref=e639]
+                - columnheader "24-09-30" [ref=e640]
+                - columnheader "24-06-30" [ref=e641]
+                - columnheader "24-03-31" [ref=e642]
+              - row "净资产收益率(加权)(%) 2.23 10.98 9.29 6.57 2.91 10.44 7.38 5.25 2.34" [ref=e643]:
+                - cell "净资产收益率(加权)(%)" [ref=e644] [cursor=pointer]
+                - cell "2.23" [ref=e645] [cursor=pointer]
+                - cell "10.98" [ref=e646] [cursor=pointer]
+                - cell "9.29" [ref=e647] [cursor=pointer]
+                - cell "6.57" [ref=e648] [cursor=pointer]
+                - cell "2.91" [ref=e649] [cursor=pointer]
+                - cell "10.44" [ref=e650] [cursor=pointer]
+                - cell "7.38" [ref=e651] [cursor=pointer]
+                - cell "5.25" [ref=e652] [cursor=pointer]
+                - cell "2.34" [ref=e653] [cursor=pointer]
+              - row "净资产收益率(扣非/加权)(%) -- 10.33 -- 6.12 -- 9.41 -- 4.79 --" [ref=e654]:
+                - cell "净资产收益率(扣非/加权)(%)" [ref=e655] [cursor=pointer]
+                - cell "--" [ref=e656] [cursor=pointer]
+                - cell "10.33" [ref=e657] [cursor=pointer]
+                - cell "--" [ref=e658] [cursor=pointer]
+                - cell "6.12" [ref=e659] [cursor=pointer]
+                - cell "--" [ref=e660] [cursor=pointer]
+                - cell "9.41" [ref=e661] [cursor=pointer]
+                - cell "--" [ref=e662] [cursor=pointer]
+                - cell "4.79" [ref=e663] [cursor=pointer]
+                - cell "--" [ref=e664] [cursor=pointer]
+              - row "总资产收益率(加权)(%) 1.35 5.79 4.27 3.32 1.49 6.19 4.26 3.10 1.38" [ref=e665]:
+                - cell "总资产收益率(加权)(%)" [ref=e666] [cursor=pointer]
+                - cell "1.35" [ref=e667] [cursor=pointer]
+                - cell "5.79" [ref=e668] [cursor=pointer]
+                - cell "4.27" [ref=e669] [cursor=pointer]
+                - cell "3.32" [ref=e670] [cursor=pointer]
+                - cell "1.49" [ref=e671] [cursor=pointer]
+                - cell "6.19" [ref=e672] [cursor=pointer]
+                - cell "4.26" [ref=e673] [cursor=pointer]
+                - cell "3.10" [ref=e674] [cursor=pointer]
+                - cell "1.38" [ref=e675] [cursor=pointer]
+              - row "毛利率(%) 23.33 24.32 24.04 23.66 22.61 23.09 23.00 23.80 23.17" [ref=e676]:
+                - cell "毛利率(%)" [ref=e677] [cursor=pointer]
+                - cell "23.33" [ref=e678] [cursor=pointer]
+                - cell "24.32" [ref=e679] [cursor=pointer]
+                - cell "24.04" [ref=e680] [cursor=pointer]
+                - cell "23.66" [ref=e681] [cursor=pointer]
+                - cell "22.61" [ref=e682] [cursor=pointer]
+                - cell "23.09" [ref=e683] [cursor=pointer]
+                - cell "23.00" [ref=e684] [cursor=pointer]
+                - cell "23.80" [ref=e685] [cursor=pointer]
+                - cell "23.17" [ref=e686] [cursor=pointer]
+              - row "净利率(%) 10.12 9.74 9.58 9.95 9.54 8.96 8.22 9.01 8.61" [ref=e687]:
+                - cell "净利率(%)" [ref=e688] [cursor=pointer]
+                - cell "10.12" [ref=e689] [cursor=pointer]
+                - cell "9.74" [ref=e690] [cursor=pointer]
+                - cell "9.58" [ref=e691] [cursor=pointer]
+                - cell "9.95" [ref=e692] [cursor=pointer]
+                - cell "9.54" [ref=e693] [cursor=pointer]
+                - cell "8.96" [ref=e694] [cursor=pointer]
+                - cell "8.22" [ref=e695] [cursor=pointer]
+                - cell "9.01" [ref=e696] [cursor=pointer]
+                - cell "8.61" [ref=e697] [cursor=pointer]
+              - row "收益质量指标 26-03-31 25-12-31 25-09-30 25-06-30 25-03-31 24-12-31 24-09-30 24-06-30 24-03-31" [ref=e698]:
+                - columnheader "收益质量指标" [ref=e699]
+                - columnheader "26-03-31" [ref=e700]
+                - columnheader "25-12-31" [ref=e701]
+                - columnheader "25-09-30" [ref=e702]
+                - columnheader "25-06-30" [ref=e703]
+                - columnheader "25-03-31" [ref=e704]
+                - columnheader "24-12-31" [ref=e705]
+                - columnheader "24-09-30" [ref=e706]
+                - columnheader "24-06-30" [ref=e707]
+                - columnheader "24-03-31" [ref=e708]
+              - row "预收账款/营业总收入 -- 0.000 -- -- -- -- -- -- --" [ref=e709]:
+                - cell "预收账款/营业总收入" [ref=e710] [cursor=pointer]
+                - cell "--" [ref=e711] [cursor=pointer]
+                - cell "0.000" [ref=e712] [cursor=pointer]
+                - cell "--" [ref=e713] [cursor=pointer]
+                - cell "--" [ref=e714] [cursor=pointer]
+                - cell "--" [ref=e715] [cursor=pointer]
+                - cell "--" [ref=e716] [cursor=pointer]
+                - cell "--" [ref=e717] [cursor=pointer]
+                - cell "--" [ref=e718] [cursor=pointer]
+                - cell "--" [ref=e719] [cursor=pointer]
+              - row "销售净现金流/营业总收入 -0.309 0.222 0.182 0.165 0.110 0.279 0.220 0.217 0.131" [ref=e720]:
+                - cell "销售净现金流/营业总收入" [ref=e721] [cursor=pointer]
+                - cell "-0.309" [ref=e722] [cursor=pointer]
+                - cell "0.222" [ref=e723] [cursor=pointer]
+                - cell "0.182" [ref=e724] [cursor=pointer]
+                - cell "0.165" [ref=e725] [cursor=pointer]
+                - cell "0.110" [ref=e726] [cursor=pointer]
+                - cell "0.279" [ref=e727] [cursor=pointer]
+                - cell "0.220" [ref=e728] [cursor=pointer]
+                - cell "0.217" [ref=e729] [cursor=pointer]
+                - cell "0.131" [ref=e730] [cursor=pointer]
+              - row "经营净现金流/营业总收入 -0.524 0.093 0.003 -0.010 -0.095 0.127 0.035 0.007 -0.114" [ref=e731]:
+                - cell "经营净现金流/营业总收入" [ref=e732] [cursor=pointer]
+                - cell "-0.524" [ref=e733] [cursor=pointer]
+                - cell "0.093" [ref=e734] [cursor=pointer]
+                - cell "0.003" [ref=e735] [cursor=pointer]
+                - cell "-0.010" [ref=e736] [cursor=pointer]
+                - cell "-0.095" [ref=e737] [cursor=pointer]
+                - cell "0.127" [ref=e738] [cursor=pointer]
+                - cell "0.035" [ref=e739] [cursor=pointer]
+                - cell "0.007" [ref=e740] [cursor=pointer]
+                - cell "-0.114" [ref=e741] [cursor=pointer]
+              - row "实际税率(%) -14.52 5.56 8.47 8.50 9.56 10.87 11.40 10.20 9.70" [ref=e742]:
+                - cell "实际税率(%)" [ref=e743] [cursor=pointer]
+                - cell "-14.52" [ref=e744] [cursor=pointer]
+                - cell "5.56" [ref=e745] [cursor=pointer]
+                - cell "8.47" [ref=e746] [cursor=pointer]
+                - cell "8.50" [ref=e747] [cursor=pointer]
+                - cell "9.56" [ref=e748] [cursor=pointer]
+                - cell "10.87" [ref=e749] [cursor=pointer]
+                - cell "11.40" [ref=e750] [cursor=pointer]
+                - cell "10.20" [ref=e751] [cursor=pointer]
+                - cell "9.70" [ref=e752] [cursor=pointer]
+              - row "财务风险指标 26-03-31 25-12-31 25-09-30 25-06-30 25-03-31 24-12-31 24-09-30 24-06-30 24-03-31" [ref=e753]:
+                - columnheader "财务风险指标" [ref=e754]
+                - columnheader "26-03-31" [ref=e755]
+                - columnheader "25-12-31" [ref=e756]
+                - columnheader "25-09-30" [ref=e757]
+                - columnheader "25-06-30" [ref=e758]
+                - columnheader "25-03-31" [ref=e759]
+                - columnheader "24-12-31" [ref=e760]
+                - columnheader "24-09-30" [ref=e761]
+                - columnheader "24-06-30" [ref=e762]
+                - columnheader "24-03-31" [ref=e763]
+              - row "流动比率 1.887 1.829 2.332 1.691 1.835 1.618 1.554 1.713 1.655" [ref=e764]:
+                - cell "流动比率" [ref=e765] [cursor=pointer]
+                - cell "1.887" [ref=e766] [cursor=pointer]
+                - cell "1.829" [ref=e767] [cursor=pointer]
+                - cell "2.332" [ref=e768] [cursor=pointer]
+                - cell "1.691" [ref=e769] [cursor=pointer]
+                - cell "1.835" [ref=e770] [cursor=pointer]
+                - cell "1.618" [ref=e771] [cursor=pointer]
+                - cell "1.554" [ref=e772] [cursor=pointer]
+                - cell "1.713" [ref=e773] [cursor=pointer]
+                - cell "1.655" [ref=e774] [cursor=pointer]
+              - row "速动比率 1.371 1.435 1.829 1.184 1.225 1.101 0.999 1.118 1.060" [ref=e775]:
+                - cell "速动比率" [ref=e776] [cursor=pointer]
+                - cell "1.371" [ref=e777] [cursor=pointer]
+                - cell "1.435" [ref=e778] [cursor=pointer]
+                - cell "1.829" [ref=e779] [cursor=pointer]
+                - cell "1.184" [ref=e780] [cursor=pointer]
+                - cell "1.225" [ref=e781] [cursor=pointer]
+                - cell "1.101" [ref=e782] [cursor=pointer]
+                - cell "0.999" [ref=e783] [cursor=pointer]
+                - cell "1.118" [ref=e784] [cursor=pointer]
+                - cell "1.060" [ref=e785] [cursor=pointer]
+              - row "现金流量比率 -0.247 0.176 0.005 -0.013 -0.068 0.339 0.068 0.010 -0.066" [ref=e786]:
+                - cell "现金流量比率" [ref=e787] [cursor=pointer]
+                - cell "-0.247" [ref=e788] [cursor=pointer]
+                - cell "0.176" [ref=e789] [cursor=pointer]
+                - cell "0.005" [ref=e790] [cursor=pointer]
+                - cell "-0.013" [ref=e791] [cursor=pointer]
+                - cell "-0.068" [ref=e792] [cursor=pointer]
+                - cell "0.339" [ref=e793] [cursor=pointer]
+                - cell "0.068" [ref=e794] [cursor=pointer]
+                - cell "0.010" [ref=e795] [cursor=pointer]
+                - cell "-0.066" [ref=e796] [cursor=pointer]
+              - row "资产负债率(%) 42.72 37.73 40.34 49.32 48.54 45.60 44.42 43.01 41.66" [ref=e797]:
+                - cell "资产负债率(%)" [ref=e798] [cursor=pointer]
+                - cell "42.72" [ref=e799] [cursor=pointer]
+                - cell "37.73" [ref=e800] [cursor=pointer]
+                - cell "40.34" [ref=e801] [cursor=pointer]
+                - cell "49.32" [ref=e802] [cursor=pointer]
+                - cell "48.54" [ref=e803] [cursor=pointer]
+                - cell "45.60" [ref=e804] [cursor=pointer]
+                - cell "44.42" [ref=e805] [cursor=pointer]
+                - cell "43.01" [ref=e806] [cursor=pointer]
+                - cell "41.66" [ref=e807] [cursor=pointer]
+              - row "权益乘数 1.746 1.606 1.676 1.973 1.943 1.838 1.799 1.755 1.714" [ref=e808]:
+                - cell "权益乘数" [ref=e809] [cursor=pointer]
+                - cell "1.746" [ref=e810] [cursor=pointer]
+                - cell "1.606" [ref=e811] [cursor=pointer]
+                - cell "1.676" [ref=e812] [cursor=pointer]
+                - cell "1.973" [ref=e813] [cursor=pointer]
+                - cell "1.943" [ref=e814] [cursor=pointer]
+                - cell "1.838" [ref=e815] [cursor=pointer]
+                - cell "1.799" [ref=e816] [cursor=pointer]
+                - cell "1.755" [ref=e817] [cursor=pointer]
+                - cell "1.714" [ref=e818] [cursor=pointer]
+              - row "产权比率 0.746 0.606 0.676 0.973 0.943 0.838 0.799 0.755 0.714" [ref=e819]:
+                - cell "产权比率" [ref=e820] [cursor=pointer]
+                - cell "0.746" [ref=e821] [cursor=pointer]
+                - cell "0.606" [ref=e822] [cursor=pointer]
+                - cell "0.676" [ref=e823] [cursor=pointer]
+                - cell "0.973" [ref=e824] [cursor=pointer]
+                - cell "0.943" [ref=e825] [cursor=pointer]
+                - cell "0.838" [ref=e826] [cursor=pointer]
+                - cell "0.799" [ref=e827] [cursor=pointer]
+                - cell "0.755" [ref=e828] [cursor=pointer]
+                - cell "0.714" [ref=e829] [cursor=pointer]
+              - row "营运能力指标 26-03-31 25-12-31 25-09-30 25-06-30 25-03-31 24-12-31 24-09-30 24-06-30 24-03-31" [ref=e830]:
+                - columnheader "营运能力指标" [ref=e831]
+                - columnheader "26-03-31" [ref=e832]
+                - columnheader "25-12-31" [ref=e833]
+                - columnheader "25-09-30" [ref=e834]
+                - columnheader "25-06-30" [ref=e835]
+                - columnheader "25-03-31" [ref=e836]
+                - columnheader "24-12-31" [ref=e837]
+                - columnheader "24-09-30" [ref=e838]
+                - columnheader "24-06-30" [ref=e839]
+                - columnheader "24-03-31" [ref=e840]
+              - row "总资产周转天数(天) 673.1 606.1 605.2 539.2 576.0 521.0 521.3 522.9 562.5" [ref=e841]:
+                - cell "总资产周转天数(天)" [ref=e842] [cursor=pointer]
+                - cell "673.1" [ref=e843] [cursor=pointer]
+                - cell "606.1" [ref=e844] [cursor=pointer]
+                - cell "605.2" [ref=e845] [cursor=pointer]
+                - cell "539.2" [ref=e846] [cursor=pointer]
+                - cell "576.0" [ref=e847] [cursor=pointer]
+                - cell "521.0" [ref=e848] [cursor=pointer]
+                - cell "521.3" [ref=e849] [cursor=pointer]
+                - cell "522.9" [ref=e850] [cursor=pointer]
+                - cell "562.5" [ref=e851] [cursor=pointer]
+              - row "存货周转天数(天) 107.7 88.74 92.22 86.71 93.40 89.25 96.12 99.15 110.7" [ref=e852]:
+                - cell "存货周转天数(天)" [ref=e853] [cursor=pointer]
+                - cell "107.7" [ref=e854] [cursor=pointer]
+                - cell "88.74" [ref=e855] [cursor=pointer]
+                - cell "92.22" [ref=e856] [cursor=pointer]
+                - cell "86.71" [ref=e857] [cursor=pointer]
+                - cell "93.40" [ref=e858] [cursor=pointer]
+                - cell "89.25" [ref=e859] [cursor=pointer]
+                - cell "96.12" [ref=e860] [cursor=pointer]
+                - cell "99.15" [ref=e861] [cursor=pointer]
+                - cell "110.7" [ref=e862] [cursor=pointer]
+              - row "应收账款周转天数(天) 95.73 80.80 80.42 77.28 81.15 71.59 80.96 80.65 82.72" [ref=e863]:
+                - cell "应收账款周转天数(天)" [ref=e864] [cursor=pointer]
+                - cell "95.73" [ref=e865] [cursor=pointer]
+                - cell "80.80" [ref=e866] [cursor=pointer]
+                - cell "80.42" [ref=e867] [cursor=pointer]
+                - cell "77.28" [ref=e868] [cursor=pointer]
+                - cell "81.15" [ref=e869] [cursor=pointer]
+                - cell "71.59" [ref=e870] [cursor=pointer]
+                - cell "80.96" [ref=e871] [cursor=pointer]
+                - cell "80.65" [ref=e872] [cursor=pointer]
+                - cell "82.72" [ref=e873] [cursor=pointer]
+              - row "总资产周转率(次) 0.134 0.594 0.446 0.334 0.156 0.691 0.518 0.344 0.160" [ref=e874]:
+                - cell "总资产周转率(次)" [ref=e875] [cursor=pointer]
+                - cell "0.134" [ref=e876] [cursor=pointer]
+                - cell "0.594" [ref=e877] [cursor=pointer]
+                - cell "0.446" [ref=e878] [cursor=pointer]
+                - cell "0.334" [ref=e879] [cursor=pointer]
+                - cell "0.156" [ref=e880] [cursor=pointer]
+                - cell "0.691" [ref=e881] [cursor=pointer]
+                - cell "0.518" [ref=e882] [cursor=pointer]
+                - cell "0.344" [ref=e883] [cursor=pointer]
+                - cell "0.160" [ref=e884] [cursor=pointer]
+              - row "存货周转率(次) 0.835 4.057 2.928 2.076 0.964 4.033 2.809 1.815 0.813" [ref=e885]:
+                - cell "存货周转率(次)" [ref=e886] [cursor=pointer]
+                - cell "0.835" [ref=e887] [cursor=pointer]
+                - cell "4.057" [ref=e888] [cursor=pointer]
+                - cell "2.928" [ref=e889] [cursor=pointer]
+                - cell "2.076" [ref=e890] [cursor=pointer]
+                - cell "0.964" [ref=e891] [cursor=pointer]
+                - cell "4.033" [ref=e892] [cursor=pointer]
+                - cell "2.809" [ref=e893] [cursor=pointer]
+                - cell "1.815" [ref=e894] [cursor=pointer]
+                - cell "0.813" [ref=e895] [cursor=pointer]
+              - row "应收账款周转率(次) 0.940 4.456 3.357 2.329 1.109 5.028 3.335 2.232 1.088" [ref=e896]:
+                - cell "应收账款周转率(次)" [ref=e897] [cursor=pointer]
+                - cell "0.940" [ref=e898] [cursor=pointer]
+                - cell "4.456" [ref=e899] [cursor=pointer]
+                - cell "3.357" [ref=e900] [cursor=pointer]
+                - cell "2.329" [ref=e901] [cursor=pointer]
+                - cell "1.109" [ref=e902] [cursor=pointer]
+                - cell "5.028" [ref=e903] [cursor=pointer]
+                - cell "3.335" [ref=e904] [cursor=pointer]
+                - cell "2.232" [ref=e905] [cursor=pointer]
+                - cell "1.088" [ref=e906] [cursor=pointer]
+      - generic [ref=e907]:
+        - strong [ref=e910]: 杜邦分析
+        - generic [ref=e911]:
+          - generic [ref=e913]:
+            - list:
+              - listitem [ref=e914] [cursor=pointer]: 按报告期
+              - listitem [ref=e915] [cursor=pointer]: 按年度
+          - generic [ref=e917]:
+            - list:
+              - listitem [ref=e918] [cursor=pointer]: 2026-03-31
+              - listitem [ref=e919] [cursor=pointer]: 2025-12-31
+              - listitem [ref=e920] [cursor=pointer]: 2025-09-30
+              - listitem [ref=e921] [cursor=pointer]: 2025-06-30
+              - listitem [ref=e922] [cursor=pointer]: 2025-03-31
+              - listitem [ref=e923] [cursor=pointer]: 2024-12-31
+              - listitem [ref=e924] [cursor=pointer]: 2024-09-30
+              - listitem [ref=e925] [cursor=pointer]: 2024-06-30
+              - listitem [ref=e926] [cursor=pointer]: 2024-03-31
+          - generic [ref=e928]:
+            - generic [ref=e929]:
+              - paragraph [ref=e930]: 2.23%
+              - generic [ref=e932]: 单位:元
+            - generic [ref=e933]:
+              - paragraph [ref=e934]: 1.35%
+              - paragraph [ref=e936]: 96.11%
+              - paragraph [ref=e937]: "1.75"
+            - generic [ref=e938]:
+              - paragraph [ref=e939]: 10.12%
+              - paragraph [ref=e940]: 0.13次
+              - paragraph [ref=e942]: 42.72%
+            - generic [ref=e943]:
+              - paragraph [ref=e944]: 4482万
+              - paragraph [ref=e945]: 4.430亿
+              - paragraph [ref=e946]: 4.430亿
+              - paragraph [ref=e947]: 34.68亿
+              - paragraph [ref=e948]: 14.82亿
+              - paragraph [ref=e949]: 34.68亿
+            - generic [ref=e950]:
+              - paragraph [ref=e951]: 4.494亿
+              - paragraph [ref=e953]: 3.858亿
+              - paragraph [ref=e955]: 17.76亿
+              - paragraph [ref=e956]: 16.92亿
+            - generic [ref=e957]:
+              - paragraph [ref=e958]: 4.430亿
+              - paragraph [ref=e959]: 3.397亿
+              - paragraph [ref=e960]: 5799万
+              - paragraph [ref=e961]: 4.622亿
+              - paragraph [ref=e962]: "--"
+              - paragraph [ref=e963]: 835.2万
+            - generic [ref=e964]:
+              - paragraph [ref=e965]: 49.30万
+              - paragraph [ref=e966]: 315.4万
+              - paragraph [ref=e967]: 1.003亿
+              - paragraph [ref=e968]: "--"
+              - paragraph [ref=e969]: 1.411亿
+            - generic [ref=e970]:
+              - paragraph [ref=e971]: 43.50万
+              - paragraph [ref=e972]: "-568.2万"
+              - paragraph [ref=e973]: 785.9万
+              - paragraph [ref=e974]: 7762万
+              - paragraph [ref=e975]: 1.352亿
+              - paragraph [ref=e976]: "--"
+            - generic [ref=e977]:
+              - paragraph [ref=e978]: "-1.914万"
+              - paragraph [ref=e979]: "-302.9万"
+              - paragraph [ref=e980]: 618.0万
+              - paragraph [ref=e981]: 5.237亿
+              - paragraph [ref=e982]: "--"
+              - paragraph [ref=e983]: "--"
+            - generic [ref=e984]:
+              - paragraph [ref=e985]: "--"
+              - paragraph [ref=e986]: "-627.0万"
+              - paragraph [ref=e987]: 1897万
+              - paragraph [ref=e988]: 1052万
+              - paragraph [ref=e989]: "--"
+              - paragraph [ref=e990]: 1528万
+            - generic [ref=e991]:
+              - paragraph [ref=e992]: 13.83万
+              - paragraph [ref=e993]: 2499万
+              - paragraph [ref=e994]: 3004万
+              - paragraph [ref=e995]: 46.73万
+              - paragraph [ref=e996]: 863.4万
+            - generic [ref=e997]:
+              - paragraph [ref=e998]: 4.853亿
+              - paragraph [ref=e999]: 10.65亿
+              - paragraph [ref=e1000]: "--"
+              - paragraph [ref=e1001]: 2.633亿
+              - paragraph [ref=e1002]: "--"
+            - generic [ref=e1003]: 注：杜邦分析是一种以净资产收益率为核心，综合分析企业盈利水平的方法。为了聚焦重点，在收入总额、成本总额、流动资产和非流动资产细分科目中，仅展示重点科目，部分科目未展示。收入总额和成本总额划分口径在财务上尚有争议，因此两者差额不一定与净利润相等。
+      - generic [ref=e1004]:
+        - strong [ref=e1007]: 资产负债表
+        - generic [ref=e1008]:
+          - generic [ref=e1010]:
+            - list:
+              - listitem [ref=e1011] [cursor=pointer]: 按报告期
+              - listitem [ref=e1012] [cursor=pointer]: 按年度
+              - listitem [ref=e1013] [cursor=pointer]: 报告期同比
+              - listitem [ref=e1014] [cursor=pointer]: 年度同比
+          - table [ref=e1016]:
+            - rowgroup [ref=e1017]:
+              - row "资产负债表 2026-03-31 2025-12-31 2025-09-30 2025-06-30 2025-03-31" [ref=e1018]:
+                - columnheader "资产负债表" [ref=e1019]
+                - columnheader "2026-03-31" [ref=e1020]
+                - columnheader "2025-12-31" [ref=e1021]
+                - columnheader "2025-09-30" [ref=e1022]
+                - columnheader "2025-06-30" [ref=e1023]
+                - columnheader "2025-03-31" [ref=e1024]
+              - row "流动资产" [ref=e1025]:
+                - cell "流动资产" [ref=e1026]
+                - cell [ref=e1027]
+                - cell [ref=e1028]
+                - cell [ref=e1029]
+                - cell [ref=e1030]
+                - cell [ref=e1031]
+              - row "货币资金 4.622亿 4.573亿 7.345亿 2.093亿 1.341亿" [ref=e1032]:
+                - cell "货币资金" [ref=e1033]
+                - cell "4.622亿" [ref=e1034]
+                - cell "4.573亿" [ref=e1035]
+                - cell "7.345亿" [ref=e1036]
+                - cell "2.093亿" [ref=e1037]
+                - cell "1.341亿" [ref=e1038]
+              - row "交易性金融资产 1.003亿 1.551亿 -- -- 0.030" [ref=e1039]:
+                - cell "交易性金融资产" [ref=e1040]
+                - cell "1.003亿" [ref=e1041]
+                - cell "1.551亿" [ref=e1042]
+                - cell "--" [ref=e1043]
+                - cell "--" [ref=e1044]
+                - cell "0.030" [ref=e1045]
+              - row "衍生金融资产 56.30万 37.40万 41.43万 176.5万 9.930万" [ref=e1046]:
+                - cell "衍生金融资产" [ref=e1047]
+                - cell "56.30万" [ref=e1048]
+                - cell "37.40万" [ref=e1049]
+                - cell "41.43万" [ref=e1050]
+                - cell "176.5万" [ref=e1051]
+                - cell "9.930万" [ref=e1052]
+              - row "应收票据及应收账款 6.013亿 4.988亿 4.479亿 4.151亿 3.820亿" [ref=e1053]:
+                - cell "应收票据及应收账款" [ref=e1054]
+                - cell "6.013亿" [ref=e1055]
+                - cell "4.988亿" [ref=e1056]
+                - cell "4.479亿" [ref=e1057]
+                - cell "4.151亿" [ref=e1058]
+                - cell "3.820亿" [ref=e1059]
+              - row "其中:应收票据 7762万 8007万 3518万 3867万 4817万" [ref=e1060]:
+                - cell "其中:应收票据" [ref=e1061]
+                - cell "7762万" [ref=e1062]
+                - cell "8007万" [ref=e1063]
+                - cell "3518万" [ref=e1064]
+                - cell "3867万" [ref=e1065]
+                - cell "4817万" [ref=e1066]
+              - row "应收账款 5.237亿 4.188亿 4.127亿 3.764亿 3.338亿" [ref=e1067]:
+                - cell "应收账款" [ref=e1068]
+                - cell "5.237亿" [ref=e1069]
+                - cell "4.188亿" [ref=e1070]
+                - cell "4.127亿" [ref=e1071]
+                - cell "3.764亿" [ref=e1072]
+                - cell "3.338亿" [ref=e1073]
+              - row "应收款项融资 1052万 866.8万 952.6万 1780万 429.5万" [ref=e1074]:
+                - cell "应收款项融资" [ref=e1075]
+                - cell "1052万" [ref=e1076]
+                - cell "866.8万" [ref=e1077]
+                - cell "952.6万" [ref=e1078]
+                - cell "1780万" [ref=e1079]
+                - cell "429.5万" [ref=e1080]
+              - row "预付款项 3215万 1151万 898.3万 952.0万 1012万" [ref=e1081]:
+                - cell "预付款项" [ref=e1082]
+                - cell "3215万" [ref=e1083]
+                - cell "1151万" [ref=e1084]
+                - cell "898.3万" [ref=e1085]
+                - cell "952.0万" [ref=e1086]
+                - cell "1012万" [ref=e1087]
+              - row "其他应收款合计 3004万 2313万 1317万 1217万 846.6万" [ref=e1088]:
+                - cell "其他应收款合计" [ref=e1089]
+                - cell "3004万" [ref=e1090]
+                - cell "2313万" [ref=e1091]
+                - cell "1317万" [ref=e1092]
+                - cell "1217万" [ref=e1093]
+                - cell "846.6万" [ref=e1094]
+              - row "存货 4.853亿 3.280亿 3.508亿 3.095亿 2.943亿" [ref=e1095]:
+                - cell "存货" [ref=e1096]
+                - cell "4.853亿" [ref=e1097]
+                - cell "3.280亿" [ref=e1098]
+                - cell "3.508亿" [ref=e1099]
+                - cell "3.095亿" [ref=e1100]
+                - cell "2.943亿" [ref=e1101]
+              - row "其他流动资产 5376万 4093万 6258万 5850万 5252万" [ref=e1102]:
+                - cell "其他流动资产" [ref=e1103]
+                - cell "5376万" [ref=e1104]
+                - cell "4093万" [ref=e1105]
+                - cell "6258万" [ref=e1106]
+                - cell "5850万" [ref=e1107]
+                - cell "5252万" [ref=e1108]
+              - row "流动资产合计 17.76亿 15.24亿 16.28亿 10.34亿 8.858亿" [ref=e1109]:
+                - cell "流动资产合计" [ref=e1110]
+                - cell "17.76亿" [ref=e1111]
+                - cell "15.24亿" [ref=e1112]
+                - cell "16.28亿" [ref=e1113]
+                - cell "10.34亿" [ref=e1114]
+                - cell "8.858亿" [ref=e1115]
+              - row "非流动资产" [ref=e1116]:
+                - cell "非流动资产" [ref=e1117]
+                - cell [ref=e1118]
+                - cell [ref=e1119]
+                - cell [ref=e1120]
+                - cell [ref=e1121]
+                - cell [ref=e1122]
+              - row "其他权益工具投资 1.352亿 1.332亿 8107万 8107万 7832万" [ref=e1123]:
+                - cell "其他权益工具投资" [ref=e1124]
+                - cell "1.352亿" [ref=e1125]
+                - cell "1.332亿" [ref=e1126]
+                - cell "8107万" [ref=e1127]
+                - cell "8107万" [ref=e1128]
+                - cell "7832万" [ref=e1129]
+              - row "投资性房地产 46.73万 47.17万 47.60万 48.04万 48.47万" [ref=e1130]:
+                - cell "投资性房地产" [ref=e1131]
+                - cell "46.73万" [ref=e1132]
+                - cell "47.17万" [ref=e1133]
+                - cell "47.60万" [ref=e1134]
+                - cell "48.04万" [ref=e1135]
+                - cell "48.47万" [ref=e1136]
+              - row "固定资产 10.65亿 10.56亿 8.058亿 7.723亿 6.882亿" [ref=e1137]:
+                - cell "固定资产" [ref=e1138]
+                - cell "10.65亿" [ref=e1139]
+                - cell "10.56亿" [ref=e1140]
+                - cell "8.058亿" [ref=e1141]
+                - cell "7.723亿" [ref=e1142]
+                - cell "6.882亿" [ref=e1143]
+              - row "在建工程 2.633亿 2.368亿 4.042亿 3.852亿 3.978亿" [ref=e1144]:
+                - cell "在建工程" [ref=e1145]
+                - cell "2.633亿" [ref=e1146]
+                - cell "2.368亿" [ref=e1147]
+                - cell "4.042亿" [ref=e1148]
+                - cell "3.852亿" [ref=e1149]
+                - cell "3.978亿" [ref=e1150]
+              - row "使用权资产 835.2万 724.2万 435.1万 500.1万 575.2万" [ref=e1151]:
+                - cell "使用权资产" [ref=e1152]
+                - cell "835.2万" [ref=e1153]
+                - cell "724.2万" [ref=e1154]
+                - cell "435.1万" [ref=e1155]
+                - cell "500.1万" [ref=e1156]
+                - cell "575.2万" [ref=e1157]
+              - row "无形资产 1.411亿 1.425亿 1.436亿 1.436亿 1.441亿" [ref=e1158]:
+                - cell "无形资产" [ref=e1159]
+                - cell "1.411亿" [ref=e1160]
+                - cell "1.425亿" [ref=e1161]
+                - cell "1.436亿" [ref=e1162]
+                - cell "1.436亿" [ref=e1163]
+                - cell "1.441亿" [ref=e1164]
+              - row "长期待摊费用 1528万 1489万 1359万 1246万 1145万" [ref=e1165]:
+                - cell "长期待摊费用" [ref=e1166]
+                - cell "1528万" [ref=e1167]
+                - cell "1489万" [ref=e1168]
+                - cell "1359万" [ref=e1169]
+                - cell "1246万" [ref=e1170]
+                - cell "1145万" [ref=e1171]
+              - row "递延所得税资产 863.4万 1582万 59.26万 92.45万 99.39万" [ref=e1172]:
+                - cell "递延所得税资产" [ref=e1173]
+                - cell "863.4万" [ref=e1174]
+                - cell "1582万" [ref=e1175]
+                - cell "59.26万" [ref=e1176]
+                - cell "92.45万" [ref=e1177]
+                - cell "99.39万" [ref=e1178]
+              - row "其他非流动资产 5446万 2762万 4816万 5824万 5771万" [ref=e1179]:
+                - cell "其他非流动资产" [ref=e1180]
+                - cell "5446万" [ref=e1181]
+                - cell "2762万" [ref=e1182]
+                - cell "4816万" [ref=e1183]
+                - cell "5824万" [ref=e1184]
+                - cell "5771万" [ref=e1185]
+              - row "非流动资产合计 16.92亿 16.34亿 15.02亿 14.59亿 13.85亿" [ref=e1186]:
+                - cell "非流动资产合计" [ref=e1187]
+                - cell "16.92亿" [ref=e1188]
+                - cell "16.34亿" [ref=e1189]
+                - cell "15.02亿" [ref=e1190]
+                - cell "14.59亿" [ref=e1191]
+                - cell "13.85亿" [ref=e1192]
+              - row "资产总计 34.68亿 31.58亿 31.30亿 24.93亿 22.71亿" [ref=e1193]:
+                - cell "资产总计" [ref=e1194]
+                - cell "34.68亿" [ref=e1195]
+                - cell "31.58亿" [ref=e1196]
+                - cell "31.30亿" [ref=e1197]
+                - cell "24.93亿" [ref=e1198]
+                - cell "22.71亿" [ref=e1199]
+              - row "流动负债" [ref=e1200]:
+                - cell "流动负债" [ref=e1201]
+                - cell [ref=e1202]
+                - cell [ref=e1203]
+                - cell [ref=e1204]
+                - cell [ref=e1205]
+                - cell [ref=e1206]
+              - row "短期借款 2.730亿 1.957亿 2.688亿 1.935亿 1.993亿" [ref=e1207]:
+                - cell "短期借款" [ref=e1208]
+                - cell "2.730亿" [ref=e1209]
+                - cell "1.957亿" [ref=e1210]
+                - cell "2.688亿" [ref=e1211]
+                - cell "1.935亿" [ref=e1212]
+                - cell "1.993亿" [ref=e1213]
+              - row "衍生金融负债 29.30万 106.3万 19.06万 84.04万 22.68万" [ref=e1214]:
+                - cell "衍生金融负债" [ref=e1215]
+                - cell "29.30万" [ref=e1216]
+                - cell "106.3万" [ref=e1217]
+                - cell "19.06万" [ref=e1218]
+                - cell "84.04万" [ref=e1219]
+                - cell "22.68万" [ref=e1220]
+              - row "应付票据及应付账款 2.632亿 2.383亿 1.644亿 1.529亿 1.247亿" [ref=e1221]:
+                - cell "应付票据及应付账款" [ref=e1222]
+                - cell "2.632亿" [ref=e1223]
+                - cell "2.383亿" [ref=e1224]
+                - cell "1.644亿" [ref=e1225]
+                - cell "1.529亿" [ref=e1226]
+                - cell "1.247亿" [ref=e1227]
+              - row "其中:应付票据 9035万 7243万 1201万 2780万 2044万" [ref=e1228]:
+                - cell "其中:应付票据" [ref=e1229]
+                - cell "9035万" [ref=e1230]
+                - cell "7243万" [ref=e1231]
+                - cell "1201万" [ref=e1232]
+                - cell "2780万" [ref=e1233]
+                - cell "2044万" [ref=e1234]
+              - row "应付账款 1.728亿 1.659亿 1.524亿 1.251亿 1.043亿" [ref=e1235]:
+                - cell "应付账款" [ref=e1236]
+                - cell "1.728亿" [ref=e1237]
+                - cell "1.659亿" [ref=e1238]
+                - cell "1.524亿" [ref=e1239]
+                - cell "1.251亿" [ref=e1240]
+                - cell "1.043亿" [ref=e1241]
+              - row "预收款项 -- 12.12万 -- -- --" [ref=e1242]:
+                - cell "预收款项" [ref=e1243]
+                - cell "--" [ref=e1244]
+                - cell "12.12万" [ref=e1245]
+                - cell "--" [ref=e1246]
+                - cell "--" [ref=e1247]
+                - cell "--" [ref=e1248]
+              - row "合同负债 1527万 1231万 493.7万 704.0万 407.7万" [ref=e1249]:
+                - cell "合同负债" [ref=e1250]
+                - cell "1527万" [ref=e1251]
+                - cell "1231万" [ref=e1252]
+                - cell "493.7万" [ref=e1253]
+                - cell "704.0万" [ref=e1254]
+                - cell "407.7万" [ref=e1255]
+              - row "应付职工薪酬 1529万 2680万 2519万 2408万 1157万" [ref=e1256]:
+                - cell "应付职工薪酬" [ref=e1257]
+                - cell "1529万" [ref=e1258]
+                - cell "2680万" [ref=e1259]
+                - cell "2519万" [ref=e1260]
+                - cell "2408万" [ref=e1261]
+                - cell "1157万" [ref=e1262]
+              - row "应交税费 4727万 2768万 582.8万 350.4万 718.0万" [ref=e1263]:
+                - cell "应交税费" [ref=e1264]
+                - cell "4727万" [ref=e1265]
+                - cell "2768万" [ref=e1266]
+                - cell "582.8万" [ref=e1267]
+                - cell "350.4万" [ref=e1268]
+                - cell "718.0万" [ref=e1269]
+              - row "其他应付款合计 279.9万 292.5万 191.1万 208.0万 267.9万" [ref=e1270]:
+                - cell "其他应付款合计" [ref=e1271]
+                - cell "279.9万" [ref=e1272]
+                - cell "292.5万" [ref=e1273]
+                - cell "191.1万" [ref=e1274]
+                - cell "208.0万" [ref=e1275]
+                - cell "267.9万" [ref=e1276]
+              - row "一年内到期的非流动负债 2.142亿 2.193亿 2.013亿 2.037亿 1.103亿" [ref=e1277]:
+                - cell "一年内到期的非流动负债" [ref=e1278]
+                - cell "2.142亿" [ref=e1279]
+                - cell "2.193亿" [ref=e1280]
+                - cell "2.013亿" [ref=e1281]
+                - cell "2.037亿" [ref=e1282]
+                - cell "1.103亿" [ref=e1283]
+              - row "其他流动负债 1.099亿 1.092亿 2561万 2371万 2283万" [ref=e1284]:
+                - cell "其他流动负债" [ref=e1285]
+                - cell "1.099亿" [ref=e1286]
+                - cell "1.092亿" [ref=e1287]
+                - cell "2561万" [ref=e1288]
+                - cell "2371万" [ref=e1289]
+                - cell "2283万" [ref=e1290]
+              - row "流动负债合计 9.412亿 8.333亿 6.982亿 6.113亿 4.828亿" [ref=e1291]:
+                - cell "流动负债合计" [ref=e1292]
+                - cell "9.412亿" [ref=e1293]
+                - cell "8.333亿" [ref=e1294]
+                - cell "6.982亿" [ref=e1295]
+                - cell "6.113亿" [ref=e1296]
+                - cell "4.828亿" [ref=e1297]
+              - row "非流动负债" [ref=e1298]:
+                - cell "非流动负债" [ref=e1299]
+                - cell [ref=e1300]
+                - cell [ref=e1301]
+                - cell [ref=e1302]
+                - cell [ref=e1303]
+                - cell [ref=e1304]
+              - row "长期借款 4.332亿 2.523亿 4.874亿 5.349亿 5.373亿" [ref=e1305]:
+                - cell "长期借款" [ref=e1306]
+                - cell "4.332亿" [ref=e1307]
+                - cell "2.523亿" [ref=e1308]
+                - cell "4.874亿" [ref=e1309]
+                - cell "5.349亿" [ref=e1310]
+                - cell "5.373亿" [ref=e1311]
+              - row "租赁负债 488.6万 429.8万 262.6万 286.6万 332.4万" [ref=e1312]:
+                - cell "租赁负债" [ref=e1313]
+                - cell "488.6万" [ref=e1314]
+                - cell "429.8万" [ref=e1315]
+                - cell "262.6万" [ref=e1316]
+                - cell "286.6万" [ref=e1317]
+                - cell "332.4万" [ref=e1318]
+              - row "长期应付款 103.1万 154.5万 96.27万 132.4万 --" [ref=e1319]:
+                - cell "长期应付款" [ref=e1320]
+                - cell "103.1万" [ref=e1321]
+                - cell "154.5万" [ref=e1322]
+                - cell "96.27万" [ref=e1323]
+                - cell "132.4万" [ref=e1324]
+                - cell "--" [ref=e1325]
+              - row "预计负债 42.18万 45.82万 -- -- --" [ref=e1326]:
+                - cell "预计负债" [ref=e1327]
+                - cell "42.18万" [ref=e1328]
+                - cell "45.82万" [ref=e1329]
+                - cell "--" [ref=e1330]
+                - cell "--" [ref=e1331]
+                - cell "--" [ref=e1332]
+              - row "递延收益 8483万 8607万 4944万 5056万 5148万" [ref=e1333]:
+                - cell "递延收益" [ref=e1334]
+                - cell "8483万" [ref=e1335]
+                - cell "8607万" [ref=e1336]
+                - cell "4944万" [ref=e1337]
+                - cell "5056万" [ref=e1338]
+                - cell "5148万" [ref=e1339]
+              - row "递延所得税负债 1605万 1349万 2385万 2832万 2709万" [ref=e1340]:
+                - cell "递延所得税负债" [ref=e1341]
+                - cell "1605万" [ref=e1342]
+                - cell "1349万" [ref=e1343]
+                - cell "2385万" [ref=e1344]
+                - cell "2832万" [ref=e1345]
+                - cell "2709万" [ref=e1346]
+              - row "非流动负债合计 5.404亿 3.582亿 5.642亿 6.180亿 6.192亿" [ref=e1347]:
+                - cell "非流动负债合计" [ref=e1348]
+                - cell "5.404亿" [ref=e1349]
+                - cell "3.582亿" [ref=e1350]
+                - cell "5.642亿" [ref=e1351]
+                - cell "6.180亿" [ref=e1352]
+                - cell "6.192亿" [ref=e1353]
+              - row "负债合计 14.82亿 11.92亿 12.62亿 12.29亿 11.02亿" [ref=e1354]:
+                - cell "负债合计" [ref=e1355]
+                - cell "14.82亿" [ref=e1356]
+                - cell "11.92亿" [ref=e1357]
+                - cell "12.62亿" [ref=e1358]
+                - cell "12.29亿" [ref=e1359]
+                - cell "11.02亿" [ref=e1360]
+              - row "所有者权益(或股东权益)" [ref=e1361]:
+                - cell "所有者权益(或股东权益)" [ref=e1362]
+                - cell [ref=e1363]
+                - cell [ref=e1364]
+                - cell [ref=e1365]
+                - cell [ref=e1366]
+                - cell [ref=e1367]
+              - row "实收资本（或股本） 7.776亿 7.749亿 7.732亿 7.314亿 7.273亿" [ref=e1368]:
+                - cell "实收资本（或股本）" [ref=e1369]
+                - cell "7.776亿" [ref=e1370]
+                - cell "7.749亿" [ref=e1371]
+                - cell "7.732亿" [ref=e1372]
+                - cell "7.314亿" [ref=e1373]
+                - cell "7.273亿" [ref=e1374]
+              - row "资本公积 6.881亿 6.809亿 6.432亿 8784万 4810万" [ref=e1375]:
+                - cell "资本公积" [ref=e1376]
+                - cell "6.881亿" [ref=e1377]
+                - cell "6.809亿" [ref=e1378]
+                - cell "6.432亿" [ref=e1379]
+                - cell "8784万" [ref=e1380]
+                - cell "4810万" [ref=e1381]
+              - row "减:库存股 2493万 2493万 2493万 2493万 2493万" [ref=e1382]:
+                - cell "减:库存股" [ref=e1383]
+                - cell "2493万" [ref=e1384]
+                - cell "2493万" [ref=e1385]
+                - cell "2493万" [ref=e1386]
+                - cell "2493万" [ref=e1387]
+                - cell "2493万" [ref=e1388]
+              - row "其他综合收益 5284万 5787万 1355万 1430万 744.5万" [ref=e1389]:
+                - cell "其他综合收益" [ref=e1390]
+                - cell "5284万" [ref=e1391]
+                - cell "5787万" [ref=e1392]
+                - cell "1355万" [ref=e1393]
+                - cell "1430万" [ref=e1394]
+                - cell "744.5万" [ref=e1395]
+              - row "专项储备 219.0万 121.7万 221.0万 131.9万 108.7万" [ref=e1396]:
+                - cell "专项储备" [ref=e1397]
+                - cell "219.0万" [ref=e1398]
+                - cell "121.7万" [ref=e1399]
+                - cell "221.0万" [ref=e1400]
+                - cell "131.9万" [ref=e1401]
+                - cell "108.7万" [ref=e1402]
+              - row "盈余公积 5853万 5853万 4504万 4504万 4504万" [ref=e1403]:
+                - cell "盈余公积" [ref=e1404]
+                - cell "5853万" [ref=e1405]
+                - cell "5853万" [ref=e1406]
+                - cell "4504万" [ref=e1407]
+                - cell "4504万" [ref=e1408]
+                - cell "4504万" [ref=e1409]
+              - row "未分配利润 3.983亿 3.862亿 3.599亿 3.560亿 3.136亿" [ref=e1410]:
+                - cell "未分配利润" [ref=e1411]
+                - cell "3.983亿" [ref=e1412]
+                - cell "3.862亿" [ref=e1413]
+                - cell "3.599亿" [ref=e1414]
+                - cell "3.560亿" [ref=e1415]
+                - cell "3.136亿" [ref=e1416]
+              - row "归属于母公司股东权益总计 19.53亿 19.35亿 18.12亿 12.11亿 11.18亿" [ref=e1417]:
+                - cell "归属于母公司股东权益总计" [ref=e1418]
+                - cell "19.53亿" [ref=e1419]
+                - cell "19.35亿" [ref=e1420]
+                - cell "18.12亿" [ref=e1421]
+                - cell "12.11亿" [ref=e1422]
+                - cell "11.18亿" [ref=e1423]
+              - row "少数股东权益 3368万 3193万 5507万 5253万 5090万" [ref=e1424]:
+                - cell "少数股东权益" [ref=e1425]
+                - cell "3368万" [ref=e1426]
+                - cell "3193万" [ref=e1427]
+                - cell "5507万" [ref=e1428]
+                - cell "5253万" [ref=e1429]
+                - cell "5090万" [ref=e1430]
+              - row "股东权益合计 19.86亿 19.67亿 18.67亿 12.63亿 11.69亿" [ref=e1431]:
+                - cell "股东权益合计" [ref=e1432]
+                - cell "19.86亿" [ref=e1433]
+                - cell "19.67亿" [ref=e1434]
+                - cell "18.67亿" [ref=e1435]
+                - cell "12.63亿" [ref=e1436]
+                - cell "11.69亿" [ref=e1437]
+              - row "负债和股东权益总计 34.68亿 31.58亿 31.30亿 24.93亿 22.71亿" [ref=e1438]:
+                - cell "负债和股东权益总计" [ref=e1439]
+                - cell "34.68亿" [ref=e1440]
+                - cell "31.58亿" [ref=e1441]
+                - cell "31.30亿" [ref=e1442]
+                - cell "24.93亿" [ref=e1443]
+                - cell "22.71亿" [ref=e1444]
+              - row "审计意见(境内) -- 标准无保留意见 -- -- --" [ref=e1445]:
+                - cell "审计意见(境内)" [ref=e1446]
+                - cell "--" [ref=e1447]
+                - cell "标准无保留意见" [ref=e1448]
+                - cell "--" [ref=e1449]
+                - cell "--" [ref=e1450]
+                - cell "--" [ref=e1451]
+      - generic [ref=e1452]:
+        - strong [ref=e1455]: 利润表
+        - generic [ref=e1456]:
+          - generic [ref=e1458]:
+            - list:
+              - listitem [ref=e1459] [cursor=pointer]: 按报告期
+              - listitem [ref=e1460] [cursor=pointer]: 按年度
+              - listitem [ref=e1461] [cursor=pointer]: 按单季度
+              - listitem [ref=e1462] [cursor=pointer]: 报告期同比
+              - listitem [ref=e1463] [cursor=pointer]: 年度同比
+              - listitem [ref=e1464] [cursor=pointer]: 单季度环比
+          - table [ref=e1466]:
+            - rowgroup [ref=e1467]:
+              - row "利润表 2026-03-31 2025-12-31 2025-09-30 2025-06-30 2025-03-31" [ref=e1468]:
+                - columnheader "利润表" [ref=e1469]
+                - columnheader "2026-03-31" [ref=e1470]
+                - columnheader "2025-12-31" [ref=e1471]
+                - columnheader "2025-09-30" [ref=e1472]
+                - columnheader "2025-06-30" [ref=e1473]
+                - columnheader "2025-03-31" [ref=e1474]
+              - row "营业总收入 4.430亿 15.72亿 11.74亿 7.722亿 3.441亿" [ref=e1475]:
+                - cell "营业总收入" [ref=e1476]
+                - cell "4.430亿" [ref=e1477]
+                - cell "15.72亿" [ref=e1478]
+                - cell "11.74亿" [ref=e1479]
+                - cell "7.722亿" [ref=e1480]
+                - cell "3.441亿" [ref=e1481]
+              - row "营业收入 4.430亿 15.72亿 11.74亿 7.722亿 3.441亿" [ref=e1482]:
+                - cell "营业收入" [ref=e1483]
+                - cell "4.430亿" [ref=e1484]
+                - cell "15.72亿" [ref=e1485]
+                - cell "11.74亿" [ref=e1486]
+                - cell "7.722亿" [ref=e1487]
+                - cell "3.441亿" [ref=e1488]
+              - row "营业总成本 4.008亿 14.11亿 10.50亿 6.888亿 3.111亿" [ref=e1489]:
+                - cell "营业总成本" [ref=e1490]
+                - cell "4.008亿" [ref=e1491]
+                - cell "14.11亿" [ref=e1492]
+                - cell "10.50亿" [ref=e1493]
+                - cell "6.888亿" [ref=e1494]
+                - cell "3.111亿" [ref=e1495]
+              - row "营业成本 3.397亿 11.89亿 8.918亿 5.894亿 2.663亿" [ref=e1496]:
+                - cell "营业成本" [ref=e1497]
+                - cell "3.397亿" [ref=e1498]
+                - cell "11.89亿" [ref=e1499]
+                - cell "8.918亿" [ref=e1500]
+                - cell "5.894亿" [ref=e1501]
+                - cell "2.663亿" [ref=e1502]
+              - row "税金及附加 315.4万 1007万 739.4万 475.7万 211.4万" [ref=e1503]:
+                - cell "税金及附加" [ref=e1504]
+                - cell "315.4万" [ref=e1505]
+                - cell "1007万" [ref=e1506]
+                - cell "739.4万" [ref=e1507]
+                - cell "475.7万" [ref=e1508]
+                - cell "211.4万" [ref=e1509]
+              - row "销售费用 618.0万 2628万 1867万 1294万 575.0万" [ref=e1510]:
+                - cell "销售费用" [ref=e1511]
+                - cell "618.0万" [ref=e1512]
+                - cell "2628万" [ref=e1513]
+                - cell "1867万" [ref=e1514]
+                - cell "1294万" [ref=e1515]
+                - cell "575.0万" [ref=e1516]
+              - row "管理费用 1897万 7919万 5763万 3635万 1593万" [ref=e1517]:
+                - cell "管理费用" [ref=e1518]
+                - cell "1897万" [ref=e1519]
+                - cell "7919万" [ref=e1520]
+                - cell "5763万" [ref=e1521]
+                - cell "3635万" [ref=e1522]
+                - cell "1593万" [ref=e1523]
+              - row "研发费用 2499万 9366万 6651万 4240万 1827万" [ref=e1524]:
+                - cell "研发费用" [ref=e1525]
+                - cell "2499万" [ref=e1526]
+                - cell "9366万" [ref=e1527]
+                - cell "6651万" [ref=e1528]
+                - cell "4240万" [ref=e1529]
+                - cell "1827万" [ref=e1530]
+              - row "财务费用 785.9万 1270万 842.4万 288.7万 276.8万" [ref=e1531]:
+                - cell "财务费用" [ref=e1532]
+                - cell "785.9万" [ref=e1533]
+                - cell "1270万" [ref=e1534]
+                - cell "842.4万" [ref=e1535]
+                - cell "288.7万" [ref=e1536]
+                - cell "276.8万" [ref=e1537]
+              - row "其中:利息费用 461.0万 1676万 1208万 806.8万 415.6万" [ref=e1538]:
+                - cell "其中:利息费用" [ref=e1539]
+                - cell "461.0万" [ref=e1540]
+                - cell "1676万" [ref=e1541]
+                - cell "1208万" [ref=e1542]
+                - cell "806.8万" [ref=e1543]
+                - cell "415.6万" [ref=e1544]
+              - row "利息收入 67.98万 125.9万 79.13万 51.59万 23.48万" [ref=e1545]:
+                - cell "利息收入" [ref=e1546]
+                - cell "67.98万" [ref=e1547]
+                - cell "125.9万" [ref=e1548]
+                - cell "79.13万" [ref=e1549]
+                - cell "51.59万" [ref=e1550]
+                - cell "23.48万" [ref=e1551]
+              - row "其他经营收益" [ref=e1552]:
+                - cell "其他经营收益" [ref=e1553]
+                - cell [ref=e1554]
+                - cell [ref=e1555]
+                - cell [ref=e1556]
+                - cell [ref=e1557]
+                - cell [ref=e1558]
+              - row "加:公允价值变动收益 43.50万 45.64万 1.745万 -77.10万 --" [ref=e1559]:
+                - cell "加:公允价值变动收益" [ref=e1560]
+                - cell "43.50万" [ref=e1561]
+                - cell "45.64万" [ref=e1562]
+                - cell "1.745万" [ref=e1563]
+                - cell "-77.10万" [ref=e1564]
+                - cell "--" [ref=e1565]
+              - row "投资收益 49.30万 -200.5万 -252.6万 -206.5万 -21.28万" [ref=e1566]:
+                - cell "投资收益" [ref=e1567]
+                - cell "49.30万" [ref=e1568]
+                - cell "-200.5万" [ref=e1569]
+                - cell "-252.6万" [ref=e1570]
+                - cell "-206.5万" [ref=e1571]
+                - cell "-21.28万" [ref=e1572]
+              - row "资产处置收益 -1.914万 -23.05万 -55.92万 -34.73万 -35.06万" [ref=e1573]:
+                - cell "资产处置收益" [ref=e1574]
+                - cell "-1.914万" [ref=e1575]
+                - cell "-23.05万" [ref=e1576]
+                - cell "-55.92万" [ref=e1577]
+                - cell "-34.73万" [ref=e1578]
+                - cell "-35.06万" [ref=e1579]
+              - row "资产减值损失(新) -302.9万 -474.0万 -236.5万 -184.1万 -132.6万" [ref=e1580]:
+                - cell "资产减值损失(新)" [ref=e1581]
+                - cell "-302.9万" [ref=e1582]
+                - cell "-474.0万" [ref=e1583]
+                - cell "-236.5万" [ref=e1584]
+                - cell "-184.1万" [ref=e1585]
+                - cell "-132.6万" [ref=e1586]
+              - row "信用减值损失(新) -627.0万 -863.6万 -764.9万 -500.5万 -270.9万" [ref=e1587]:
+                - cell "信用减值损失(新)" [ref=e1588]
+                - cell "-627.0万" [ref=e1589]
+                - cell "-863.6万" [ref=e1590]
+                - cell "-764.9万" [ref=e1591]
+                - cell "-500.5万" [ref=e1592]
+                - cell "-270.9万" [ref=e1593]
+              - row "其他收益 547.5万 2013万 1429万 1075万 791.1万" [ref=e1594]:
+                - cell "其他收益" [ref=e1595]
+                - cell "547.5万" [ref=e1596]
+                - cell "2013万" [ref=e1597]
+                - cell "1429万" [ref=e1598]
+                - cell "1075万" [ref=e1599]
+                - cell "791.1万" [ref=e1600]
+              - row "营业利润 3927万 1.653亿 1.247亿 8411万 3629万" [ref=e1601]:
+                - cell "营业利润" [ref=e1602]
+                - cell "3927万" [ref=e1603]
+                - cell "1.653亿" [ref=e1604]
+                - cell "1.247亿" [ref=e1605]
+                - cell "8411万" [ref=e1606]
+                - cell "3629万" [ref=e1607]
+              - row "加:营业外收入 3846 78.36万 64.63万 27.82万 10.30万" [ref=e1608]:
+                - cell "加:营业外收入" [ref=e1609]
+                - cell "3846" [ref=e1610]
+                - cell "78.36万" [ref=e1611]
+                - cell "64.63万" [ref=e1612]
+                - cell "27.82万" [ref=e1613]
+                - cell "10.30万" [ref=e1614]
+              - row "减:营业外支出 13.83万 391.8万 254.6万 38.92万 7.962万" [ref=e1615]:
+                - cell "减:营业外支出" [ref=e1616]
+                - cell "13.83万" [ref=e1617]
+                - cell "391.8万" [ref=e1618]
+                - cell "254.6万" [ref=e1619]
+                - cell "38.92万" [ref=e1620]
+                - cell "7.962万" [ref=e1621]
+              - row "利润总额 3914万 1.621亿 1.228亿 8400万 3631万" [ref=e1622]:
+                - cell "利润总额" [ref=e1623]
+                - cell "3914万" [ref=e1624]
+                - cell "1.621亿" [ref=e1625]
+                - cell "1.228亿" [ref=e1626]
+                - cell "8400万" [ref=e1627]
+                - cell "3631万" [ref=e1628]
+              - row "减:所得税 -568.2万 901.9万 1041万 714.2万 347.1万" [ref=e1629]:
+                - cell "减:所得税" [ref=e1630]
+                - cell "-568.2万" [ref=e1631]
+                - cell "901.9万" [ref=e1632]
+                - cell "1041万" [ref=e1633]
+                - cell "714.2万" [ref=e1634]
+                - cell "347.1万" [ref=e1635]
+              - row "净利润 4482万 1.531亿 1.124亿 7685万 3284万" [ref=e1636]:
+                - cell "净利润" [ref=e1637]
+                - cell "4482万" [ref=e1638]
+                - cell "1.531亿" [ref=e1639]
+                - cell "1.124亿" [ref=e1640]
+                - cell "7685万" [ref=e1641]
+                - cell "3284万" [ref=e1642]
+              - row "(一)按经营持续性分类" [ref=e1643]:
+                - cell "(一)按经营持续性分类" [ref=e1644]
+                - cell [ref=e1645]
+                - cell [ref=e1646]
+                - cell [ref=e1647]
+                - cell [ref=e1648]
+                - cell [ref=e1649]
+              - row "持续经营净利润 4482万 1.531亿 1.124亿 7685万 3284万" [ref=e1650]:
+                - cell "持续经营净利润" [ref=e1651]
+                - cell "4482万" [ref=e1652]
+                - cell "1.531亿" [ref=e1653]
+                - cell "1.124亿" [ref=e1654]
+                - cell "7685万" [ref=e1655]
+                - cell "3284万" [ref=e1656]
+              - row "(二)按所有权归属分类" [ref=e1657]:
+                - cell "(二)按所有权归属分类" [ref=e1658]
+                - cell [ref=e1659]
+                - cell [ref=e1660]
+                - cell [ref=e1661]
+                - cell [ref=e1662]
+                - cell [ref=e1663]
+              - row "归属于母公司股东的净利润 4308万 1.476亿 1.078亿 7474万 3233万" [ref=e1664]:
+                - cell "归属于母公司股东的净利润" [ref=e1665]
+                - cell "4308万" [ref=e1666]
+                - cell "1.476亿" [ref=e1667]
+                - cell "1.078亿" [ref=e1668]
+                - cell "7474万" [ref=e1669]
+                - cell "3233万" [ref=e1670]
+              - row "少数股东损益 174.4万 552.3万 463.3万 211.6万 51.10万" [ref=e1671]:
+                - cell "少数股东损益" [ref=e1672]
+                - cell "174.4万" [ref=e1673]
+                - cell "552.3万" [ref=e1674]
+                - cell "463.3万" [ref=e1675]
+                - cell "211.6万" [ref=e1676]
+                - cell "51.10万" [ref=e1677]
+              - row "扣除非经常性损益后的净利润 3961万 1.388亿 1.018亿 6968万 2715万" [ref=e1678]:
+                - cell "扣除非经常性损益后的净利润" [ref=e1679]
+                - cell "3961万" [ref=e1680]
+                - cell "1.388亿" [ref=e1681]
+                - cell "1.018亿" [ref=e1682]
+                - cell "6968万" [ref=e1683]
+                - cell "2715万" [ref=e1684]
+              - row "每股收益" [ref=e1685]:
+                - cell "每股收益" [ref=e1686]
+                - cell [ref=e1687]
+                - cell [ref=e1688]
+                - cell [ref=e1689]
+                - cell [ref=e1690]
+                - cell [ref=e1691]
+              - row "基本每股收益 0.0557 0.2000 0.1483 0.1030 0.0446" [ref=e1692]:
+                - cell "基本每股收益" [ref=e1693]
+                - cell "0.0557" [ref=e1694]
+                - cell "0.2000" [ref=e1695]
+                - cell "0.1483" [ref=e1696]
+                - cell "0.1030" [ref=e1697]
+                - cell "0.0446" [ref=e1698]
+              - row "稀释每股收益 0.0552 0.1988 0.1476 0.1027 0.0446" [ref=e1699]:
+                - cell "稀释每股收益" [ref=e1700]
+                - cell "0.0552" [ref=e1701]
+                - cell "0.1988" [ref=e1702]
+                - cell "0.1476" [ref=e1703]
+                - cell "0.1027" [ref=e1704]
+                - cell "0.0446" [ref=e1705]
+              - row "其他综合收益 -503.5万 5034万 601.1万 676.5万 -8.919万" [ref=e1706]:
+                - cell "其他综合收益" [ref=e1707]
+                - cell "-503.5万" [ref=e1708]
+                - cell "5034万" [ref=e1709]
+                - cell "601.1万" [ref=e1710]
+                - cell "676.5万" [ref=e1711]
+                - cell "-8.919万" [ref=e1712]
+              - row "归属于母公司股东的其他综合收益 -503.5万 5034万 601.1万 676.5万 -8.919万" [ref=e1713]:
+                - cell "归属于母公司股东的其他综合收益" [ref=e1714]
+                - cell "-503.5万" [ref=e1715]
+                - cell "5034万" [ref=e1716]
+                - cell "601.1万" [ref=e1717]
+                - cell "676.5万" [ref=e1718]
+                - cell "-8.919万" [ref=e1719]
+              - row "综合收益总额 3979万 2.035亿 1.185亿 8362万 3275万" [ref=e1720]:
+                - cell "综合收益总额" [ref=e1721]
+                - cell "3979万" [ref=e1722]
+                - cell "2.035亿" [ref=e1723]
+                - cell "1.185亿" [ref=e1724]
+                - cell "8362万" [ref=e1725]
+                - cell "3275万" [ref=e1726]
+              - row "归属于母公司股东的综合收益总额 3804万 1.979亿 1.138亿 8150万 3224万" [ref=e1727]:
+                - cell "归属于母公司股东的综合收益总额" [ref=e1728]
+                - cell "3804万" [ref=e1729]
+                - cell "1.979亿" [ref=e1730]
+                - cell "1.138亿" [ref=e1731]
+                - cell "8150万" [ref=e1732]
+                - cell "3224万" [ref=e1733]
+              - row "归属于少数股东的综合收益总额 174.4万 552.3万 463.3万 211.6万 51.10万" [ref=e1734]:
+                - cell "归属于少数股东的综合收益总额" [ref=e1735]
+                - cell "174.4万" [ref=e1736]
+                - cell "552.3万" [ref=e1737]
+                - cell "463.3万" [ref=e1738]
+                - cell "211.6万" [ref=e1739]
+                - cell "51.10万" [ref=e1740]
+              - row "审计意见(境内) -- 标准无保留意见 -- -- --" [ref=e1741]:
+                - cell "审计意见(境内)" [ref=e1742]
+                - cell "--" [ref=e1743]
+                - cell "标准无保留意见" [ref=e1744]
+                - cell "--" [ref=e1745]
+                - cell "--" [ref=e1746]
+                - cell "--" [ref=e1747]
+      - generic [ref=e1748]:
+        - strong [ref=e1751]: 现金流量表
+        - generic [ref=e1752]:
+          - generic [ref=e1754]:
+            - list:
+              - listitem [ref=e1755] [cursor=pointer]: 按报告期
+              - listitem [ref=e1756] [cursor=pointer]: 按年度
+              - listitem [ref=e1757] [cursor=pointer]: 按单季度
+              - listitem [ref=e1758] [cursor=pointer]: 报告期同比
+              - listitem [ref=e1759] [cursor=pointer]: 年度同比
+              - listitem [ref=e1760] [cursor=pointer]: 单季度环比
+          - table [ref=e1762]:
+            - rowgroup [ref=e1763]:
+              - row "现金流量表 2026-03-31 2025-12-31 2025-09-30 2025-06-30 2025-03-31" [ref=e1764]:
+                - columnheader "现金流量表" [ref=e1765]
+                - columnheader "2026-03-31" [ref=e1766]
+                - columnheader "2025-12-31" [ref=e1767]
+                - columnheader "2025-09-30" [ref=e1768]
+                - columnheader "2025-06-30" [ref=e1769]
+                - columnheader "2025-03-31" [ref=e1770]
+              - row "经营活动产生的现金流量" [ref=e1771]:
+                - cell "经营活动产生的现金流量" [ref=e1772]
+                - cell [ref=e1773]
+                - cell [ref=e1774]
+                - cell [ref=e1775]
+                - cell [ref=e1776]
+                - cell [ref=e1777]
+              - row "销售商品、提供劳务收到的现金 3.458亿 12.90亿 9.969亿 6.529亿 2.839亿" [ref=e1778]:
+                - cell "销售商品、提供劳务收到的现金" [ref=e1779]
+                - cell "3.458亿" [ref=e1780]
+                - cell "12.90亿" [ref=e1781]
+                - cell "9.969亿" [ref=e1782]
+                - cell "6.529亿" [ref=e1783]
+                - cell "2.839亿" [ref=e1784]
+              - row "收到的税收返还 662.2万 1793万 1374万 890.1万 594.2万" [ref=e1785]:
+                - cell "收到的税收返还" [ref=e1786]
+                - cell "662.2万" [ref=e1787]
+                - cell "1793万" [ref=e1788]
+                - cell "1374万" [ref=e1789]
+                - cell "890.1万" [ref=e1790]
+                - cell "594.2万" [ref=e1791]
+              - row "收到其他与经营活动有关的现金 307.2万 5470万 2435万 1607万 807.2万" [ref=e1792]:
+                - cell "收到其他与经营活动有关的现金" [ref=e1793]
+                - cell "307.2万" [ref=e1794]
+                - cell "5470万" [ref=e1795]
+                - cell "2435万" [ref=e1796]
+                - cell "1607万" [ref=e1797]
+                - cell "807.2万" [ref=e1798]
+              - row "经营活动现金流入小计 3.555亿 13.63亿 10.35亿 6.779亿 2.979亿" [ref=e1799]:
+                - cell "经营活动现金流入小计" [ref=e1800]
+                - cell "3.555亿" [ref=e1801]
+                - cell "13.63亿" [ref=e1802]
+                - cell "10.35亿" [ref=e1803]
+                - cell "6.779亿" [ref=e1804]
+                - cell "2.979亿" [ref=e1805]
+              - row "购买商品、接受劳务支付的现金 4.828亿 9.415亿 7.837亿 5.254亿 2.460亿" [ref=e1806]:
+                - cell "购买商品、接受劳务支付的现金" [ref=e1807]
+                - cell "4.828亿" [ref=e1808]
+                - cell "9.415亿" [ref=e1809]
+                - cell "7.837亿" [ref=e1810]
+                - cell "5.254亿" [ref=e1811]
+                - cell "2.460亿" [ref=e1812]
+              - row "支付给职工以及为职工支付的现金 5727万 1.839亿 1.427亿 9000万 5345万" [ref=e1813]:
+                - cell "支付给职工以及为职工支付的现金" [ref=e1814]
+                - cell "5727万" [ref=e1815]
+                - cell "1.839亿" [ref=e1816]
+                - cell "1.427亿" [ref=e1817]
+                - cell "9000万" [ref=e1818]
+                - cell "5345万" [ref=e1819]
+              - row "支付的各项税费 1225万 2087万 1540万 1194万 293.5万" [ref=e1820]:
+                - cell "支付的各项税费" [ref=e1821]
+                - cell "1225万" [ref=e1822]
+                - cell "2087万" [ref=e1823]
+                - cell "1540万" [ref=e1824]
+                - cell "1194万" [ref=e1825]
+                - cell "293.5万" [ref=e1826]
+              - row "支付其他与经营活动有关的现金 3525万 6952万 8968万 5838万 2815万" [ref=e1827]:
+                - cell "支付其他与经营活动有关的现金" [ref=e1828]
+                - cell "3525万" [ref=e1829]
+                - cell "6952万" [ref=e1830]
+                - cell "8968万" [ref=e1831]
+                - cell "5838万" [ref=e1832]
+                - cell "2815万" [ref=e1833]
+              - row "经营活动现金流出小计 5.876亿 12.16亿 10.32亿 6.857亿 3.306亿" [ref=e1834]:
+                - cell "经营活动现金流出小计" [ref=e1835]
+                - cell "5.876亿" [ref=e1836]
+                - cell "12.16亿" [ref=e1837]
+                - cell "10.32亿" [ref=e1838]
+                - cell "6.857亿" [ref=e1839]
+                - cell "3.306亿" [ref=e1840]
+              - row "经营活动产生的现金流量净额 -2.321亿 1.469亿 340.0万 -782.9万 -3267万" [ref=e1841]:
+                - cell "经营活动产生的现金流量净额" [ref=e1842]
+                - cell "-2.321亿" [ref=e1843]
+                - cell "1.469亿" [ref=e1844]
+                - cell "340.0万" [ref=e1845]
+                - cell "-782.9万" [ref=e1846]
+                - cell "-3267万" [ref=e1847]
+              - row "投资活动产生的现金流量" [ref=e1848]:
+                - cell "投资活动产生的现金流量" [ref=e1849]
+                - cell [ref=e1850]
+                - cell [ref=e1851]
+                - cell [ref=e1852]
+                - cell [ref=e1853]
+                - cell [ref=e1854]
+              - row "收回投资收到的现金 -- 570.0万 -- -- --" [ref=e1855]:
+                - cell "收回投资收到的现金" [ref=e1856]
+                - cell "--" [ref=e1857]
+                - cell "570.0万" [ref=e1858]
+                - cell "--" [ref=e1859]
+                - cell "--" [ref=e1860]
+                - cell "--" [ref=e1861]
+              - row "取得投资收益收到的现金 53.20万 9.682万 -- -- --" [ref=e1862]:
+                - cell "取得投资收益收到的现金" [ref=e1863]
+                - cell "53.20万" [ref=e1864]
+                - cell "9.682万" [ref=e1865]
+                - cell "--" [ref=e1866]
+                - cell "--" [ref=e1867]
+                - cell "--" [ref=e1868]
+              - row "处置固定资产、无形资产和其他长期资产收回的现金净额 16.30万 43.52万 294.8万 268.0万 240.4万" [ref=e1869]:
+                - cell "处置固定资产、无形资产和其他长期资产收回的现金净额" [ref=e1870]
+                - cell "16.30万" [ref=e1871]
+                - cell "43.52万" [ref=e1872]
+                - cell "294.8万" [ref=e1873]
+                - cell "268.0万" [ref=e1874]
+                - cell "240.4万" [ref=e1875]
+              - row "收到的其他与投资活动有关的现金 1.100亿 -- 0.030 0.030 --" [ref=e1876]:
+                - cell "收到的其他与投资活动有关的现金" [ref=e1877]
+                - cell "1.100亿" [ref=e1878]
+                - cell "--" [ref=e1879]
+                - cell "0.030" [ref=e1880]
+                - cell "0.030" [ref=e1881]
+                - cell "--" [ref=e1882]
+              - row "投资活动现金流入小计 1.107亿 623.2万 294.8万 268.0万 240.4万" [ref=e1883]:
+                - cell "投资活动现金流入小计" [ref=e1884]
+                - cell "1.107亿" [ref=e1885]
+                - cell "623.2万" [ref=e1886]
+                - cell "294.8万" [ref=e1887]
+                - cell "268.0万" [ref=e1888]
+                - cell "240.4万" [ref=e1889]
+              - row "购建固定资产、无形资产和其他长期资产支付的现金 9671万 3.054亿 2.438亿 1.761亿 8342万" [ref=e1890]:
+                - cell "购建固定资产、无形资产和其他长期资产支付的现金" [ref=e1891]
+                - cell "9671万" [ref=e1892]
+                - cell "3.054亿" [ref=e1893]
+                - cell "2.438亿" [ref=e1894]
+                - cell "1.761亿" [ref=e1895]
+                - cell "8342万" [ref=e1896]
+              - row "投资支付的现金 -- 34.07万 -- -- --" [ref=e1897]:
+                - cell "投资支付的现金" [ref=e1898]
+                - cell "--" [ref=e1899]
+                - cell "34.07万" [ref=e1900]
+                - cell "--" [ref=e1901]
+                - cell "--" [ref=e1902]
+                - cell "--" [ref=e1903]
+              - row "支付其他与投资活动有关的现金 8500万 2.769亿 275.3万 237.8万 31.86万" [ref=e1904]:
+                - cell "支付其他与投资活动有关的现金" [ref=e1905]
+                - cell "8500万" [ref=e1906]
+                - cell "2.769亿" [ref=e1907]
+                - cell "275.3万" [ref=e1908]
+                - cell "237.8万" [ref=e1909]
+                - cell "31.86万" [ref=e1910]
+              - row "投资活动现金流出小计 1.817亿 5.827亿 2.465亿 1.784亿 8373万" [ref=e1911]:
+                - cell "投资活动现金流出小计" [ref=e1912]
+                - cell "1.817亿" [ref=e1913]
+                - cell "5.827亿" [ref=e1914]
+                - cell "2.465亿" [ref=e1915]
+                - cell "1.784亿" [ref=e1916]
+                - cell "8373万" [ref=e1917]
+              - row "投资活动产生的现金流量净额 -7101万 -5.764亿 -2.436亿 -1.758亿 -8133万" [ref=e1918]:
+                - cell "投资活动产生的现金流量净额" [ref=e1919]
+                - cell "-7101万" [ref=e1920]
+                - cell "-5.764亿" [ref=e1921]
+                - cell "-2.436亿" [ref=e1922]
+                - cell "-1.758亿" [ref=e1923]
+                - cell "-8133万" [ref=e1924]
+              - row "筹资活动产生的现金流量" [ref=e1925]:
+                - cell "筹资活动产生的现金流量" [ref=e1926]
+                - cell [ref=e1927]
+                - cell [ref=e1928]
+                - cell [ref=e1929]
+                - cell [ref=e1930]
+                - cell [ref=e1931]
+              - row "吸收投资收到的现金 3496万 6.448亿 6.372亿 4225万 245.0万" [ref=e1932]:
+                - cell "吸收投资收到的现金" [ref=e1933]
+                - cell "3496万" [ref=e1934]
+                - cell "6.448亿" [ref=e1935]
+                - cell "6.372亿" [ref=e1936]
+                - cell "4225万" [ref=e1937]
+                - cell "245.0万" [ref=e1938]
+              - row "其中:子公司吸收少数股东投资收到的现金 -- 245.0万 245.0万 245.0万 245.0万" [ref=e1939]:
+                - cell "其中:子公司吸收少数股东投资收到的现金" [ref=e1940]
+                - cell "--" [ref=e1941]
+                - cell "245.0万" [ref=e1942]
+                - cell "245.0万" [ref=e1943]
+                - cell "245.0万" [ref=e1944]
+                - cell "245.0万" [ref=e1945]
+              - row "取得借款收到的现金 3.512亿 5.911亿 5.617亿 4.487亿 1.934亿" [ref=e1946]:
+                - cell "取得借款收到的现金" [ref=e1947]
+                - cell "3.512亿" [ref=e1948]
+                - cell "5.911亿" [ref=e1949]
+                - cell "5.617亿" [ref=e1950]
+                - cell "4.487亿" [ref=e1951]
+                - cell "1.934亿" [ref=e1952]
+              - row "收到的其他与筹资活动有关的现金 6691万 7965万 288.8万 288.8万 --" [ref=e1953]:
+                - cell "收到的其他与筹资活动有关的现金" [ref=e1954]
+                - cell "6691万" [ref=e1955]
+                - cell "7965万" [ref=e1956]
+                - cell "288.8万" [ref=e1957]
+                - cell "288.8万" [ref=e1958]
+                - cell "--" [ref=e1959]
+              - row "筹资活动现金流入小计 4.530亿 13.15亿 12.02亿 4.939亿 1.958亿" [ref=e1960]:
+                - cell "筹资活动现金流入小计" [ref=e1961]
+                - cell "4.530亿" [ref=e1962]
+                - cell "13.15亿" [ref=e1963]
+                - cell "12.02亿" [ref=e1964]
+                - cell "4.939亿" [ref=e1965]
+                - cell "1.958亿" [ref=e1966]
+              - row "偿还债务所支付的现金 7753万 6.014亿 3.103亿 2.230亿 7922万" [ref=e1967]:
+                - cell "偿还债务所支付的现金" [ref=e1968]
+                - cell "7753万" [ref=e1969]
+                - cell "6.014亿" [ref=e1970]
+                - cell "3.103亿" [ref=e1971]
+                - cell "2.230亿" [ref=e1972]
+                - cell "7922万" [ref=e1973]
+              - row "分配股利、利润或偿付利息支付的现金 3567万 8097万 7479万 3990万 3296万" [ref=e1974]:
+                - cell "分配股利、利润或偿付利息支付的现金" [ref=e1975]
+                - cell "3567万" [ref=e1976]
+                - cell "8097万" [ref=e1977]
+                - cell "7479万" [ref=e1978]
+                - cell "3990万" [ref=e1979]
+                - cell "3296万" [ref=e1980]
+              - row "支付的其他与筹资活动有关的现金 6116万 3220万 827.7万 587.7万 77.87万" [ref=e1981]:
+                - cell "支付的其他与筹资活动有关的现金" [ref=e1982]
+                - cell "6116万" [ref=e1983]
+                - cell "3220万" [ref=e1984]
+                - cell "827.7万" [ref=e1985]
+                - cell "587.7万" [ref=e1986]
+                - cell "77.87万" [ref=e1987]
+              - row "筹资活动现金流出小计 1.744亿 7.145亿 3.934亿 2.688亿 1.130亿" [ref=e1988]:
+                - cell "筹资活动现金流出小计" [ref=e1989]
+                - cell "1.744亿" [ref=e1990]
+                - cell "7.145亿" [ref=e1991]
+                - cell "3.934亿" [ref=e1992]
+                - cell "2.688亿" [ref=e1993]
+                - cell "1.130亿" [ref=e1994]
+              - row "筹资活动产生的现金流量净额 2.787亿 6.009亿 8.083亿 2.251亿 8285万" [ref=e1995]:
+                - cell "筹资活动产生的现金流量净额" [ref=e1996]
+                - cell "2.787亿" [ref=e1997]
+                - cell "6.009亿" [ref=e1998]
+                - cell "8.083亿" [ref=e1999]
+                - cell "2.251亿" [ref=e2000]
+                - cell "8285万" [ref=e2001]
+              - row "汇率变动对现金及现金等价物的影响 -117.9万 45.46万 150.9万 164.2万 35.60万" [ref=e2002]:
+                - cell "汇率变动对现金及现金等价物的影响" [ref=e2003]
+                - cell "-117.9万" [ref=e2004]
+                - cell "45.46万" [ref=e2005]
+                - cell "150.9万" [ref=e2006]
+                - cell "164.2万" [ref=e2007]
+                - cell "35.60万" [ref=e2008]
+              - row "现金及现金等价物净增加额 -2559万 1.718亿 5.696亿 4317万 -3080万" [ref=e2009]:
+                - cell "现金及现金等价物净增加额" [ref=e2010]
+                - cell "-2559万" [ref=e2011]
+                - cell "1.718亿" [ref=e2012]
+                - cell "5.696亿" [ref=e2013]
+                - cell "4317万" [ref=e2014]
+                - cell "-3080万" [ref=e2015]
+              - row "加:期初现金及现金等价物余额 3.346亿 1.628亿 1.628亿 1.628亿 1.628亿" [ref=e2016]:
+                - cell "加:期初现金及现金等价物余额" [ref=e2017]
+                - cell "3.346亿" [ref=e2018]
+                - cell "1.628亿" [ref=e2019]
+                - cell "1.628亿" [ref=e2020]
+                - cell "1.628亿" [ref=e2021]
+                - cell "1.628亿" [ref=e2022]
+              - row "期末现金及现金等价物余额 3.090亿 3.346亿 7.325亿 2.060亿 1.320亿" [ref=e2023]:
+                - cell "期末现金及现金等价物余额" [ref=e2024]
+                - cell "3.090亿" [ref=e2025]
+                - cell "3.346亿" [ref=e2026]
+                - cell "7.325亿" [ref=e2027]
+                - cell "2.060亿" [ref=e2028]
+                - cell "1.320亿" [ref=e2029]
+              - row "补充资料" [ref=e2030]:
+                - cell "补充资料" [ref=e2031]
+                - cell [ref=e2032]
+                - cell [ref=e2033]
+                - cell [ref=e2034]
+                - cell [ref=e2035]
+                - cell [ref=e2036]
+              - row "净利润 -- 1.531亿 -- 7685万 --" [ref=e2037]:
+                - cell "净利润" [ref=e2038]
+                - cell "--" [ref=e2039]
+                - cell "1.531亿" [ref=e2040]
+                - cell "--" [ref=e2041]
+                - cell "7685万" [ref=e2042]
+                - cell "--" [ref=e2043]
+              - row "资产减值准备 -- 474.0万 -- 184.1万 --" [ref=e2044]:
+                - cell "资产减值准备" [ref=e2045]
+                - cell "--" [ref=e2046]
+                - cell "474.0万" [ref=e2047]
+                - cell "--" [ref=e2048]
+                - cell "184.1万" [ref=e2049]
+                - cell "--" [ref=e2050]
+              - row "固定资产和投资性房地产折旧 -- 7729万 -- 3540万 --" [ref=e2051]:
+                - cell "固定资产和投资性房地产折旧" [ref=e2052]
+                - cell "--" [ref=e2053]
+                - cell "7729万" [ref=e2054]
+                - cell "--" [ref=e2055]
+                - cell "3540万" [ref=e2056]
+                - cell "--" [ref=e2057]
+              - row "其中:固定资产折旧、油气资产折耗、生产性生物资产折旧 -- 7729万 -- 3540万 --" [ref=e2058]:
+                - cell "其中:固定资产折旧、油气资产折耗、生产性生物资产折旧" [ref=e2059]
+                - cell "--" [ref=e2060]
+                - cell "7729万" [ref=e2061]
+                - cell "--" [ref=e2062]
+                - cell "3540万" [ref=e2063]
+                - cell "--" [ref=e2064]
+              - row "无形资产摊销 -- 486.4万 -- 242.2万 --" [ref=e2065]:
+                - cell "无形资产摊销" [ref=e2066]
+                - cell "--" [ref=e2067]
+                - cell "486.4万" [ref=e2068]
+                - cell "--" [ref=e2069]
+                - cell "242.2万" [ref=e2070]
+                - cell "--" [ref=e2071]
+              - row "长期待摊费用摊销 -- 739.4万 -- 359.8万 --" [ref=e2072]:
+                - cell "长期待摊费用摊销" [ref=e2073]
+                - cell "--" [ref=e2074]
+                - cell "739.4万" [ref=e2075]
+                - cell "--" [ref=e2076]
+                - cell "359.8万" [ref=e2077]
+                - cell "--" [ref=e2078]
+              - row "处置固定资产、无形资产和其他长期资产的损失 -- 23.05万 -- 34.73万 --" [ref=e2079]:
+                - cell "处置固定资产、无形资产和其他长期资产的损失" [ref=e2080]
+                - cell "--" [ref=e2081]
+                - cell "23.05万" [ref=e2082]
+                - cell "--" [ref=e2083]
+                - cell "34.73万" [ref=e2084]
+                - cell "--" [ref=e2085]
+              - row "固定资产报废损失 -- 59.55万 -- 17.49万 --" [ref=e2086]:
+                - cell "固定资产报废损失" [ref=e2087]
+                - cell "--" [ref=e2088]
+                - cell "59.55万" [ref=e2089]
+                - cell "--" [ref=e2090]
+                - cell "17.49万" [ref=e2091]
+                - cell "--" [ref=e2092]
+              - row "公允价值变动损失 -- -45.64万 -- 77.10万 --" [ref=e2093]:
+                - cell "公允价值变动损失" [ref=e2094]
+                - cell "--" [ref=e2095]
+                - cell "-45.64万" [ref=e2096]
+                - cell "--" [ref=e2097]
+                - cell "77.10万" [ref=e2098]
+                - cell "--" [ref=e2099]
+              - row "财务费用 -- 1646万 -- 658.5万 --" [ref=e2100]:
+                - cell "财务费用" [ref=e2101]
+                - cell "--" [ref=e2102]
+                - cell "1646万" [ref=e2103]
+                - cell "--" [ref=e2104]
+                - cell "658.5万" [ref=e2105]
+                - cell "--" [ref=e2106]
+              - row "投资损失 -- 200.5万 -- 206.5万 --" [ref=e2107]:
+                - cell "投资损失" [ref=e2108]
+                - cell "--" [ref=e2109]
+                - cell "200.5万" [ref=e2110]
+                - cell "--" [ref=e2111]
+                - cell "206.5万" [ref=e2112]
+                - cell "--" [ref=e2113]
+              - row "递延所得税 -- -693.2万 -- 361.4万 --" [ref=e2114]:
+                - cell "递延所得税" [ref=e2115]
+                - cell "--" [ref=e2116]
+                - cell "-693.2万" [ref=e2117]
+                - cell "--" [ref=e2118]
+                - cell "361.4万" [ref=e2119]
+                - cell "--" [ref=e2120]
+              - row "其中:递延所得税资产减少 -- 1563万 -- 395.1万 --" [ref=e2121]:
+                - cell "其中:递延所得税资产减少" [ref=e2122]
+                - cell "--" [ref=e2123]
+                - cell "1563万" [ref=e2124]
+                - cell "--" [ref=e2125]
+                - cell "395.1万" [ref=e2126]
+                - cell "--" [ref=e2127]
+              - row "递延所得税负债增加 -- -2256万 -- -33.67万 --" [ref=e2128]:
+                - cell "递延所得税负债增加" [ref=e2129]
+                - cell "--" [ref=e2130]
+                - cell "-2256万" [ref=e2131]
+                - cell "--" [ref=e2132]
+                - cell "-33.67万" [ref=e2133]
+                - cell "--" [ref=e2134]
+              - row "存货的减少 -- -7662万 -- -5293万 --" [ref=e2135]:
+                - cell "存货的减少" [ref=e2136]
+                - cell "--" [ref=e2137]
+                - cell "-7662万" [ref=e2138]
+                - cell "--" [ref=e2139]
+                - cell "-5293万" [ref=e2140]
+                - cell "--" [ref=e2141]
+              - row "经营性应收项目的减少 -- -1.601亿 -- -1.374亿 --" [ref=e2142]:
+                - cell "经营性应收项目的减少" [ref=e2143]
+                - cell "--" [ref=e2144]
+                - cell "-1.601亿" [ref=e2145]
+                - cell "--" [ref=e2146]
+                - cell "-1.374亿" [ref=e2147]
+                - cell "--" [ref=e2148]
+              - row "经营性应付项目的增加 -- 1.107亿 -- 4119万 --" [ref=e2149]:
+                - cell "经营性应付项目的增加" [ref=e2150]
+                - cell "--" [ref=e2151]
+                - cell "1.107亿" [ref=e2152]
+                - cell "--" [ref=e2153]
+                - cell "4119万" [ref=e2154]
+                - cell "--" [ref=e2155]
+              - row "其他 -- 200.6万 -- 127.6万 --" [ref=e2156]:
+                - cell "其他" [ref=e2157]
+                - cell "--" [ref=e2158]
+                - cell "200.6万" [ref=e2159]
+                - cell "--" [ref=e2160]
+                - cell "127.6万" [ref=e2161]
+                - cell "--" [ref=e2162]
+              - row "经营活动产生的现金流量净额 -- 1.469亿 -- -782.9万 --" [ref=e2163]:
+                - cell "经营活动产生的现金流量净额" [ref=e2164]
+                - cell "--" [ref=e2165]
+                - cell "1.469亿" [ref=e2166]
+                - cell "--" [ref=e2167]
+                - cell "-782.9万" [ref=e2168]
+                - cell "--" [ref=e2169]
+              - row "融资租入固定资产 -- 374.3万 -- -- --" [ref=e2170]:
+                - cell "融资租入固定资产" [ref=e2171]
+                - cell "--" [ref=e2172]
+                - cell "374.3万" [ref=e2173]
+                - cell "--" [ref=e2174]
+                - cell "--" [ref=e2175]
+                - cell "--" [ref=e2176]
+              - row "现金的期末余额 -- 3.146亿 -- 2.060亿 --" [ref=e2177]:
+                - cell "现金的期末余额" [ref=e2178]
+                - cell "--" [ref=e2179]
+                - cell "3.146亿" [ref=e2180]
+                - cell "--" [ref=e2181]
+                - cell "2.060亿" [ref=e2182]
+                - cell "--" [ref=e2183]
+              - row "减:现金的期初余额 -- 1.622亿 -- 1.628亿 --" [ref=e2184]:
+                - cell "减:现金的期初余额" [ref=e2185]
+                - cell "--" [ref=e2186]
+                - cell "1.622亿" [ref=e2187]
+                - cell "--" [ref=e2188]
+                - cell "1.628亿" [ref=e2189]
+                - cell "--" [ref=e2190]
+              - row "加:现金等价物的期末余额 -- 2000万 -- -- --" [ref=e2191]:
+                - cell "加:现金等价物的期末余额" [ref=e2192]
+                - cell "--" [ref=e2193]
+                - cell "2000万" [ref=e2194]
+                - cell "--" [ref=e2195]
+                - cell "--" [ref=e2196]
+                - cell "--" [ref=e2197]
+              - row "减:现金等价物的期初余额 -- 60.00万 -- -- --" [ref=e2198]:
+                - cell "减:现金等价物的期初余额" [ref=e2199]
+                - cell "--" [ref=e2200]
+                - cell "60.00万" [ref=e2201]
+                - cell "--" [ref=e2202]
+                - cell "--" [ref=e2203]
+                - cell "--" [ref=e2204]
+              - row "现金及现金等价物的净增加额 -- 1.718亿 -- 4317万 --" [ref=e2205]:
+                - cell "现金及现金等价物的净增加额" [ref=e2206]
+                - cell "--" [ref=e2207]
+                - cell "1.718亿" [ref=e2208]
+                - cell "--" [ref=e2209]
+                - cell "4317万" [ref=e2210]
+                - cell "--" [ref=e2211]
+              - row "审计意见(境内) -- 标准无保留意见 -- -- --" [ref=e2212]:
+                - cell "审计意见(境内)" [ref=e2213]
+                - cell "--" [ref=e2214]
+                - cell "标准无保留意见" [ref=e2215]
+                - cell "--" [ref=e2216]
+                - cell "--" [ref=e2217]
+                - cell "--" [ref=e2218]
+      - generic [ref=e2219]:
+        - strong [ref=e2222]: 百分比报表
+        - table [ref=e2225]:
+          - rowgroup [ref=e2226]:
+            - row "指标 2026-03-31 金额(元) 占比" [ref=e2227]:
+              - columnheader "指标 2026-03-31" [ref=e2228]
+              - columnheader "金额(元)" [ref=e2229]
+              - columnheader "占比" [ref=e2230]
+            - row "总资产 34.68亿 100%" [ref=e2231]:
+              - rowheader "总资产" [ref=e2232]
+              - cell "34.68亿" [ref=e2233]
+              - cell "100%" [ref=e2234]
+            - row "流动资产 17.76亿 51.21%" [ref=e2235]:
+              - rowheader "流动资产" [ref=e2236]
+              - cell "17.76亿" [ref=e2237]
+              - cell "51.21%" [ref=e2238]
+            - row "货币资金 4.622亿 13.33%" [ref=e2239]:
+              - cell "货币资金" [ref=e2240]
+              - cell "4.622亿" [ref=e2241]
+              - cell "13.33%" [ref=e2242]
+            - row "应收账款 5.237亿 15.10%" [ref=e2243]:
+              - cell "应收账款" [ref=e2244]
+              - cell "5.237亿" [ref=e2245]
+              - cell "15.10%" [ref=e2246]
+            - row "存货 4.853亿 13.99%" [ref=e2247]:
+              - cell "存货" [ref=e2248]
+              - cell "4.853亿" [ref=e2249]
+              - cell "13.99%" [ref=e2250]
+            - row "预付账款 3215万 0.93%" [ref=e2251]:
+              - cell "预付账款" [ref=e2252]
+              - cell "3215万" [ref=e2253]
+              - cell "0.93%" [ref=e2254]
+            - row "非流动资产 16.92亿 48.79%" [ref=e2255]:
+              - rowheader "非流动资产" [ref=e2256]
+              - cell "16.92亿" [ref=e2257]
+              - cell "48.79%" [ref=e2258]
+            - row "固定资产 10.65亿 30.71%" [ref=e2259]:
+              - cell "固定资产" [ref=e2260]
+              - cell "10.65亿" [ref=e2261]
+              - cell "30.71%" [ref=e2262]
+            - row "无形资产 1.411亿 4.07%" [ref=e2263]:
+              - cell "无形资产" [ref=e2264]
+              - cell "1.411亿" [ref=e2265]
+              - cell "4.07%" [ref=e2266]
+            - row "长期待摊费用 1528万 0.44%" [ref=e2267]:
+              - cell "长期待摊费用" [ref=e2268]
+              - cell "1528万" [ref=e2269]
+              - cell "0.44%" [ref=e2270]
+            - row "商誉 -- 0.00%" [ref=e2271]:
+              - cell "商誉" [ref=e2272]
+              - cell "--" [ref=e2273]
+              - cell "0.00%" [ref=e2274]
+            - row "总负债金额 14.82亿 100%" [ref=e2275]:
+              - rowheader "总负债金额" [ref=e2276]
+              - cell "14.82亿" [ref=e2277]
+              - cell "100%" [ref=e2278]
+            - row "流动负债 9.412亿 63.53%" [ref=e2279]:
+              - rowheader "流动负债" [ref=e2280]
+              - cell "9.412亿" [ref=e2281]
+              - cell "63.53%" [ref=e2282]
+            - row "非流动负债 5.404亿 36.47%" [ref=e2283]:
+              - rowheader "非流动负债" [ref=e2284]
+              - cell "5.404亿" [ref=e2285]
+              - cell "36.47%" [ref=e2286]
+        - generic [ref=e2295]:
+          - generic [ref=e2296]:
+            - list:
+              - listitem [ref=e2297] [cursor=pointer]: 按报告期
+              - listitem [ref=e2298] [cursor=pointer]: 按年度
+              - listitem [ref=e2299] [cursor=pointer]: 按单季度
+          - table [ref=e2301]:
+            - rowgroup [ref=e2302]:
+              - row "利润表 2026-03-31 2025-12-31 2025-09-30 2025-06-30 2025-03-31 2024-12-31" [ref=e2303]:
+                - columnheader "利润表" [ref=e2304]
+                - columnheader "2026-03-31" [ref=e2305]
+                - columnheader "2025-12-31" [ref=e2306]
+                - columnheader "2025-09-30" [ref=e2307]
+                - columnheader "2025-06-30" [ref=e2308]
+                - columnheader "2025-03-31" [ref=e2309]
+                - columnheader "2024-12-31" [ref=e2310]
+              - row "指标 数值 占比 数值 占比 数值 占比 数值 占比 数值 占比 数值 占比" [ref=e2311]:
+                - rowheader "指标" [ref=e2312]
+                - cell "数值" [ref=e2313]
+                - cell "占比" [ref=e2314]
+                - cell "数值" [ref=e2315]
+                - cell "占比" [ref=e2316]
+                - cell "数值" [ref=e2317]
+                - cell "占比" [ref=e2318]
+                - cell "数值" [ref=e2319]
+                - cell "占比" [ref=e2320]
+                - cell "数值" [ref=e2321]
+                - cell "占比" [ref=e2322]
+                - cell "数值" [ref=e2323]
+                - cell "占比" [ref=e2324]
+              - row "一、营业总收入(元) 4.430亿 100.00% 15.72亿 100.00% 11.74亿 100.00% 7.722亿 100.00% 3.441亿 100.00% 13.30亿 100.00%" [ref=e2325]:
+                - rowheader "一、营业总收入(元)" [ref=e2326]
+                - cell "4.430亿" [ref=e2327]
+                - cell "100.00%" [ref=e2328]
+                - cell "15.72亿" [ref=e2329]
+                - cell "100.00%" [ref=e2330]
+                - cell "11.74亿" [ref=e2331]
+                - cell "100.00%" [ref=e2332]
+                - cell "7.722亿" [ref=e2333]
+                - cell "100.00%" [ref=e2334]
+                - cell "3.441亿" [ref=e2335]
+                - cell "100.00%" [ref=e2336]
+                - cell "13.30亿" [ref=e2337]
+                - cell "100.00%" [ref=e2338]
+              - row "二、营业总成本(元) 4.008亿 -90.48% 14.11亿 -89.80% 10.50亿 -89.48% 6.888亿 -89.20% 3.111亿 -90.42% 12.07亿 -90.74%" [ref=e2339]:
+                - rowheader "二、营业总成本(元)" [ref=e2340]
+                - cell "4.008亿" [ref=e2341]
+                - cell "-90.48%" [ref=e2342]
+                - cell "14.11亿" [ref=e2343]
+                - cell "-89.80%" [ref=e2344]
+                - cell "10.50亿" [ref=e2345]
+                - cell "-89.48%" [ref=e2346]
+                - cell "6.888亿" [ref=e2347]
+                - cell "-89.20%" [ref=e2348]
+                - cell "3.111亿" [ref=e2349]
+                - cell "-90.42%" [ref=e2350]
+                - cell "12.07亿" [ref=e2351]
+                - cell "-90.74%" [ref=e2352]
+              - row "营业成本(元) 3.397亿 -76.67% 11.89亿 -75.68% 8.918亿 -75.96% 5.894亿 -76.34% 2.663亿 -77.39% 10.23亿 -76.91%" [ref=e2353]:
+                - rowheader "营业成本(元)" [ref=e2354]
+                - cell "3.397亿" [ref=e2355]
+                - cell "-76.67%" [ref=e2356]
+                - cell "11.89亿" [ref=e2357]
+                - cell "-75.68%" [ref=e2358]
+                - cell "8.918亿" [ref=e2359]
+                - cell "-75.96%" [ref=e2360]
+                - cell "5.894亿" [ref=e2361]
+                - cell "-76.34%" [ref=e2362]
+                - cell "2.663亿" [ref=e2363]
+                - cell "-77.39%" [ref=e2364]
+                - cell "10.23亿" [ref=e2365]
+                - cell "-76.91%" [ref=e2366]
+              - row "税金及附加(元) 315.4万 -0.71% 1007万 -0.64% 739.4万 -0.63% 475.7万 -0.62% 211.4万 -0.61% 925.7万 -0.70%" [ref=e2367]:
+                - rowheader "税金及附加(元)" [ref=e2368]
+                - cell "315.4万" [ref=e2369]
+                - cell "-0.71%" [ref=e2370]
+                - cell "1007万" [ref=e2371]
+                - cell "-0.64%" [ref=e2372]
+                - cell "739.4万" [ref=e2373]
+                - cell "-0.63%" [ref=e2374]
+                - cell "475.7万" [ref=e2375]
+                - cell "-0.62%" [ref=e2376]
+                - cell "211.4万" [ref=e2377]
+                - cell "-0.61%" [ref=e2378]
+                - cell "925.7万" [ref=e2379]
+                - cell "-0.70%" [ref=e2380]
+              - row "期间费用(元) 5799万 -13.09% 2.118亿 -13.48% 1.512亿 -12.88% 9458万 -12.25% 4272万 -12.42% 1.747亿 -13.14%" [ref=e2381]:
+                - rowheader "期间费用(元)" [ref=e2382]
+                - cell "5799万" [ref=e2383]
+                - cell "-13.09%" [ref=e2384]
+                - cell "2.118亿" [ref=e2385]
+                - cell "-13.48%" [ref=e2386]
+                - cell "1.512亿" [ref=e2387]
+                - cell "-12.88%" [ref=e2388]
+                - cell "9458万" [ref=e2389]
+                - cell "-12.25%" [ref=e2390]
+                - cell "4272万" [ref=e2391]
+                - cell "-12.42%" [ref=e2392]
+                - cell "1.747亿" [ref=e2393]
+                - cell "-13.14%" [ref=e2394]
+              - row "销售费用(元) 618.0万 -1.39% 2628万 -1.67% 1867万 -1.59% 1294万 -1.68% 575.0万 -1.67% 2214万 -1.66%" [ref=e2395]:
+                - rowheader "销售费用(元)" [ref=e2396]
+                - cell "618.0万" [ref=e2397]
+                - cell "-1.39%" [ref=e2398]
+                - cell "2628万" [ref=e2399]
+                - cell "-1.67%" [ref=e2400]
+                - cell "1867万" [ref=e2401]
+                - cell "-1.59%" [ref=e2402]
+                - cell "1294万" [ref=e2403]
+                - cell "-1.68%" [ref=e2404]
+                - cell "575.0万" [ref=e2405]
+                - cell "-1.67%" [ref=e2406]
+                - cell "2214万" [ref=e2407]
+                - cell "-1.66%" [ref=e2408]
+              - row "管理费用(元) 1897万 -4.28% 7919万 -5.04% 5763万 -4.91% 3635万 -4.71% 1593万 -4.63% 6441万 -4.84%" [ref=e2409]:
+                - rowheader "管理费用(元)" [ref=e2410]
+                - cell "1897万" [ref=e2411]
+                - cell "-4.28%" [ref=e2412]
+                - cell "7919万" [ref=e2413]
+                - cell "-5.04%" [ref=e2414]
+                - cell "5763万" [ref=e2415]
+                - cell "-4.91%" [ref=e2416]
+                - cell "3635万" [ref=e2417]
+                - cell "-4.71%" [ref=e2418]
+                - cell "1593万" [ref=e2419]
+                - cell "-4.63%" [ref=e2420]
+                - cell "6441万" [ref=e2421]
+                - cell "-4.84%" [ref=e2422]
+              - row "研发费用(元) 2499万 -5.64% 9366万 -5.96% 6651万 -5.67% 4240万 -5.49% 1827万 -5.31% 6883万 -5.18%" [ref=e2423]:
+                - rowheader "研发费用(元)" [ref=e2424]
+                - cell "2499万" [ref=e2425]
+                - cell "-5.64%" [ref=e2426]
+                - cell "9366万" [ref=e2427]
+                - cell "-5.96%" [ref=e2428]
+                - cell "6651万" [ref=e2429]
+                - cell "-5.67%" [ref=e2430]
+                - cell "4240万" [ref=e2431]
+                - cell "-5.49%" [ref=e2432]
+                - cell "1827万" [ref=e2433]
+                - cell "-5.31%" [ref=e2434]
+                - cell "6883万" [ref=e2435]
+                - cell "-5.18%" [ref=e2436]
+              - row "财务费用(元) 785.9万 -1.77% 1270万 -0.81% 842.4万 -0.72% 288.7万 -0.37% 276.8万 -0.80% 1930万 -1.45%" [ref=e2437]:
+                - rowheader "财务费用(元)" [ref=e2438]
+                - cell "785.9万" [ref=e2439]
+                - cell "-1.77%" [ref=e2440]
+                - cell "1270万" [ref=e2441]
+                - cell "-0.81%" [ref=e2442]
+                - cell "842.4万" [ref=e2443]
+                - cell "-0.72%" [ref=e2444]
+                - cell "288.7万" [ref=e2445]
+                - cell "-0.37%" [ref=e2446]
+                - cell "276.8万" [ref=e2447]
+                - cell "-0.80%" [ref=e2448]
+                - cell "1930万" [ref=e2449]
+                - cell "-1.45%" [ref=e2450]
+              - row "其他经营收益(元) -- -- -- -- -- -- -- -- -- -- -- --" [ref=e2451]:
+                - rowheader "其他经营收益(元)" [ref=e2452]
+                - cell "--" [ref=e2453]
+                - cell "--" [ref=e2454]
+                - cell "--" [ref=e2455]
+                - cell "--" [ref=e2456]
+                - cell "--" [ref=e2457]
+                - cell "--" [ref=e2458]
+                - cell "--" [ref=e2459]
+                - cell "--" [ref=e2460]
+                - cell "--" [ref=e2461]
+                - cell "--" [ref=e2462]
+                - cell "--" [ref=e2463]
+                - cell "--" [ref=e2464]
+              - row "其他收益(元) 547.5万 1.24% 2013万 1.28% 1429万 1.22% 1075万 1.39% 791.1万 2.30% 1878万 1.41%" [ref=e2465]:
+                - rowheader "其他收益(元)" [ref=e2466]
+                - cell "547.5万" [ref=e2467]
+                - cell "1.24%" [ref=e2468]
+                - cell "2013万" [ref=e2469]
+                - cell "1.28%" [ref=e2470]
+                - cell "1429万" [ref=e2471]
+                - cell "1.22%" [ref=e2472]
+                - cell "1075万" [ref=e2473]
+                - cell "1.39%" [ref=e2474]
+                - cell "791.1万" [ref=e2475]
+                - cell "2.30%" [ref=e2476]
+                - cell "1878万" [ref=e2477]
+                - cell "1.41%" [ref=e2478]
+              - row "投资收益(元) 49.30万 0.11% -200.5万 -0.13% -252.6万 -0.22% -206.5万 -0.27% -21.28万 -0.06% -101.7万 -0.08%" [ref=e2479]:
+                - rowheader "投资收益(元)" [ref=e2480]
+                - cell "49.30万" [ref=e2481]
+                - cell "0.11%" [ref=e2482]
+                - cell "-200.5万" [ref=e2483]
+                - cell "-0.13%" [ref=e2484]
+                - cell "-252.6万" [ref=e2485]
+                - cell "-0.22%" [ref=e2486]
+                - cell "-206.5万" [ref=e2487]
+                - cell "-0.27%" [ref=e2488]
+                - cell "-21.28万" [ref=e2489]
+                - cell "-0.06%" [ref=e2490]
+                - cell "-101.7万" [ref=e2491]
+                - cell "-0.08%" [ref=e2492]
+              - row "公允价值变动收益(元) 43.50万 0.10% 45.64万 0.03% 1.745万 0.00% -77.10万 -0.10% -- -- -15.67万 -0.01%" [ref=e2493]:
+                - rowheader "公允价值变动收益(元)" [ref=e2494]
+                - cell "43.50万" [ref=e2495]
+                - cell "0.10%" [ref=e2496]
+                - cell "45.64万" [ref=e2497]
+                - cell "0.03%" [ref=e2498]
+                - cell "1.745万" [ref=e2499]
+                - cell "0.00%" [ref=e2500]
+                - cell "-77.10万" [ref=e2501]
+                - cell "-0.10%" [ref=e2502]
+                - cell "--" [ref=e2503]
+                - cell "--" [ref=e2504]
+                - cell "-15.67万" [ref=e2505]
+                - cell "-0.01%" [ref=e2506]
+              - row "信用减值损失(元) -627.0万 -1.42% -863.6万 -0.55% -764.9万 -0.65% -500.5万 -0.65% -270.9万 -0.79% -375.2万 -0.28%" [ref=e2507]:
+                - rowheader "信用减值损失(元)" [ref=e2508]
+                - cell "-627.0万" [ref=e2509]
+                - cell "-1.42%" [ref=e2510]
+                - cell "-863.6万" [ref=e2511]
+                - cell "-0.55%" [ref=e2512]
+                - cell "-764.9万" [ref=e2513]
+                - cell "-0.65%" [ref=e2514]
+                - cell "-500.5万" [ref=e2515]
+                - cell "-0.65%" [ref=e2516]
+                - cell "-270.9万" [ref=e2517]
+                - cell "-0.79%" [ref=e2518]
+                - cell "-375.2万" [ref=e2519]
+                - cell "-0.28%" [ref=e2520]
+              - row "资产减值损失(元) -302.9万 -0.68% -474.0万 -0.30% -236.5万 -0.20% -184.1万 -0.24% -132.6万 -0.39% -227.7万 -0.17%" [ref=e2521]:
+                - rowheader "资产减值损失(元)" [ref=e2522]
+                - cell "-302.9万" [ref=e2523]
+                - cell "-0.68%" [ref=e2524]
+                - cell "-474.0万" [ref=e2525]
+                - cell "-0.30%" [ref=e2526]
+                - cell "-236.5万" [ref=e2527]
+                - cell "-0.20%" [ref=e2528]
+                - cell "-184.1万" [ref=e2529]
+                - cell "-0.24%" [ref=e2530]
+                - cell "-132.6万" [ref=e2531]
+                - cell "-0.39%" [ref=e2532]
+                - cell "-227.7万" [ref=e2533]
+                - cell "-0.17%" [ref=e2534]
+              - row "资产处置收益(元) -1.914万 0.00% -23.05万 -0.01% -55.92万 -0.05% -34.73万 -0.04% -35.06万 -0.10% 1.208万 0.00%" [ref=e2535]:
+                - rowheader "资产处置收益(元)" [ref=e2536]
+                - cell "-1.914万" [ref=e2537]
+                - cell "0.00%" [ref=e2538]
+                - cell "-23.05万" [ref=e2539]
+                - cell "-0.01%" [ref=e2540]
+                - cell "-55.92万" [ref=e2541]
+                - cell "-0.05%" [ref=e2542]
+                - cell "-34.73万" [ref=e2543]
+                - cell "-0.04%" [ref=e2544]
+                - cell "-35.06万" [ref=e2545]
+                - cell "-0.10%" [ref=e2546]
+                - cell "1.208万" [ref=e2547]
+                - cell "0.00%" [ref=e2548]
+              - row "三、营业利润(元) 3927万 8.87% 1.653亿 10.52% 1.247亿 10.63% 8411万 10.89% 3629万 10.55% 1.347亿 10.13%" [ref=e2549]:
+                - rowheader "三、营业利润(元)" [ref=e2550]
+                - cell "3927万" [ref=e2551]
+                - cell "8.87%" [ref=e2552]
+                - cell "1.653亿" [ref=e2553]
+                - cell "10.52%" [ref=e2554]
+                - cell "1.247亿" [ref=e2555]
+                - cell "10.63%" [ref=e2556]
+                - cell "8411万" [ref=e2557]
+                - cell "10.89%" [ref=e2558]
+                - cell "3629万" [ref=e2559]
+                - cell "10.55%" [ref=e2560]
+                - cell "1.347亿" [ref=e2561]
+                - cell "10.13%" [ref=e2562]
+              - row "加:营业外收入(元) 3846 0.00% 78.36万 0.05% 64.63万 0.06% 27.82万 0.04% 10.30万 0.03% 25.80万 0.02%" [ref=e2563]:
+                - rowheader "加:营业外收入(元)" [ref=e2564]
+                - cell "3846" [ref=e2565]
+                - cell "0.00%" [ref=e2566]
+                - cell "78.36万" [ref=e2567]
+                - cell "0.05%" [ref=e2568]
+                - cell "64.63万" [ref=e2569]
+                - cell "0.06%" [ref=e2570]
+                - cell "27.82万" [ref=e2571]
+                - cell "0.04%" [ref=e2572]
+                - cell "10.30万" [ref=e2573]
+                - cell "0.03%" [ref=e2574]
+                - cell "25.80万" [ref=e2575]
+                - cell "0.02%" [ref=e2576]
+              - row "减:营业外支出(元) 13.83万 -0.03% 391.8万 -0.25% 254.6万 -0.22% 38.92万 -0.05% 7.962万 -0.02% 129.1万 -0.10%" [ref=e2577]:
+                - rowheader "减:营业外支出(元)" [ref=e2578]
+                - cell "13.83万" [ref=e2579]
+                - cell "-0.03%" [ref=e2580]
+                - cell "391.8万" [ref=e2581]
+                - cell "-0.25%" [ref=e2582]
+                - cell "254.6万" [ref=e2583]
+                - cell "-0.22%" [ref=e2584]
+                - cell "38.92万" [ref=e2585]
+                - cell "-0.05%" [ref=e2586]
+                - cell "7.962万" [ref=e2587]
+                - cell "-0.02%" [ref=e2588]
+                - cell "129.1万" [ref=e2589]
+                - cell "-0.10%" [ref=e2590]
+              - row "四、利润总额(元) 3914万 8.83% 1.621亿 10.32% 1.228亿 10.46% 8400万 10.88% 3631万 10.55% 1.337亿 10.06%" [ref=e2591]:
+                - rowheader "四、利润总额(元)" [ref=e2592]
+                - cell "3914万" [ref=e2593]
+                - cell "8.83%" [ref=e2594]
+                - cell "1.621亿" [ref=e2595]
+                - cell "10.32%" [ref=e2596]
+                - cell "1.228亿" [ref=e2597]
+                - cell "10.46%" [ref=e2598]
+                - cell "8400万" [ref=e2599]
+                - cell "10.88%" [ref=e2600]
+                - cell "3631万" [ref=e2601]
+                - cell "10.55%" [ref=e2602]
+                - cell "1.337亿" [ref=e2603]
+                - cell "10.06%" [ref=e2604]
+              - row "减:所得税费用(元) -568.2万 1.28% 901.9万 -0.57% 1041万 -0.89% 714.2万 -0.92% 347.1万 -1.01% 1454万 -1.09%" [ref=e2605]:
+                - rowheader "减:所得税费用(元)" [ref=e2606]
+                - cell "-568.2万" [ref=e2607]
+                - cell "1.28%" [ref=e2608]
+                - cell "901.9万" [ref=e2609]
+                - cell "-0.57%" [ref=e2610]
+                - cell "1041万" [ref=e2611]
+                - cell "-0.89%" [ref=e2612]
+                - cell "714.2万" [ref=e2613]
+                - cell "-0.92%" [ref=e2614]
+                - cell "347.1万" [ref=e2615]
+                - cell "-1.01%" [ref=e2616]
+                - cell "1454万" [ref=e2617]
+                - cell "-1.09%" [ref=e2618]
+              - row "五、净利润(元) 4482万 10.12% 1.531亿 9.74% 1.124亿 9.58% 7685万 9.95% 3284万 9.54% 1.192亿 8.96%" [ref=e2619]:
+                - rowheader "五、净利润(元)" [ref=e2620]
+                - cell "4482万" [ref=e2621]
+                - cell "10.12%" [ref=e2622]
+                - cell "1.531亿" [ref=e2623]
+                - cell "9.74%" [ref=e2624]
+                - cell "1.124亿" [ref=e2625]
+                - cell "9.58%" [ref=e2626]
+                - cell "7685万" [ref=e2627]
+                - cell "9.95%" [ref=e2628]
+                - cell "3284万" [ref=e2629]
+                - cell "9.54%" [ref=e2630]
+                - cell "1.192亿" [ref=e2631]
+                - cell "8.96%" [ref=e2632]
+          - generic [ref=e2633]: 注：百分比报表用于结构分析，因此仅展示重要科目，完整报表请参考公司相应财报。
+    - generic [ref=e2634]:
+      - generic [ref=e2636]: 郑重声明：本网站所刊载的所有资料及图表仅供参考使用。投资者依据本网站提供的信息、资料及图表进行金融、证券等投资所造成的盈亏与本网站无关。本网站如因系统维护或升级而需暂停服务，或因线路及超出本公司控制范围的硬件故障或其它不可抗力而导致暂停服务，于暂停服务期间造成的一切不便与损失，本网站不负任何责任。
+      - iframe [ref=e2637]:
+        - generic [ref=f53e2]:
+          - generic [ref=f53e3]:
+            - generic [ref=f53e4]:
+              - link "东方财富" [ref=f53e6] [cursor=pointer]:
+                - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+              - link [ref=f53e7] [cursor=pointer]:
+                - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+                - emphasis [ref=f53e8]
+              - text: 扫一扫下载APP
+            - generic [ref=f53e9]:
+              - generic [ref=f53e10]: 东方财富产品
+              - list [ref=f53e11]:
+                - listitem [ref=f53e12]:
+                  - link "东方财富免费版" [ref=f53e13] [cursor=pointer]:
+                    - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+                - listitem [ref=f53e14]:
+                  - link "东方财富Level-2" [ref=f53e15] [cursor=pointer]:
+                    - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+                - listitem [ref=f53e16]:
+                  - link "东方财富策略版" [ref=f53e17] [cursor=pointer]:
+                    - /url: https://www.dfcfw.com/CLB/
+                - listitem [ref=f53e18]:
+                  - link "妙想投研助理" [ref=f53e19] [cursor=pointer]:
+                    - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+                - listitem [ref=f53e20]:
+                  - link "Choice金融终端" [ref=f53e21] [cursor=pointer]:
+                    - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+            - generic [ref=f53e22]:
+              - generic [ref=f53e23]: 证券交易
+              - list [ref=f53e24]:
+                - listitem [ref=f53e25]:
+                  - link "东方财富证券开户" [ref=f53e26] [cursor=pointer]:
+                    - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+                - listitem [ref=f53e27]:
+                  - link "东方财富在线交易" [ref=f53e28] [cursor=pointer]:
+                    - /url: https://jywg.18.cn/Trade/Buy
+                - listitem [ref=f53e29]:
+                  - link "东方财富证券交易" [ref=f53e30] [cursor=pointer]:
+                    - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+            - generic [ref=f53e31]:
+              - generic [ref=f53e32]: 关注东方财富
+              - list [ref=f53e33]:
+                - listitem [ref=f53e34]:
+                  - link "东方财富网微博" [ref=f53e35] [cursor=pointer]:
+                    - /url: http://weibo.com/dfcfw
+                    - emphasis [ref=f53e36]
+                    - text: 东方财富网微博
+                - listitem [ref=f53e37]:
+                  - link "东方财富网微信" [ref=f53e38] [cursor=pointer]:
+                    - /url: javascript:;
+                    - emphasis [ref=f53e39]
+                    - text: 东方财富网微信
+                - listitem [ref=f53e40]:
+                  - link "意见与建议" [ref=f53e41] [cursor=pointer]:
+                    - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+                    - emphasis [ref=f53e42]
+                    - text: 意见与建议
+            - generic [ref=f53e43]:
+              - link "天天基金" [ref=f53e45] [cursor=pointer]:
+                - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+              - link [ref=f53e46] [cursor=pointer]:
+                - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+                - emphasis [ref=f53e47]
+              - text: 扫一扫下载APP
+            - generic [ref=f53e48]:
+              - generic [ref=f53e49]: 基金交易
+              - list [ref=f53e50]:
+                - listitem [ref=f53e51]:
+                  - link "基金开户" [ref=f53e52] [cursor=pointer]:
+                    - /url: https://trade6.1234567.com.cn/reg/step1
+                - listitem [ref=f53e53]:
+                  - link "基金交易" [ref=f53e54] [cursor=pointer]:
+                    - /url: https://trade.1234567.com.cn/login
+                - listitem [ref=f53e55]:
+                  - link "活期宝" [ref=f53e56] [cursor=pointer]:
+                    - /url: http://huoqibao.1234567.com.cn/
+                - listitem [ref=f53e57]:
+                  - link "基金产品" [ref=f53e58] [cursor=pointer]:
+                    - /url: http://fund.eastmoney.com/trade/default.html
+                - listitem [ref=f53e59]:
+                  - link "稳健理财" [ref=f53e60] [cursor=pointer]:
+                    - /url: http://fund.eastmoney.com/gslc/
+            - generic [ref=f53e61]:
+              - generic [ref=f53e62]: 关注天天基金
+              - list [ref=f53e63]:
+                - listitem [ref=f53e64]:
+                  - link "天天基金网微博" [ref=f53e65] [cursor=pointer]:
+                    - /url: http://weibo.com/ttfund
+                    - emphasis [ref=f53e66]
+                    - text: 天天基金网微博
+                - listitem [ref=f53e67]:
+                  - link "天天基金网微信" [ref=f53e68] [cursor=pointer]:
+                    - /url: javascript:;
+                    - emphasis [ref=f53e69]
+                    - text: 天天基金网微信
+            - generic [ref=f53e70]:
+              - link "东方财富期货" [ref=f53e72] [cursor=pointer]:
+                - /url: https://qs.dfcfw.com/1605
+              - link [ref=f53e73] [cursor=pointer]:
+                - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+                - emphasis [ref=f53e74]
+              - text: 扫一扫下载APP
+            - generic [ref=f53e75]:
+              - generic [ref=f53e76]: 期货交易
+              - list [ref=f53e77]:
+                - listitem [ref=f53e78]:
+                  - link "期货手机开户" [ref=f53e79] [cursor=pointer]:
+                    - /url: https://qs.dfcfw.com/1606
+                - listitem [ref=f53e80]:
+                  - link "期货电脑开户" [ref=f53e81] [cursor=pointer]:
+                    - /url: https://qs.dfcfw.com/1607
+                - listitem [ref=f53e82]:
+                  - link "期货官方网站" [ref=f53e83] [cursor=pointer]:
+                    - /url: https://qs.dfcfw.com/1608
+          - generic [ref=f53e84]:
+            - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+            - link "jubao@eastmoney.com" [ref=f53e85] [cursor=pointer]:
+              - /url: mailto:jubao@eastmoney.com
+          - generic [ref=f53e86]:
+            - emphasis [ref=f53e87]
+            - text: 沪ICP证:沪B2-20070217
+            - link "网站备案号:沪ICP备05006054号-11" [ref=f53e88] [cursor=pointer]:
+              - /url: https://beian.miit.gov.cn/
+            - link "沪公网安备 31010402000120号" [ref=f53e89] [cursor=pointer]:
+              - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+              - emphasis [ref=f53e90]
+              - text: 沪公网安备 31010402000120号
+            - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+          - generic [ref=f53e91]:
+            - link "关于我们" [ref=f53e92] [cursor=pointer]:
+              - /url: http://about.eastmoney.com
+            - link "可持续发展" [ref=f53e93] [cursor=pointer]:
+              - /url: https://about.eastmoney.com/about/sdindex
+            - link "广告服务" [ref=f53e94] [cursor=pointer]:
+              - /url: http://emhd2.eastmoney.com/market
+            - link "供应商平台" [ref=f53e95] [cursor=pointer]:
+              - /url: https://srm.eastmoney.com/official-site/
+            - link "联系我们" [ref=f53e96] [cursor=pointer]:
+              - /url: http://about.eastmoney.com/home/contact
+            - link "诚聘英才" [ref=f53e97] [cursor=pointer]:
+              - /url: https://zhaopin.eastmoney.com/
+            - link "法律声明" [ref=f53e98] [cursor=pointer]:
+              - /url: http://about.eastmoney.com/home/legal
+            - link "隐私保护" [ref=f53e99] [cursor=pointer]:
+              - /url: http://about.eastmoney.com/home/conceal
+            - link "征稿启事" [ref=f53e100] [cursor=pointer]:
+              - /url: http://about.eastmoney.com/home/parper
+            - link "友情链接" [ref=f53e101] [cursor=pointer]:
+              - /url: http://about.eastmoney.com/home/links
+          - generic [ref=f53e102]:
+            - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=f53e103]
+            - generic "上海网警网络110" [ref=f53e104]
+            - generic "网络社会征信网" [ref=f53e105]
+            - link "上海违法和违规信息举报中心" [ref=f53e106] [cursor=pointer]:
+              - /url: http://www.shjbzx.cn/
+            - link "中国互联网违法和不良信息举报中心" [ref=f53e107] [cursor=pointer]:
+              - /url: http://www.12377.cn
+  - generic [ref=e2638]:
+    - generic:
+      - generic [ref=e2639]:
+        - link "网站首页" [ref=e2640] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e2641] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e2643] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e2645] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e2647] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e2649] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e2651] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e2653] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e2655] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e2657] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e2658]:
+        - link "登录" [ref=e2660] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index%3Ftype%3Dweb%26code%3DSH688102
+        - link "我的菜单" [ref=e2662] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e2664] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e2666] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login

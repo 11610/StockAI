@@ -1,0 +1,691 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link "Investing.com - 领先金融门户" [ref=e8] [cursor=pointer]:
+          - /url: https://cn.investing.com/
+          - img "Investing.com - 领先金融门户" [ref=e9]
+        - generic [ref=e22]:
+          - searchbox "Search Stocks, Currencies" [ref=e25]
+          - button [ref=e26] [cursor=pointer]:
+            - img [ref=e27]
+        - generic [ref=e29]:
+          - link "劲爆优惠50%" [ref=e30] [cursor=pointer]:
+            - /url: /pro/pricing
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - button "登录" [ref=e33] [cursor=pointer]:
+                - generic [ref=e34]: 登录
+              - text: /
+            - listitem [ref=e35]:
+              - button "免费注册" [ref=e36] [cursor=pointer]:
+                - generic [ref=e37]: 免费注册
+        - button "notifications" [ref=e39] [cursor=pointer]:
+          - img [ref=e40]
+        - button [ref=e43] [cursor=pointer]:
+          - img [ref=e44]
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - text: /
+          - navigation [ref=e47]:
+            - list [ref=e48]:
+              - listitem [ref=e49]:
+                - link "实时行情" [ref=e51] [cursor=pointer]:
+                  - /url: https://cn.investing.com/markets/
+                  - generic [ref=e53]: 实时行情
+                  - img [ref=e54]
+              - listitem [ref=e56]:
+                - link "投资组合" [ref=e58] [cursor=pointer]:
+                  - /url: https://cn.investing.com/portfolio/
+                  - generic [ref=e59]:
+                    - img [ref=e60]
+                    - generic [ref=e62]: 投资组合
+              - listitem
+              - listitem [ref=e63]:
+                - link "实时图表" [ref=e65] [cursor=pointer]:
+                  - /url: https://cn.investing.com/charts/
+                  - generic [ref=e67]: 实时图表
+              - listitem [ref=e68]:
+                - link "市场资讯" [ref=e70] [cursor=pointer]:
+                  - /url: https://cn.investing.com/news/
+                  - generic [ref=e72]: 市场资讯
+              - listitem [ref=e73]:
+                - link "分析评论" [ref=e75] [cursor=pointer]:
+                  - /url: https://cn.investing.com/analysis/
+                  - generic [ref=e77]: 分析评论
+              - listitem [ref=e78]:
+                - link "技术分析" [ref=e80] [cursor=pointer]:
+                  - /url: https://cn.investing.com/technical/
+                  - generic [ref=e82]: 技术分析
+              - listitem [ref=e83]:
+                - link "工具" [ref=e85] [cursor=pointer]:
+                  - /url: https://cn.investing.com/tools/
+                  - generic [ref=e87]: 工具
+              - listitem [ref=e88]:
+                - link "教育" [ref=e90] [cursor=pointer]:
+                  - /url: https://cn.investing.com/education/
+                  - generic [ref=e92]: 教育
+              - listitem [ref=e93]:
+                - link "提醒" [ref=e95] [cursor=pointer]:
+                  - /url: https://cn.investing.com/alerts/
+                  - generic [ref=e97]: 提醒
+              - listitem [ref=e98]:
+                - link "下载APP" [ref=e100] [cursor=pointer]:
+                  - /url: https://cn.investing.com/mobile/
+                  - generic [ref=e102]: 下载APP
+              - listitem
+              - listitem [ref=e103]:
+                - link [ref=e105] [cursor=pointer]:
+                  - /url: https://cn.investing.com/pro/
+                  - img [ref=e108]
+              - listitem [ref=e112]:
+                - generic [ref=e114]:
+                  - generic [ref=e116]: 更多
+                  - img [ref=e117]
+        - navigation [ref=e121]:
+          - list [ref=e122]:
+            - listitem [ref=e123]:
+              - link "股票" [ref=e124] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities
+            - listitem [ref=e125]:
+              - link "选股器" [ref=e126] [cursor=pointer]:
+                - /url: https://cn.investing.com/stock-screener
+            - listitem [ref=e127]:
+              - link "中国" [ref=e128] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/china
+            - listitem [ref=e129]:
+              - link "Warren" [ref=e130] [cursor=pointer]:
+                - /url: https://cn.investing.com/warrenai
+                - generic [ref=e131]:
+                  - text: Warren
+                  - img [ref=e132]
+            - listitem [ref=e134]:
+              - link "美股盘前交易" [ref=e135] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/pre-market
+            - listitem [ref=e136]:
+              - link "盘后" [ref=e137] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/after-hours
+            - listitem [ref=e138]:
+              - link "世界ADRs" [ref=e139] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/world-adrs
+            - listitem [ref=e140]:
+              - link "中国ADRs" [ref=e141] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/china-adrs
+            - listitem [ref=e142]:
+              - link "美洲" [ref=e143] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/americas
+            - listitem [ref=e144]:
+              - link "欧洲" [ref=e145] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/europe
+            - listitem [ref=e146]:
+              - link "中东" [ref=e147] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/middle-east
+            - listitem [ref=e148]:
+              - link "亚洲" [ref=e149] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/asia-pacific
+            - listitem [ref=e150]:
+              - link "非洲" [ref=e151] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/africa
+            - listitem [ref=e152]:
+              - link "AI精选股" [ref=e153] [cursor=pointer]:
+                - /url: https://cn.investing.com/pro/propicks
+                - generic [ref=e154]: AI精选股
+            - listitem [ref=e155]:
+              - link "被低股票" [ref=e156] [cursor=pointer]:
+                - /url: https://cn.investing.com/equities/most-undervalued
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - generic [ref=e160]: ₿ BTC 正在形成哪些走势形态？请访问BTC 页面，点击"分析图表"查看。
+            - link "尝试图表分析" [ref=e161] [cursor=pointer]:
+              - /url: https://cn.investing.com/crypto/bitcoin?ta_popup=1
+              - strong [ref=e162]: 尝试图表分析
+          - img [ref=e164] [cursor=pointer]
+    - generic [ref=e166]:
+      - generic [ref=e168]: 广告
+      - generic [ref=e170]:
+        - generic [ref=e171]:
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - heading "西测测试 (301306)" [level=1] [ref=e176]
+                - generic [ref=e177]:
+                  - generic [ref=e179] [cursor=pointer]:
+                    - img [ref=e180]
+                    - generic [ref=e182]: 深圳
+                  - generic [ref=e184]:
+                    - text: 货币
+                    - generic [ref=e185]: CNY
+              - generic [ref=e186]:
+                - button "添加至投资组合" [ref=e188] [cursor=pointer]:
+                  - img [ref=e189]
+                  - generic [ref=e191]: 添加至投资组合
+                - img [ref=e194] [cursor=pointer]
+            - generic [ref=e199]:
+              - generic [ref=e200]:
+                - generic [ref=e201]:
+                  - generic [ref=e202]: "150.10"
+                  - generic [ref=e203]:
+                    - generic [ref=e204]: "-5.69"
+                    - generic [ref=e205]: (-3.65%)
+                    - img [ref=e206]
+                - generic [ref=e208]:
+                  - img [ref=e210]
+                  - generic [ref=e212]:
+                    - generic [ref=e213]: 延迟数据
+                    - text: ·
+                    - time [ref=e214]: 14:08:33
+              - generic [ref=e215]:
+                - generic [ref=e217]:
+                  - generic [ref=e218]:
+                    - generic [ref=e219]: 公允价格
+                    - img [ref=e223] [cursor=pointer]
+                  - generic [ref=e225]:
+                    - img [ref=e227]
+                    - link "解锁估值功能" [ref=e231] [cursor=pointer]:
+                      - /url: /pro/pricing/?entry=fair_value_header_widget&backTo=/equities/xi-an-xice-testing-technology&
+                    - img [ref=e233]
+                - generic [ref=e235]:
+                  - generic [ref=e236]: 当日幅度
+                  - generic [ref=e237]:
+                    - generic [ref=e238]: "149.00"
+                    - img [ref=e241]
+                    - generic [ref=e244]: "156.83"
+                - generic [ref=e245]:
+                  - generic [ref=e246]: 52 周范围
+                  - generic [ref=e247]:
+                    - generic [ref=e248]: "35.48"
+                    - img [ref=e251]
+                    - generic [ref=e254]: "188.50"
+          - navigation [ref=e255]:
+            - list [ref=e257]:
+              - listitem [ref=e258] [cursor=pointer]:
+                - link "总况" [ref=e259]:
+                  - /url: https://cn.investing.com/equities/xi-an-xice-testing-technology
+              - listitem [ref=e260] [cursor=pointer]:
+                - link "图表" [ref=e261]:
+                  - /url: https://cn.investing.com/equities/xi-an-xice-testing-technology-chart
+              - listitem [ref=e262] [cursor=pointer]:
+                - link "资讯和分析" [ref=e263]:
+                  - /url: https://cn.investing.com/equities/xi-an-xice-testing-technology-news
+              - listitem [ref=e264] [cursor=pointer]:
+                - link "财务状况" [ref=e265]:
+                  - /url: https://cn.investing.com/equities/xi-an-xice-testing-technology-financial-summary
+              - listitem [ref=e266] [cursor=pointer]:
+                - generic [ref=e268]: 技术
+              - listitem [ref=e269] [cursor=pointer]:
+                - link "论坛" [ref=e270]:
+                  - /url: https://cn.investing.com/equities/xi-an-xice-testing-technology-commentary
+            - list [ref=e272]:
+              - listitem [ref=e273]:
+                - generic [ref=e274]: 技术分析
+              - listitem [ref=e275]:
+                - link "K线型态" [ref=e276] [cursor=pointer]:
+                  - /url: https://cn.investing.com/equities/xi-an-xice-testing-technology-candlestick
+          - generic [ref=e278]:
+            - generic [ref=e279]:
+              - heading "301306技术分析" [level=2] [ref=e280]
+              - img [ref=e283]
+            - button "301306技术摘要" [ref=e287] [cursor=pointer]:
+              - generic [ref=e288]:
+                - img [ref=e289]
+                - generic [ref=e291]: 301306技术摘要
+          - generic [ref=e292]:
+            - tablist [ref=e295]:
+              - tab "5分钟 解锁" [ref=e296] [cursor=pointer]:
+                - link "5分钟 解锁" [ref=e297]:
+                  - /url: /pro/pricing?entry=tech_analysis_5m
+                  - generic [ref=e298]:
+                    - text: 5分钟
+                    - img [ref=e299]
+                  - generic [ref=e301]:
+                    - img [ref=e302]
+                    - generic [ref=e304]: 解锁
+              - tab "15分钟 解锁" [ref=e305] [cursor=pointer]:
+                - link "15分钟 解锁" [ref=e306]:
+                  - /url: /pro/pricing?entry=tech_analysis_15m
+                  - generic [ref=e307]:
+                    - text: 15分钟
+                    - img [ref=e308]
+                  - generic [ref=e310]:
+                    - img [ref=e311]
+                    - generic [ref=e313]: 解锁
+              - tab "30分钟 强力卖出" [ref=e314] [cursor=pointer]:
+                - generic [ref=e315]: 30分钟
+                - generic [ref=e316]: 强力卖出
+              - tab "1小时 强力卖出" [ref=e317] [cursor=pointer]:
+                - generic [ref=e318]: 1小时
+                - generic [ref=e319]: 强力卖出
+              - tab "5 小时 强力卖出" [ref=e320] [cursor=pointer]:
+                - generic [ref=e321]: 5 小时
+                - generic [ref=e322]: 强力卖出
+              - tab "1日 强力卖出" [ref=e323] [cursor=pointer]:
+                - generic [ref=e324]: 1日
+                - generic [ref=e325]: 强力卖出
+              - tab "1周 强力买入" [ref=e326] [cursor=pointer]:
+                - generic [ref=e327]: 1周
+                - generic [ref=e328]: 强力买入
+              - tab "1个月 强力买入" [ref=e329] [cursor=pointer]:
+                - generic [ref=e330]: 1个月
+                - generic [ref=e331]: 强力买入
+            - generic [ref=e333]:
+              - generic [ref=e334]:
+                - generic [ref=e335]: 总结
+                - generic [ref=e337]:
+                  - generic [ref=e338]:
+                    - generic [ref=e363]: 强力卖出
+                    - generic [ref=e364]: 卖出
+                    - generic [ref=e365]: 中性
+                    - generic [ref=e366]: 买入
+                    - generic [ref=e367]: 强力买入
+                  - generic [ref=e368]: 强力卖出
+              - generic [ref=e369]:
+                - heading "技术指标" [level=2] [ref=e370]:
+                  - link "技术指标" [ref=e371] [cursor=pointer]:
+                    - /url: https://cn.investing.com#technicalIndicators
+                    - generic [ref=e372]: 技术指标
+                    - img [ref=e373]
+                - generic [ref=e391]: 强力卖出
+              - generic [ref=e392]:
+                - heading "移动平均指数" [level=2] [ref=e393]:
+                  - link "移动平均指数" [ref=e394] [cursor=pointer]:
+                    - /url: https://cn.investing.com#movingAverages
+                    - generic [ref=e395]: 移动平均指数
+                    - img [ref=e396]
+                - generic [ref=e414]: 强力卖出
+            - generic [ref=e415]:
+              - heading "总结:强力卖出" [level=2] [ref=e416]:
+                - generic [ref=e417]: "总结:"
+                - text: 强力卖出
+              - table [ref=e420]:
+                - rowgroup:
+                  - row
+                - rowgroup [ref=e421]:
+                  - 'row "移动平均指数: 强力卖出 买入: (0) 卖出: (12)" [ref=e422]':
+                    - cell "移动平均指数:" [ref=e423]:
+                      - generic [ref=e424]: "移动平均指数:"
+                    - cell "强力卖出" [ref=e425]
+                    - 'cell "买入: (0)" [ref=e426]'
+                    - 'cell "卖出: (12)" [ref=e427]'
+                  - 'row "技术指标: 强力卖出 买入: (0) 卖出: (7)" [ref=e428]':
+                    - cell "技术指标:" [ref=e429]:
+                      - generic [ref=e430]: "技术指标:"
+                    - cell "强力卖出" [ref=e431]
+                    - 'cell "买入: (0)" [ref=e432]'
+                    - 'cell "卖出: (7)" [ref=e433]'
+            - generic [ref=e434]:
+              - heading "技术指标" [level=2] [ref=e435]:
+                - link "技术指标" [ref=e436] [cursor=pointer]:
+                  - /url: https://cn.investing.com/technical/indicators
+                  - generic [ref=e437]: 技术指标
+                  - img [ref=e438]
+              - generic [ref=e440]:
+                - generic [ref=e441]:
+                  - generic [ref=e442]: "总结:"
+                  - text: 强力卖出
+                - generic [ref=e443]:
+                  - generic [ref=e444]:
+                    - generic [ref=e445]: "买入:"
+                    - text: "0"
+                  - generic [ref=e446]:
+                    - generic [ref=e447]: "中性:"
+                    - text: "0"
+                  - generic [ref=e448]:
+                    - generic [ref=e449]: "卖出:"
+                    - text: "7"
+                - generic [ref=e451]: 18/05/2026 06:18 GMT
+              - table [ref=e454]:
+                - rowgroup [ref=e455]:
+                  - row "名称 价值 操作" [ref=e456]:
+                    - columnheader "名称" [ref=e457]:
+                      - generic [ref=e459]: 名称
+                    - columnheader "价值" [ref=e460]:
+                      - generic [ref=e462]: 价值
+                    - columnheader "操作" [ref=e463]:
+                      - generic [ref=e465]: 操作
+                - rowgroup [ref=e466]:
+                  - row "RSI(14) 34.492 卖出" [ref=e467]:
+                    - cell "RSI(14)" [ref=e468]
+                    - cell "34.492" [ref=e469]
+                    - cell "卖出" [ref=e470]
+                  - row "STOCH(9,6) 30.018 卖出" [ref=e471]:
+                    - cell "STOCH(9,6)" [ref=e472]
+                    - cell "30.018" [ref=e473]
+                    - cell "卖出" [ref=e474]
+                  - row "STOCHRSI(14) 10.472 超卖" [ref=e475]:
+                    - cell "STOCHRSI(14)" [ref=e476]
+                    - cell "10.472" [ref=e477]
+                    - cell "超卖" [ref=e478]
+                  - row "MACD(12,26) -3.38 卖出" [ref=e479]:
+                    - cell "MACD(12,26)" [ref=e480]
+                    - cell "-3.38" [ref=e481]
+                    - cell "卖出" [ref=e482]
+                  - row "ADX(14) 67.992 卖出" [ref=e483]:
+                    - cell "ADX(14)" [ref=e484]
+                    - cell "67.992" [ref=e485]
+                    - cell "卖出" [ref=e486]
+                  - row "Williams %R -94.396 超卖" [ref=e487]:
+                    - cell "Williams %R" [ref=e488]
+                    - cell "-94.396" [ref=e489]
+                    - cell "超卖" [ref=e490]
+                  - row "CCI(14) -209.3191 超卖" [ref=e491]:
+                    - cell "CCI(14)" [ref=e492]
+                    - cell "-209.3191" [ref=e493]
+                    - cell "超卖" [ref=e494]
+                  - row "ATR(14) 3.1536 少波动" [ref=e495]:
+                    - cell "ATR(14)" [ref=e496]
+                    - cell "3.1536" [ref=e497]
+                    - cell "少波动" [ref=e498]
+                  - row "Highs/Lows(14) -2.9821 卖出" [ref=e499]:
+                    - cell "Highs/Lows(14)" [ref=e500]
+                    - cell "-2.9821" [ref=e501]
+                    - cell "卖出" [ref=e502]
+                  - row "Ultimate Oscillator 26.497 超卖" [ref=e503]:
+                    - cell "Ultimate Oscillator" [ref=e504]
+                    - cell "26.497" [ref=e505]
+                    - cell "超卖" [ref=e506]
+                  - row "ROC -4.74 卖出" [ref=e507]:
+                    - cell "ROC" [ref=e508]
+                    - cell "-4.74" [ref=e509]
+                    - cell "卖出" [ref=e510]
+                  - row "Bull/Bear Power(13) -8.584 卖出" [ref=e511]:
+                    - cell "Bull/Bear Power(13)" [ref=e512]
+                    - cell "-8.584" [ref=e513]
+                    - cell "卖出" [ref=e514]
+            - generic [ref=e515]:
+              - heading "移动平均指数" [level=2] [ref=e516]:
+                - link "移动平均指数" [ref=e517] [cursor=pointer]:
+                  - /url: https://cn.investing.com/technical/moving-averages
+                  - generic [ref=e518]: 移动平均指数
+                  - img [ref=e519]
+              - generic [ref=e521]:
+                - generic [ref=e522]:
+                  - generic [ref=e523]: "总结:"
+                  - text: 强力卖出
+                - generic [ref=e524]:
+                  - generic [ref=e525]:
+                    - generic [ref=e526]: "买入:"
+                    - text: "0"
+                  - generic [ref=e527]:
+                    - generic [ref=e528]: "卖出:"
+                    - text: "12"
+                - generic [ref=e530]: 18/05/2026 06:18 GMT
+              - table [ref=e533]:
+                - rowgroup [ref=e534]:
+                  - row "名称 标准 移动" [ref=e535]:
+                    - columnheader "名称" [ref=e536]:
+                      - generic [ref=e538]: 名称
+                    - columnheader "标准" [ref=e539]:
+                      - generic [ref=e541]: 标准
+                    - columnheader "移动" [ref=e542]:
+                      - generic [ref=e544]: 移动
+                - rowgroup [ref=e545]:
+                  - row "MA5 150.94 卖出 151.01 卖出" [ref=e546]:
+                    - cell "MA5" [ref=e547]
+                    - cell "150.94 卖出" [ref=e548]:
+                      - generic [ref=e549]:
+                        - generic [ref=e550]: "150.94"
+                        - cell "卖出" [ref=e551]
+                    - cell "151.01 卖出" [ref=e552]:
+                      - generic [ref=e553]:
+                        - generic [ref=e554]: "151.01"
+                        - cell "卖出" [ref=e555]
+                  - row "MA10 153.28 卖出 152.67 卖出" [ref=e556]:
+                    - cell "MA10" [ref=e557]
+                    - cell "153.28 卖出" [ref=e558]:
+                      - generic [ref=e559]:
+                        - generic [ref=e560]: "153.28"
+                        - cell "卖出" [ref=e561]
+                    - cell "152.67 卖出" [ref=e562]:
+                      - generic [ref=e563]:
+                        - generic [ref=e564]: "152.67"
+                        - cell "卖出" [ref=e565]
+                  - row "MA20 155.41 卖出 155.47 卖出" [ref=e566]:
+                    - cell "MA20" [ref=e567]
+                    - cell "155.41 卖出" [ref=e568]:
+                      - generic [ref=e569]:
+                        - generic [ref=e570]: "155.41"
+                        - cell "卖出" [ref=e571]
+                    - cell "155.47 卖出" [ref=e572]:
+                      - generic [ref=e573]:
+                        - generic [ref=e574]: "155.47"
+                        - cell "卖出" [ref=e575]
+                  - row "MA50 162.53 卖出 159.75 卖出" [ref=e576]:
+                    - cell "MA50" [ref=e577]
+                    - cell "162.53 卖出" [ref=e578]:
+                      - generic [ref=e579]:
+                        - generic [ref=e580]: "162.53"
+                        - cell "卖出" [ref=e581]
+                    - cell "159.75 卖出" [ref=e582]:
+                      - generic [ref=e583]:
+                        - generic [ref=e584]: "159.75"
+                        - cell "卖出" [ref=e585]
+                  - row "MA100 163.35 卖出 159.90 卖出" [ref=e586]:
+                    - cell "MA100" [ref=e587]
+                    - cell "163.35 卖出" [ref=e588]:
+                      - generic [ref=e589]:
+                        - generic [ref=e590]: "163.35"
+                        - cell "卖出" [ref=e591]
+                    - cell "159.90 卖出" [ref=e592]:
+                      - generic [ref=e593]:
+                        - generic [ref=e594]: "159.90"
+                        - cell "卖出" [ref=e595]
+                  - row "MA200 158.36 卖出 153.52 卖出" [ref=e596]:
+                    - cell "MA200" [ref=e597]
+                    - cell "158.36 卖出" [ref=e598]:
+                      - generic [ref=e599]:
+                        - generic [ref=e600]: "158.36"
+                        - cell "卖出" [ref=e601]
+                    - cell "153.52 卖出" [ref=e602]:
+                      - generic [ref=e603]:
+                        - generic [ref=e604]: "153.52"
+                        - cell "卖出" [ref=e605]
+            - generic [ref=e606]:
+              - heading "枢轴点" [level=2] [ref=e607]:
+                - link "枢轴点" [ref=e608] [cursor=pointer]:
+                  - /url: https://cn.investing.com/technical/pivot-points
+                  - generic [ref=e609]: 枢轴点
+                  - img [ref=e610]
+              - table [ref=e614]:
+                - rowgroup [ref=e615]:
+                  - row "名称 S3 S2 S1 枢轴点 R1 R2 R3" [ref=e616]:
+                    - columnheader "名称" [ref=e617]:
+                      - generic [ref=e619]: 名称
+                    - columnheader "S3" [ref=e620]:
+                      - generic [ref=e622]: S3
+                    - columnheader "S2" [ref=e623]:
+                      - generic [ref=e625]: S2
+                    - columnheader "S1" [ref=e626]:
+                      - generic [ref=e628]: S1
+                    - columnheader "枢轴点" [ref=e629]:
+                      - generic [ref=e631]: 枢轴点
+                    - columnheader "R1" [ref=e632]:
+                      - generic [ref=e634]: R1
+                    - columnheader "R2" [ref=e635]:
+                      - generic [ref=e637]: R2
+                    - columnheader "R3" [ref=e638]:
+                      - generic [ref=e640]: R3
+                - rowgroup [ref=e641]:
+                  - row "经典 146.25 147.65 148.48 149.88 150.71 152.11 152.94" [ref=e642]:
+                    - cell "经典" [ref=e643]
+                    - cell "146.25" [ref=e644]
+                    - cell "147.65" [ref=e645]
+                    - cell "148.48" [ref=e646]
+                    - cell "149.88" [ref=e647]
+                    - cell "150.71" [ref=e648]
+                    - cell "152.11" [ref=e649]
+                    - cell "152.94" [ref=e650]
+                  - row "斐波纳契 147.65 148.5 149.03 149.88 150.73 151.26 152.11" [ref=e651]:
+                    - cell "斐波纳契" [ref=e652]
+                    - cell "147.65" [ref=e653]
+                    - cell "148.5" [ref=e654]
+                    - cell "149.03" [ref=e655]
+                    - cell "149.88" [ref=e656]
+                    - cell "150.73" [ref=e657]
+                    - cell "151.26" [ref=e658]
+                    - cell "152.11" [ref=e659]
+                  - row "卡玛利拉 148.69 148.89 149.1 149.88 149.5 149.71 149.91" [ref=e660]:
+                    - cell "卡玛利拉" [ref=e661]
+                    - cell "148.69" [ref=e662]
+                    - cell "148.89" [ref=e663]
+                    - cell "149.1" [ref=e664]
+                    - cell "149.88" [ref=e665]
+                    - cell "149.5" [ref=e666]
+                    - cell "149.71" [ref=e667]
+                    - cell "149.91" [ref=e668]
+                  - row "Woodie's 145.95 147.5 148.18 149.73 150.41 151.96 152.64" [ref=e669]:
+                    - cell "Woodie's" [ref=e670]
+                    - cell "145.95" [ref=e671]
+                    - cell "147.5" [ref=e672]
+                    - cell "148.18" [ref=e673]
+                    - cell "149.73" [ref=e674]
+                    - cell "150.41" [ref=e675]
+                    - cell "151.96" [ref=e676]
+                    - cell "152.64" [ref=e677]
+                  - row "DeMark's - - 148.06 149.67 150.29 - -" [ref=e678]:
+                    - cell "DeMark's" [ref=e679]
+                    - cell "-" [ref=e680]
+                    - cell "-" [ref=e681]
+                    - cell "148.06" [ref=e682]
+                    - cell "149.67" [ref=e683]
+                    - cell "150.29" [ref=e684]
+                    - cell "-" [ref=e685]
+                    - cell "-" [ref=e686]
+            - generic [ref=e687]:
+              - heading "常见问题" [level=2] [ref=e688]
+              - generic [ref=e689]:
+                - heading "根据技术面分析，该买入还是卖出西测测试？" [level=3] [ref=e692]
+                - generic [ref=e694]: 根据移动均线和其他技术指标，今日的买入/卖出信号是强力卖出。
+              - generic [ref=e695]:
+                - heading "301306目前的移动均线情况如何？" [level=3] [ref=e698]
+                - generic [ref=e700]: 根据MA5至MA200，西测测试的移动均线呈现卖出展望，有5个买入信号和7个卖出信号。
+              - generic [ref=e701]:
+                - heading "西测测试的技术指标当前状态如何？" [level=3] [ref=e704]
+                - generic [ref=e706]: 西测测试的日度技术指标评级是强力卖出，有1个买入信号和8个卖出信号。
+              - generic [ref=e707]:
+                - heading "301306的14日RSI是多少？" [level=3] [ref=e710]
+                - generic [ref=e712]: 301306当前的14日相对强弱指标(RSI)是34.492，表示对股票的评级是卖出。
+              - generic [ref=e713]:
+                - heading "301306的MACD情况如何？" [level=3] [ref=e716]
+                - generic [ref=e718]: 301306的MACD是-3.380，表示对股票的评级是卖出。
+              - generic [ref=e719]:
+                - heading "301306的5日移动均线情况如何？" [level=3] [ref=e722]
+                - generic [ref=e724]: 301306的5日移动均线是150.94，表示对股票的评级是卖出。
+              - generic [ref=e725]:
+                - heading "301306的50日移动均线情况如何？" [level=3] [ref=e728]
+                - generic [ref=e730]: 301306的50日移动均线是162.53，表示对股票的评级是卖出。
+              - generic [ref=e731]:
+                - heading "301306的200日移动均线情况如何？" [level=3] [ref=e734]
+                - generic [ref=e736]: 301306的200日移动均线是158.36，表示对股票的评级是卖出。
+              - generic [ref=e737]:
+                - heading "301306的斐波那契枢轴点的表现值如何？" [level=3] [ref=e740]
+                - generic [ref=e742]: 301306的斐波那契枢轴点表现值是149.88。
+        - generic [ref=e745]:
+          - text: 广告 广告
+          - generic [ref=e747]:
+            - button "实时行情" [ref=e748] [cursor=pointer]:
+              - img [ref=e750]
+              - generic [ref=e752]: 实时行情
+            - button "问问WarrenAI 新" [ref=e753] [cursor=pointer]:
+              - img [ref=e755]
+              - generic [ref=e757]: 问问WarrenAI
+              - generic [ref=e759]: 新
+            - button "AI精选股" [ref=e760] [cursor=pointer]:
+              - img [ref=e762]
+              - generic [ref=e764]: AI精选股
+            - button "自选组合" [ref=e765] [cursor=pointer]:
+              - img [ref=e767]
+              - generic [ref=e769]: 自选组合
+            - button "301306讨论" [ref=e770] [cursor=pointer]:
+              - img [ref=e772]
+              - generic [ref=e774]: 301306讨论
+            - button "提醒" [ref=e775] [cursor=pointer]:
+              - img [ref=e777]
+              - generic [ref=e779]: 提醒
+            - button "财经要闻" [ref=e780] [cursor=pointer]:
+              - img [ref=e782]
+              - generic [ref=e784]: 财经要闻
+            - button "工具" [ref=e785] [cursor=pointer]:
+              - img [ref=e787]
+              - generic [ref=e789]: 工具
+      - generic [ref=e790]:
+        - generic [ref=e792]:
+          - generic [ref=e796]:
+            - generic [ref=e798]:
+              - generic [ref=e799]: 安装我们的APP
+              - generic [ref=e800]: 扫描二维码，安装APP
+              - navigation [ref=e801]:
+                - list [ref=e802]:
+                  - listitem [ref=e803]:
+                    - link "App Store" [ref=e804] [cursor=pointer]:
+                      - /url: https://app.appsflyer.com/id1390978161?pid=direct_inv&c=refactored&af_channel=%2Fequities%2Fxi-an-xice-testing-technology-technical&af_adset=cn&af_ad=&af_pmod_priority=null&af_sub_siteid=null&click_id=null&af_sub1=null&af_ad_id=null&af_sub2=null&af_sub3=null&af_sub4=null&af_sub5=null&af_keywords=null&af_adset_id=null
+                      - img [ref=e805]
+                      - generic [ref=e807]: App Store
+            - img [ref=e810]
+          - navigation [ref=e813]:
+            - list [ref=e814]:
+              - listitem [ref=e815]:
+                - link "博客" [ref=e817] [cursor=pointer]:
+                  - /url: https://cn.investing.com/blog
+              - listitem [ref=e818]:
+                - link "APP下载" [ref=e820] [cursor=pointer]:
+                  - /url: https://cn.investing.com/mobile
+              - listitem [ref=e821]:
+                - link "投资组合" [ref=e823] [cursor=pointer]:
+                  - /url: https://cn.investing.com/portfolio
+              - listitem [ref=e824]:
+                - link "网站管理员工具" [ref=e826] [cursor=pointer]:
+                  - /url: /webmaster-tools
+            - list [ref=e827]:
+              - listitem [ref=e828]:
+                - link "关于我们" [ref=e830] [cursor=pointer]:
+                  - /url: /about-us
+              - listitem [ref=e831]:
+                - link "广告" [ref=e833] [cursor=pointer]:
+                  - /url: https://cn.investing.com/about-us/advertise
+              - listitem [ref=e834]:
+                - link "帮助与支持" [ref=e836] [cursor=pointer]:
+                  - /url: /about-us/contact-us
+        - generic [ref=e838]:
+          - generic [ref=e839]:
+            - img [ref=e841]
+            - navigation [ref=e846]:
+              - list [ref=e847]:
+                - listitem [ref=e848]:
+                  - link "东方财富" [ref=e849] [cursor=pointer]:
+                    - /url: http://caifuhao.eastmoney.com/cfh/131764
+                    - img [ref=e850]
+                - listitem [ref=e852]:
+                  - link "今日头条" [ref=e853] [cursor=pointer]:
+                    - /url: https://www.toutiao.com/c/user/73440322965/#mid=1582295894509582
+                    - img [ref=e854]
+                - listitem [ref=e856]:
+                  - link "雪球" [ref=e857] [cursor=pointer]:
+                    - /url: https://xueqiu.com/8071319229/column
+                    - img [ref=e858]
+                - listitem [ref=e860]:
+                  - link "微博" [ref=e861] [cursor=pointer]:
+                    - /url: https://weibo.com/u/6221128572?refer_flag=1001030102_&is_all=14
+                    - img [ref=e862]
+          - generic [ref=e864]:
+            - text: "风险批露: 交易股票、外汇、商品、期货、债券、基金等金融工具或加密货币属高风险行为，这些风险包括损失您的部分或全部投资金额，所以交易并非适合所有投资者。加密货币价格极易波动，可能受金融、监管或政治事件等外部因素的影响。保证金交易会放大金融风险。"
+            - text: 在决定交易任何金融工具或加密货币前，您应当充分了解与金融市场交易相关的风险和成本，并谨慎考虑您的投资目标、经验水平以及风险偏好，必要时应当寻求专业意见。
+            - text: Fusion Media提醒您，本网站所含数据未必实时、准确。本网站的数据和价格未必由市场或交易所提供，而可能由做市商提供，所以价格可能并不准确且可能与实际市场价格行情存在差异。即该价格仅为指示性价格，反映行情走势，不宜为交易目的使用。对于您因交易行为或依赖本网站所含信息所导致的任何损失，Fusion Media及本网站所含数据的提供商不承担责任。
+            - text: 未经Fusion Media及/或数据提供商书面许可，禁止使用、存储、复制、展现、修改、传播或分发本网站所含数据。提供本网站所含数据的供应商及交易所保留其所有知识产权。
+            - text: 本网站的广告客户可能会根据您与广告或广告主的互动情况，向Fusion Media支付费用。
+            - text: 本协议的英文版本系主要版本。如英文版本与中文版本存在差异，以英文版本为准。
+          - generic [ref=e865]:
+            - generic [ref=e866]:
+              - generic [ref=e867]: © 2007-2026
+              - text: "- Fusion Media Limited | 粤ICP备17131071号 | 保留所有权利。"
+            - navigation [ref=e869]:
+              - list [ref=e870]:
+                - listitem [ref=e871]:
+                  - link "条款及条件" [ref=e872] [cursor=pointer]:
+                    - /url: https://cdn.investing.com/about-us/terms_and_conditions.pdf
+                - listitem [ref=e873]:
+                  - link "隐私政策" [ref=e874] [cursor=pointer]:
+                    - /url: https://cn.investing.com/about-us/privacy-policy
+                - listitem [ref=e875]:
+                  - link "风险警示" [ref=e876] [cursor=pointer]:
+                    - /url: https://cdn.investing.com/about-us/risk_warning.pdf
+  - alert [ref=e877]

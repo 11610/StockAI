@@ -1,0 +1,1556 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - iframe [ref=e4]:
+      - generic [ref=f56e2]:
+        - list:
+          - listitem [ref=f56e3] [cursor=pointer]:
+            - link "闲钱理财存活期宝（关联基金） 1.60 % 最高7日年化收益(05-15) 〉" [ref=f56e4]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_01_0?spm=001001001.sbb
+              - generic [ref=f56e5]:
+                - heading "闲钱理财存活期宝（关联基金）" [level=3] [ref=f56e6]
+                - paragraph [ref=f56e7]:
+                  - text: "1.60"
+                  - generic [ref=f56e8]: "%"
+                - paragraph [ref=f56e9]: 最高7日年化收益(05-15)
+              - generic [ref=f56e12]: 〉
+          - listitem [ref=f56e13] [cursor=pointer]:
+            - link "稳健理财 89.86 % 近1年收益 〉" [ref=f56e14]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_02_0?spm=001001001.sbb
+              - generic [ref=f56e15]:
+                - heading "稳健理财" [level=3] [ref=f56e16]
+                - paragraph [ref=f56e17]:
+                  - text: "89.86"
+                  - generic [ref=f56e18]: "%"
+                - paragraph [ref=f56e19]: 近1年收益
+              - generic [ref=f56e22]: 〉
+          - listitem [ref=f56e23] [cursor=pointer]:
+            - link "连续3年五星评级基金 66.35 % 近3年收益率 〉" [ref=f56e24]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_03_0
+              - generic [ref=f56e25]:
+                - heading "连续3年五星评级基金" [level=3] [ref=f56e26]
+                - paragraph [ref=f56e27]:
+                  - text: "66.35"
+                  - generic [ref=f56e28]: "%"
+                - paragraph [ref=f56e29]: 近3年收益率
+              - generic [ref=f56e32]: 〉
+          - listitem [ref=f56e33] [cursor=pointer]:
+            - link "看好的盘不错过 49.63 % 近3年收益率 〉" [ref=f56e34]:
+              - /url: https://acttg.eastmoney.com/pub/web_act_ggds_db_01_01_04_0?spm=001001001.sbb
+              - generic [ref=f56e35]:
+                - heading "看好的盘不错过" [level=3] [ref=f56e36]
+                - paragraph [ref=f56e37]:
+                  - text: "49.63"
+                  - generic [ref=f56e38]: "%"
+                - paragraph [ref=f56e39]: 近3年收益率
+              - generic [ref=f56e42]: 〉
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "财经" [ref=e8] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/
+      - listitem [ref=e10]:
+        - link "焦点" [ref=e11] [cursor=pointer]:
+          - /url: //finance.eastmoney.com/yaowen.html
+      - listitem [ref=e13]:
+        - link "股票" [ref=e14] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/
+      - listitem [ref=e16]:
+        - link "新股" [ref=e18] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/newstock.html
+      - listitem [ref=e20]:
+        - link "期指" [ref=e21] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/gzqh.html
+      - listitem [ref=e23]:
+        - link "期权" [ref=e24] [cursor=pointer]:
+          - /url: //option.eastmoney.com/
+      - listitem [ref=e26]:
+        - link "行情" [ref=e28] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/flash/sz300059.html
+      - listitem [ref=e30]:
+        - link "数据" [ref=e31] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e33]:
+        - link "全球" [ref=e34] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/global.html
+      - listitem [ref=e36]:
+        - link "美股" [ref=e37] [cursor=pointer]:
+          - /url: //stock.eastmoney.com/america.html
+      - listitem [ref=e39]:
+        - link "港股" [ref=e40] [cursor=pointer]:
+          - /url: //hk.eastmoney.com/
+      - listitem [ref=e42]:
+        - link "期货" [ref=e43] [cursor=pointer]:
+          - /url: //futures.eastmoney.com/
+      - listitem [ref=e45]:
+        - link "外汇" [ref=e46] [cursor=pointer]:
+          - /url: //forex.eastmoney.com/
+      - listitem [ref=e48]:
+        - link "黄金" [ref=e49] [cursor=pointer]:
+          - /url: //gold.eastmoney.com
+      - listitem [ref=e51]:
+        - link "银行" [ref=e52] [cursor=pointer]:
+          - /url: //bank.eastmoney.com/
+      - listitem [ref=e54]:
+        - link "基金" [ref=e55] [cursor=pointer]:
+          - /url: //www.1234567.com.cn/
+      - listitem [ref=e57]:
+        - link "理财" [ref=e58] [cursor=pointer]:
+          - /url: //money.eastmoney.com/
+      - listitem [ref=e60]:
+        - link "保险" [ref=e61] [cursor=pointer]:
+          - /url: //insurance.eastmoney.com/
+      - listitem [ref=e63]:
+        - link "债券" [ref=e64] [cursor=pointer]:
+          - /url: //bond.eastmoney.com/
+      - listitem [ref=e66]:
+        - link "视频" [ref=e67] [cursor=pointer]:
+          - /url: //video.eastmoney.com/
+      - listitem [ref=e69]:
+        - link "股吧" [ref=e71] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/
+      - listitem [ref=e73]:
+        - link "基金吧" [ref=e74] [cursor=pointer]:
+          - /url: //guba.eastmoney.com/jj.html
+      - listitem [ref=e76]:
+        - link "博客" [ref=e77] [cursor=pointer]:
+          - /url: //blog.eastmoney.com/
+      - listitem [ref=e79]:
+        - link "搜索" [ref=e80] [cursor=pointer]:
+          - /url: //so.eastmoney.com/
+    - iframe [ref=e82]:
+      - link [ref=f54e3] [cursor=pointer]:
+        - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=28&c=1312&ci=1&or=47&l=13091&bg=13091&b=18697&u=https%3A%2F%2Fchoice.eastmoney.com%2Fterminal
+        - img [ref=f54e4]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - link [ref=e85] [cursor=pointer]:
+          - /url: //www.eastmoney.com/
+        - link "数据中心" [ref=e86] [cursor=pointer]:
+          - /url: /center/
+      - generic [ref=e87]:
+        - link "全球财经快讯" [ref=e89] [cursor=pointer]:
+          - /url: //kuaixun.eastmoney.com/
+          - generic [ref=e90]: 全球财经快讯
+        - link "行情中心" [ref=e92] [cursor=pointer]:
+          - /url: //quote.eastmoney.com/center/
+          - generic [ref=e93]: 行情中心
+        - link "Choice数据" [ref=e95] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_sjzx_website_01_01_01_0
+          - generic [ref=e96]: Choice数据
+        - link "妙想大模型" [ref=e98] [cursor=pointer]:
+          - /url: //ai.eastmoney.com/miaoxiang/?adid=web_mx_sjzx_website_02_01_01_0
+          - generic [ref=e99]: 妙想大模型
+      - generic [ref=e101]:
+        - generic [ref=e102]: "0"
+        - textbox "输代码、名称或简拼" [ref=e103]
+        - button "搜索" [ref=e104] [cursor=pointer]
+    - list [ref=e106]:
+      - listitem [ref=e107]:
+        - link "特色" [ref=e108] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/center/
+        - link "龙虎榜单" [ref=e109] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/stock/lhb.html
+        - link "融资融券" [ref=e110] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/rzrq/
+        - link "股权质押" [ref=e111] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/gpzy/
+        - link "大宗交易" [ref=e112] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/dzjy/default.html
+        - link "机构调研" [ref=e113] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/jgdy/
+        - link "期指持仓" [ref=e114] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/IF/Data/Contract.html?va=IF
+        - link "公告大全" [ref=e115] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/notices/
+        - link "条件选股" [ref=e116] [cursor=pointer]:
+          - /url: https://xuangu.eastmoney.com/
+      - listitem [ref=e117]:
+        - link "财报" [ref=e118] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "业绩报表" [ref=e119] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/
+        - link "最新预告" [ref=e120] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bbsj/yjyg.html
+        - link "分红送配" [ref=e121] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/yjfp/
+      - listitem [ref=e122]:
+        - link "研报" [ref=e123] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/
+        - link "个股研报" [ref=e124] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/stock.jshtml
+        - link "行业研报" [ref=e125] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/industry.jshtml
+        - link "盈利预测" [ref=e126] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/report/profitforecast.jshtml
+      - listitem [ref=e127]:
+        - link "新股" [ref=e128] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/
+        - link "新股申购" [ref=e129] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/default.html
+        - link "新股日历" [ref=e130] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/xg/calendar.html
+        - link "新股上会" [ref=e131] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/xg/gh/default.html
+      - listitem [ref=e132]:
+        - link "资金" [ref=e133] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/
+        - link "大盘资金" [ref=e134] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/dpzjlx.html
+        - link "个股资金" [ref=e135] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/zjlx/detail.html
+        - link "板块资金" [ref=e136] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/bkzj/
+        - link "沪 港 通" [ref=e137] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/hsgt/hsgtV2.html
+      - listitem [ref=e138]:
+        - link "基金" [ref=e139] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/
+        - link "基金净值" [ref=e140] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/fund.html
+        - link "基金定投" [ref=e141] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/dingtou/syph_yndt.html
+        - link "基金排行" [ref=e142] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/data/fundranking.html
+      - listitem [ref=e143]:
+        - link "经济" [ref=e144] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "CPI" [ref=e145] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/cpi.html
+        - link "PPI" [ref=e146] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/ppi.html
+        - link "PMI" [ref=e147] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/pmi.html
+        - link "GDP" [ref=e148] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/gdp.html
+        - link "LPR" [ref=e149] [cursor=pointer]:
+          - /url: https://data.eastmoney.com/cjsj/globalRateLPR.html
+        - link "房价" [ref=e150] [cursor=pointer]:
+          - /url: http://data.eastmoney.com/cjsj/newhouse.html
+    - generic [ref=e151]:
+      - link "行情中心" [ref=e154] [cursor=pointer]:
+        - /url: //quote.eastmoney.com/center/
+      - generic [ref=e155]:
+        - link "指数" [ref=e156] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=654
+        - text: "|"
+        - link "期指" [ref=e157] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=655
+        - text: "|"
+        - link "期权" [ref=e158] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=3646
+        - text: "|"
+        - link "个股" [ref=e159] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=656
+        - text: "|"
+        - link "板块" [ref=e160] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=657
+        - text: "|"
+        - link "排行" [ref=e161] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=658
+        - text: "|"
+        - link "新股" [ref=e162] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=660
+        - text: "|"
+        - link "基金" [ref=e163] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=661
+        - text: "|"
+        - link "港股" [ref=e164] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=663
+        - text: "|"
+        - link "美股" [ref=e165] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=665
+        - text: "|"
+        - link "期货" [ref=e166] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=666
+        - text: "|"
+        - link "外汇" [ref=e167] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=667
+        - text: "|"
+        - link "黄金" [ref=e168] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=668
+        - text: "|"
+        - link "自选股" [ref=e169] [cursor=pointer]:
+          - /url: //js1.eastmoney.com/tg.aspx?ID=669
+        - text: "|"
+        - link "自选基金" [ref=e170] [cursor=pointer]:
+          - /url: //favor.fund.eastmoney.com/
+    - generic [ref=e172]:
+      - generic [ref=e173]: 您最近访问数据：
+      - list [ref=e175]:
+        - listitem [ref=e176]:
+          - link "个股资金流-斯瑞新材" [ref=e177] [cursor=pointer]:
+            - /url: https://data.eastmoney.com/zjlx/detail/688102.html
+        - listitem [ref=e178]:
+          - link "个股资金流-西测测试" [ref=e179] [cursor=pointer]:
+            - /url: https://data.eastmoney.com/zjlx/detail/301306.html
+    - generic:
+      - generic [ref=e181]:
+        - generic [ref=e182]: 全景图
+        - generic [ref=e183] [cursor=pointer]: 首页
+        - generic [ref=e185]: 我的数据
+        - list [ref=e188]:
+          - listitem [ref=e189]:
+            - link "热门数据" [ref=e190] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e192]: 热门数据
+          - listitem [ref=e194]:
+            - link "资金流向" [ref=e195] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/zjlx/
+              - generic [ref=e197]: 资金流向
+          - listitem [ref=e199]:
+            - link "特色数据" [ref=e200] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/stock/lhb.html
+              - generic [ref=e202]: 特色数据
+          - listitem [ref=e204]:
+            - link "新股数据" [ref=e205] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/xg/
+              - generic [ref=e207]: 新股数据
+          - listitem [ref=e209]:
+            - link "沪深港通" [ref=e210] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/hsgt/index.html
+              - generic [ref=e212]: 沪深港通
+          - listitem [ref=e214]:
+            - link "公告大全" [ref=e215] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/notices/
+              - generic [ref=e217]: 公告大全
+          - listitem [ref=e219]:
+            - link "研究报告" [ref=e220] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/report/
+              - generic [ref=e222]: 研究报告
+          - listitem [ref=e224]:
+            - link "年报季报" [ref=e225] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/bbsj/
+              - generic [ref=e227]: 年报季报
+          - listitem [ref=e229]:
+            - link "股东股本" [ref=e230] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/gdfx/
+              - generic [ref=e232]: 股东股本
+          - listitem [ref=e234]:
+            - link "期货期权" [ref=e235] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/futures/sh/data.html
+              - generic [ref=e237]: 期货期权
+          - listitem [ref=e239]:
+            - link "经济数据" [ref=e240] [cursor=pointer]:
+              - /url: http://data.eastmoney.com/cjsj/cpi.html
+              - generic [ref=e242]: 经济数据
+          - listitem [ref=e244]:
+            - link "基金数据" [ref=e245] [cursor=pointer]:
+              - /url: http://fund.eastmoney.com/data/
+              - generic [ref=e247]: 基金数据
+      - generic [ref=e249]:
+        - generic [ref=e250]:
+          - generic [ref=e251]:
+            - link "东方财富网" [ref=e252] [cursor=pointer]:
+              - /url: //www.eastmoney.com/
+            - text: ">"
+            - link "数据中心" [ref=e253] [cursor=pointer]:
+              - /url: /center/
+            - text: ">"
+            - link "融资融券" [ref=e254] [cursor=pointer]:
+              - /url: /rzrq/
+            - text: "> 西测测试-融资融券"
+          - generic [ref=e255]:
+            - generic [ref=e256]: 证券融资融券数据：
+            - generic [ref=e257]:
+              - textbox "输代码、名称或简拼" [ref=e258]
+              - button "查询" [ref=e259] [cursor=pointer]
+        - generic [ref=e260]:
+          - link "西测测试(301306)" [ref=e263] [cursor=pointer]:
+            - /url: //quote.eastmoney.com/unify/r/0.301306
+          - list [ref=e264]:
+            - listitem [ref=e265]:
+              - text: 最新价
+              - generic [ref=e266]: "150.87"
+            - listitem [ref=e267]:
+              - text: 涨跌
+              - generic [ref=e268]: "-4.92"
+            - listitem [ref=e269]:
+              - text: 涨跌幅
+              - generic [ref=e270]: "-3.16%"
+            - listitem [ref=e271]: 换手 6.05%
+            - listitem [ref=e272]: 总手 3.53万手
+            - listitem [ref=e273]: 金额 5.38亿
+          - generic [ref=e274]:
+            - link "行情" [ref=e275] [cursor=pointer]:
+              - /url: //quote.eastmoney.com/unify/r/0.301306
+            - link "股吧" [ref=e276] [cursor=pointer]:
+              - /url: //guba.eastmoney.com/interface/GetList.aspx?code=0.301306
+            - link "数据" [ref=e277] [cursor=pointer]:
+              - /url: /stockdata/301306.html
+        - table [ref=e281]:
+          - rowgroup [ref=e282]:
+            - row "资金流向 千股千评 公告 个股日历 财务数据 核心题材 主力持仓 股东分析 股东户数 分红送配" [ref=e283]:
+              - cell "资金流向" [ref=e284]:
+                - link "资金流向" [ref=e285] [cursor=pointer]:
+                  - /url: /zjlx/301306.html
+              - cell "千股千评" [ref=e286]:
+                - link "千股千评" [ref=e287] [cursor=pointer]:
+                  - /url: /stockcomment/301306.html
+              - cell "公告" [ref=e288]:
+                - link "公告" [ref=e289] [cursor=pointer]:
+                  - /url: /notices/stock/301306.html
+              - cell "个股日历" [ref=e290]:
+                - link "个股日历" [ref=e291] [cursor=pointer]:
+                  - /url: /stockcalendar/301306.html
+              - cell "财务数据" [ref=e292]:
+                - link "财务数据" [ref=e293] [cursor=pointer]:
+                  - /url: /bbsj/301306.html
+              - cell "核心题材" [ref=e294]:
+                - link "核心题材" [ref=e295] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ301306&color=b#/hxtc
+              - cell "主力持仓" [ref=e296]:
+                - link "主力持仓" [ref=e297] [cursor=pointer]:
+                  - /url: /zlsj/detail/301306.html
+              - cell "股东分析" [ref=e298]:
+                - link "股东分析" [ref=e299] [cursor=pointer]:
+                  - /url: /gdfx/stock/301306.html
+              - cell "股东户数" [ref=e300]:
+                - link "股东户数" [ref=e301] [cursor=pointer]:
+                  - /url: /gdhs/detail/301306.html
+              - cell "分红送配" [ref=e302]:
+                - link "分红送配" [ref=e303] [cursor=pointer]:
+                  - /url: /yjfp/detail/301306.html
+            - row "龙虎榜单 大宗交易 融资融券 高管持股 股东大会 个股研报 股本结构 机构调研 限售解禁 股东增减持" [ref=e304]:
+              - cell "龙虎榜单" [ref=e305]:
+                - link "龙虎榜单" [ref=e306] [cursor=pointer]:
+                  - /url: /stock/lhb/301306.html
+              - cell "大宗交易" [ref=e307]:
+                - link "大宗交易" [ref=e308] [cursor=pointer]:
+                  - /url: /dzjy/detail/301306.html
+              - cell "融资融券" [ref=e309]:
+                - link "融资融券" [ref=e310] [cursor=pointer]:
+                  - /url: /rzrq/stock/301306.html
+              - cell "高管持股" [ref=e311]:
+                - link "高管持股" [ref=e312] [cursor=pointer]:
+                  - /url: /executive/301306.html
+              - cell "股东大会" [ref=e313]:
+                - link "股东大会" [ref=e314] [cursor=pointer]:
+                  - /url: /gddh/list/301306.html
+                  - text: 股东大会
+              - cell "个股研报" [ref=e316]:
+                - link "个股研报" [ref=e317] [cursor=pointer]:
+                  - /url: /report/301306.html
+              - cell "股本结构" [ref=e318]:
+                - link "股本结构" [ref=e319] [cursor=pointer]:
+                  - /url: https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SZ301306&color=b#/gbjg
+              - cell "机构调研" [ref=e320]:
+                - link "机构调研" [ref=e321] [cursor=pointer]:
+                  - /url: /jgdy/gsjsdy/301306.html
+              - cell "限售解禁" [ref=e322]:
+                - link "限售解禁" [ref=e323] [cursor=pointer]:
+                  - /url: /dxf/q/301306.html
+              - cell "股东增减持" [ref=e324]:
+                - link "股东增减持" [ref=e325] [cursor=pointer]:
+                  - /url: //data.eastmoney.com/executive/gdzjc/301306.html
+        - generic [ref=e326]:
+          - text: 数据区间：
+          - list [ref=e327]:
+            - listitem [ref=e328]: 1日
+            - listitem [ref=e330] [cursor=pointer]: 3日
+            - listitem [ref=e331] [cursor=pointer]: 5日
+            - listitem [ref=e332] [cursor=pointer]: 10日
+        - generic [ref=e333]:
+          - generic [ref=e334]: 西测测试融资融券历史图(1日)
+          - iframe [ref=e336]:
+            - link [ref=f55e3] [cursor=pointer]:
+              - /url: //same.eastmoney.com/c?z=eastmoney&la=0&si=1&cg=28&c=1650&ci=1&or=3841&l=16724&bg=16724&b=19213&u=https%3A%2F%2Facttg.eastmoney.com%2Fpub%2Fapp_activity_khscp_zmklrwebrzrqggsjmxycbanner_01_01_01_0
+              - img [ref=f55e4]
+        - generic [ref=e342]: 西测测试融资融券历史数据(1日)
+        - table [ref=e344]:
+          - rowgroup [ref=e345]:
+            - row "交易日期 收盘价 (元) 涨跌幅 (%) 融资 融券 融资融券余额(元) 融资融券余额差值(元)" [ref=e346]:
+              - columnheader "交易日期" [ref=e347]:
+                - link "交易日期" [ref=e348] [cursor=pointer]:
+                  - /url: javascript:;
+                  - text: 交易日期
+              - columnheader "收盘价 (元)" [ref=e350]:
+                - link "收盘价 (元)" [ref=e351] [cursor=pointer]:
+                  - /url: javascript:;
+                  - text: 收盘价
+                  - text: (元)
+              - columnheader "涨跌幅 (%)" [ref=e352]:
+                - link "涨跌幅 (%)" [ref=e353] [cursor=pointer]:
+                  - /url: javascript:;
+                  - text: 涨跌幅
+                  - text: (%)
+              - columnheader "融资" [ref=e354]
+              - columnheader "融券" [ref=e355]
+              - columnheader "融资融券余额(元)" [ref=e356]:
+                - link "融资融券余额(元)" [ref=e357] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "融资融券余额差值(元)" [ref=e358]:
+                - link "融资融券余额差值(元)" [ref=e359] [cursor=pointer]:
+                  - /url: javascript:;
+            - row "余额(元) 余额占流通市值比 买入额(元) 偿还额(元) 净买入(元) 余额(元) 余量(股) 卖出量(股) 偿还量(股) 净卖出(股)" [ref=e360]:
+              - columnheader "余额(元)" [ref=e361]:
+                - link "余额(元)" [ref=e362] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "余额占流通市值比" [ref=e363]:
+                - link "余额占流通市值比" [ref=e364] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "买入额(元)" [ref=e365]:
+                - link "买入额(元)" [ref=e366] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "偿还额(元)" [ref=e367]:
+                - link "偿还额(元)" [ref=e368] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "净买入(元)" [ref=e369]:
+                - link "净买入(元)" [ref=e370] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "余额(元)" [ref=e371]:
+                - link "余额(元)" [ref=e372] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "余量(股)" [ref=e373]:
+                - link "余量(股)" [ref=e374] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "卖出量(股)" [ref=e375]:
+                - link "卖出量(股)" [ref=e376] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "偿还量(股)" [ref=e377]:
+                - link "偿还量(股)" [ref=e378] [cursor=pointer]:
+                  - /url: javascript:;
+              - columnheader "净卖出(股)" [ref=e379]:
+                - link "净卖出(股)" [ref=e380] [cursor=pointer]:
+                  - /url: javascript:;
+          - rowgroup [ref=e381]:
+            - row "2026-05-15 155.79 1.73 4.59亿 5.06% 6220万 7216万 -996.2万 68.55万 4400 100.0 0.00 100.0 4.60亿 4.58亿" [ref=e382]:
+              - cell "2026-05-15" [ref=e383]
+              - cell "155.79" [ref=e384]
+              - cell "1.73" [ref=e385]
+              - cell "4.59亿" [ref=e386]
+              - cell "5.06%" [ref=e387]
+              - cell "6220万" [ref=e388]
+              - cell "7216万" [ref=e389]
+              - cell "-996.2万" [ref=e390]
+              - cell "68.55万" [ref=e391]
+              - cell "4400" [ref=e392]
+              - cell "100.0" [ref=e393]
+              - cell "0.00" [ref=e394]
+              - cell "100.0" [ref=e395]
+              - cell "4.60亿" [ref=e396]
+              - cell "4.58亿" [ref=e397]
+            - row "2026-05-14 153.14 -6.51 4.69亿 5.26% 4273万 9110万 -4837万 65.85万 4300 0.00 0.00 0.00 4.70亿 4.68亿" [ref=e398]:
+              - cell "2026-05-14" [ref=e399]
+              - cell "153.14" [ref=e400]
+              - cell "-6.51" [ref=e401]
+              - cell "4.69亿" [ref=e402]
+              - cell "5.26%" [ref=e403]
+              - cell "4273万" [ref=e404]
+              - cell "9110万" [ref=e405]
+              - cell "-4837万" [ref=e406]
+              - cell "65.85万" [ref=e407]
+              - cell "4300" [ref=e408]
+              - cell "0.00" [ref=e409]
+              - cell "0.00" [ref=e410]
+              - cell "0.00" [ref=e411]
+              - cell "4.70亿" [ref=e412]
+              - cell "4.68亿" [ref=e413]
+            - row "2026-05-13 163.80 -1.69 5.17亿 5.42% 7186万 8268万 -1082万 70.43万 4300 0.00 0.00 0.00 5.18亿 5.17亿" [ref=e414]:
+              - cell "2026-05-13" [ref=e415]
+              - cell "163.80" [ref=e416]
+              - cell "-1.69" [ref=e417]
+              - cell "5.17亿" [ref=e418]
+              - cell "5.42%" [ref=e419]
+              - cell "7186万" [ref=e420]
+              - cell "8268万" [ref=e421]
+              - cell "-1082万" [ref=e422]
+              - cell "70.43万" [ref=e423]
+              - cell "4300" [ref=e424]
+              - cell "0.00" [ref=e425]
+              - cell "0.00" [ref=e426]
+              - cell "0.00" [ref=e427]
+              - cell "5.18亿" [ref=e428]
+              - cell "5.17亿" [ref=e429]
+            - row "2026-05-12 166.62 -1.80 5.28亿 5.44% 9452万 8467万 984.2万 71.65万 4300 0.00 100.0 -100.0 5.29亿 5.28亿" [ref=e430]:
+              - cell "2026-05-12" [ref=e431]
+              - cell "166.62" [ref=e432]
+              - cell "-1.80" [ref=e433]
+              - cell "5.28亿" [ref=e434]
+              - cell "5.44%" [ref=e435]
+              - cell "9452万" [ref=e436]
+              - cell "8467万" [ref=e437]
+              - cell "984.2万" [ref=e438]
+              - cell "71.65万" [ref=e439]
+              - cell "4300" [ref=e440]
+              - cell "0.00" [ref=e441]
+              - cell "100.0" [ref=e442]
+              - cell "-100.0" [ref=e443]
+              - cell "5.29亿" [ref=e444]
+              - cell "5.28亿" [ref=e445]
+            - row "2026-05-11 169.68 1.62 5.18亿 5.24% 1.64亿 1.23亿 4046万 74.66万 4400 100.0 0.00 100.0 5.19亿 5.18亿" [ref=e446]:
+              - cell "2026-05-11" [ref=e447]
+              - cell "169.68" [ref=e448]
+              - cell "1.62" [ref=e449]
+              - cell "5.18亿" [ref=e450]
+              - cell "5.24%" [ref=e451]
+              - cell "1.64亿" [ref=e452]
+              - cell "1.23亿" [ref=e453]
+              - cell "4046万" [ref=e454]
+              - cell "74.66万" [ref=e455]
+              - cell "4400" [ref=e456]
+              - cell "100.0" [ref=e457]
+              - cell "0.00" [ref=e458]
+              - cell "100.0" [ref=e459]
+              - cell "5.19亿" [ref=e460]
+              - cell "5.18亿" [ref=e461]
+            - row "2026-05-08 166.97 -0.25 4.78亿 4.91% 1.31亿 9130万 3995万 71.80万 4300 100.0 0.00 100.0 4.79亿 4.77亿" [ref=e462]:
+              - cell "2026-05-08" [ref=e463]
+              - cell "166.97" [ref=e464]
+              - cell "-0.25" [ref=e465]
+              - cell "4.78亿" [ref=e466]
+              - cell "4.91%" [ref=e467]
+              - cell "1.31亿" [ref=e468]
+              - cell "9130万" [ref=e469]
+              - cell "3995万" [ref=e470]
+              - cell "71.80万" [ref=e471]
+              - cell "4300" [ref=e472]
+              - cell "100.0" [ref=e473]
+              - cell "0.00" [ref=e474]
+              - cell "100.0" [ref=e475]
+              - cell "4.79亿" [ref=e476]
+              - cell "4.77亿" [ref=e477]
+            - row "2026-05-07 167.39 -2.78 4.38亿 4.49% 1.05亿 1.22亿 -1739万 70.30万 4200 0.00 100.0 -100.0 4.39亿 4.37亿" [ref=e478]:
+              - cell "2026-05-07" [ref=e479]
+              - cell "167.39" [ref=e480]
+              - cell "-2.78" [ref=e481]
+              - cell "4.38亿" [ref=e482]
+              - cell "4.49%" [ref=e483]
+              - cell "1.05亿" [ref=e484]
+              - cell "1.22亿" [ref=e485]
+              - cell "-1739万" [ref=e486]
+              - cell "70.30万" [ref=e487]
+              - cell "4200" [ref=e488]
+              - cell "0.00" [ref=e489]
+              - cell "100.0" [ref=e490]
+              - cell "-100.0" [ref=e491]
+              - cell "4.39亿" [ref=e492]
+              - cell "4.37亿" [ref=e493]
+            - row "2026-05-06 172.18 3.90 4.55亿 4.54% 1.44亿 1.00亿 4409万 74.04万 4300 0.00 100.0 -100.0 4.56亿 4.55亿" [ref=e494]:
+              - cell "2026-05-06" [ref=e495]
+              - cell "172.18" [ref=e496]
+              - cell "3.90" [ref=e497]
+              - cell "4.55亿" [ref=e498]
+              - cell "4.54%" [ref=e499]
+              - cell "1.44亿" [ref=e500]
+              - cell "1.00亿" [ref=e501]
+              - cell "4409万" [ref=e502]
+              - cell "74.04万" [ref=e503]
+              - cell "4300" [ref=e504]
+              - cell "0.00" [ref=e505]
+              - cell "100.0" [ref=e506]
+              - cell "-100.0" [ref=e507]
+              - cell "4.56亿" [ref=e508]
+              - cell "4.55亿" [ref=e509]
+            - row "2026-04-30 165.72 11.18 4.11亿 4.26% 1.11亿 8986万 2107万 72.92万 4400 0.00 0.00 0.00 4.12亿 4.11亿" [ref=e510]:
+              - cell "2026-04-30" [ref=e511]
+              - cell "165.72" [ref=e512]
+              - cell "11.18" [ref=e513]
+              - cell "4.11亿" [ref=e514]
+              - cell "4.26%" [ref=e515]
+              - cell "1.11亿" [ref=e516]
+              - cell "8986万" [ref=e517]
+              - cell "2107万" [ref=e518]
+              - cell "72.92万" [ref=e519]
+              - cell "4400" [ref=e520]
+              - cell "0.00" [ref=e521]
+              - cell "0.00" [ref=e522]
+              - cell "0.00" [ref=e523]
+              - cell "4.12亿" [ref=e524]
+              - cell "4.11亿" [ref=e525]
+            - row "2026-04-29 149.05 -0.65 3.90亿 4.49% 4067万 3744万 322.7万 65.58万 4400 0.00 0.00 0.00 3.91亿 3.90亿" [ref=e526]:
+              - cell "2026-04-29" [ref=e527]
+              - cell "149.05" [ref=e528]
+              - cell "-0.65" [ref=e529]
+              - cell "3.90亿" [ref=e530]
+              - cell "4.49%" [ref=e531]
+              - cell "4067万" [ref=e532]
+              - cell "3744万" [ref=e533]
+              - cell "322.7万" [ref=e534]
+              - cell "65.58万" [ref=e535]
+              - cell "4400" [ref=e536]
+              - cell "0.00" [ref=e537]
+              - cell "0.00" [ref=e538]
+              - cell "0.00" [ref=e539]
+              - cell "3.91亿" [ref=e540]
+              - cell "3.90亿" [ref=e541]
+            - row "2026-04-28 150.02 -3.59 3.87亿 4.43% 4752万 5834万 -1082万 66.01万 4400 0.00 0.00 0.00 3.88亿 3.86亿" [ref=e542]:
+              - cell "2026-04-28" [ref=e543]
+              - cell "150.02" [ref=e544]
+              - cell "-3.59" [ref=e545]
+              - cell "3.87亿" [ref=e546]
+              - cell "4.43%" [ref=e547]
+              - cell "4752万" [ref=e548]
+              - cell "5834万" [ref=e549]
+              - cell "-1082万" [ref=e550]
+              - cell "66.01万" [ref=e551]
+              - cell "4400" [ref=e552]
+              - cell "0.00" [ref=e553]
+              - cell "0.00" [ref=e554]
+              - cell "0.00" [ref=e555]
+              - cell "3.88亿" [ref=e556]
+              - cell "3.86亿" [ref=e557]
+            - row "2026-04-27 155.60 -3.53 3.98亿 4.39% 4855万 8369万 -3514万 68.46万 4400 0.00 0.00 0.00 3.99亿 3.97亿" [ref=e558]:
+              - cell "2026-04-27" [ref=e559]
+              - cell "155.60" [ref=e560]
+              - cell "-3.53" [ref=e561]
+              - cell "3.98亿" [ref=e562]
+              - cell "4.39%" [ref=e563]
+              - cell "4855万" [ref=e564]
+              - cell "8369万" [ref=e565]
+              - cell "-3514万" [ref=e566]
+              - cell "68.46万" [ref=e567]
+              - cell "4400" [ref=e568]
+              - cell "0.00" [ref=e569]
+              - cell "0.00" [ref=e570]
+              - cell "0.00" [ref=e571]
+              - cell "3.99亿" [ref=e572]
+              - cell "3.97亿" [ref=e573]
+            - row "2026-04-24 161.30 -4.44 4.33亿 4.61% 6602万 8427万 -1824万 70.97万 4400 0.00 0.00 0.00 4.34亿 4.32亿" [ref=e574]:
+              - cell "2026-04-24" [ref=e575]
+              - cell "161.30" [ref=e576]
+              - cell "-4.44" [ref=e577]
+              - cell "4.33亿" [ref=e578]
+              - cell "4.61%" [ref=e579]
+              - cell "6602万" [ref=e580]
+              - cell "8427万" [ref=e581]
+              - cell "-1824万" [ref=e582]
+              - cell "70.97万" [ref=e583]
+              - cell "4400" [ref=e584]
+              - cell "0.00" [ref=e585]
+              - cell "0.00" [ref=e586]
+              - cell "0.00" [ref=e587]
+              - cell "4.34亿" [ref=e588]
+              - cell "4.32亿" [ref=e589]
+            - row "2026-04-23 168.80 -2.83 4.51亿 4.59% 8869万 1.14亿 -2555万 74.27万 4400 0.00 0.00 0.00 4.52亿 4.50亿" [ref=e590]:
+              - cell "2026-04-23" [ref=e591]
+              - cell "168.80" [ref=e592]
+              - cell "-2.83" [ref=e593]
+              - cell "4.51亿" [ref=e594]
+              - cell "4.59%" [ref=e595]
+              - cell "8869万" [ref=e596]
+              - cell "1.14亿" [ref=e597]
+              - cell "-2555万" [ref=e598]
+              - cell "74.27万" [ref=e599]
+              - cell "4400" [ref=e600]
+              - cell "0.00" [ref=e601]
+              - cell "0.00" [ref=e602]
+              - cell "0.00" [ref=e603]
+              - cell "4.52亿" [ref=e604]
+              - cell "4.50亿" [ref=e605]
+            - row "2026-04-22 173.72 -1.23 4.77亿 4.71% 1.13亿 1.33亿 -1962万 76.44万 4400 0.00 0.00 0.00 4.78亿 4.76亿" [ref=e606]:
+              - cell "2026-04-22" [ref=e607]
+              - cell "173.72" [ref=e608]
+              - cell "-1.23" [ref=e609]
+              - cell "4.77亿" [ref=e610]
+              - cell "4.71%" [ref=e611]
+              - cell "1.13亿" [ref=e612]
+              - cell "1.33亿" [ref=e613]
+              - cell "-1962万" [ref=e614]
+              - cell "76.44万" [ref=e615]
+              - cell "4400" [ref=e616]
+              - cell "0.00" [ref=e617]
+              - cell "0.00" [ref=e618]
+              - cell "0.00" [ref=e619]
+              - cell "4.78亿" [ref=e620]
+              - cell "4.76亿" [ref=e621]
+            - row "2026-04-21 175.88 -1.95 4.96亿 4.84% 1.10亿 1.21亿 -1095万 77.39万 4400 0.00 0.00 0.00 4.97亿 4.96亿" [ref=e622]:
+              - cell "2026-04-21" [ref=e623]
+              - cell "175.88" [ref=e624]
+              - cell "-1.95" [ref=e625]
+              - cell "4.96亿" [ref=e626]
+              - cell "4.84%" [ref=e627]
+              - cell "1.10亿" [ref=e628]
+              - cell "1.21亿" [ref=e629]
+              - cell "-1095万" [ref=e630]
+              - cell "77.39万" [ref=e631]
+              - cell "4400" [ref=e632]
+              - cell "0.00" [ref=e633]
+              - cell "0.00" [ref=e634]
+              - cell "0.00" [ref=e635]
+              - cell "4.97亿" [ref=e636]
+              - cell "4.96亿" [ref=e637]
+            - row "2026-04-20 179.38 3.13 5.07亿 4.85% 1.79亿 2.23亿 -4368万 78.93万 4400 0.00 0.00 0.00 5.08亿 5.07亿" [ref=e638]:
+              - cell "2026-04-20" [ref=e639]
+              - cell "179.38" [ref=e640]
+              - cell "3.13" [ref=e641]
+              - cell "5.07亿" [ref=e642]
+              - cell "4.85%" [ref=e643]
+              - cell "1.79亿" [ref=e644]
+              - cell "2.23亿" [ref=e645]
+              - cell "-4368万" [ref=e646]
+              - cell "78.93万" [ref=e647]
+              - cell "4400" [ref=e648]
+              - cell "0.00" [ref=e649]
+              - cell "0.00" [ref=e650]
+              - cell "0.00" [ref=e651]
+              - cell "5.08亿" [ref=e652]
+              - cell "5.07亿" [ref=e653]
+            - row "2026-04-17 173.94 0.54 5.51亿 5.44% 1.54亿 1.04亿 4979万 76.53万 4400 0.00 0.00 0.00 5.52亿 5.50亿" [ref=e654]:
+              - cell "2026-04-17" [ref=e655]
+              - cell "173.94" [ref=e656]
+              - cell "0.54" [ref=e657]
+              - cell "5.51亿" [ref=e658]
+              - cell "5.44%" [ref=e659]
+              - cell "1.54亿" [ref=e660]
+              - cell "1.04亿" [ref=e661]
+              - cell "4979万" [ref=e662]
+              - cell "76.53万" [ref=e663]
+              - cell "4400" [ref=e664]
+              - cell "0.00" [ref=e665]
+              - cell "0.00" [ref=e666]
+              - cell "0.00" [ref=e667]
+              - cell "5.52亿" [ref=e668]
+              - cell "5.50亿" [ref=e669]
+            - row "2026-04-16 173.00 -1.15 5.01亿 4.97% 1.44亿 1.44亿 -1.99万 76.12万 4400 0.00 0.00 0.00 5.02亿 5.00亿" [ref=e670]:
+              - cell "2026-04-16" [ref=e671]
+              - cell "173.00" [ref=e672]
+              - cell "-1.15" [ref=e673]
+              - cell "5.01亿" [ref=e674]
+              - cell "4.97%" [ref=e675]
+              - cell "1.44亿" [ref=e676]
+              - cell "1.44亿" [ref=e677]
+              - cell "-1.99万" [ref=e678]
+              - cell "76.12万" [ref=e679]
+              - cell "4400" [ref=e680]
+              - cell "0.00" [ref=e681]
+              - cell "0.00" [ref=e682]
+              - cell "0.00" [ref=e683]
+              - cell "5.02亿" [ref=e684]
+              - cell "5.00亿" [ref=e685]
+            - row "2026-04-15 175.01 7.00 5.01亿 4.92% 2.33亿 1.49亿 8452万 77.00万 4400 0.00 0.00 0.00 5.02亿 5.01亿" [ref=e686]:
+              - cell "2026-04-15" [ref=e687]
+              - cell "175.01" [ref=e688]
+              - cell "7.00" [ref=e689]
+              - cell "5.01亿" [ref=e690]
+              - cell "4.92%" [ref=e691]
+              - cell "2.33亿" [ref=e692]
+              - cell "1.49亿" [ref=e693]
+              - cell "8452万" [ref=e694]
+              - cell "77.00万" [ref=e695]
+              - cell "4400" [ref=e696]
+              - cell "0.00" [ref=e697]
+              - cell "0.00" [ref=e698]
+              - cell "0.00" [ref=e699]
+              - cell "5.02亿" [ref=e700]
+              - cell "5.01亿" [ref=e701]
+            - row "2026-04-14 163.56 2.84 4.17亿 4.37% 1.42亿 1.40亿 157.9万 71.97万 4400 100.0 0.00 100.0 4.17亿 4.16亿" [ref=e702]:
+              - cell "2026-04-14" [ref=e703]
+              - cell "163.56" [ref=e704]
+              - cell "2.84" [ref=e705]
+              - cell "4.17亿" [ref=e706]
+              - cell "4.37%" [ref=e707]
+              - cell "1.42亿" [ref=e708]
+              - cell "1.40亿" [ref=e709]
+              - cell "157.9万" [ref=e710]
+              - cell "71.97万" [ref=e711]
+              - cell "4400" [ref=e712]
+              - cell "100.0" [ref=e713]
+              - cell "0.00" [ref=e714]
+              - cell "100.0" [ref=e715]
+              - cell "4.17亿" [ref=e716]
+              - cell "4.16亿" [ref=e717]
+            - row "2026-04-13 159.04 7.00 4.15亿 4.48% 1.08亿 1.03亿 539.0万 68.39万 4300 0.00 100.0 -100.0 4.16亿 4.14亿" [ref=e718]:
+              - cell "2026-04-13" [ref=e719]
+              - cell "159.04" [ref=e720]
+              - cell "7.00" [ref=e721]
+              - cell "4.15亿" [ref=e722]
+              - cell "4.48%" [ref=e723]
+              - cell "1.08亿" [ref=e724]
+              - cell "1.03亿" [ref=e725]
+              - cell "539.0万" [ref=e726]
+              - cell "68.39万" [ref=e727]
+              - cell "4300" [ref=e728]
+              - cell "0.00" [ref=e729]
+              - cell "100.0" [ref=e730]
+              - cell "-100.0" [ref=e731]
+              - cell "4.16亿" [ref=e732]
+              - cell "4.14亿" [ref=e733]
+            - row "2026-04-10 148.64 -3.83 4.10亿 4.73% 1.09亿 8869万 2012万 65.40万 4400 200.0 0.00 200.0 4.10亿 4.09亿" [ref=e734]:
+              - cell "2026-04-10" [ref=e735]
+              - cell "148.64" [ref=e736]
+              - cell "-3.83" [ref=e737]
+              - cell "4.10亿" [ref=e738]
+              - cell "4.73%" [ref=e739]
+              - cell "1.09亿" [ref=e740]
+              - cell "8869万" [ref=e741]
+              - cell "2012万" [ref=e742]
+              - cell "65.40万" [ref=e743]
+              - cell "4400" [ref=e744]
+              - cell "200.0" [ref=e745]
+              - cell "0.00" [ref=e746]
+              - cell "200.0" [ref=e747]
+              - cell "4.10亿" [ref=e748]
+              - cell "4.09亿" [ref=e749]
+            - row "2026-04-09 154.56 1.47 3.90亿 4.33% 1.08亿 1.07亿 17.96万 64.92万 4200 0.00 0.00 0.00 3.90亿 3.89亿" [ref=e750]:
+              - cell "2026-04-09" [ref=e751]
+              - cell "154.56" [ref=e752]
+              - cell "1.47" [ref=e753]
+              - cell "3.90亿" [ref=e754]
+              - cell "4.33%" [ref=e755]
+              - cell "1.08亿" [ref=e756]
+              - cell "1.07亿" [ref=e757]
+              - cell "17.96万" [ref=e758]
+              - cell "64.92万" [ref=e759]
+              - cell "4200" [ref=e760]
+              - cell "0.00" [ref=e761]
+              - cell "0.00" [ref=e762]
+              - cell "0.00" [ref=e763]
+              - cell "3.90亿" [ref=e764]
+              - cell "3.89亿" [ref=e765]
+            - row "2026-04-08 152.32 8.80 3.89亿 4.39% 1.00亿 9783万 262.7万 63.97万 4200 0.00 100.0 -100.0 3.90亿 3.89亿" [ref=e766]:
+              - cell "2026-04-08" [ref=e767]
+              - cell "152.32" [ref=e768]
+              - cell "8.80" [ref=e769]
+              - cell "3.89亿" [ref=e770]
+              - cell "4.39%" [ref=e771]
+              - cell "1.00亿" [ref=e772]
+              - cell "9783万" [ref=e773]
+              - cell "262.7万" [ref=e774]
+              - cell "63.97万" [ref=e775]
+              - cell "4200" [ref=e776]
+              - cell "0.00" [ref=e777]
+              - cell "100.0" [ref=e778]
+              - cell "-100.0" [ref=e779]
+              - cell "3.90亿" [ref=e780]
+              - cell "3.89亿" [ref=e781]
+            - row "2026-04-07 140.00 -3.65 3.87亿 4.74% 7950万 6297万 1653万 60.20万 4300 0.00 100.0 -100.0 3.87亿 3.86亿" [ref=e782]:
+              - cell "2026-04-07" [ref=e783]
+              - cell "140.00" [ref=e784]
+              - cell "-3.65" [ref=e785]
+              - cell "3.87亿" [ref=e786]
+              - cell "4.74%" [ref=e787]
+              - cell "7950万" [ref=e788]
+              - cell "6297万" [ref=e789]
+              - cell "1653万" [ref=e790]
+              - cell "60.20万" [ref=e791]
+              - cell "4300" [ref=e792]
+              - cell "0.00" [ref=e793]
+              - cell "100.0" [ref=e794]
+              - cell "-100.0" [ref=e795]
+              - cell "3.87亿" [ref=e796]
+              - cell "3.86亿" [ref=e797]
+            - row "2026-04-03 145.30 -6.14 3.70亿 4.37% 9778万 8197万 1581万 63.93万 4400 0.00 0.00 0.00 3.71亿 3.70亿" [ref=e798]:
+              - cell "2026-04-03" [ref=e799]
+              - cell "145.30" [ref=e800]
+              - cell "-6.14" [ref=e801]
+              - cell "3.70亿" [ref=e802]
+              - cell "4.37%" [ref=e803]
+              - cell "9778万" [ref=e804]
+              - cell "8197万" [ref=e805]
+              - cell "1581万" [ref=e806]
+              - cell "63.93万" [ref=e807]
+              - cell "4400" [ref=e808]
+              - cell "0.00" [ref=e809]
+              - cell "0.00" [ref=e810]
+              - cell "0.00" [ref=e811]
+              - cell "3.71亿" [ref=e812]
+              - cell "3.70亿" [ref=e813]
+            - row "2026-04-02 154.80 -4.56 3.55亿 3.93% 8533万 8825万 -291.8万 68.11万 4400 0.00 0.00 0.00 3.55亿 3.54亿" [ref=e814]:
+              - cell "2026-04-02" [ref=e815]
+              - cell "154.80" [ref=e816]
+              - cell "-4.56" [ref=e817]
+              - cell "3.55亿" [ref=e818]
+              - cell "3.93%" [ref=e819]
+              - cell "8533万" [ref=e820]
+              - cell "8825万" [ref=e821]
+              - cell "-291.8万" [ref=e822]
+              - cell "68.11万" [ref=e823]
+              - cell "4400" [ref=e824]
+              - cell "0.00" [ref=e825]
+              - cell "0.00" [ref=e826]
+              - cell "0.00" [ref=e827]
+              - cell "3.55亿" [ref=e828]
+              - cell "3.54亿" [ref=e829]
+            - row "2026-04-01 162.20 3.21 3.57亿 3.78% 1.23亿 1.47亿 -2350万 71.37万 4400 0.00 0.00 0.00 3.58亿 3.57亿" [ref=e830]:
+              - cell "2026-04-01" [ref=e831]
+              - cell "162.20" [ref=e832]
+              - cell "3.21" [ref=e833]
+              - cell "3.57亿" [ref=e834]
+              - cell "3.78%" [ref=e835]
+              - cell "1.23亿" [ref=e836]
+              - cell "1.47亿" [ref=e837]
+              - cell "-2350万" [ref=e838]
+              - cell "71.37万" [ref=e839]
+              - cell "4400" [ref=e840]
+              - cell "0.00" [ref=e841]
+              - cell "0.00" [ref=e842]
+              - cell "0.00" [ref=e843]
+              - cell "3.58亿" [ref=e844]
+              - cell "3.57亿" [ref=e845]
+            - row "2026-03-31 157.16 -2.41 3.81亿 4.16% 1.93亿 1.79亿 1367万 69.15万 4400 0.00 0.00 0.00 3.82亿 3.80亿" [ref=e846]:
+              - cell "2026-03-31" [ref=e847]
+              - cell "157.16" [ref=e848]
+              - cell "-2.41" [ref=e849]
+              - cell "3.81亿" [ref=e850]
+              - cell "4.16%" [ref=e851]
+              - cell "1.93亿" [ref=e852]
+              - cell "1.79亿" [ref=e853]
+              - cell "1367万" [ref=e854]
+              - cell "69.15万" [ref=e855]
+              - cell "4400" [ref=e856]
+              - cell "0.00" [ref=e857]
+              - cell "0.00" [ref=e858]
+              - cell "0.00" [ref=e859]
+              - cell "3.82亿" [ref=e860]
+              - cell "3.80亿" [ref=e861]
+            - row "2026-03-30 161.04 6.85 3.67亿 3.91% 1.47亿 1.37亿 1003万 70.86万 4400 0.00 0.00 0.00 3.68亿 3.67亿" [ref=e862]:
+              - cell "2026-03-30" [ref=e863]
+              - cell "161.04" [ref=e864]
+              - cell "6.85" [ref=e865]
+              - cell "3.67亿" [ref=e866]
+              - cell "3.91%" [ref=e867]
+              - cell "1.47亿" [ref=e868]
+              - cell "1.37亿" [ref=e869]
+              - cell "1003万" [ref=e870]
+              - cell "70.86万" [ref=e871]
+              - cell "4400" [ref=e872]
+              - cell "0.00" [ref=e873]
+              - cell "0.00" [ref=e874]
+              - cell "0.00" [ref=e875]
+              - cell "3.68亿" [ref=e876]
+              - cell "3.67亿" [ref=e877]
+            - row "2026-03-27 150.71 -2.34 3.57亿 4.07% 1.32亿 1.33亿 -154.1万 66.31万 4400 0.00 0.00 0.00 3.58亿 3.57亿" [ref=e878]:
+              - cell "2026-03-27" [ref=e879]
+              - cell "150.71" [ref=e880]
+              - cell "-2.34" [ref=e881]
+              - cell "3.57亿" [ref=e882]
+              - cell "4.07%" [ref=e883]
+              - cell "1.32亿" [ref=e884]
+              - cell "1.33亿" [ref=e885]
+              - cell "-154.1万" [ref=e886]
+              - cell "66.31万" [ref=e887]
+              - cell "4400" [ref=e888]
+              - cell "0.00" [ref=e889]
+              - cell "0.00" [ref=e890]
+              - cell "0.00" [ref=e891]
+              - cell "3.58亿" [ref=e892]
+              - cell "3.57亿" [ref=e893]
+            - row "2026-03-26 154.32 16.28 3.59亿 3.99% 1.53亿 1.47亿 628.9万 67.90万 4400 0.00 0.00 0.00 3.59亿 3.58亿" [ref=e894]:
+              - cell "2026-03-26" [ref=e895]
+              - cell "154.32" [ref=e896]
+              - cell "16.28" [ref=e897]
+              - cell "3.59亿" [ref=e898]
+              - cell "3.99%" [ref=e899]
+              - cell "1.53亿" [ref=e900]
+              - cell "1.47亿" [ref=e901]
+              - cell "628.9万" [ref=e902]
+              - cell "67.90万" [ref=e903]
+              - cell "4400" [ref=e904]
+              - cell "0.00" [ref=e905]
+              - cell "0.00" [ref=e906]
+              - cell "0.00" [ref=e907]
+              - cell "3.59亿" [ref=e908]
+              - cell "3.58亿" [ref=e909]
+            - row "2026-03-25 132.71 -2.18 3.52亿 4.56% 9560万 1.06亿 -994.6万 58.39万 4400 200.0 0.00 200.0 3.53亿 3.52亿" [ref=e910]:
+              - cell "2026-03-25" [ref=e911]
+              - cell "132.71" [ref=e912]
+              - cell "-2.18" [ref=e913]
+              - cell "3.52亿" [ref=e914]
+              - cell "4.56%" [ref=e915]
+              - cell "9560万" [ref=e916]
+              - cell "1.06亿" [ref=e917]
+              - cell "-994.6万" [ref=e918]
+              - cell "58.39万" [ref=e919]
+              - cell "4400" [ref=e920]
+              - cell "200.0" [ref=e921]
+              - cell "0.00" [ref=e922]
+              - cell "200.0" [ref=e923]
+              - cell "3.53亿" [ref=e924]
+              - cell "3.52亿" [ref=e925]
+            - row "2026-03-24 135.67 -2.05 3.62亿 4.59% 1.16亿 1.04亿 1153万 56.98万 4200 0.00 0.00 0.00 3.63亿 3.62亿" [ref=e926]:
+              - cell "2026-03-24" [ref=e927]
+              - cell "135.67" [ref=e928]
+              - cell "-2.05" [ref=e929]
+              - cell "3.62亿" [ref=e930]
+              - cell "4.59%" [ref=e931]
+              - cell "1.16亿" [ref=e932]
+              - cell "1.04亿" [ref=e933]
+              - cell "1153万" [ref=e934]
+              - cell "56.98万" [ref=e935]
+              - cell "4200" [ref=e936]
+              - cell "0.00" [ref=e937]
+              - cell "0.00" [ref=e938]
+              - cell "0.00" [ref=e939]
+              - cell "3.63亿" [ref=e940]
+              - cell "3.62亿" [ref=e941]
+            - row "2026-03-23 138.51 5.12 3.51亿 4.35% 1.15亿 1.01亿 1410万 58.17万 4200 0.00 200.0 -200.0 3.51亿 3.50亿" [ref=e942]:
+              - cell "2026-03-23" [ref=e943]
+              - cell "138.51" [ref=e944]
+              - cell "5.12" [ref=e945]
+              - cell "3.51亿" [ref=e946]
+              - cell "4.35%" [ref=e947]
+              - cell "1.15亿" [ref=e948]
+              - cell "1.01亿" [ref=e949]
+              - cell "1410万" [ref=e950]
+              - cell "58.17万" [ref=e951]
+              - cell "4200" [ref=e952]
+              - cell "0.00" [ref=e953]
+              - cell "200.0" [ref=e954]
+              - cell "-200.0" [ref=e955]
+              - cell "3.51亿" [ref=e956]
+              - cell "3.50亿" [ref=e957]
+            - row "2026-03-20 131.77 -7.01 3.37亿 4.39% 1.45亿 1.44亿 9.82万 57.98万 4400 0.00 0.00 0.00 3.37亿 3.36亿" [ref=e958]:
+              - cell "2026-03-20" [ref=e959]
+              - cell "131.77" [ref=e960]
+              - cell "-7.01" [ref=e961]
+              - cell "3.37亿" [ref=e962]
+              - cell "4.39%" [ref=e963]
+              - cell "1.45亿" [ref=e964]
+              - cell "1.44亿" [ref=e965]
+              - cell "9.82万" [ref=e966]
+              - cell "57.98万" [ref=e967]
+              - cell "4400" [ref=e968]
+              - cell "0.00" [ref=e969]
+              - cell "0.00" [ref=e970]
+              - cell "0.00" [ref=e971]
+              - cell "3.37亿" [ref=e972]
+              - cell "3.36亿" [ref=e973]
+            - row "2026-03-19 141.70 7.99 3.37亿 4.08% 1.73亿 1.57亿 1639万 62.35万 4400 0.00 0.00 0.00 3.37亿 3.36亿" [ref=e974]:
+              - cell "2026-03-19" [ref=e975]
+              - cell "141.70" [ref=e976]
+              - cell "7.99" [ref=e977]
+              - cell "3.37亿" [ref=e978]
+              - cell "4.08%" [ref=e979]
+              - cell "1.73亿" [ref=e980]
+              - cell "1.57亿" [ref=e981]
+              - cell "1639万" [ref=e982]
+              - cell "62.35万" [ref=e983]
+              - cell "4400" [ref=e984]
+              - cell "0.00" [ref=e985]
+              - cell "0.00" [ref=e986]
+              - cell "0.00" [ref=e987]
+              - cell "3.37亿" [ref=e988]
+              - cell "3.36亿" [ref=e989]
+            - row "2026-03-18 131.21 20.00 3.20亿 4.19% 1.31亿 1.30亿 130.3万 57.73万 4400 0.00 0.00 0.00 3.21亿 3.20亿" [ref=e990]:
+              - cell "2026-03-18" [ref=e991]
+              - cell "131.21" [ref=e992]
+              - cell "20.00" [ref=e993]
+              - cell "3.20亿" [ref=e994]
+              - cell "4.19%" [ref=e995]
+              - cell "1.31亿" [ref=e996]
+              - cell "1.30亿" [ref=e997]
+              - cell "130.3万" [ref=e998]
+              - cell "57.73万" [ref=e999]
+              - cell "4400" [ref=e1000]
+              - cell "0.00" [ref=e1001]
+              - cell "0.00" [ref=e1002]
+              - cell "0.00" [ref=e1003]
+              - cell "3.21亿" [ref=e1004]
+              - cell "3.20亿" [ref=e1005]
+            - row "2026-03-17 109.34 4.20 3.19亿 5.01% 9290万 1.23亿 -2984万 48.11万 4400 0.00 0.00 0.00 3.20亿 3.19亿" [ref=e1006]:
+              - cell "2026-03-17" [ref=e1007]
+              - cell "109.34" [ref=e1008]
+              - cell "4.20" [ref=e1009]
+              - cell "3.19亿" [ref=e1010]
+              - cell "5.01%" [ref=e1011]
+              - cell "9290万" [ref=e1012]
+              - cell "1.23亿" [ref=e1013]
+              - cell "-2984万" [ref=e1014]
+              - cell "48.11万" [ref=e1015]
+              - cell "4400" [ref=e1016]
+              - cell "0.00" [ref=e1017]
+              - cell "0.00" [ref=e1018]
+              - cell "0.00" [ref=e1019]
+              - cell "3.20亿" [ref=e1020]
+              - cell "3.19亿" [ref=e1021]
+            - row "2026-03-16 104.93 -3.58 3.49亿 5.71% 3838万 4239万 -400.6万 46.17万 4400 100.0 0.00 100.0 3.49亿 3.48亿" [ref=e1022]:
+              - cell "2026-03-16" [ref=e1023]
+              - cell "104.93" [ref=e1024]
+              - cell "-3.58" [ref=e1025]
+              - cell "3.49亿" [ref=e1026]
+              - cell "5.71%" [ref=e1027]
+              - cell "3838万" [ref=e1028]
+              - cell "4239万" [ref=e1029]
+              - cell "-400.6万" [ref=e1030]
+              - cell "46.17万" [ref=e1031]
+              - cell "4400" [ref=e1032]
+              - cell "100.0" [ref=e1033]
+              - cell "0.00" [ref=e1034]
+              - cell "100.0" [ref=e1035]
+              - cell "3.49亿" [ref=e1036]
+              - cell "3.48亿" [ref=e1037]
+            - row "2026-03-13 108.83 1.63 3.53亿 5.57% 9763万 7515万 2248万 46.80万 4300 0.00 0.00 0.00 3.53亿 3.52亿" [ref=e1038]:
+              - cell "2026-03-13" [ref=e1039]
+              - cell "108.83" [ref=e1040]
+              - cell "1.63" [ref=e1041]
+              - cell "3.53亿" [ref=e1042]
+              - cell "5.57%" [ref=e1043]
+              - cell "9763万" [ref=e1044]
+              - cell "7515万" [ref=e1045]
+              - cell "2248万" [ref=e1046]
+              - cell "46.80万" [ref=e1047]
+              - cell "4300" [ref=e1048]
+              - cell "0.00" [ref=e1049]
+              - cell "0.00" [ref=e1050]
+              - cell "0.00" [ref=e1051]
+              - cell "3.53亿" [ref=e1052]
+              - cell "3.52亿" [ref=e1053]
+            - row "2026-03-12 107.08 4.36 3.30亿 5.30% 9215万 5868万 3347万 46.04万 4300 0.00 0.00 0.00 3.31亿 3.30亿" [ref=e1054]:
+              - cell "2026-03-12" [ref=e1055]
+              - cell "107.08" [ref=e1056]
+              - cell "4.36" [ref=e1057]
+              - cell "3.30亿" [ref=e1058]
+              - cell "5.30%" [ref=e1059]
+              - cell "9215万" [ref=e1060]
+              - cell "5868万" [ref=e1061]
+              - cell "3347万" [ref=e1062]
+              - cell "46.04万" [ref=e1063]
+              - cell "4300" [ref=e1064]
+              - cell "0.00" [ref=e1065]
+              - cell "0.00" [ref=e1066]
+              - cell "0.00" [ref=e1067]
+              - cell "3.31亿" [ref=e1068]
+              - cell "3.30亿" [ref=e1069]
+            - row "2026-03-11 102.61 -0.86 2.97亿 4.97% 4325万 3132万 1193万 44.12万 4300 0.00 0.00 0.00 2.97亿 2.96亿" [ref=e1070]:
+              - cell "2026-03-11" [ref=e1071]
+              - cell "102.61" [ref=e1072]
+              - cell "-0.86" [ref=e1073]
+              - cell "2.97亿" [ref=e1074]
+              - cell "4.97%" [ref=e1075]
+              - cell "4325万" [ref=e1076]
+              - cell "3132万" [ref=e1077]
+              - cell "1193万" [ref=e1078]
+              - cell "44.12万" [ref=e1079]
+              - cell "4300" [ref=e1080]
+              - cell "0.00" [ref=e1081]
+              - cell "0.00" [ref=e1082]
+              - cell "0.00" [ref=e1083]
+              - cell "2.97亿" [ref=e1084]
+              - cell "2.96亿" [ref=e1085]
+            - row "2026-03-10 103.50 4.05 2.85亿 4.73% 4504万 3339万 1165万 44.51万 4300 0.00 0.00 0.00 2.85亿 2.85亿" [ref=e1086]:
+              - cell "2026-03-10" [ref=e1087]
+              - cell "103.50" [ref=e1088]
+              - cell "4.05" [ref=e1089]
+              - cell "2.85亿" [ref=e1090]
+              - cell "4.73%" [ref=e1091]
+              - cell "4504万" [ref=e1092]
+              - cell "3339万" [ref=e1093]
+              - cell "1165万" [ref=e1094]
+              - cell "44.51万" [ref=e1095]
+              - cell "4300" [ref=e1096]
+              - cell "0.00" [ref=e1097]
+              - cell "0.00" [ref=e1098]
+              - cell "0.00" [ref=e1099]
+              - cell "2.85亿" [ref=e1100]
+              - cell "2.85亿" [ref=e1101]
+            - row "2026-03-09 99.47 -1.05 2.73亿 4.72% 2180万 3533万 -1353万 42.77万 4300 0.00 0.00 0.00 2.74亿 2.73亿" [ref=e1102]:
+              - cell "2026-03-09" [ref=e1103]
+              - cell "99.47" [ref=e1104]
+              - cell "-1.05" [ref=e1105]
+              - cell "2.73亿" [ref=e1106]
+              - cell "4.72%" [ref=e1107]
+              - cell "2180万" [ref=e1108]
+              - cell "3533万" [ref=e1109]
+              - cell "-1353万" [ref=e1110]
+              - cell "42.77万" [ref=e1111]
+              - cell "4300" [ref=e1112]
+              - cell "0.00" [ref=e1113]
+              - cell "0.00" [ref=e1114]
+              - cell "0.00" [ref=e1115]
+              - cell "2.74亿" [ref=e1116]
+              - cell "2.73亿" [ref=e1117]
+            - row "2026-03-06 100.53 0.79 2.87亿 4.90% 2646万 2799万 -153.0万 43.23万 4300 0.00 0.00 0.00 2.87亿 2.86亿" [ref=e1118]:
+              - cell "2026-03-06" [ref=e1119]
+              - cell "100.53" [ref=e1120]
+              - cell "0.79" [ref=e1121]
+              - cell "2.87亿" [ref=e1122]
+              - cell "4.90%" [ref=e1123]
+              - cell "2646万" [ref=e1124]
+              - cell "2799万" [ref=e1125]
+              - cell "-153.0万" [ref=e1126]
+              - cell "43.23万" [ref=e1127]
+              - cell "4300" [ref=e1128]
+              - cell "0.00" [ref=e1129]
+              - cell "0.00" [ref=e1130]
+              - cell "0.00" [ref=e1131]
+              - cell "2.87亿" [ref=e1132]
+              - cell "2.86亿" [ref=e1133]
+            - row "2026-03-05 99.74 -0.17 2.88亿 4.96% 2446万 3173万 -727.0万 42.89万 4300 0.00 0.00 0.00 2.89亿 2.88亿" [ref=e1134]:
+              - cell "2026-03-05" [ref=e1135]
+              - cell "99.74" [ref=e1136]
+              - cell "-0.17" [ref=e1137]
+              - cell "2.88亿" [ref=e1138]
+              - cell "4.96%" [ref=e1139]
+              - cell "2446万" [ref=e1140]
+              - cell "3173万" [ref=e1141]
+              - cell "-727.0万" [ref=e1142]
+              - cell "42.89万" [ref=e1143]
+              - cell "4300" [ref=e1144]
+              - cell "0.00" [ref=e1145]
+              - cell "0.00" [ref=e1146]
+              - cell "0.00" [ref=e1147]
+              - cell "2.89亿" [ref=e1148]
+              - cell "2.88亿" [ref=e1149]
+            - row "2026-03-04 99.91 -0.31 2.96亿 5.08% 4877万 2852万 2025万 42.96万 4300 0.00 0.00 0.00 2.96亿 2.95亿" [ref=e1150]:
+              - cell "2026-03-04" [ref=e1151]
+              - cell "99.91" [ref=e1152]
+              - cell "-0.31" [ref=e1153]
+              - cell "2.96亿" [ref=e1154]
+              - cell "5.08%" [ref=e1155]
+              - cell "4877万" [ref=e1156]
+              - cell "2852万" [ref=e1157]
+              - cell "2025万" [ref=e1158]
+              - cell "42.96万" [ref=e1159]
+              - cell "4300" [ref=e1160]
+              - cell "0.00" [ref=e1161]
+              - cell "0.00" [ref=e1162]
+              - cell "0.00" [ref=e1163]
+              - cell "2.96亿" [ref=e1164]
+              - cell "2.95亿" [ref=e1165]
+            - row "2026-03-03 100.22 -8.31 2.75亿 4.72% 4087万 4398万 -311.5万 43.09万 4300 0.00 0.00 0.00 2.76亿 2.75亿" [ref=e1166]:
+              - cell "2026-03-03" [ref=e1167]
+              - cell "100.22" [ref=e1168]
+              - cell "-8.31" [ref=e1169]
+              - cell "2.75亿" [ref=e1170]
+              - cell "4.72%" [ref=e1171]
+              - cell "4087万" [ref=e1172]
+              - cell "4398万" [ref=e1173]
+              - cell "-311.5万" [ref=e1174]
+              - cell "43.09万" [ref=e1175]
+              - cell "4300" [ref=e1176]
+              - cell "0.00" [ref=e1177]
+              - cell "0.00" [ref=e1178]
+              - cell "0.00" [ref=e1179]
+              - cell "2.76亿" [ref=e1180]
+              - cell "2.75亿" [ref=e1181]
+        - generic [ref=e1182]:
+          - generic [ref=e1183]:
+            - generic [ref=e1184]: "1"
+            - link "2" [ref=e1185] [cursor=pointer]:
+              - /url: "javascript:"
+            - link "3" [ref=e1186] [cursor=pointer]:
+              - /url: "javascript:"
+            - link "4" [ref=e1187] [cursor=pointer]:
+              - /url: "javascript:"
+            - link "5" [ref=e1188] [cursor=pointer]:
+              - /url: "javascript:"
+            - link "..." [ref=e1189] [cursor=pointer]:
+              - /url: "javascript:"
+            - link "19" [ref=e1190] [cursor=pointer]:
+              - /url: "javascript:"
+            - link "下一页" [ref=e1191] [cursor=pointer]:
+              - /url: "javascript:"
+          - generic [ref=e1193]:
+            - text: 跳转到
+            - textbox [ref=e1194]: "1"
+            - button "确定" [ref=e1195]
+    - generic [ref=e1196]:
+      - paragraph [ref=e1197]:
+        - text: 数据来源：
+        - link "东方财富Choice数据" [ref=e1198] [cursor=pointer]:
+          - /url: //choice.eastmoney.com?adid=web_choice_dcsy_download_06_01_01_0
+      - paragraph [ref=e1199]:
+        - strong [ref=e1200]: 郑重声明：
+        - text: 东方财富网发布此信息的目的在于传播更多信息，与本站立场无关。东方财富网不保证该信息（包括但不限于文字、视频、音频、数据及图表）全部或者部分内容的准确性、真实性、完整性、有效性、及时性、原创性等。相关信息并未经过本网站证实，不对您构成任何投资建议，据此操作，风险自担。
+      - generic [ref=e1201]:
+        - generic [ref=e1202]:
+          - generic [ref=e1203]:
+            - link "东方财富" [ref=e1205] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_wzl_01_01_01_1
+            - link [ref=e1206] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_app_dcsy_2wm_01_01_01_0
+              - emphasis [ref=e1207]
+            - text: 扫一扫下载APP
+          - generic [ref=e1208]:
+            - generic [ref=e1209]: 东方财富产品
+            - list [ref=e1210]:
+              - listitem [ref=e1211]:
+                - link "东方财富免费版" [ref=e1212] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwmfb_01_01_01_0
+              - listitem [ref=e1213]:
+                - link "东方财富Level-2" [ref=e1214] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfwl2_01_01_01_0
+              - listitem [ref=e1215]:
+                - link "东方财富策略版" [ref=e1216] [cursor=pointer]:
+                  - /url: https://www.dfcfw.com/CLB/
+              - listitem [ref=e1217]:
+                - link "妙想投研助理" [ref=e1218] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_wzl_bottom_02_02_04_1
+              - listitem [ref=e1219]:
+                - link "Choice金融终端" [ref=e1220] [cursor=pointer]:
+                  - /url: https://choice.eastmoney.com/terminal?adid=web_choice_dcsy_website_02_01_01_0
+          - generic [ref=e1221]:
+            - generic [ref=e1222]: 证券交易
+            - list [ref=e1223]:
+              - listitem [ref=e1224]:
+                - link "东方财富证券开户" [ref=e1225] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0
+              - listitem [ref=e1226]:
+                - link "东方财富在线交易" [ref=e1227] [cursor=pointer]:
+                  - /url: https://jywg.18.cn/Trade/Buy
+              - listitem [ref=e1228]:
+                - link "东方财富证券交易" [ref=e1229] [cursor=pointer]:
+                  - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0
+          - generic [ref=e1230]:
+            - generic [ref=e1231]: 关注东方财富
+            - list [ref=e1232]:
+              - listitem [ref=e1233]:
+                - link "东方财富网微博" [ref=e1234] [cursor=pointer]:
+                  - /url: http://weibo.com/dfcfw
+                  - emphasis [ref=e1235]
+                  - text: 东方财富网微博
+              - listitem [ref=e1236]:
+                - link "东方财富网微信" [ref=e1237] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e1238]
+                  - text: 东方财富网微信
+              - listitem [ref=e1239]:
+                - link "意见与建议" [ref=e1240] [cursor=pointer]:
+                  - /url: http://corp.eastmoney.com/Lianxi_liuyan.asp
+                  - emphasis [ref=e1241]
+                  - text: 意见与建议
+          - generic [ref=e1242]:
+            - link "天天基金" [ref=e1244] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_ttjjsy_dbtg_wzl_01_01_01_1
+            - link [ref=e1245] [cursor=pointer]:
+              - /url: http://js1.eastmoney.com/tg.aspx?ID=4672
+              - emphasis [ref=e1246]
+            - text: 扫一扫下载APP
+          - generic [ref=e1247]:
+            - generic [ref=e1248]: 基金交易
+            - list [ref=e1249]:
+              - listitem [ref=e1250]:
+                - link "基金开户" [ref=e1251] [cursor=pointer]:
+                  - /url: https://trade6.1234567.com.cn/reg/step1
+              - listitem [ref=e1252]:
+                - link "基金交易" [ref=e1253] [cursor=pointer]:
+                  - /url: https://trade.1234567.com.cn/login
+              - listitem [ref=e1254]:
+                - link "活期宝" [ref=e1255] [cursor=pointer]:
+                  - /url: http://huoqibao.1234567.com.cn/
+              - listitem [ref=e1256]:
+                - link "基金产品" [ref=e1257] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/trade/default.html
+              - listitem [ref=e1258]:
+                - link "稳健理财" [ref=e1259] [cursor=pointer]:
+                  - /url: http://fund.eastmoney.com/gslc/
+          - generic [ref=e1260]:
+            - generic [ref=e1261]: 关注天天基金
+            - list [ref=e1262]:
+              - listitem [ref=e1263]:
+                - link "天天基金网微博" [ref=e1264] [cursor=pointer]:
+                  - /url: http://weibo.com/ttfund
+                  - emphasis [ref=e1265]
+                  - text: 天天基金网微博
+              - listitem [ref=e1266]:
+                - link "天天基金网微信" [ref=e1267] [cursor=pointer]:
+                  - /url: javascript:;
+                  - emphasis [ref=e1268]
+                  - text: 天天基金网微信
+          - generic [ref=e1269]:
+            - link "东方财富期货" [ref=e1271] [cursor=pointer]:
+              - /url: https://qs.dfcfw.com/1605
+            - link [ref=e1272] [cursor=pointer]:
+              - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_dibudfcfqh_01_01_01_1
+              - emphasis [ref=e1273]
+            - text: 扫一扫下载APP
+          - generic [ref=e1274]:
+            - generic [ref=e1275]: 期货交易
+            - list [ref=e1276]:
+              - listitem [ref=e1277]:
+                - link "期货手机开户" [ref=e1278] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1606
+              - listitem [ref=e1279]:
+                - link "期货电脑开户" [ref=e1280] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1607
+              - listitem [ref=e1281]:
+                - link "期货官方网站" [ref=e1282] [cursor=pointer]:
+                  - /url: https://qs.dfcfw.com/1608
+        - generic [ref=e1283]:
+          - text: 信息网络传播视听节目许可证：0908328号 经营证券期货业务许可证编号：913101046312860336 违法和不良信息举报:021-61278686 举报邮箱：
+          - link "jubao@eastmoney.com" [ref=e1284] [cursor=pointer]:
+            - /url: mailto:jubao@eastmoney.com
+        - generic [ref=e1285]:
+          - emphasis [ref=e1286]
+          - text: 沪ICP证:沪B2-20070217
+          - link "网站备案号:沪ICP备05006054号-11" [ref=e1287] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - link "沪公网安备 31010402000120号" [ref=e1288] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000120
+            - emphasis [ref=e1289]
+            - text: 沪公网安备 31010402000120号
+          - text: 版权所有:东方财富网 意见与建议:4000300059/952500
+        - generic [ref=e1290]:
+          - link "关于我们" [ref=e1291] [cursor=pointer]:
+            - /url: http://about.eastmoney.com
+          - link "可持续发展" [ref=e1292] [cursor=pointer]:
+            - /url: https://about.eastmoney.com/about/sdindex
+          - link "广告服务" [ref=e1293] [cursor=pointer]:
+            - /url: http://emhd2.eastmoney.com/market
+          - link "供应商平台" [ref=e1294] [cursor=pointer]:
+            - /url: https://srm.eastmoney.com/official-site/
+          - link "联系我们" [ref=e1295] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/contact
+          - link "诚聘英才" [ref=e1296] [cursor=pointer]:
+            - /url: https://zhaopin.eastmoney.com/
+          - link "法律声明" [ref=e1297] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/legal
+          - link "隐私保护" [ref=e1298] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/conceal
+          - link "征稿启事" [ref=e1299] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/parper
+          - link "友情链接" [ref=e1300] [cursor=pointer]:
+            - /url: http://about.eastmoney.com/home/links
+        - generic [ref=e1301]:
+          - img "亲爱的市民朋友，上海警方反诈劝阻电 话“962110”系专门针对避免您财产被 骗受损而设，请您一旦收到来电，立即 接听。" [ref=e1302]
+          - generic "上海网警网络110" [ref=e1303]
+          - generic "网络社会征信网" [ref=e1304]
+          - link "上海违法和违规信息举报中心" [ref=e1305] [cursor=pointer]:
+            - /url: http://www.shjbzx.cn/
+          - link "中国互联网违法和不良信息举报中心" [ref=e1306] [cursor=pointer]:
+            - /url: http://www.12377.cn
+  - generic [ref=e1307]:
+    - generic:
+      - generic [ref=e1308]:
+        - link "网站首页" [ref=e1309] [cursor=pointer]:
+          - /url: http://www.eastmoney.com/
+        - link "加收藏" [ref=e1310] [cursor=pointer]:
+          - /url: javascript:;
+        - link "移动客户端" [ref=e1312] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=431
+        - link "东方财富" [ref=e1314] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/pctg_hskh_act_wysfpcb_01_01_01_0
+        - link "天天基金网" [ref=e1316] [cursor=pointer]:
+          - /url: http://fund.eastmoney.com/
+        - link "东方财富证券" [ref=e1318] [cursor=pointer]:
+          - /url: http://acttg.eastmoney.com/pub/web_kh_dcsy_jycdl_01_01_01_1
+        - link "东方财富期货" [ref=e1320] [cursor=pointer]:
+          - /url: http://www.eastmoneyfutures.com/
+        - link "妙想" [ref=e1322] [cursor=pointer]:
+          - /url: https://acttg.eastmoney.com/pub/web_dfcfsy_dbtg_01_05_01_01_1
+        - link "Choice数据" [ref=e1324] [cursor=pointer]:
+          - /url: http://js5.eastmoney.com/tg.aspx?ID=789
+        - link "股吧" [ref=e1326] [cursor=pointer]:
+          - /url: http://guba.eastmoney.com/
+      - generic [ref=e1327]:
+        - link "登录" [ref=e1329] [cursor=pointer]:
+          - /url: https://passport2.eastmoney.com/pub/login?backurl=https%3A//data.eastmoney.com/rzrq/detail/301306.html
+        - link "我的菜单" [ref=e1331] [cursor=pointer]:
+          - /url: http://i.eastmoney.com
+        - link "证券交易" [ref=e1333] [cursor=pointer]:
+          - /url: https://jy.xzsec.com/Trade/Buy
+        - link "基金交易" [ref=e1335] [cursor=pointer]:
+          - /url: https://trade.1234567.com.cn/Login
+  - generic [ref=e1336]:
+    - list [ref=e1337]:
+      - listitem [ref=e1338]: 动态
+      - listitem [ref=e1341]: 个人
+      - listitem [ref=e1344]: 自选
+      - listitem [ref=e1347]: 消息
+      - listitem [ref=e1350]: 搜索
+    - list [ref=e1353]:
+      - listitem "设置" [ref=e1354]
+      - listitem [ref=e1356]:
+        - link "涉企 举报" [ref=e1357] [cursor=pointer]:
+          - /url: https://help.eastmoney.com/more_info.html?pagetype=9
+          - text: 涉企
+          - text: 举报
+      - listitem [ref=e1358]:
+        - link "意见 反馈" [ref=e1359] [cursor=pointer]:
+          - /url: http://corp.eastmoney.com/liuyan.html
+          - text: 意见
+          - text: 反馈
+      - listitem [ref=e1360]
+      - listitem [ref=e1362]:
+        - generic [ref=e1363]:
+          - text: 回到
+          - text: 顶部

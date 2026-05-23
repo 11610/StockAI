@@ -1,8 +1,0 @@
-﻿分析日期: 2026-05-11
-
-你的唯一任务：运行以下命令审核个股风险
-  python agent_runtime/wrappers/run_agent.py review --date 2026-05-11
-
-该命令会自动读取个股产物并保存审核结果到 data/products/review_2026-05-11.json
-
-命令执行完成后，请读取产物文件并输出通过/降级/淘汰结论。

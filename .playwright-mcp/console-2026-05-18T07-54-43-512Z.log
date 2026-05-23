@@ -1,0 +1,70 @@
+[     316ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1553ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1557ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1582ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300580&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1779090885093_gkl9gdln6qv @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1637ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1637ms] [LOG] tempData {data: Array(18), stockbar_code: 300580, view_more_url: http://guba.eastmoney.com/list,300580.html, view_more_url_f: http://guba.eastmoney.com/list,300580,f.html, view_more_ba_name: 贝斯特} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1638ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1639ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1639ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1640ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1641ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1641ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1642ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1643ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1643ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1644ms] [LOG] post_title:今天放量跌了？大家都套住不走了？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1644ms] [LOG] post_title:贝贝加油啊 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1644ms] [LOG] post_title:一直跌板块也不跟你想干什么 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1644ms] [LOG] post_title:人气之低，无以复加 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1644ms] [LOG] post_title:求证一下，滚珠丝杆龙头是贝斯特吗？特别是C0级的 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1645ms] [LOG] post_title:求证一下，滚珠丝杆龙头是贝斯特吗？特别是C0级的 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1645ms] [LOG] post_title:主力连抛六天还没抛完吗 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1645ms] [LOG] post_title:垃圾 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1645ms] [LOG] post_title:物理AI个小贝有关系吗 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1645ms] [LOG] post_title:抄底，满仓干！！一一一一一一一一一一一一一一一一 reply:27 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1646ms] [LOG] post_title:股价微涨人气爆涨，明天肯定大跌 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1646ms] [LOG] post_title:各路大神高手键盘侠明天怎么说？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1646ms] [LOG] post_title:尾盘为何拉高抢筹？ reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1646ms] [LOG] post_title:贝斯特合作及投资的精雕集团是不是要准备上市了，从 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1646ms] [LOG] post_title:【告别AI独大？美银预测：材料股将成新牛市主角， reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1646ms] [LOG] post_title:贝斯特300580长短期均线“粘合顺上↑”看多跟 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1647ms] [LOG] post_title:开盘不亏走了，换雷赛了 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1647ms] [LOG] post_title:最近和机器人有关的滞涨股，股价都偷偷的上来，包括 reply:12 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  619801ms] [INFO] sse connect error: //24.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=0.300580&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[  619801ms] [ERROR] Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING @ https://24.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=0.300580&wbp2u=|0|0|0|web:0
+[  721872ms] [INFO] sse connect error: //24.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=0.300580&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[  721872ms] [INFO] sse connect error: //24.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f301,f60,f170,f152,f177,f111,f46,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f269,f270,f256,f257,f285,f286,f748,f747&mpi=1000&invt=2&fltt=1&secid=0.300580&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[  722102ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[  722983ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  722991ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723014ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300580&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1779091606524_24v3d77qvcl @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723070ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723072ms] [LOG] tempData {data: Array(18), stockbar_code: 300580, view_more_url: http://guba.eastmoney.com/list,300580.html, view_more_url_f: http://guba.eastmoney.com/list,300580,f.html, view_more_ba_name: 贝斯特} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723073ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723076ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723078ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723079ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723079ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723080ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723080ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723081ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723082ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723082ms] [LOG] post_title:今天放量跌了？大家都套住不走了？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723082ms] [LOG] post_title:贝贝加油啊 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723082ms] [LOG] post_title:一直跌板块也不跟你想干什么 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723083ms] [LOG] post_title:人气之低，无以复加 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723083ms] [LOG] post_title:求证一下，滚珠丝杆龙头是贝斯特吗？特别是C0级的 reply:7 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723083ms] [LOG] post_title:求证一下，滚珠丝杆龙头是贝斯特吗？特别是C0级的 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723083ms] [LOG] post_title:主力连抛六天还没抛完吗 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723083ms] [LOG] post_title:垃圾 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723084ms] [LOG] post_title:物理AI个小贝有关系吗 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723084ms] [LOG] post_title:抄底，满仓干！！一一一一一一一一一一一一一一一一 reply:27 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723084ms] [LOG] post_title:股价微涨人气爆涨，明天肯定大跌 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723084ms] [LOG] post_title:各路大神高手键盘侠明天怎么说？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723084ms] [LOG] post_title:尾盘为何拉高抢筹？ reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723085ms] [LOG] post_title:贝斯特合作及投资的精雕集团是不是要准备上市了，从 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723085ms] [LOG] post_title:【告别AI独大？美银预测：材料股将成新牛市主角， reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723085ms] [LOG] post_title:贝斯特300580长短期均线“粘合顺上↑”看多跟 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723085ms] [LOG] post_title:开盘不亏走了，换雷赛了 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[  723086ms] [LOG] post_title:最近和机器人有关的滞涨股，股价都偷偷的上来，包括 reply:12 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

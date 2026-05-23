@@ -1,0 +1,35 @@
+[     272ms] [INFO] sse connect error: //89.push2.eastmoney.com/api/qt/stock/sse?fields=f58,f734,f107,f57,f43,f59,f169,f301,f60,f170,f152,f177,f111,f46,f44,f45,f47,f260,f48,f261,f279,f277,f278,f288,f19,f17,f531,f15,f13,f11,f20,f18,f16,f14,f12,f39,f37,f35,f33,f31,f40,f38,f36,f34,f32,f211,f212,f213,f214,f215,f210,f209,f208,f207,f206,f161,f49,f171,f50,f86,f84,f85,f168,f108,f116,f167,f164,f162,f163,f92,f71,f117,f292,f51,f52,f191,f192,f262,f294,f181,f295,f269,f270,f256,f257,f285,f286,f748,f747&mpi=1000&invt=2&fltt=1&secid=0.301306&ut=fa5fd1943c7b386f172d6893dbfba10b&dect=1&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[     273ms] [INFO] sse connect error: //89.push2.eastmoney.com/api/qt/stock/details/sse?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55&mpi=1000&dect=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&pos=-11&secid=0.301306&wbp2u=|0|0|0|web @ https://quote.eastmoney.com/newstatic/build/a.js:0
+[     640ms] [LOG] 2024/1/19 @ https://gbfek.dfcfw.com/deploy/fd_quote_editor/work/editor.js:21
+[    1047ms] [LOG] el JSHandle@node @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1049ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1064ms] [LOG] script.src https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=688102&sorttype=1&ps=36&from=CommonBaPost&deviceid=quoteweb&version=200&product=Guba&plat=Web&needzd=true&callback=jsonp_1779085052496_mjtf728i3t @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1106ms] [LOG] json.re [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1108ms] [LOG] tempData {data: Array(18), stockbar_code: 688102, view_more_url: http://guba.eastmoney.com/list,688102.html, view_more_url_f: http://guba.eastmoney.com/list,688102,f.html, view_more_ba_name: 斯瑞新材} @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1108ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1109ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1110ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1110ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1111ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1111ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1112ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1112ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1113ms] [LOG] execute app @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1113ms] [LOG] post_title:最近很像第一波启动前那种洗盘的感觉 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1113ms] [LOG] post_title:这个票没有涨停基因吧？ reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1113ms] [LOG] post_title:？又开始了… reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1113ms] [LOG] post_title:公司年产3万套CT球管零组件项目及2000万套光 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1113ms] [LOG] post_title:还是西部信维硬，你这脏东西，跌的时候跟他们向他们 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:真是太拉了，上周跌那么多，现在都没个像样的涨幅。 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:收盘估计剩不了啥了 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:习惯性拉稀 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:后悔刚才贪心了，又入套了。 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:明天涨停 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:低开低走了。。。哈哈哈哈哈。。 reply:12 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:这些天把主力憋坏了 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1114ms] [LOG] post_title:斯瑞新材-2026年陕西辖区上市公司投资者集体接 reply:0 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1115ms] [LOG] post_title:真是衰，每次要大涨，就碰上指数跳水 reply:1 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1115ms] [LOG] post_title:跟着感觉走 reply:5 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1115ms] [LOG] post_title:脏东西又开始了 reply:6 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1115ms] [LOG] post_title:信维通信这么强吗？持续暴涨呀！商业航天的行情来了 reply:2 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21
+[    1115ms] [LOG] post_title:大涨在即！！朱雀三号遥二计划于5月18—20日在 reply:4 @ https://gbfek.eastmoney.com/deploy/article_list/work/article_list.js:21

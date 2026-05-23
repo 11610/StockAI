@@ -1,5 +1,0 @@
-﻿Date: 2026-05-11
-Task: Run this command to get macro analysis:
-  python agent_runtime/wrappers/run_agent.py macro --date 2026-05-11
-Output will be saved to: data/products/macro_2026-05-11.json
-After running, read the output file and summarize: rating, position coefficient, emotion stage, bull/bear probability, key drivers, key risks.

@@ -1,3 +1,0 @@
-Error serializing to JSON: UnicodeEncodeError: 'utf-8' codec can't encode character '\udc9f' in position 7: surrogates not allowed
-See logs: C:\Users\MSN\.kimi\logs\kimi.log
-Run with --debug for full traceback, or run kimi export to share diagnostics.

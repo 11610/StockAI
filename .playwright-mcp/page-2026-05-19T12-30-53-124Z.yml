@@ -1,0 +1,82 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: /new/index
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "首页" [ref=e8] [cursor=pointer]:
+            - /url: /new/index
+        - listitem [ref=e9]:
+          - generic [ref=e10]: 公告
+        - listitem [ref=e11]:
+          - generic [ref=e12]: 资讯
+        - listitem [ref=e13]:
+          - generic [ref=e14]: 数据
+        - listitem [ref=e15]:
+          - generic [ref=e16]: 服务
+      - generic [ref=e17]:
+        - generic:
+          - link "登录" [ref=e18] [cursor=pointer]:
+            - /url: https://owssso.szse.cn/sso/login?locale=zh&service=https://uc.cninfo.com.cn/api/callback?client_name=CasClient
+          - link "注册" [ref=e19] [cursor=pointer]:
+            - /url: https://www.szse.cn/application/register/?source=https://uc.cninfo.com.cn/api/callback&locale=zh
+      - text:     
+      - combobox [ref=e21]:
+        - generic [ref=e22]:
+          - textbox "代码/简称/拼音/关键字/数据" [ref=e23]
+          - button "" [ref=e25] [cursor=pointer]:
+            - generic [ref=e27]: 
+  - generic [ref=e29]:
+    - generic [ref=e30]: 很抱歉，您访问的页面不存在
+    - generic [ref=e31]: 请尝试刷新页面，或稍后再试
+  - contentinfo [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - paragraph [ref=e35]: 关于我们
+        - generic [ref=e36]: 巨潮资讯网是深圳证券交易所法定信息披露平台，由深交所全资子公司深圳证券信息有限公司运营，平台始终致力于保护投资者的知情权和参与权，为投资者提供一站式的证券市场信息服务。
+        - list [ref=e37]:
+          - listitem [ref=e38]:
+            - link:
+              - /url: http://www.szsi.cn/gywm/gsjs/gsjj/
+          - listitem [ref=e39]:
+            - link:
+              - /url: http://www.szsi.cn/cpfw/jczxw/
+      - generic [ref=e40]:
+        - paragraph [ref=e41]: 友情链接
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - link "深圳证券交易所" [ref=e44] [cursor=pointer]:
+              - /url: http://www.szse.cn/
+            - link "上海证券交易所" [ref=e45] [cursor=pointer]:
+              - /url: http://www.sse.com.cn/
+            - link "深圳证券信息有限公司" [ref=e46] [cursor=pointer]:
+              - /url: http://www.szsi.cn/
+          - listitem [ref=e47]:
+            - link "国证指数" [ref=e48] [cursor=pointer]:
+              - /url: http://www.cnindex.com.cn/
+            - link "科融通" [ref=e49] [cursor=pointer]:
+              - /url: https://www.chinahtz.com/index.do
+            - link "V-Next" [ref=e50] [cursor=pointer]:
+              - /url: https://www.v-next.cn/index.do
+          - listitem [ref=e51]:
+            - link "深证信数据服务平台" [ref=e52] [cursor=pointer]:
+              - /url: http://webapi.cninfo.com.cn/
+            - link "CNINFO Data Service" [ref=e53] [cursor=pointer]:
+              - /url: http://webapi.cninfo.com.cn/#/home-en
+      - generic [ref=e54]:
+        - paragraph [ref=e55]: 关注我们
+        - list [ref=e56]:
+          - listitem [ref=e57]:
+            - generic [ref=e59]: 公众号
+          - listitem [ref=e60]:
+            - generic [ref=e62]: APP
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - link "粤公网安备 44030002001497 号" [ref=e65] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44030002001497
+        - text: 深圳证券信息有限公司 版权所有
+        - link "粤B2-20050313号" [ref=e66] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn
+        - generic [ref=e67]: 免责声明 
+      - generic [ref=e68]: 建议使用IE11及以上浏览器，1280*800以上分辨率 本网站支持ipv6访问

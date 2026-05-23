@@ -1,3 +1,0 @@
-alive
-timestamp: 2026-05-14T23:05:40.657985
-message: 等待 backtest 产物中...

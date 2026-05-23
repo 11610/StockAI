@@ -1,0 +1,310 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: 突发资讯
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - link "Investing.com - 领先金融门户" [ref=e9] [cursor=pointer]:
+          - /url: /
+          - img "Investing.com - 领先金融门户" [ref=e10]
+        - textbox "在全站搜索..." [ref=e13]
+        - generic [ref=e15]:
+          - link "领取50%折扣优惠" [ref=e16] [cursor=pointer]:
+            - /url: /pro/pricing
+          - generic [ref=e18]:
+            - link "登录" [ref=e19] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - text: /
+            - link "免费注册" [ref=e20] [cursor=pointer]:
+              - /url: javascript:void(0);
+      - generic:
+        - navigation [ref=e30]:
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - link "实时行情" [ref=e33] [cursor=pointer]:
+                - /url: /markets/
+            - listitem [ref=e34]:
+              - link "投资组合" [ref=e35] [cursor=pointer]:
+                - /url: //cn.investing.com/portfolio/
+                - img [ref=e36]
+                - text: 投资组合
+            - listitem [ref=e38]:
+              - link "加密货币" [ref=e39] [cursor=pointer]:
+                - /url: //cn.investing.com/crypto/
+            - listitem [ref=e40]:
+              - link "实时图表" [ref=e41] [cursor=pointer]:
+                - /url: //cn.investing.com/charts/
+            - listitem [ref=e42]:
+              - link "市场资讯" [ref=e43] [cursor=pointer]:
+                - /url: //cn.investing.com/news/
+            - listitem [ref=e44]:
+              - link "分析评论" [ref=e45] [cursor=pointer]:
+                - /url: //cn.investing.com/analysis/
+            - listitem [ref=e46]:
+              - link "技术分析" [ref=e47] [cursor=pointer]:
+                - /url: //cn.investing.com/technical/
+            - listitem [ref=e48]:
+              - link "工具" [ref=e49] [cursor=pointer]:
+                - /url: //cn.investing.com/tools/
+            - listitem [ref=e50]:
+              - link "教育" [ref=e51] [cursor=pointer]:
+                - /url: //cn.investing.com/education/
+            - listitem [ref=e52]:
+              - link "提醒" [ref=e53] [cursor=pointer]:
+                - /url: //cn.investing.com/alerts/
+            - listitem [ref=e54]:
+              - link "下载APP" [ref=e55] [cursor=pointer]:
+                - /url: //cn.investing.com/mobile/
+            - listitem [ref=e56]:
+              - link "InvestingPro" [ref=e57] [cursor=pointer]:
+                - /url: /pro
+                - img "InvestingPro" [ref=e58]
+            - listitem [ref=e59]: 更多
+        - navigation [ref=e60]:
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - link "实时行情" [ref=e63] [cursor=pointer]:
+                - /url: /markets
+            - listitem [ref=e64]:
+              - link "主要金融指数" [ref=e65] [cursor=pointer]:
+                - /url: /indices/major-indices
+            - listitem [ref=e66]:
+              - link "股指期货" [ref=e67] [cursor=pointer]:
+                - /url: /indices/indices-futures
+            - listitem [ref=e68]:
+              - link "所有加密货币" [ref=e69] [cursor=pointer]:
+                - /url: /crypto/currencies
+            - listitem [ref=e70]:
+              - link "实时期货行情" [ref=e71] [cursor=pointer]:
+                - /url: /commodities/real-time-futures
+            - listitem [ref=e72]:
+              - link "实时图表" [ref=e73] [cursor=pointer]:
+                - /url: /charts/live-charts
+            - listitem [ref=e74]:
+              - link "技术摘要" [ref=e75] [cursor=pointer]:
+                - /url: /technical/technical-summary
+            - listitem [ref=e76]:
+              - link "财经日历" [ref=e77] [cursor=pointer]:
+                - /url: /economic-calendar
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e81]: NVDAQ1财报已出炉，现在是买入的好时机？
+          - link "问问WarrenAI" [ref=e82] [cursor=pointer]:
+            - /url: https://cn.investing.com/warrenai/share/871a31ba-5aea-46d4-a5af-67add94e92f0_f226ab34e2441bd1680471d11e1d97f0
+            - generic [ref=e83]: 问问WarrenAI
+        - img [ref=e85] [cursor=pointer]
+    - generic [ref=e90]:
+      - heading "404" [level=1] [ref=e91]
+      - heading "未找到页面" [level=2] [ref=e92]
+      - paragraph [ref=e93]: 您查找的页面不存在。
+      - textbox [ref=e98]
+      - paragraph [ref=e103]:
+        - text: 若需任何其他帮助，请
+        - link "联系我们" [ref=e104] [cursor=pointer]:
+          - /url: /about-us/contact-us
+        - text: 。
+    - complementary [ref=e105]:
+      - generic [ref=e106]:
+        - list [ref=e108]:
+          - listitem [ref=e109]:
+            - link "指数" [ref=e110]:
+              - /url: javascript:void(0);
+          - listitem [ref=e111]:
+            - link "大宗商品" [ref=e112] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=e113]:
+            - link "货币" [ref=e114] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=e115]:
+            - link "股票" [ref=e116] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - generic [ref=e122] [cursor=pointer]: 1日
+              - generic [ref=e123] [cursor=pointer]: 1周
+              - generic [ref=e124] [cursor=pointer]: 1个月
+              - generic [ref=e125] [cursor=pointer]: 6个月
+              - generic [ref=e126] [cursor=pointer]: 1年
+              - generic [ref=e127] [cursor=pointer]: 5年
+              - generic [ref=e128] [cursor=pointer]: 最大值
+              - link [ref=e129] [cursor=pointer]:
+                - /url: /indices/shanghai-composite-chart
+            - img [ref=e132] [cursor=pointer]:
+              - generic [ref=e140]: 4,118.60
+              - generic [ref=e141]:
+                - generic [ref=e142]: 10:00
+                - generic [ref=e143]: 12:00
+                - generic [ref=e144]: 14:00
+              - generic [ref=e145]:
+                - generic [ref=e146]: 4,120.00
+                - generic [ref=e147]: 4,140.00
+                - generic [ref=e148]: 4,110.00
+                - generic [ref=e149]: 4,130.00
+          - table [ref=e150]:
+            - rowgroup [ref=e151]:
+              - row "上证指数 4,118.96 -16.43 -0.40%" [ref=e152]:
+                - cell [ref=e153]
+                - cell "上证指数" [ref=e154]:
+                  - link "上证指数" [ref=e155] [cursor=pointer]:
+                    - /url: /indices/shanghai-composite
+                - cell "4,118.96" [ref=e156]
+                - cell "-16.43" [ref=e157]
+                - cell "-0.40%" [ref=e158]
+                - cell [ref=e159]
+                - cell [ref=e161]
+              - row "富时中国A50指数 15,505.37 -194.36 -1.24%" [ref=e162]:
+                - cell [ref=e163]
+                - cell "富时中国A50指数" [ref=e164]:
+                  - link "富时中国A50指数" [ref=e165] [cursor=pointer]:
+                    - /url: /indices/ftse-china-a50
+                - cell "15,505.37" [ref=e166]
+                - cell "-194.36" [ref=e167]
+                - cell "-1.24%" [ref=e168]
+                - cell [ref=e169]
+                - cell [ref=e171]
+              - row "香港恒生指数 25,578.50 -384.23 -1.48%" [ref=e172]:
+                - cell [ref=e173]
+                - cell "香港恒生指数" [ref=e174]:
+                  - link "香港恒生指数" [ref=e175] [cursor=pointer]:
+                    - /url: /indices/hang-sen-40
+                - cell "25,578.50" [ref=e176]
+                - cell "-384.23" [ref=e177]
+                - cell "-1.48%" [ref=e178]
+                - cell [ref=e179]
+                - cell [ref=e181]
+              - row "日经225 60,807.50 -601.79 -0.98%" [ref=e182]:
+                - cell [ref=e183]
+                - cell "日经225" [ref=e184]:
+                  - link "日经225" [ref=e185] [cursor=pointer]:
+                    - /url: /indices/japan-ni225
+                - cell "60,807.50" [ref=e186]
+                - cell "-601.79" [ref=e187]
+                - cell "-0.98%" [ref=e188]
+                - cell [ref=e189]
+                - cell [ref=e191]
+              - row "US 30 49,173.6 -352.5 -0.71%" [ref=e192]:
+                - cell [ref=e193]
+                - cell "US 30" [ref=e194]:
+                  - link "US 30" [ref=e195] [cursor=pointer]:
+                    - /url: /indices/us-30-futures?cid=1175152
+                - cell "49,173.6" [ref=e196]
+                - cell "-352.5" [ref=e197]
+                - cell "-0.71%" [ref=e198]
+                - cell [ref=e199]
+                - cell [ref=e201]
+              - row "US 500 7,363.3 -45.2 -0.61%" [ref=e202]:
+                - cell [ref=e203]
+                - cell "US 500" [ref=e204]:
+                  - link "US 500" [ref=e205] [cursor=pointer]:
+                    - /url: /indices/us-spx-500-futures?cid=1175153
+                - cell "7,363.3" [ref=e206]
+                - cell "-45.2" [ref=e207]
+                - cell "-0.61%" [ref=e208]
+                - cell [ref=e209]
+                - cell [ref=e211]
+              - row "美元指数期货 99.135 -0.073 -0.07%" [ref=e212]:
+                - cell [ref=e213]
+                - cell "美元指数期货" [ref=e214]:
+                  - link "美元指数期货" [ref=e215] [cursor=pointer]:
+                    - /url: /currencies/us-dollar-index
+                - cell "99.135" [ref=e216]
+                - cell "-0.073" [ref=e217]
+                - cell "-0.07%" [ref=e218]
+                - cell [ref=e219]
+                - cell [ref=e221]
+    - contentinfo [ref=e225]:
+      - generic [ref=e226]:
+        - generic [ref=e227]:
+          - generic [ref=e228]: Investing.com
+          - list [ref=e229]:
+            - listitem [ref=e230]:
+              - link "博客" [ref=e231] [cursor=pointer]:
+                - /url: https://cn.investing.com/blog/
+            - listitem [ref=e232]:
+              - link "APP下载" [ref=e233] [cursor=pointer]:
+                - /url: https://cn.investing.com/mobile/
+            - listitem [ref=e234]:
+              - link "投资组合" [ref=e235] [cursor=pointer]:
+                - /url: https://cn.investing.com/portfolio/
+            - listitem [ref=e236]:
+              - link "网站管理员工具" [ref=e237] [cursor=pointer]:
+                - /url: /webmaster-tools
+          - list [ref=e238]:
+            - listitem [ref=e239]:
+              - link "关于我们" [ref=e240] [cursor=pointer]:
+                - /url: /about-us/
+            - listitem [ref=e241]:
+              - link "广告" [ref=e242] [cursor=pointer]:
+                - /url: https://cn.investing.com/about-us/advertise
+            - listitem [ref=e243]:
+              - link "帮助与支持" [ref=e244] [cursor=pointer]:
+                - /url: /about-us/contact-us
+        - generic [ref=e245]:
+          - generic [ref=e246]: 立即下载英为财情APP
+          - link "下载安卓版英为财情" [ref=e247] [cursor=pointer]:
+            - /url: https://app.appsflyer.com/com.fusionmedia.investingCN-cnapp?pid=direct_inv&c=legacy_desktop&af_channel=/equities/siri-new-material-technical&af_adset=cn&af_ad=footer&af_pmod_priority=null&af_sub_siteid=GA1.1.1482012534.1779085430&click_id=null&af_sub1=null&af_ad_id=null&af_sub2=null&af_sub3=null&af_sub4=null&af_sub5=null&af_keywords=null&af_adset_id=null
+            - img "下载安卓版英为财情" [ref=e248]
+          - link "下载iOS版英为财情" [ref=e249] [cursor=pointer]:
+            - /url: https://app.appsflyer.com/id1390978161?pid=direct_inv&c=legacy_desktop&af_channel=/equities/siri-new-material-technical&af_adset=cn&af_ad=footer&af_pmod_priority=null&af_sub_siteid=GA1.1.1482012534.1779085430&click_id=null&af_sub1=null&af_ad_id=null&af_sub2=null&af_sub3=null&af_sub4=null&af_sub5=null&af_keywords=null&af_adset_id=null
+            - img "下载iOS版英为财情" [ref=e250]
+        - generic [ref=e251]:
+          - generic [ref=e252]: 关注英为财情
+          - img [ref=e254]
+          - list [ref=e255]:
+            - listitem [ref=e256]:
+              - link "东方财富" [ref=e257] [cursor=pointer]:
+                - /url: http://caifuhao.eastmoney.com/cfh/131764
+            - listitem [ref=e258]:
+              - link "今日头条" [ref=e259] [cursor=pointer]:
+                - /url: https://www.toutiao.com/c/user/73440322965/#mid=1582295894509582
+            - listitem [ref=e260]:
+              - link "雪球" [ref=e261] [cursor=pointer]:
+                - /url: https://xueqiu.com/8071319229/column
+            - listitem [ref=e262]:
+              - link "微博" [ref=e263] [cursor=pointer]:
+                - /url: https://weibo.com/u/6221128572?refer_flag=1001030102_&is_all=1
+      - generic [ref=e264]:
+        - img "Investing.com" [ref=e265]
+        - list [ref=e266]:
+          - listitem [ref=e267]:
+            - link "敬告读者" [ref=e268] [cursor=pointer]:
+              - /url: /about-us/terms-and-conditions
+          - listitem [ref=e269]:
+            - link "法律说明" [ref=e270] [cursor=pointer]:
+              - /url: /about-us/privacy-policy
+          - listitem [ref=e271]:
+            - link "风险声明" [ref=e272] [cursor=pointer]:
+              - /url: /about-us/risk-warning
+        - generic [ref=e273]: © 2007-2026 Fusion Media Limited | 粤ICP备17131071号 | 保留所有权利。
+        - generic [ref=e274]:
+          - generic [ref=e275]: 合作伙伴
+          - link "腾讯财经" [ref=e276] [cursor=pointer]:
+            - /url: http://finance.qq.com/
+          - link "财联社" [ref=e277] [cursor=pointer]:
+            - /url: https://www.cls.cn/
+          - link "雪球" [ref=e278] [cursor=pointer]:
+            - /url: https://xueqiu.com/
+          - link "云掌财经" [ref=e279] [cursor=pointer]:
+            - /url: http://www.123.com.cn/
+          - link "新浪财经" [ref=e280] [cursor=pointer]:
+            - /url: http://finance.sina.com.cn
+          - link "金融界" [ref=e281] [cursor=pointer]:
+            - /url: http://www.jrj.com.cn
+          - link "金十数据" [ref=e282] [cursor=pointer]:
+            - /url: https://www.jin10.com
+          - link "和讯" [ref=e283] [cursor=pointer]:
+            - /url: http://www.hexun.com
+          - link "网易财经" [ref=e284] [cursor=pointer]:
+            - /url: http://money.163.com
+          - link "证券之星" [ref=e285] [cursor=pointer]:
+            - /url: http://www.stockstar.com
+          - link "同花顺财经" [ref=e286] [cursor=pointer]:
+            - /url: http://www.10jqka.com.cn/
+        - generic [ref=e287]:
+          - text: "风险批露: 交易股票、外汇、商品、期货、债券、基金等金融工具或加密货币属高风险行为，这些风险包括损失您的部分或全部投资金额，所以交易并非适合所有投资者。加密货币价格极易波动，可能受金融、监管或政治事件等外部因素的影响。保证金交易会放大金融风险。"
+          - text: 在决定交易任何金融工具或加密货币前，您应当充分了解与金融市场交易相关的风险和成本，并谨慎考虑您的投资目标、经验水平以及风险偏好，必要时应当寻求专业意见。
+          - text: Fusion Media提醒您，本网站所含数据未必实时、准确。本网站的数据和价格未必由市场或交易所提供，而可能由做市商提供，所以价格可能并不准确且可能与实际市场价格行情存在差异。即该价格仅为指示性价格，反映行情走势，不宜为交易目的使用。对于您因交易行为或依赖本网站所含信息所导致的任何损失，Fusion Media及本网站所含数据的提供商不承担责任。
+          - text: 未经Fusion Media及/或数据提供商书面许可，禁止使用、存储、复制、展现、修改、传播或分发本网站所含数据。提供本网站所含数据的供应商及交易所保留其所有知识产权。
+          - text: 本网站的广告客户可能会根据您与广告或广告主的互动情况，向Fusion Media支付费用。
+          - text: 本协议的英文版本系主要版本。如英文版本与中文版本存在差异，以英文版本为准。
+  - img [ref=e288]
