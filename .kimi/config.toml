@@ -22,9 +22,9 @@ compaction_trigger_ratio = 0.80
 # Background tasks - allows multiple Agent waterlines, each Agent can run for a long time
 # Default 3 slots: 1 main Agent + 1 prefetch + 1 cache
 [background]
-max_running_tasks = 3
+max_running_tasks = 20
 keep_alive_on_exit = false
-agent_task_timeout_s = 2700
+agent_task_timeout_s = 3600
 print_wait_ceiling_s = 3600
 
 # Skill merge

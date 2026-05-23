@@ -1,0 +1,23 @@
+============================================================
+Q4 REVIEW GATE: 个股风险审核报告_20260521.md
+============================================================
+Total lines: 91 (min: 200)
+Candidates checked: 1 (min: 2)
+Stage2 modules: 5 (min: 5)
+Red team items: 3 (min: 3)
+Risk warnings: 1 (min: 3)
+
+  [FAIL] line_count
+  [FAIL] self_check
+  [FAIL] candidate_count
+  [OK] stage2_modules
+  [FAIL] q3_q4_deviation
+  [FAIL] data_reflection
+  [OK] red_team
+  [FAIL] risk_warnings
+  [FAIL] conclusion_table
+  [FAIL] compliance
+
+SCORE: 2/10
+VERDICT: FAIL
+============================================================

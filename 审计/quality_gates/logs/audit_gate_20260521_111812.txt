@@ -1,0 +1,19 @@
+============================================================
+AUDIT QUALITY GATE: Q3_patch_20260521_v2.md
+============================================================
+Total lines: 301 (min: 80)
+Evidence items: 8 (min: 3)
+
+  [OK] line_count
+  [OK] search_log
+  [OK] sources
+  [FAIL] diff_format
+  [OK] process
+  [OK] evidence_count
+
+FORBIDDEN ITEMS FOUND:
+  [BAN] 声称Fresh Context审计但未提供会话隔离证据
+
+SCORE: 5/6
+VERDICT: FAIL
+============================================================

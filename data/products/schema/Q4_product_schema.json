@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Q4_Review_Product",
+  "description": "Q4风险审核产物契约",
+  "version": "2.2",
+  "type": "object",
+  "required": ["stage", "version", "date", "audit_results", "gate_result"],
+  "properties": {
+    "stage": {"type": "string", "enum": ["Q4"]},
+    "version": {"type": "string"},
+    "date": {"type": "string", "format": "date"},
+    "upstream": {
+      "type": "object",
+      "properties": {
+        "q3_date": {"type": "string"},
+        "focus_codes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "stage1_elimination": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {"type": "string"},
+          "h1_st": {"type": "boolean"},
+          "h2_limit_down": {"type": "boolean"},
+          "h3_negative_news": {"type": "boolean"},
+          "h4_weak_main_force": {"type": "boolean"},
+          "h5_governance": {"type": "boolean"},
+          "passed": {"type": "boolean"}
+        }
+      }
+    },
+    "audit_results": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/audit_result"}
+    },
+    "final_recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {"type": "string"},
+          "recommendation": {"type": "string", "enum": ["强烈买入", "买入", "观望", "排除"]},
+          "position_pct": {"type": "number"},
+          "composite_score": {"type": "number"}
+        }
+      }
+    },
+    "risk_warnings": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 3
+    },
+    "fresh_context": {
+      "type": "object",
+      "properties": {
+        "verdict": {"type": "string", "enum": ["通过", "有条件通过", "不通过"]},
+        "calculation_reproduction": {"type": "string"},
+        "disruptive_errors": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "gate_result": {
+      "type": "object",
+      "required": ["verdict", "score", "max_score"],
+      "properties": {
+        "verdict": {"type": "string", "enum": ["PASS", "WARNING", "FAIL"]},
+        "score": {"type": "integer"},
+        "max_score": {"type": "integer"}
+      }
+    }
+  },
+  "definitions": {
+    "audit_result": {
+      "type": "object",
+      "required": ["code", "stage1_passed", "modules_complete", "red_team_count"],
+      "properties": {
+        "code": {"type": "string"},
+        "name": {"type": "string"},
+        "stage1_passed": {"type": "boolean"},
+        "modules_complete": {"type": "integer"},
+        "red_team_count": {"type": "integer"},
+        "scenario_count": {"type": "integer"},
+        "has_module6": {"type": "boolean"},
+        "has_module7": {"type": "boolean"},
+        "has_module8": {"type": "boolean"},
+        "composite_score": {"type": "number"},
+        "decision": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+======================================================================
+Q4 REVIEW GATE V2: 个股风险审核报告_2026-05-21.md
+======================================================================
+Total lines: 243 (行数要求已删除v2.1)
+Stage1 candidates: 0 (min: 7)
+Stage2 candidates: 2 (min: 2)
+Stage2 with 5 modules: 0/2 (min: 2)
+Stage2 with red_team>=3: 2/2 (min: 2)
+Stage2 with volatility: 0/2 (min: 2)
+Risk warnings: 3 (min: 3)
+
+Stage2 per-stock check:
+  000725: modules=0/5[FAIL] red_team=4[OK] volatility=[FAIL]
+  001896: modules=0/5[FAIL] red_team=4[OK] volatility=[FAIL]
+
+  [OK] line_count
+  [FAIL] self_check
+  [FAIL] stage1_count
+  [OK] stage2_count
+  [FAIL] stage2_modules
+  [OK] red_team
+  [FAIL] volatility_calc
+  [FAIL] q3_q4_deviation
+  [FAIL] data_reflection
+  [OK] risk_warnings
+  [OK] conclusion_table
+  [FAIL] compliance
+  [OK] all_deviation
+
+SCORE: 6/14
+VERDICT: FAIL
+======================================================================

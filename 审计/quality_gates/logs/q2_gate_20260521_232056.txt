@@ -1,0 +1,33 @@
+============================================================
+Q2 SECTOR ANALYSIS GATE: 板块分析_20260521_五维评分.md
+============================================================
+Total lines: 76 (行数要求已删除v2.1)
+Sectors found: 0 (min: 8)
+Candidates found: 5 (min: 2)
+Five theories found: 0/5
+Supply chain steps found: 0/6
+
+MISSING SECTIONS:
+  [MISS] 宏观背景定位
+  [MISS] 市场全景扫描
+  [MISS] 五维评分详表
+  [MISS] 候选板块深度分析
+  [MISS] 排除板块简析
+  [MISS] 候选排序与策略建议
+  [MISS] 数据合规声明
+  [MISS] 总结
+
+  [OK] line_count
+  [FAIL] required_sections
+  [FAIL] sector_count
+  [OK] candidate_count
+  [FAIL] has_excluded_section
+  [FAIL] five_theories
+  [FAIL] supply_chain
+  [FAIL] strategy
+  [OK] has_numbers
+  [FAIL] compliance
+
+SCORE: 3/10
+VERDICT: FAIL
+============================================================

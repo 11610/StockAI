@@ -1,0 +1,43 @@
+======================================================================
+Q3 STOCK PICKER GATE V2: 个股深度筛选与推荐_2026-05-22.md
+======================================================================
+Total lines: 424 (行数要求已删除v2.1)
+Candidate pool: 4 (min: 8)
+Candidates with Step3: 4 (min: 4)
+Buy-rec with detail cards: 0/0 (min: 3)
+Step 1.1 excluded table: 0 (min: 8)
+Final excluded list: 0 (min: 10)
+Profit forecast coverage: 0 (min: 4)
+Story has quantitative data: False
+L3 verification: Yes
+Unverified in buy-rec: 0 (max: 1)
+
+MISSING STEPS:
+  [MISS] Step 5
+  [MISS] Step 6
+  [MISS] Step 8
+  [MISS] Step 9
+
+  [OK] line_count
+  [FAIL] required_steps
+  [OK] bom_analysis
+  [OK] four_elements
+  [OK] ab_tracks
+  [FAIL] candidate_pool
+  [OK] candidate_deep
+  [FAIL] what_earns
+  [OK] story_section
+  [FAIL] story_quantitative
+  [FAIL] profit_forecast
+  [FAIL] profit_coverage
+  [FAIL] recommended_details
+  [FAIL] excluded_step1
+  [FAIL] excluded_final
+  [OK] observation_points
+  [OK] compliance
+  [OK] l3_verification
+  [OK] verified_data
+
+SCORE: 10/18
+VERDICT: FAIL
+======================================================================

@@ -1,0 +1,149 @@
+# 多轮复核工作流配置模板
+# 复制此文件并重命名，然后编辑配置
+# 用法: python tools/generate_prompts.py --config 你的配置.yaml
+
+workflow:
+  name: "[填写：分析任务名称]"
+  version: "[填写：被复核版本，如V4.5]"
+  date: "YYYY-MM-DD"
+  output_dir: "报告/YYYY-MM-DD/多轮复核产物"
+  ralph_file: "报告/YYYY-MM-DD/多轮复核产物/RALPH.md"
+
+# 被分析对象列表
+targets:
+  - name: "[公司A]"
+    code: "[股票代码]"
+    sectors:
+      - name: "[业务板块1]"
+        key_metrics: ["[指标1]", "[指标2]", "[指标3]"]
+        data_sources: ["[来源1]", "[来源2]"]
+      - name: "[业务板块2]"
+        key_metrics: ["[指标1]", "[指标2]"]
+        data_sources: ["[来源1]"]
+    audit_focus: ["[关注点1]", "[关注点2]", "[关注点3]"]
+
+  - name: "[公司B]"
+    code: "[股票代码]"
+    sectors:
+      - name: "[业务板块1]"
+        key_metrics: ["[指标1]", "[指标2]"]
+        data_sources: ["[来源1]"]
+    audit_focus: ["[关注点1]", "[关注点2]"]
+
+# 全局假设（所有Agent共享，必须明确标注税态）
+global_assumptions:
+  锂价:
+    value: 18.0
+    unit: "万元/吨"
+    tax_status: "含税"           # ← 关键！明确标注含税/不含税
+    source: "[价格来源，如SMM]"
+    date: "2026-05-20"
+  
+  汇率_USD_CNY:
+    value: 7.2
+    source: "[汇率来源]"
+  
+  折现率:
+    value: 0.10
+    source: "[折现率假设依据]"
+
+# Ralph Loop 配置
+ralph_loop:
+  max_iterations_per_agent: 5      # 单Agent单任务最多5次迭代
+  per_round_total: 20              # 一轮所有Agent迭代总和上限
+  global_total: 80                 # 整个复核流程硬上限
+  reflect_every: 2                 # 每2次迭代强制反思
+  completion_promise: "AUDIT_COMPLETE"
+
+# 门控配置
+gates:
+  search_minimum: 8                # Gate 1: 最少搜索次数
+  calc_verify: true                # Gate 2: 计算验证
+  cross_company_check: true        # Gate 3: 横向一致性
+  annual_report_mandatory: true    # Gate 4: 年报引用
+  red_team_required: true          # Gate 5: 红队质疑
+
+# 每轮Agent配置
+rounds:
+  round1:
+    name: "基础数据核查"
+    agent_count: 4                 # 3正常 + 1红队
+    parallel: true
+    context_mode: "shared"         # Ralph模式：Shared Context
+    agents:
+      - id: "1A"
+        name: "[公司A]数据源核查"
+        task: "核查[公司A]所有业务板块的数据来源、公告依据、计算逻辑"
+      - id: "1B"
+        name: "[公司B]数据源核查"
+        task: "核查[公司B]所有业务板块的数据来源、公告依据、计算逻辑"
+      - id: "1C"
+        name: "[公司C]数据源核查"
+        task: "核查[公司C]所有业务板块的数据来源、公告依据、计算逻辑"
+      - id: "1R"
+        name: "红队-质疑数据来源"
+        task: "审查1A/1B/1C的结论，质疑数据来源可靠性，搜索反向证据"
+
+  round2:
+    name: "交叉验证"
+    agent_count: 4
+    parallel: true
+    context_mode: "shared"
+    agents:
+      - id: "2A"
+        name: "跨公司重复计算检查"
+        task: "检查三家公司之间是否存在重复计算、原料链重叠"
+      - id: "2B"
+        name: "资产归属精确核查"
+        task: "核查每个资产板块的股权归属、权益比例"
+      - id: "2C"
+        name: "遗漏项扫描"
+        task: "扫描是否有重要资产、风险因素被遗漏"
+      - id: "2R"
+        name: "红队-质疑交叉验证"
+        task: "质疑2A/2B/2C的结论，寻找资产错配的反向证据"
+
+  round3:
+    name: "终审"
+    agent_count: 4
+    parallel: true
+    context_mode: "shared"
+    agents:
+      - id: "3A"
+        name: "[公司A]全板块逐一审核"
+        task: "逐板块审核[公司A]的计算过程、参数假设、风险折扣"
+      - id: "3B"
+        name: "[公司B]全板块逐一审核"
+        task: "逐板块审核[公司B]的计算过程、参数假设、风险折扣"
+      - id: "3C"
+        name: "[公司C]全板块逐一审核"
+        task: "逐板块审核[公司C]的计算过程、参数假设、风险折扣"
+      - id: "3R"
+        name: "红队-复现关键计算"
+        task: "复现3A/3B/3C的关键计算，寻找算术错误或逻辑漏洞"
+
+  round4:
+    name: "反向审计"
+    agent_count: 4
+    parallel: true
+    context_mode: "fresh"          # ← Ralph模式：Fresh Context（核心！）
+    agents:
+      - id: "4A"
+        name: "反向审计-[公司A]"
+        task: "全面质疑Round 1-3关于[公司A]的所有结论"
+      - id: "4B"
+        name: "反向审计-[公司B]"
+        task: "全面质疑Round 1-3关于[公司B]的所有结论"
+      - id: "4C"
+        name: "反向审计-[公司C]"
+        task: "全面质疑Round 1-3关于[公司C]的所有结论"
+      - id: "4D"
+        name: "红队-质疑前三轮的质疑"
+        task: "质疑4A/4B/4C的质疑是否充分，是否有遗漏的质疑角度"
+
+  round5:
+    name: "整合验证"
+    agent_count: 0                 # Python自动化，无Agent
+    parallel: false
+    context_mode: "none"
+    automation: true

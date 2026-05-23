@@ -1,0 +1,23 @@
+============================================================
+Q2 SECTOR ANALYSIS GATE: 板块分析_20260522_五维评分.md
+============================================================
+Total lines: 404 (行数要求已删除v2.1)
+Sectors found: 5 (min: 8)
+Candidates found: 11 (min: 2)
+Five theories found: 4/5
+Supply chain steps found: 1/6
+
+  [OK] line_count
+  [OK] required_sections
+  [FAIL] sector_count
+  [OK] candidate_count
+  [OK] has_excluded_section
+  [OK] five_theories
+  [FAIL] supply_chain
+  [OK] strategy
+  [OK] has_numbers
+  [OK] compliance
+
+SCORE: 8/10
+VERDICT: PASS
+============================================================

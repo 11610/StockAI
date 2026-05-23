@@ -1,0 +1,26 @@
+============================================================
+Q3 STOCK PICKER GATE: 个股深度筛选与推荐_20260521.md
+============================================================
+Total lines: 674 (min: 400)
+Candidates deep analysis: 12 (min: 3)
+Recommended details: 3 (min: 2)
+Observation points: 102 (min: 5)
+Unverified data in buy-rec: 1 (max allowed: 1)
+
+  [OK] line_count
+  [OK] required_steps
+  [OK] bom_analysis
+  [OK] four_elements
+  [OK] ab_tracks
+  [OK] candidate_deep
+  [OK] what_earns
+  [OK] story_sustainability
+  [OK] profit_forecast
+  [OK] recommended_count
+  [OK] observation_points
+  [OK] compliance
+  [OK] verified_data
+
+SCORE: 13/13
+VERDICT: PASS
+============================================================

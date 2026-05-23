@@ -1,0 +1,14 @@
+version: 1
+agent:
+  name: daily-commander
+  description: "A股每日分析总指挥Agent。自动调度Q1-Q5全链条分析，支持多Agent并发，Agent数量不限。用户只需说'分析今日行情'，自动跑完全程。"
+  extend: default
+  system_prompt_path: ../prompts/daily-commander.md
+  tools:
+    - "kimi_cli.tools.todo:SetTodoList"
+    - "kimi_cli.tools.shell:Shell"
+    - "kimi_cli.tools.agent:Agent"
+    - "kimi_cli.tools.file:ReadFile"
+    - "kimi_cli.tools.file:WriteFile"
+    - "kimi_cli.tools.file:Glob"
+    - "kimi_cli.tools.file:Grep"

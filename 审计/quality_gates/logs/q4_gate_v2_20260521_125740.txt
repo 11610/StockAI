@@ -1,0 +1,37 @@
+======================================================================
+Q4 REVIEW GATE V2: 个股风险审核报告_20260521.md
+======================================================================
+Total lines: 939 (min: 200)
+Stage1 candidates: 7 (min: 7)
+Stage2 candidates: 7 (min: 2)
+Stage2 with 5 modules: 7/7 (min: 2)
+Stage2 with red_team>=3: 7/7 (min: 2)
+Stage2 with volatility: 7/7 (min: 2)
+Risk warnings: 8 (min: 3)
+
+Stage2 per-stock check:
+  300260: modules=5/5[OK] red_team=7[OK] volatility=[OK]
+  300666: modules=5/5[OK] red_team=7[OK] volatility=[OK]
+  300820: modules=5/5[OK] red_team=6[OK] volatility=[OK]
+  300890: modules=5/5[OK] red_team=8[OK] volatility=[OK]
+  603200: modules=5/5[OK] red_team=6[OK] volatility=[OK]
+  603283: modules=5/5[OK] red_team=7[OK] volatility=[OK]
+  688268: modules=5/5[OK] red_team=6[OK] volatility=[OK]
+
+  [OK] line_count
+  [OK] self_check
+  [OK] stage1_count
+  [OK] stage2_count
+  [OK] stage2_modules
+  [OK] red_team
+  [OK] volatility_calc
+  [OK] q3_q4_deviation
+  [OK] data_reflection
+  [OK] risk_warnings
+  [OK] conclusion_table
+  [OK] compliance
+  [FAIL] all_deviation
+
+SCORE: 12/14
+VERDICT: PASS
+======================================================================

@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Q3_Stock_Product",
+  "description": "Q3个股筛选产物契约",
+  "version": "2.0",
+  "type": "object",
+  "required": ["stage", "version", "date", "recommended_stocks", "gate_result"],
+  "properties": {
+    "stage": {"type": "string", "enum": ["Q3"]},
+    "version": {"type": "string"},
+    "date": {"type": "string", "format": "date"},
+    "upstream": {
+      "type": "object",
+      "properties": {
+        "q2_date": {"type": "string"},
+        "focus_sectors": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "recommended_stocks": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/stock_recommendation"},
+      "minItems": 1
+    },
+    "a_track": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "A轨股票代码列表"
+    },
+    "b_track": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "B轨股票代码列表"
+    },
+    "excluded_stocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {"type": "string"},
+          "name": {"type": "string"},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "gate_result": {
+      "type": "object",
+      "required": ["verdict", "score", "max_score"],
+      "properties": {
+        "verdict": {"type": "string", "enum": ["PASS", "WARNING", "FAIL"]},
+        "score": {"type": "integer"},
+        "max_score": {"type": "integer"}
+      }
+    }
+  },
+  "definitions": {
+    "stock_recommendation": {
+      "type": "object",
+      "required": ["code", "name", "track", "target_price", "odds"],
+      "properties": {
+        "code": {"type": "string"},
+        "name": {"type": "string"},
+        "track": {"type": "string", "enum": ["A轨", "B轨"]},
+        "sector": {"type": "string"},
+        "current_price": {"type": "number"},
+        "target_price": {"type": "number"},
+        "upside_pct": {"type": "number"},
+        "odds": {"type": "number"},
+        "win_rate": {"type": "number"},
+        "dcf_valuation": {"type": "number"},
+        "pe_valuation": {"type": "number"},
+        "business_model_rating": {"type": "string"},
+        "key_catalysts": {"type": "array", "items": {"type": "string"}},
+        "position_plan": {
+          "type": "object",
+          "properties": {
+            "batch1_pct": {"type": "number"},
+            "batch2_pct": {"type": "number"},
+            "batch3_pct": {"type": "number"},
+            "stop_loss": {"type": "string"},
+            "take_profit": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}
