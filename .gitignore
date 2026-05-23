@@ -1,28 +1,29 @@
-.github/APIToken.md
-
-# 日志和临时文件
-.playwright-mcp/
-*.log
-
-# Python缓存
+# Python
 __pycache__/
-*.pyc
-
-# 虚拟环境
+*.py[cod]
+*$py.class
+*.so
+.Python
 .venv/
+env/
+venv/
 
-# 生成的报告（产物）
-报告/
+# Playwright runtime logs
+.playwright-mcp/
 
-# 数据产物（输入/输出/summary）
+# Data inputs and temporary files
 data/inputs/
 data/summary/
-data/progress/
-data/q3/
-data/test_integration/
 data/tmp/
+data/progress/
 
-# 发布内容
-内容创作/
-四平台可直接发布内容/
+# IDE
+.vscode/
+.idea/
 
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (daily generated, tracked separately if needed)
+# 报告/
