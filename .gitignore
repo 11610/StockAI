@@ -26,8 +26,3 @@ data/tmp/
 内容创作/
 四平台可直接发布内容/
 
-# 审计运行时日志
-审计/quality_gates/logs/
-审计/quality_gates/audit_self_check_report.txt
-多轮复核工作流/tmp_*.txt
-多轮复核工作流/valuation_recalc_log.txt

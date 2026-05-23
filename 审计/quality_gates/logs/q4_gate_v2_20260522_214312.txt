@@ -1,0 +1,44 @@
+======================================================================
+Q4 REVIEW GATE V2 ENHANCED: 个股风险审核报告_20260522.md
+======================================================================
+Total lines: 458
+Stage1 candidates: 10 (min: 7)
+Stage2 candidates: 4 (min: 2)
+Stage2 with 5 modules: 0/4 (min: 2)
+Stage2 with red_team>=3: 0/4 (min: 2)
+Stage2 with volatility: 0/4 (min: 2)
+Stage2 with module6: 0/4
+Stage2 with module7: 0/4
+Stage2 with module8: 0/4
+Risk warnings: 37 (min: 3)
+
+Stage2 per-stock check:
+  002916: M=0/5[FAIL] RT=0[FAIL] VOL=[FAIL] M6=[FAIL] M7=[FAIL] M8=[FAIL]
+  300408: M=0/5[FAIL] RT=0[FAIL] VOL=[FAIL] M6=[FAIL] M7=[FAIL] M8=[FAIL]
+  300502: M=0/5[FAIL] RT=0[FAIL] VOL=[FAIL] M6=[FAIL] M7=[FAIL] M8=[FAIL]
+  688012: M=0/5[FAIL] RT=0[FAIL] VOL=[FAIL] M6=[FAIL] M7=[FAIL] M8=[FAIL]
+
+  [OK] line_count
+  [OK] self_check
+  [OK] stage1_count
+  [OK] stage2_count
+  [FAIL] stage2_modules
+  [FAIL] red_team
+  [FAIL] volatility_calc
+  [OK] q3_q4_deviation
+  [OK] data_reflection
+  [OK] risk_warnings
+  [OK] conclusion_table
+  [OK] compliance
+  [OK] all_deviation
+  [FAIL] h5_governance
+  [FAIL] module6_business
+  [OK] module7_governance
+  [FAIL] module8_valuation
+  [FAIL] stage3_five_gates
+  [FAIL] stage4_fresh_context
+  [FAIL] audit_complete
+
+SCORE: 11/24
+VERDICT: FAIL
+======================================================================
