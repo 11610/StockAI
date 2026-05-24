@@ -209,11 +209,8 @@ StockAI/
 │   │   └── report_schema.py           # S8产物Schema
 │   ├── data_layer/                    # 【v4.x重构】数据获取层（搜索缓存+验证）
 │   │   ├── __init__.py
-│   │   ├── search_cache.py            # 搜索缓存（原始结果+提取数据）
-│   │   ├── data_extractor.py          # 数据提取辅助（非结构化→结构化）
-│   │   ├── cross_validator.py         # 交叉验证（多源比对一致性）
-│   │   ├── search_logger.py           # 搜索日志（审计追踪）
-│   │   └── data_validator.py          # 数据完整性校验（范围/格式/逻辑）
+│   │   ├── verify_store.py            # 极简数据存储（按日期+级别存取JSON）
+│   │   └── verify_store.py            # 极简数据存储（按日期+级别存取JSON）
 │   ├── ralph/                         # RALPH状态管理中心
 │   │   ├── __init__.py
 │   │   ├── state_manager.py           # RALPH.json读写 + 状态转换
@@ -286,8 +283,8 @@ StockAI/
     ├── __init__.py
     ├── test_template_gate.py
     ├── test_extract_outputs.py
-    ├── test_search_cache.py
-    ├── test_cross_validator.py
+    ├── test_verify_store.py
+    ├── test_verify_store.py
     ├── test_data_extractor.py
     ├── test_schemas.py
     ├── test_ralph_state.py
@@ -834,8 +831,7 @@ v4.1 将数据获取从"单层搜索"升级为 **L1 AI推理 → L2 SearchWeb审
 | **L1 AI推理** | AI角色层 | 模型内嵌知识 | 定性框架、行业认知、商业模式、周期判断 | AI基于训练数据生成分析假设，**必须标注[L1-未验证]** |
 | **L2 SearchWeb审核** | AI角色层 | SearchWeb | 股价/指数/成交量、财务报表、板块数据、政策/新闻 | 搜索东方财富/同花顺等验证L1假设，**通过后标注[L2-已审核]** |
 | **L3 Playwright深度核实** | AI角色层 | browser_* MCP | 关键决策数据（目标价输入、买入核心指标、争议数据） | 浏览器自动化访问页面深度核实，**通过后标注[L3-已确认]** |
-| **数据缓存** | Python | search_cache.py / playwright_cache.py | 全部搜索/浏览结果 | 缓存原始结果与提取数据，避免重复查询 |
-| **数据验证** | Python | cross_validator.py | L2层内多源一致性 | 同一指标不同query搜索比对 |
+| **数据存储** | Python | verify_store.py（极简） | 全部L1/L2/L3验证结果 | 按约定目录存取JSON，AI直接读写 |
 | **行业知识** | AI | 知识库引用 | 投资框架、估值模型 | AI加载知识库文件 |
 
 **核心范式转变**：
@@ -877,8 +873,7 @@ v4.1模式:
   L2: AI SearchWeb（东方财富/同花顺）获取实时数据 ──→ 审核L1假设 ──→ 输出[L2-已审核]
   L3: AI browser_navigate/snapshot 访问网页深度核实 ──→ 确认关键数据 ──→ 输出[L3-已确认]
        ↓
-  Python: search_cache.py + playwright_cache.py 缓存全部层级结果
-  Python: cross_validator.py 校验L2层内一致性
+  Python: verify_store.py 按约定目录保存全部L1/L2/L3验证结果
 ```
 
 **新模式的优势**:
@@ -895,483 +890,121 @@ v4.1模式:
 - **复杂度增加**: AI需判断每处分析应使用哪一级别数据
 - **认知负担**: 三级标注增加了报告阅读复杂度
 
-### 13.3 Python 数据层组件（搜索缓存 + Playwright缓存 + 验证）
+### 13.3 Python 数据层：极简存储（v4.1简化）
 
-#### 13.3.1 search_cache.py — 搜索缓存（L2层）
+**设计原则：不复杂，直接存，直接用。**
 
-```python
-# agent_runtime/data_layer/search_cache.py
+v4.1 数据层不做复杂的类封装和逻辑判断。AI 通过 SearchWeb / browser 工具获取的数据，直接按约定目录保存为 JSON；需要时直接读取。交叉验证、数据校验由 AI 在对话中完成。
 
-import json
-import hashlib
-from pathlib import Path
-from datetime import datetime, timedelta
-from typing import Optional, Dict, Any
+#### 13.3.1 目录约定（无需代码，直接约定）
 
-class SearchCache:
-    """
-    搜索缓存系统。
-    
-    缓存两层数据：
-    1. 原始搜索结果（SearchWeb返回的原始文本/HTML）
-    2. 提取后的结构化数据（LLM从原始结果中提取的标准化数据）
-    
-    TTL策略：
-    - 市场数据（股价/指数）: 15分钟（盘中）/ 当天收盘后永久
-    - 财务数据: 1天（财报发布后不频繁变更）
-    - 新闻/政策: 30分钟（快速变化）
-    """
-    
-    TTL_MAP = {
-        "market_intraday": 900,    # 15分钟（盘中）
-        "market_eod": 86400,       # 1天（收盘后）
-        "financial": 86400,        # 1天
-        "news": 1800,              # 30分钟
-        "policy": 3600,            # 1小时
+```
+data/verify/{DATE}/              # 某日全部验证数据
+  l1/
+    macro_framework.json         # S1 L1 宏观框架假设
+    sector_logic.json            # S2 L1 板块轮动逻辑
+    stock_hypothesis_{code}.json # S3 L1 个股分析假设
+  l2/
+    search_{keyword}.json        # SearchWeb 原始结果 + 提取数据
+    cross_check.json             # 同一指标两次搜索的比对记录（AI写入）
+  l3/
+    page_{stock_code}_{field}.json   # Playwright 页面核实结果
+    snapshot_{stock_code}.txt        # browser_snapshot 原始文本（可选）
+  summary.json                   # 当日全部数据的验证级别汇总
+```
+
+#### 13.3.2 存取规范（AI 直接读写）
+
+**保存示例**（AI 获取数据后直接写入）：
+
+```json
+// data/verify/2026-05-24/l2/search_上证指数收盘.json
+{
+  "timestamp": "2026-05-24T10:30:00",
+  "level": "L2",
+  "query": "上证指数2026年5月24日收盘 东方财富",
+  "raw_result": "...SearchWeb返回的原始文本...",
+  "extracted": {
+    "index_name": "上证指数",
+    "close": 3370.35,
+    "change_pct": 0.42
+  },
+  "source_url": "https://...",
+  "stage": "S1"
+}
+```
+
+```json
+// data/verify/2026-05-24/l3/page_600519_pe.json
+{
+  "timestamp": "2026-05-24T11:00:00",
+  "level": "L3",
+  "url": "https://quote.eastmoney.com/sh600519.html",
+  "field": "pe_ttm",
+  "l3_value": 25.8,
+  "l2_value": 26.1,
+  "diff_pct": 0.0115,
+  "status": "一致",
+  "snapshot_ref": "snapshot_600519.txt"
+}
+```
+
+**读取方式**：
+- AI 直接用 `ReadFile` / `Shell cat` 读取本地 JSON
+- 不需要专门的 Python `get()` 方法
+- 文件名带有关键词，AI 可直接定位
+
+#### 13.3.3 交叉验证（AI 在对话中完成）
+
+不需要 `cross_validator.py` 类。AI 在对话中：
+
+1. 对同一指标用 2 个不同 query 搜索（如 `"贵州茅台PE 东方财富"` vs `"600519市盈率 同花顺"`）
+2. 将两次结果分别保存到 `l2/search_*.json`
+3. AI 直接比对两个 JSON 中的 `extracted` 数值
+4. 差异 < 5% → 记录到 `l2/cross_check.json` → 标注 `[L2-已审核]`
+5. 差异 > 5% → 触发 L3 或用户介入
+
+```json
+// data/verify/2026-05-24/l2/cross_check.json
+{
+  "checks": [
+    {
+      "field": "上证指数收盘",
+      "query1": "上证指数收盘 东方财富",
+      "query2": "沪指今日收盘 同花顺",
+      "value1": 3370.35,
+      "value2": 3370.40,
+      "diff_pct": 0.00015,
+      "status": "PASS"
     }
-    
-    def __init__(self, cache_dir: str = "data/cache"):
-        self.cache_dir = Path(cache_dir)
-        self.cache_dir.mkdir(parents=True, exist_ok=True)
-        self.raw_dir = self.cache_dir / "raw"
-        self.raw_dir.mkdir(exist_ok=True)
-        self.extracted_dir = self.cache_dir / "extracted"
-        self.extracted_dir.mkdir(exist_ok=True)
-    
-    def get(self, query_hash: str, data_type: str, use_extracted: bool = True) -> Optional[dict]:
-        """
-        获取缓存数据。
-        
-        Args:
-            query_hash: 搜索查询的哈希值
-            data_type: 数据类型（market/financial/news/policy）
-            use_extracted: True=返回提取后的结构化数据，False=返回原始搜索文本
-        """
-        target_dir = self.extracted_dir if use_extracted else self.raw_dir
-        cache_file = target_dir / f"{query_hash}.json"
-        
-        if not cache_file.exists():
-            return None
-        
-        with open(cache_file, 'r', encoding='utf-8') as f:
-            meta = json.load(f)
-        
-        # 检查TTL
-        ttl = self.TTL_MAP.get(data_type, 3600)
-        age = (datetime.now() - datetime.fromisoformat(meta["cached_at"])).seconds
-        if age > ttl:
-            return None
-        
-        return meta["data"]
-    
-    def set_raw(self, query: str, query_hash: str, raw_result: str, data_type: str):
-        """缓存原始搜索结果"""
-        cache_file = self.raw_dir / f"{query_hash}.json"
-        with open(cache_file, 'w', encoding='utf-8') as f:
-            json.dump({
-                "cached_at": datetime.now().isoformat(),
-                "query": query,
-                "data_type": data_type,
-                "data": raw_result
-            }, f, ensure_ascii=False, indent=2)
-    
-    def set_extracted(self, query_hash: str, extracted_data: dict, data_type: str, sources: list):
-        """缓存提取后的结构化数据"""
-        cache_file = self.extracted_dir / f"{query_hash}.json"
-        with open(cache_file, 'w', encoding='utf-8') as f:
-            json.dump({
-                "cached_at": datetime.now().isoformat(),
-                "data_type": data_type,
-                "data": extracted_data,
-                "sources": sources,  # 数据来源URL列表
-                "extracted_by": "llm"  # 提取方式标记
-            }, f, ensure_ascii=False, indent=2)
-    
-    def hash_query(self, query: str) -> str:
-        """生成查询的哈希值"""
-        return hashlib.md5(query.encode('utf-8')).hexdigest()[:16]
+  ]
+}
 ```
 
-#### 13.3.2 data_extractor.py — 数据提取辅助
+#### 13.3.4 数据校验（AI 在对话中完成）
 
-```python
-# agent_runtime/data_layer/data_extractor.py
+不需要 `data_validator.py` 类。AI 在对话中直接判断：
 
-import re
-from typing import Dict, Any, Optional
+| 检查项 | AI 判断方式 | 示例 |
+|--------|-----------|------|
+| L1 数值合理性 | AI 常识判断 | PE=-5？明显错误，触发 L2 |
+| L2 提取完整性 | AI 检查字段是否为 null | 净利润为 null？重新搜索 |
+| L3 与 L2 一致性 | AI 直接比对两个 JSON | L3=25.8, L2=26.1 → 差异 1.15% → 通过 |
+| 数据突变 | AI 与昨日数据比对 | PE 从 25 突变为 8？触发 L3 核实 |
 
-class DataExtractor:
-    """
-    数据提取辅助工具。
-    
-    从非结构化的SearchWeb返回文本中，提取结构化金融数据。
-    可作为extract_outputs.py的辅助组件使用。
-    
-    设计原则：
-    1. 不替代LLM的提取能力（LLM理解上下文更准确）
-    2. 作为LLM提取后的校验和标准化工具
-    3. 提供常见金融数据的正则提取模式
-    """
-    
-    # 常见金融数据正则模式
-    PATTERNS = {
-        "stock_price": r'([\d\.]+)\s*元',  # 股价
-        "index_points": r'(\d{3,5}\.\d{2})',  # 指数点位
-        "pe_ratio": r'PE[比率]*[:\s]*([\d\.]+)',  # PE
-        "pb_ratio": r'PB[比率]*[:\s]*([\d\.]+)',  # PB
-        "change_pct": r'([\-\+]?[\d\.]+)%',  # 涨跌幅
-        "volume": r'(\d+\.?\d*)\s*[万亿]?手',  # 成交量
-        "market_cap": r'市值[:\s]*([\d\.]+)\s*[万亿]?',  # 市值
-    }
-    
-    def extract_numeric(self, text: str, field: str) -> Optional[float]:
-        """从文本中提取指定类型的数值"""
-        if field not in self.PATTERNS:
-            return None
-        pattern = self.PATTERNS[field]
-        matches = re.findall(pattern, text)
-        if matches:
-            try:
-                return float(matches[0])
-            except ValueError:
-                return None
-        return None
-    
-    def standardize_stock_data(self, raw_text: str, stock_code: str) -> dict:
-        """
-        标准化个股数据。
-        从搜索文本中提取常见指标，返回标准化字典。
-        """
-        return {
-            "code": stock_code,
-            "price": self.extract_numeric(raw_text, "stock_price"),
-            "pe": self.extract_numeric(raw_text, "pe_ratio"),
-            "pb": self.extract_numeric(raw_text, "pb_ratio"),
-            "change_pct": self.extract_numeric(raw_text, "change_pct"),
-            "raw_excerpt": raw_text[:500],  # 保留原始文本摘录
-        }
-    
-    def standardize_index_data(self, raw_text: str, index_name: str) -> dict:
-        """标准化指数数据"""
-        return {
-            "name": index_name,
-            "points": self.extract_numeric(raw_text, "index_points"),
-            "change_pct": self.extract_numeric(raw_text, "change_pct"),
-            "raw_excerpt": raw_text[:500],
-        }
-```
+#### 13.3.5 为什么可以这么简？
 
-#### 13.3.3 cross_validator.py — 交叉验证
+| 复杂方案（原 v4.1 草案） | 简化方案（当前） | 理由 |
+|------------------------|----------------|------|
+| `SearchCache` 类（TTL/哈希/分层目录） | 直接按日期+级别存 JSON | AI 不需要 TTL，同一天数据直接复用即可 |
+| `PlaywrightCache` 类（URL 哈希/TTL） | 直接按 `{code}_{field}.json` 存 | 文件名即关键词，AI 直接定位 |
+| `DataExtractor` 类（正则模式库） | AI 直接从文本提取 | LLM 理解上下文比正则更准确 |
+| `CrossValidator` 类（dataclass/报告生成） | AI 比对两个 JSON 后手写结论 | 差异判断需要上下文，AI 比规则更灵活 |
+| `SearchLogger` 类（计数/统计方法） | 直接用 JSON 数组追加 | 不需要专门的方法，文件即日志 |
+| `DataValidator` 类（范围字典） | AI 常识判断 | PE 合理范围因行业而异，AI 更懂上下文 |
 
-```python
-# agent_runtime/data_layer/cross_validator.py
+**核心认知**：这些 Python 类的功能（提取、校验、比对）AI 在对话中都能做，而且做得更灵活。Python 层只需要**提供一个约定好的文件系统结构**，让 AI 知道"数据存在哪里、怎么命名"，就足够了。
 
-from typing import List, Dict, Any
-from dataclasses import dataclass
-
-@dataclass
-class ValidationResult:
-    field: str                    # 验证字段（如"收盘价"）
-    query1: str                   # 第一次搜索query
-    query2: str                   # 第二次搜索query
-    value1: Any                   # 第一次提取值
-    value2: Any                   # 第二次提取值
-    diff_pct: float               # 差异百分比
-    status: str                   # PASS / WARN / FAIL
-    threshold: float              # 阈值
-
-class CrossValidator:
-    """
-    交叉验证器：对同一指标进行多次独立搜索，比对结果一致性。
-    
-    核心逻辑：
-    1. 对同一指标使用不同query搜索（如"上证指数收盘" vs "沪指今日收盘"）
-    2. 从两次搜索结果中独立提取数值
-    3. 比对差异，差异>threshold则标记WARN/FAIL
-    4. 记录验证结果到RALPH
-    
-    使用场景：
-    - S1数据基座：关键宏观数据（CPI、M2、指数收盘）
-    - S3财报深读：核心财务数据（净利润、营收、PE）
-    - S5估值复核：目标价、赔率计算输入数据
-    """
-    
-    def __init__(self, threshold: float = 0.05):
-        self.threshold = threshold  # 默认5%差异阈值
-    
-    def validate_numeric(self, field: str, query1: str, query2: str,
-                        value1: float, value2: float) -> ValidationResult:
-        """
-        验证两个数值的一致性。
-        
-        Args:
-            field: 字段名称
-            query1/query2: 两次搜索的query
-            value1/value2: 提取的数值
-        """
-        if value1 is None or value2 is None:
-            return ValidationResult(
-                field=field, query1=query1, query2=query2,
-                value1=value1, value2=value2,
-                diff_pct=None, status="FAIL", threshold=self.threshold
-            )
-        
-        if value1 == 0:
-            diff_pct = abs(value2) * 100
-        else:
-            diff_pct = abs(value1 - value2) / abs(value1)
-        
-        if diff_pct <= self.threshold:
-            status = "PASS"
-        elif diff_pct <= self.threshold * 2:
-            status = "WARN"
-        else:
-            status = "FAIL"
-        
-        return ValidationResult(
-            field=field, query1=query1, query2=query2,
-            value1=value1, value2=value2,
-            diff_pct=diff_pct, status=status, threshold=self.threshold
-        )
-    
-    def generate_validation_report(self, results: List[ValidationResult]) -> dict:
-        """生成交叉验证报告"""
-        total = len(results)
-        passed = sum(1 for r in results if r.status == "PASS")
-        warned = sum(1 for r in results if r.status == "WARN")
-        failed = sum(1 for r in results if r.status == "FAIL")
-        
-        return {
-            "total_validated": total,
-            "passed": passed,
-            "warned": warned,
-            "failed": failed,
-            "pass_rate": passed / total if total > 0 else 0,
-            "failures": [
-                {"field": r.field, "value1": r.value1, "value2": r.value2, "diff_pct": r.diff_pct}
-                for r in results if r.status == "FAIL"
-            ]
-        }
-```
-
-#### 13.3.4 search_logger.py — 搜索审计日志
-
-```python
-# agent_runtime/data_layer/search_logger.py
-
-import json
-from datetime import datetime
-from pathlib import Path
-from typing import List, Optional
-
-class SearchLogger:
-    """
-    搜索审计日志。
-    
-    记录每一次AI的SearchWeb/FetchURL调用：
-    - 查询时间
-    - 查询关键词/URL
-    - 返回结果摘要
-    - 数据来源URL
-    - 使用Stage（S1/S2/S3等）
-    - 数据可信度标注
-    
-    用途：
-    1. 审计追踪（数据从哪里来？）
-    2. 重复搜索检测（避免同一query多次搜索）
-    3. 数据质量分析（哪些query返回的结果质量差？）
-    4. 成本估算（搜索次数统计）
-    """
-    
-    def __init__(self, log_dir: str = "data/logs"):
-        self.log_dir = Path(log_dir)
-        self.log_dir.mkdir(parents=True, exist_ok=True)
-        self.log_file = self.log_dir / "search_log.jsonl"
-    
-    def log_search(self, query: str, stage: str, tool: str = "SearchWeb",
-                   result_summary: str = "", sources: List[str] = None,
-                   duration_ms: int = 0, status: str = "success"):
-        """记录一次搜索"""
-        entry = {
-            "timestamp": datetime.now().isoformat(),
-            "stage": stage,
-            "tool": tool,
-            "query": query,
-            "result_summary": result_summary[:200],  # 截断
-            "sources": sources or [],
-            "duration_ms": duration_ms,
-            "status": status
-        }
-        with open(self.log_file, 'a', encoding='utf-8') as f:
-            json.dump(entry, f, ensure_ascii=False)
-            f.write('\n')
-    
-    def get_search_count(self, date_str: str, stage: Optional[str] = None) -> int:
-        """统计某日的搜索次数"""
-        count = 0
-        if not self.log_file.exists():
-            return 0
-        with open(self.log_file, 'r', encoding='utf-8') as f:
-            for line in f:
-                entry = json.loads(line.strip())
-                if entry["timestamp"].startswith(date_str):
-                    if stage is None or entry["stage"] == stage:
-                        count += 1
-        return count
-    
-    def get_unique_queries(self, date_str: str) -> List[str]:
-        """获取某日的唯一查询列表"""
-        queries = set()
-        if not self.log_file.exists():
-            return []
-        with open(self.log_file, 'r', encoding='utf-8') as f:
-            for line in f:
-                entry = json.loads(line.strip())
-                if entry["timestamp"].startswith(date_str):
-                    queries.add(entry["query"])
-        return sorted(queries)
-```
-
-#### 13.3.5 playwright_cache.py — Playwright 浏览缓存（L3层）
-
-```python
-# agent_runtime/data_layer/playwright_cache.py
-
-import json
-import hashlib
-from pathlib import Path
-from datetime import datetime
-from typing import Optional, Dict, Any
-
-class PlaywrightCache:
-    """
-    Playwright 深度核实缓存系统（L3层）。
-    
-    缓存 browser_navigate + browser_snapshot 的结果：
-    1. 页面快照文本（browser_snapshot 返回的 Accessibility Tree）
-    2. 截图文件路径（browser_take_screenshot 保存的图片）
-    3. 提取后的结构化数据（从页面快照中解析的关键指标）
-    
-    TTL策略：
-    - 个股行情页：15分钟（盘中）/ 当天收盘后4小时
-    - 财报/公告页：1天（不频繁变更）
-    - 东方财富/同花顺页面结构变化时需手动清理缓存
-    """
-    
-    TTL_MAP = {
-        "stock_quote": 900,      # 15分钟（盘中）
-        "stock_eod": 14400,      # 4小时（收盘后）
-        "financial_report": 86400,  # 1天
-        "announcement": 86400,   # 1天
-    }
-    
-    def __init__(self, cache_dir: str = "data/cache/playwright"):
-        self.cache_dir = Path(cache_dir)
-        self.cache_dir.mkdir(parents=True, exist_ok=True)
-        self.snapshot_dir = self.cache_dir / "snapshots"
-        self.snapshot_dir.mkdir(exist_ok=True)
-        self.screenshot_dir = self.cache_dir / "screenshots"
-        self.screenshot_dir.mkdir(exist_ok=True)
-    
-    def get(self, url_hash: str, page_type: str) -> Optional[dict]:
-        """获取缓存的页面数据"""
-        cache_file = self.cache_dir / f"{url_hash}.json"
-        if not cache_file.exists():
-            return None
-        
-        with open(cache_file, 'r', encoding='utf-8') as f:
-            meta = json.load(f)
-        
-        ttl = self.TTL_MAP.get(page_type, 3600)
-        age = (datetime.now() - datetime.fromisoformat(meta["cached_at"])).seconds
-        if age > ttl:
-            return None
-        
-        return meta
-    
-    def set(self, url: str, url_hash: str, page_type: str,
-            snapshot_text: str, extracted_data: dict,
-            screenshot_path: str = ""):
-        """缓存 Playwright 核实结果"""
-        cache_file = self.cache_dir / f"{url_hash}.json"
-        
-        # 保存快照文本到独立文件（可能很大）
-        snapshot_file = self.snapshot_dir / f"{url_hash}.txt"
-        with open(snapshot_file, 'w', encoding='utf-8') as f:
-            f.write(snapshot_text)
-        
-        with open(cache_file, 'w', encoding='utf-8') as f:
-            json.dump({
-                "cached_at": datetime.now().isoformat(),
-                "url": url,
-                "page_type": page_type,
-                "snapshot_file": str(snapshot_file),
-                "screenshot_path": screenshot_path,
-                "extracted_data": extracted_data,
-                "extracted_by": "llm",
-                "verify_level": "L3"
-            }, f, ensure_ascii=False, indent=2)
-    
-    def hash_url(self, url: str) -> str:
-        """生成URL的哈希值"""
-        return hashlib.md5(url.encode('utf-8')).hexdigest()[:16]
-```
-
-#### 13.3.6 data_validator.py — 数据完整性校验（全层级）
-
-```python
-# agent_runtime/data_layer/data_validator.py
-
-from typing import Dict, Any, Optional, List
-
-class DataValidator:
-    """
-    数据完整性校验器（v4.1全层级）。
-    
-    对 L1/L2/L3 各层数据执行范围检查和逻辑校验：
-    1. L1 幻觉检测：数值是否在合理范围内（如PE>0且<500）
-    2. L2 搜索质量：提取值是否为None、是否单位正确
-    3. L3 页面一致性：页面数据与L2差异是否在阈值内
-    """
-    
-    RANGES = {
-        "pe_ratio": (0, 500),
-        "pb_ratio": (0, 100),
-        "change_pct": (-30, 30),
-        "stock_price": (0, 5000),
-        "index_points": (100, 10000),
-    }
-    
-    def validate_l1_hypothesis(self, field: str, value: float) -> dict:
-        """校验L1推理值是否在合理范围"""
-        if field not in self.RANGES:
-            return {"status": "UNKNOWN", "message": "无预设范围"}
-        lo, hi = self.RANGES[field]
-        if lo <= value <= hi:
-            return {"status": "PASS", "message": f"{value} 在合理范围 [{lo}, {hi}]"}
-        return {
-            "status": "WARN",
-            "message": f"{value} 超出合理范围 [{lo}, {hi}]，可能存在L1幻觉",
-            "suggestion": "触发L2搜索验证"
-        }
-    
-    def validate_l3_consistency(self, field: str, l2_value: float, 
-                                l3_value: float, threshold: float = 0.02) -> dict:
-        """校验L3页面数据与L2搜索数据的一致性"""
-        if l2_value == 0:
-            diff_pct = abs(l3_value) * 100
-        else:
-            diff_pct = abs(l2_value - l3_value) / abs(l2_value)
-        
-        if diff_pct <= threshold:
-            return {"status": "PASS", "diff_pct": diff_pct}
-        elif diff_pct <= threshold * 2:
-            return {"status": "WARN", "diff_pct": diff_pct, 
-                    "message": "L3与L2差异较大，建议复核"}
-        else:
-            return {"status": "FAIL", "diff_pct": diff_pct,
-                    "message": "L3与L2差异过大，以L3为准并触发复核"}
-```
 
 ### 13.4 AI数据验证策略指南
 
@@ -1413,7 +1046,7 @@ class DataValidator:
 | 级别 | 定义 | 执行方式 | 可信度 | 标注规范 |
 |------|------|---------|--------|---------|
 | **L1** | AI推理 | 模型基于训练数据生成假设/框架 | 基础，需验证 | `[L1-未验证]` |
-| **L2** | SearchWeb审核 | AI搜索东方财富/同花顺等验证L1，Python cross_validator交叉校验 | 较高 | `[L2-已审核]` |
+| **L2** | SearchWeb审核 | AI搜索东方财富/同花顺等验证L1，AI在对话中比对两次搜索结果 | 较高 | `[L2-已审核]` |
 | **L3** | Playwright深度核实 | AI通过browser_*工具访问页面深度核实关键数据 | 最高 | `[L3-已确认]` |
 
 **验证升级规则**：
@@ -1480,9 +1113,10 @@ L2 SearchWeb 审核
     ▼
 L3 Playwright 深度核实（按需触发）
     │
-    ├── Step 6: 检查playwright_cache
-    │   ├── 缓存命中 → 返回缓存数据
-    │   └── 缓存未命中 → 继续
+    ├── Step 6: 检查本地L3缓存
+    │   ├── 检查 `data/verify/{DATE}/l3/page_{code}_{field}.json` 是否存在
+    │   ├── 存在且为今日 → 直接读取，跳过L3
+    │   └── 不存在或过期 → 继续
     │
     ├── Step 7: AI执行browser_navigate访问目标页面
     │   ├── 东方财富个股页: https://quote.eastmoney.com/{code}.html
@@ -1490,8 +1124,8 @@ L3 Playwright 深度核实（按需触发）
     │   └── 其他官方页面（交易所、公司官网等）
     │
     ├── Step 8: AI执行browser_snapshot获取页面内容
-    │   ├── Python保存snapshot到playwright_cache
-    │   └── AI从snapshot中提取关键数据
+    │   ├── AI从snapshot中提取关键数据
+    │   └── Python按约定保存到 `data/verify/{DATE}/l3/page_{code}_{field}.json`
     │
     ├── Step 9: Python data_validator校验L3一致性
     │   ├── L3与L2差异<2% → [L3-已确认]
@@ -1601,7 +1235,7 @@ Step 5: 如需截图留存: browser_take_screenshot
 
 **成本控制策略**：
 1. **严格触发条件**：只有满足13.6.1条件才走L3
-2. **缓存优先**：每次L3前检查playwright_cache
+2. **缓存优先**：每次L3前检查 `data/verify/{DATE}/l3/` 下是否已有该标的的核实记录
 3. **批量核实**：同一标的的多个指标在一次页面访问中全部提取
 4. **失败降级**：L3失败不阻塞流水线，降级为[L2-已审核]
 
@@ -1702,9 +1336,8 @@ class DataProduct(BaseModel):
 | 实现extract_outputs | `tools/extract_outputs.py` | P0 |
 | 编写prompt模板 | `.kimi/prompts/*.md` | P0 |
 | 编写子Agent kit模板 | `.kimi/prompts/sub-agent/*.md` | P0 |
-| **v4.1新增：实现playwright_cache.py** | `agent_runtime/data_layer/playwright_cache.py` | **P0** |
-| **v4.1新增：实现data_validator.py** | `agent_runtime/data_layer/data_validator.py` | **P0** |
-| **v4.1新增：更新search_logger支持L1/L2/L3分级** | `agent_runtime/data_layer/search_logger.py` | **P1** |
+| **v4.1新增：实现verify_store.py** | `agent_runtime/data_layer/verify_store.py` | **P0** |
+| **v4.1新增：约定verify目录结构** | `data/verify/{DATE}/l1/l2/l3/` | **P0** |
 
 ### Phase 2: AI角色层验证（第3-4周）
 
@@ -1774,8 +1407,7 @@ class DataProduct(BaseModel):
 | L1定义 | 单次SearchWeb | **AI模型知识推理** | 假设验证驱动范式 |
 | L2定义 | 多源交叉验证 | **SearchWeb审核（东方财富/同花顺定向）** | 用户指定数据源 |
 | L3定义 | FetchURL官方源 | **Playwright深度核实（browser MCP）** | 用户要求深度核实 |
-| 数据缓存 | search_cache only | **search_cache + playwright_cache** | 支持L3缓存 |
-| Python组件 | 4个 | **6个（新增playwright_cache, data_validator）** | 三级验证需要 |
+| 数据存储 | search_cache等4个类 | **极简verify_store（1个模块）** | 去除冗余类封装 |
 | 产物Schema | 单层数据来源 | **完整L1/L2/L3验证链路** | 可追溯 |
 | 执行证据 | 搜索次数 | **L1假设数/L2审核数/L3核实数/推翻数** | 完整验证记录 |
 | LangChain评估 | "当前不推荐" | **"当前不推荐，但中期建议混合架构"** | L3工具链复杂度增加 |
