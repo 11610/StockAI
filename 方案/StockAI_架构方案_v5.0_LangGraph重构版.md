@@ -56,7 +56,517 @@
 
 ---
 
-## 二、LangGraph 状态定义
+## 二、需求分析
+
+### 2.1 业务需求
+
+StockAI 服务于**个人投资者每日盘后分析场景**，核心诉求：
+
+| 需求编号 | 需求描述 | 优先级 |
+|---------|---------|--------|
+| BR-01 | 每日自动生成宏观→板块→个股的完整分析报告 | P0 |
+| BR-02 | 分析过程可审计、可回溯（数据来源、验证级别） | P0 |
+| BR-03 | 分析质量可控（不合格自动重试或人工介入） | P0 |
+| BR-04 | 分析结果可量化评测（与历史基准对比） | P1 |
+| BR-05 | 支持 T+1 回测验证，闭环优化分析框架 | P1 |
+
+### 2.2 功能需求
+
+#### 2.2.1 流水线编排
+
+| 功能编号 | 功能描述 | 验收标准 |
+|---------|---------|---------|
+| FR-01 | S1-S8 顺序执行，Stage 间有数据依赖 | S2 必须等待 S1 产物 |
+| FR-02 | Stage 内支持并行（S3 批量、S5 分组） | 3 只股票并行分析 |
+| FR-03 | 每 Stage 后强制门控检查 | gate 节点在图中不可跳过 |
+| FR-04 | 门控失败自动重试，最多 3 次 | retry_count ≤ 3 |
+| FR-05 | 重试耗尽后触发人工介入 | interrupt() 暂停，HTTP API 恢复 |
+
+#### 2.2.2 数据验证
+
+| 功能编号 | 功能描述 | 验收标准 |
+|---------|---------|---------|
+| FR-06 | 三级数据验证：L1 推理 → L2 搜索 → L3 页面核实 | 关键数据必须达 L2 |
+| FR-07 | 交叉验证：同一指标多源搜索比对 | 差异 < 5% 通过 |
+| FR-08 | 验证状态自动标注（未验证/已审核/已确认） | 产物中显式标注 |
+
+#### 2.2.3 服务化
+
+| 功能编号 | 功能描述 | 验收标准 |
+|---------|---------|---------|
+| FR-09 | REST API 触发流水线 | POST /pipeline 返回 pipeline_id |
+| FR-10 | 实时查询执行状态 | GET /pipeline/{id} 返回当前 Stage |
+| FR-11 | 获取产物和评测报告 | GET /pipeline/{id}/eval 返回 JSON |
+| FR-12 | 支持断点恢复 | checkpointer 自动持久化 |
+
+### 2.3 非功能需求
+
+| 需求编号 | 需求类别 | 指标 | 说明 |
+|---------|---------|------|------|
+| NFR-01 | **可靠性** | 流水线成功率 ≥ 85% | 含 gate 失败和人工介入后的完成率 |
+| NFR-02 | **可观测性** | 全链路可追踪 | 每个 Stage 的执行时间、Token 消耗、工具调用次数可查询 |
+| NFR-03 | **成本可控** | 单次流水线 ≤ 5 元 | 含 LLM API + 搜索 + Playwright 费用 |
+| NFR-04 | **可扩展性** | 支持新增 Stage | 不改核心图结构，只需新增节点和边 |
+| NFR-05 | **安全性** | 不执行危险操作 | Agent 只读数据，不写交易指令 |
+| NFR-06 | **兼容性** | 产物格式兼容 v4.1 | data/products/{DATE}/ 路径和 Schema 不变 |
+
+---
+
+## 三、技术选型决策
+
+### 3.1 为什么选 LangGraph？
+
+#### 3.1.1 对比：LangGraph vs 其他编排方案
+
+| 维度 | LangGraph | 纯 Python 脚本 | CrewAI | AutoGen | Dify |
+|------|-----------|---------------|--------|---------|------|
+| **控制流确定性** | 编译状态机，确定性执行 | 手写 if/else，易出错 | 角色驱动，非确定性 | LLM 选 Speaker，非确定性 | 可视化编排，适合非技术用户 |
+| **状态持久化** | checkpointer 内置 | 自建文件/数据库 | 无内置 | 无内置 | 平台托管 |
+| **子图/并行** | Send + 子图，原生支持 | asyncio 手写 | 流程图有限 | Group Chat | 拖拽配置 |
+| **人机交互** | interrupt() 标准化 | input() 阻塞 | 无 | 无 | 内置 |
+| **学习曲线** | 中等 | 低（但维护成本高） | 低 | 中 | 低 |
+| **代码可控性** | 高（纯 Python） | 高 | 中 | 中 | 低（黑盒） |
+| **面试认可度** | **高（JD 明确要求）** | 低 | 中 | 中 | 低 |
+
+**决策理由**：
+1. **确定性是金融分析刚需**：S1→S2→S3 顺序不可乱，gate 不可跳过，LangGraph 的编译图结构是唯一保证
+2. **checkpointer 解决断点恢复**：金融分析流水线长达 30-60 分钟，断点后恢复是刚需
+3. **JD 明确要求**：60%+ 的 Agent 开发 JD 直接点名 LangGraph
+4. **纯 Python 可控**：不同于 Dify 的黑盒，LangGraph 的节点和边都是 Python 函数，面试可深入讲解
+
+#### 3.1.2 不选 CrewAI / AutoGen 的原因
+
+- **CrewAI**：角色驱动的流程图过于灵活，无法强制 gate 检查。S1 的宏观分析师可能"忘记"调用 gate 直接继续，CrewAI 没有编译时机制阻止这种行为
+- **AutoGen**：Group Chat 模式中，下一个 Speaker 由 LLM 动态选择，本质上是非确定性的。金融分析要求 S1 必须在 S2 之前，AutoGen 无法保证这种刚性顺序
+- **纯 Python 脚本**：初期开发快，但 8 个 Stage × 3 次重试 × 人工介入的组合状态爆炸，手写 if/else 维护成本极高，且没有内置断点恢复
+
+### 3.2 为什么选 FastAPI？
+
+| 维度 | FastAPI | Flask | Django | Tornado |
+|------|---------|-------|--------|---------|
+| **异步原生** | async/await 原生 | 需扩展 | 需扩展 | 原生但生态弱 |
+| **自动文档** | Swagger UI 自动生成 | 需配置 | 需配置 | 无 |
+| **类型校验** | Pydantic 集成 | 无 | DRF Serializer | 无 |
+| **性能** | 高（Starlette） | 中 | 低 | 高 |
+| **学习曲线** | 低 | 低 | 高 | 中 |
+| **Agent 场景** | async 后台任务完美契合 | 需 Celery | 过重 | 生态不足 |
+
+**决策理由**：
+1. **异步原生**：LangGraph 的 `app.ainvoke()` 是异步的，FastAPI 的 `async def` 可直接调用，无需线程池转换
+2. **自动文档**：Swagger UI 自动生成，面试官可直接在浏览器里调用 API，展示效果极佳
+3. **Pydantic 集成**：与 LangGraph 的 TypedDict、产物 Schema 天然同构，类型安全贯穿全栈
+4. **轻量高效**：比 Django 轻量，比 Flask 现代，是 2026 年 Python API 开发的事实标准
+
+### 3.3 为什么选 Pydantic 做数据验证？
+
+| 维度 | Pydantic v2 | Dataclasses | JSON Schema | 手动校验 |
+|------|-------------|-------------|-------------|---------|
+| **类型安全** | 强（运行时+IDE） | 弱 | 无 | 无 |
+| **序列化** | 自动 JSON | 需手动 | 反向生成 | 手动 |
+| **嵌套校验** | 原生支持 | 需扩展 | 复杂 | 代码膨胀 |
+| **错误信息** | 结构化，字段级 | 无 | 不友好 | 不一致 |
+| **FastAPI 集成** | 原生 | 需扩展 | 需适配 | 手写 |
+
+**决策理由**：Pydantic v2 是 FastAPI 和 LangGraph 的共同选择，类型定义一次，API 请求体验证、产物 Schema、Eval 报告格式全部复用。
+
+### 3.4 LLM 选型策略
+
+| 场景 | 模型 | 原因 |
+|------|------|------|
+| **S1/S2 宏观/板块分析** | Kimi K2.5 / Claude 4 | 长上下文（256K），适合处理大量宏观数据 |
+| **S3/S5 个股/审核** | Kimi K2.5 | 中文金融数据理解力强 |
+| **S6 Fresh Context 审计** | 同模型但**新会话** | 物理隔离上下文，避免审计员看到分析过程 |
+| **S7 回测** | 轻量模型（如 GPT-4o-mini） | 回测逻辑简单，降低成本 |
+| **Eval LLM-as-Judge** | Claude 4 / GPT-5 | 评判能力强，与主分析模型错开避免同分布偏差 |
+| **Gate 规则检查** | 无需 LLM | 纯 Python 正则/Schema 校验，确定性高 |
+
+**成本优化策略**：
+- 简单 Stage（S4 计算复核、S8 报告整合）用轻量模型
+- 复杂 Stage（S3 深度分析、S5 风险审核）用强模型
+- 预留模型路由层，未来可根据任务复杂度动态选择
+
+### 3.5 向量数据库选型
+
+| 维度 | Chroma | Milvus | pgvector | FAISS |
+|------|--------|--------|----------|-------|
+| **部署复杂度** | 低（嵌入式） | 高（独立服务） | 低（PostgreSQL 插件） | 低（库） |
+| **持久化** | 文件/SQLite | 原生 | PostgreSQL | 需自建 |
+| **并发性能** | 低 | 高 | 中 | 中 |
+| **混合搜索** | 基础 | 强 | 中 | 需扩展 |
+
+**决策理由**：StockAI 当前阶段**不需要向量数据库**（数据量小，搜索缓存用文件即可）。但预留 Milvus/pgvector 接口，未来扩展多行业知识库时直接接入。
+
+---
+
+## 四、架构设计原则
+
+### 4.1 分层架构
+
+```
+┌─────────────────────────────────────────────┐
+│  交互层：FastAPI REST API                     │
+│  /pipeline /eval /health                      │
+├─────────────────────────────────────────────┤
+│  编排层：LangGraph StateGraph                 │
+│  S1-S8 节点 + gate + 条件边 + 子图            │
+├─────────────────────────────────────────────┤
+│  能力层：LLM 调用 + Tool Binding              │
+│  search_web / browser_snapshot / calc_engine  │
+├─────────────────────────────────────────────┤
+│  数据层：产物存储 + 缓存 + 验证               │
+│  products / search_cache / playwright_cache   │
+└─────────────────────────────────────────────┘
+```
+
+**分层原则**：
+- 上层依赖下层，下层不感知上层（单向依赖）
+- 编排层（LangGraph）只调度，不执行业务（业务在节点函数中）
+- 能力层（Tool）可独立测试，与编排无关
+
+### 4.2 关键设计原则
+
+#### 原则 1：确定性优于灵活性
+
+金融分析的 Stage 顺序（S1→S2→...→S8）和数据依赖（S2 依赖 S1 产物）是**业务规则**，不是可选优化。LangGraph 的编译状态机将这些规则编码为图结构，运行时不可违反。
+
+**面试回答**：
+> "为什么不用更灵活的对话式编排？因为金融分析有严格的合规要求。如果 S5 风险审核在 S4 计算验算之前执行，审核员就缺少验算数据，可能导致错误结论。图结构的编译时检查保证了这种顺序不可违反。"
+
+#### 原则 2： gate 节点是安全边界
+
+gate 节点不是"建议检查"，而是**强制阻塞点**。其设计遵循：
+- **浅层检查用规则**（格式、字段、范围）—— 快速、确定性高
+- **深层检查用 LLM**（逻辑一致性、推理质量）—— 慢但覆盖面广
+- **检查权不可下放给 AI** —— 由 Python 节点强制执行
+
+**面试回答**：
+> "gate 节点的设计参考了编译器的 Pass 概念。每个 Pass 检查一种错误，早期 Pass 发现格式错误（成本低），晚期 Pass 发现逻辑错误（成本高）。所有 Pass 必须全部通过才能进入下一阶段。"
+
+#### 原则 3：状态是唯一的真相来源
+
+所有产物（S1-S8）必须通过 `state["products"]` 流转，禁止节点直接读写文件系统（S8 报告整合除外）。
+
+**好处**：
+- checkpointer 自动持久化 state，断点恢复时状态一致
+- Eval 评测可直接读取 state，无需解析文件
+- 测试时可注入 mock state，无需准备文件
+
+#### 原则 4：Eval 驱动迭代
+
+每个设计决策必须有 Eval 指标支撑：
+- 引入 L3 Playwright → 验证 L2/L3 差异率下降
+- 调整 gate 严格度 → 观察重试率和通过率的变化
+- 更换模型 → 对比总分和成本的变化
+
+**面试回答**：
+> "没有 Eval 的 Agent 系统是盲人摸象。我们建立 5 维度评测体系，每次架构调整（如换模型、改 prompt）都必须通过 A/B 测试验证是否提升总分。"
+
+#### 原则 5：成本意识贯穿设计
+
+| 设计决策 | 成本影响 | 量化指标 |
+|---------|---------|---------|
+| L3 Playwright 按需触发 | 减少 70% 不必要的页面访问 | 单次流水线 L3 次数 ≤ 15 |
+| search_cache 双层缓存 | 减少 50% 重复搜索 | 缓存命中率 ≥ 60% |
+| S3 批量并行（每批 3 只） | 减少 40% 总耗时 | 并行度 = min(3, API 速率限制) |
+| Gate 规则检查前置 | 减少 LLM 重试成本 | 70% 错误在规则层发现 |
+
+---
+
+## 五、功能边界定义
+
+### 5.1 系统边界
+
+**系统内（StockAI 负责）**：
+- S1-S8 分析流水线编排与执行
+- 门控检查与重试决策
+- L1/L2/L3 数据验证与标注
+- 产物生成与持久化
+- Eval 评测报告生成
+
+**系统外（不负责）**：
+- 实时行情数据获取（由外部 API/搜索提供）
+- 交易执行（只分析，不交易）
+- 用户账户管理
+- 前端界面（仅提供 API）
+
+### 5.2 模块边界
+
+| 模块 | 职责 | 不做什么 |
+|------|------|---------|
+| **orchestrator/graph** | 定义 StateGraph 结构、编译、执行 | 不调用 LLM（由节点负责） |
+| **orchestrator/nodes** | 实现每个 Stage 的业务逻辑 | 不决定执行顺序（由图决定） |
+| **orchestrator/subgraphs** | 封装并行子图（S3/S5/S6） | 不处理主图路由 |
+| **api/routers** | HTTP 请求解析、响应序列化 | 不执行业务逻辑（调用 graph） |
+| **eval/** | 评测产物质量、生成报告 | 不修改产物 |
+| **tools/** | 门控规则、产物提取 | 不调用 LLM（纯 Python） |
+| **agent_runtime/** | 数据缓存、Schema 定义、交叉验证 | 不生成分析内容 |
+
+### 5.3 数据边界
+
+| 数据类型 | 来源 | 归属 | 生命周期 |
+|---------|------|------|---------|
+| 实时行情 | SearchWeb / API | 外部 | 当天有效 |
+| 分析产物（S1-S8） | LLM 生成 | 系统内 | 永久保留 |
+| 验证记录（L1/L2/L3） | 系统自动 | 系统内 | 永久保留 |
+| 搜索缓存 | 系统生成 | 系统内 | 15 分钟-1 天 |
+| Eval 报告 | 系统生成 | 系统内 | 永久保留 |
+| 用户干预记录 | 用户输入 | 系统内 | 永久保留 |
+
+---
+
+## 六、数据流设计
+
+### 6.1 主数据流：触发 → 执行 → 评测
+
+```
+用户/定时任务
+    │
+    ▼
+POST /api/v1/pipeline
+    │
+    ▼
+FastAPI 创建 pipeline_id，写入 job_store
+    │
+    ▼
+后台 asyncio Task 启动
+    │
+    ▼
+LangGraph app.ainvoke(state, config)
+    │
+    ├──→ init 节点：加载配置、检查断点
+    │
+    ├──→ S1 节点：调用 LLM → 生成宏观分析
+    │       ├──→ 写入 state.products["S1"]
+    │       └──→ 调用 search_web（如需实时数据）
+    │
+    ├──→ gate 节点：检查 S1 产物
+    │       ├──→ PASS → 继续 S2
+    │       ├──→ FAIL + retry < 3 → 回到 S1
+    │       └──→ FAIL + retry ≥ 3 → user_interrupt
+    │
+    ├──→ S2 节点：读取 S1 摘要 → 生成板块分析
+    │       └──→ 写入 state.products["S2"]
+    │
+    ├──→ ...（S3-S8 同理）...
+    │
+    ├──→ S8 节点：读取 S1-S7 产物 → 整合报告
+    │       └──→ 写入 reports/{DATE}/daily_report.md
+    │
+    └──→ end 节点：生成执行摘要
+    │
+    ▼
+Eval 自动触发（如果配置 enable_eval）
+    │
+    ▼
+评测报告写入 data/eval/{pipeline_id}_report.json
+    │
+    ▼
+用户 GET /api/v1/pipeline/{id}/eval 查看报告
+```
+
+### 6.2 子图数据流：S3 并行分析
+
+```
+S2 产物（候选池：A, B, C, D, E, F）
+    │
+    ▼
+s3_split 节点：拆分为 2 批（每批 3 只）
+    │
+    ├──→ Send("s3_analyze", stock=A)
+    ├──→ Send("s3_analyze", stock=B)
+    ├──→ Send("s3_analyze", stock=C)
+    │       并行执行（LangGraph Send）
+    │       每个 s3_analyze：
+    │         1. 读取 S1/S2 摘要
+    │         2. 调用 LLM（带 search_web 工具）
+    │         3. 返回分析结果
+    │
+    ▼
+s3_merge 节点：收集 3 个结果
+    │
+    ▼
+整合为 stock.json，写入 state.products["S3"]
+```
+
+### 6.3 异常数据流：gate 失败 → 重试 → 人工介入
+
+```
+S1 节点生成产物
+    │
+    ▼
+gate 节点检查 → FAIL
+    │
+    ▼
+retry_count = 1
+    │
+    ▼
+回到 S1 节点（保留上游已通过产物，只重做当前 Stage）
+    │
+    ▼
+S1 重新生成 → gate 检查 → FAIL
+    │
+    ▼
+retry_count = 2
+    │
+    ▼
+S1 重新生成 → gate 检查 → FAIL
+    │
+    ▼
+retry_count = 3（达到上限）
+    │
+    ▼
+路由到 user_interrupt 节点
+    │
+    ▼
+interrupt() 暂停图执行
+    │
+    ▼
+状态持久化到 SQLite
+    │
+    ▼
+HTTP API 返回 "waiting_for_intervention"
+    │
+    ▼
+用户查看产物，决定：
+    ├──→ 修改产物后 POST /intervention → continue
+    │       └──→ 图恢复，gate 标记为 USER_OVERRIDE，继续 S2
+    └──→ POST /intervention → abort
+            └──→ 图终止，状态标记为 ABORTED
+```
+
+---
+
+## 七、异常处理设计
+
+### 7.1 异常分类与处理策略
+
+| 异常类型 | 示例 | 处理策略 | 恢复方式 |
+|---------|------|---------|---------|
+| **业务异常** | gate FAIL | 自动重试（max=3）→ 人工介入 | 用户决策后恢复 |
+| **LLM 异常** | API 超时、Rate Limit | 指数退避重试（1s → 2s → 4s）→ 降级到备用模型 | 自动恢复 |
+| **工具异常** | SearchWeb 返回空 | 换 query 重试 2 次 → 标注"数据缺失" | 自动降级 |
+| **网络异常** | Playwright 页面加载失败 | 重试 1 次 → 降级为 L2 | 自动降级 |
+| **系统异常** | 磁盘满、内存不足 | 记录日志 → 优雅终止 → 报警 | 人工处理 |
+
+### 7.2 降级策略
+
+```
+正常流程：L1 推理 → L2 SearchWeb → L3 Playwright
+    │
+    ├──→ L2 失败（SearchWeb 被封）→ 降级为 L1 + 标注"未验证"
+    │
+    ├──→ L3 失败（Playwright 超时）→ 降级为 L2 + 标注"已审核"
+    │
+    └──→ LLM API 失败 → 降级到备用模型（如 GPT-4o-mini）
+            └──→ 备用模型也失败 → 暂停流水线，等待人工
+```
+
+**设计原则**：降级不是失败，而是**明确标注可信度下降**后继续前行。金融分析宁可慢一点，也不能用错误数据硬撑。
+
+### 7.3 熔断机制
+
+| 场景 | 阈值 | 动作 |
+|------|------|------|
+| 同一 Stage 连续失败 | 3 次 | 触发 user_interrupt |
+| LLM API 连续超时 | 5 次 | 切换备用模型 |
+| SearchWeb 连续空返回 | 3 次 | 暂停搜索，标注"数据缺失" |
+| 单次流水线 Token 消耗 | 超过预算 150% | 触发预警，记录到 RALPH |
+
+---
+
+## 八、可扩展性设计
+
+### 8.1 新增 Stage
+
+```python
+# 新增 S9 行业对比 Stage，只需：
+
+# 1. 实现节点函数
+def s9_industry_compare(state: StockAIState) -> dict:
+    ...
+
+# 2. 注册到图
+workflow.add_node("s9", s9_industry_compare)
+
+# 3. 添加边（在 S8 之前）
+workflow.add_edge("s7", "s9")
+workflow.add_edge("s9", "gate")
+
+# 4. 更新路由表（gate 后路由到 S8）
+# 无需修改其他节点
+```
+
+**扩展原则**：新增节点不影响已有节点，通过图的边关系自然接入。
+
+### 8.2 新增数据源
+
+```python
+# 新增"雪球"数据源，只需：
+
+@tool
+def search_xueqiu(query: str) -> str:
+    """雪球网搜索工具"""
+    return xueqiu_client.search(query)
+
+# 在 LLM 节点的 bind_tools 中添加
+llm_with_tools = llm_client.bind_tools([
+    search_web,      # 原有
+    search_xueqiu,   # 新增
+    browser_snapshot
+])
+```
+
+**扩展原则**：工具即插即用，LLM 自行决定调用哪个工具。
+
+### 8.3 新增评测维度
+
+```python
+# 新增"合规性"评测维度，只需：
+
+# 1. 实现评测器
+class ComplianceEvaluator:
+    def evaluate(self, products: dict) -> float:
+        ...
+
+# 2. 注册到 Evaluator
+evaluator.register_dimension("compliance", ComplianceEvaluator(), weight=0.15)
+
+# 3. 调整权重（总和 = 1.0）
+```
+
+---
+
+## 九、安全性设计
+
+### 9.1 Agent 安全边界
+
+| 边界 | 规则 | 实现 |
+|------|------|------|
+| **只读原则** | Agent 不执行交易、不修改账户 | 工具列表中无交易相关工具 |
+| **最小权限** | 每个工具只有必要权限 | search_web 只读，不写数据 |
+| **审计追踪** | 每次工具调用记录到日志 | search_logger + gate_results |
+| **人工介入** | 高风险决策必须人工确认 | user_interrupt 节点强制暂停 |
+
+### 9.2 Prompt 安全
+
+| 威胁 | 防护策略 |
+|------|---------|
+| Prompt 注入 | 用户输入经过 sanitize，不直接进入 system prompt |
+| 工具误用 | 工具描述明确限制用途，LLM 无法"发明"新工具 |
+| 信息泄露 | API Key 存储在 .env，不进入代码或日志 |
+
+### 9.3 OWASP LLM Top 10 对应
+
+| 风险编号 | 风险描述 | 本方案防护措施 |
+|---------|---------|--------------|
+| LLM01 | Prompt Injection | system prompt 与 user input 分离，sanitize 处理 |
+| LLM02 | Insecure Output Handling | Pydantic Schema 强制校验输出格式 |
+| LLM06 | Excessive Agency | 工具白名单 + 人工介入 + 只读原则 |
+| LLM07 | System Prompt Leakage | prompt 存储在服务端文件，不暴露给客户端 |
+
+---
+
+## 十、LangGraph 状态定义
 
 ```python
 from typing import TypedDict, Annotated, List, Dict, Any
@@ -121,7 +631,7 @@ class StockAIState(TypedDict):
 
 ---
 
-## 三、主图架构
+## 十一、主图架构
 
 ### 3.1 图结构
 
@@ -263,7 +773,7 @@ app = workflow.compile(checkpointer=MemorySaver())
 
 ---
 
-## 四、子图设计
+## 十二、子图设计
 
 ### 4.1 S3 子图：个股筛选（并行分析）
 
@@ -330,7 +840,7 @@ app = workflow.compile(checkpointer=MemorySaver())
 
 ---
 
-## 五、节点详细设计
+## 十三、节点详细设计
 
 ### 5.1 通用 LLM 节点模式
 
@@ -450,7 +960,7 @@ def user_interrupt_node(state: StockAIState) -> dict:
 
 ---
 
-## 六、FastAPI 服务层（新增）
+## 十四、FastAPI 服务层（新增）
 
 ### 6.1 为什么需要 FastAPI 层
 
@@ -589,7 +1099,7 @@ class PipelineConfig(BaseModel):
 
 ---
 
-## 七、Eval 评测体系（新增）
+## 十五、Eval 评测体系（新增）
 
 ### 7.1 为什么需要 Eval
 
@@ -739,7 +1249,7 @@ class StockAIEvaluator:
 
 ---
 
-## 八、部署与可观测性（新增）
+## 十六、部署与可观测性（新增）
 
 ### 8.1 Docker 部署
 
@@ -801,7 +1311,7 @@ TOKEN_USAGE = Counter('stockai_token_usage', 'Token usage', ['stage', 'model'])
 
 ---
 
-## 九、L1/L2/L3 三级验证在图中的流转
+## 十七、L1/L2/L3 三级验证在图中的流转
 
 v4.1 的三级验证体系在 LangGraph 中通过状态字段自然表达：
 
@@ -841,7 +1351,7 @@ S3 入选标的核心数据触发 L2
 
 ---
 
-## 七、与 v4.1 的变更对照
+## 十八、与 v4.1 的变更对照
 
 ### 7.1 架构层面
 
@@ -976,7 +1486,7 @@ StockAI/
 
 ---
 
-## 八、技术栈
+## 十九、技术栈
 
 | 层级 | 技术 | 版本 | 说明 |
 |------|------|------|------|
@@ -999,7 +1509,7 @@ StockAI/
 
 ---
 
-## 九、关键实现要点
+## 二十、关键实现要点
 
 ### 9.1 LLM Client 设计
 
@@ -1096,7 +1606,7 @@ docker-compose up -d
 
 ---
 
-## 九（续）、LangChain 组件增强（可选引入）
+## 二十一、LangChain 组件增强（可选引入）
 
 以下 LangChain 复杂组件在特定场景下有价值，保持按需引入、不强制全用的原则。
 
@@ -1195,7 +1705,7 @@ structured_output = llm.with_structured_output(StockAnalysis).invoke(messages)
 
 ---
 
-## 十二、未解决的问题（实现时再定）
+## 二十二、未解决的问题（实现时再定）
 
 1. **L2 SearchWeb / L3 Playwright 的工具调用方式**：
    - 方案 A：LLM 节点内通过 `tools` 参数让 LLM 自行调用 search/browser（ReAct 模式）
@@ -1213,7 +1723,7 @@ structured_output = llm.with_structured_output(StockAnalysis).invoke(messages)
 
 ---
 
-## 十三、总结
+## 二十三、总结
 
 v5.0 的核心变化只有一句话：**把 v4.1 中依赖 AI 自觉性的控制流，改为 LangGraph 编译状态机强制执行**。
 
@@ -1227,7 +1737,7 @@ v5.0 的核心变化只有一句话：**把 v4.1 中依赖 AI 自觉性的控制
 
 ---
 
-## 十四、附录：如何向面试官展示 StockAI（作品集指南）
+## 二十四、附录：如何向面试官展示 StockAI（作品集指南）
 
 ### 14.1 项目定位（30 秒介绍）
 
