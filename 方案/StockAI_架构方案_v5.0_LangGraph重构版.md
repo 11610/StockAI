@@ -1,10 +1,16 @@
 # StockAI LangGraph 架构方案 v5.0
 
 > **状态**: 设计稿，待实现  
-> **日期**: 2026-05-24  
-> **前序版本**: v4.1  
-> **核心变化**: Orchestrator 从 AI 角色变为 Python StateGraph；门控从 AI 主动调用变为图节点强制执行；LLM 调用从 Kimi CLI 交互变为 API 调用  
-> **设计原则**: 简单、确定性、不添加 v4.1 未提及的功能
+> **日期**: 2026-05-26  
+> **前序版本**: v4.1 / v5.0  
+> **核心变化**: 
+> 1. Orchestrator 从 AI 角色变为 Python StateGraph
+> 2. 门控从 AI 主动调用变为图节点强制执行
+> 3. LLM 调用从 Kimi CLI 交互变为 API 调用
+> 4. **新增 FastAPI 服务层**：REST API + 异步任务队列
+> 5. **新增 Eval 评测体系**：自动化评测 + LLM-as-Judge
+> 6. **新增部署方案**：Docker + 监控 + 可观测性
+> **设计目标**: 可运行的生产级服务 + 完整的 Eval 评测报告 = **完美的入行作品集**
 
 ---
 
@@ -24,14 +30,29 @@
 | **重试控制** | AI 自主决定重试 | 图条件边控制，最多 3 次硬限制 |
 | **状态管理** | RALPH.json + AI 维护 | LangGraph `checkpointer` 自动持久化 |
 
-### 1.3 不添加的新功能
+### 1.3 设计目标：作为入行作品集
+
+本方案不仅是一个内部工具，更是一个**面向招聘的完整项目作品**。每个设计决策都对应 2026 年 Agent 开发工程师 JD 中的核心要求：
+
+| 招聘要求 | 本方案对应设计 | 面试官关注点 |
+|---------|--------------|-------------|
+| **精通 LangGraph** | S1-S8 StateGraph + 子图 + 条件边 | 状态机设计、为什么选择图而非链 |
+| **Agent Orchestration** | gate 节点 + retry 路由 + interrupt | 可靠性设计、失败恢复策略 |
+| **Eval 体系** | 自动化评测 + LLM-as-Judge | 如何量化 Agent 输出质量 |
+| **MCP 协议** | Tool Binding（bind_tools）| 工具标准化、解耦设计 |
+| **生产部署** | FastAPI + Docker + 监控 | 工程化能力、可运维性 |
+| **RAG 系统** | L1/L2/L3 三级验证 + 向量检索 | 检索增强、验证链路 |
+| **安全/护栏** | gate 强制执行 + retry 上限 | 如何防止 Agent 失控 |
+| **成本优化** | Token 统计 + 缓存策略 | 商业化思维、成本意识 |
+
+### 1.4 不添加的新功能
 
 以下功能**不在本版本范围内**：
-- 不引入新的 Stage 或 Tier
+- 不引入新的 Stage 或 Tier（保持 v4.1 业务逻辑）
 - 不修改 Q1-Q5 模板内容
 - 不增加新的数据验证级别（保持 L1/L2/L3）
-- 不引入 LangSmith 等可观测性工具（如有需要后续再加）
 - 不引入复杂的多图编排（如 Parent Graph 管理多个独立流水线）
+- Web UI 前端（超出范围，API 足够展示）
 
 ---
 
@@ -429,7 +450,358 @@ def user_interrupt_node(state: StockAIState) -> dict:
 
 ---
 
-## 六、L1/L2/L3 三级验证在图中的流转
+## 六、FastAPI 服务层（新增）
+
+### 6.1 为什么需要 FastAPI 层
+
+v5.0 原设计是命令行脚本（`python run.py`），但作为**作品集**需要展示：
+- **可运行**：面试官可以直接 `curl` 调用
+- **可观测**：实时查看流水线状态和产物
+- **可交互**：HTTP API 触发、人工干预、获取评测报告
+- **工程化**：异步任务、后台执行、健康检查
+
+### 6.2 API 端点设计
+
+```
+POST   /api/v1/pipeline              # 触发新流水线
+GET    /api/v1/pipeline/{id}         # 查询流水线状态
+GET    /api/v1/pipeline/{id}/graph   # 获取图执行可视化（Mermaid）
+GET    /api/v1/pipeline/{id}/products # 获取产物列表
+GET    /api/v1/pipeline/{id}/product/{stage}  # 获取指定阶段产物
+POST   /api/v1/pipeline/{id}/intervention     # 人工干预（gate 失败后）
+GET    /api/v1/pipeline/{id}/eval     # 获取 Eval 评测报告
+POST   /api/v1/eval/run              # 手动触发 Eval 评测
+GET    /api/v1/eval/benchmark        # 获取历史评测基准
+GET    /api/v1/health                # 健康检查
+GET    /api/v1/metrics               # Prometheus 指标（预留）
+```
+
+### 6.3 异步执行模型
+
+```
+客户端 POST /api/v1/pipeline
+    │
+    ▼
+FastAPI 接收请求 ──→ 生成 pipeline_id
+    │
+    ▼
+后台任务队列（asyncio.create_task）
+    │
+    ▼
+LangGraph app.ainvoke(state, config) 异步执行
+    │
+    ▼
+执行过程中状态写入 SQLite（checkpointer）
+    │
+    ▼
+客户端轮询 GET /api/v1/pipeline/{id} 获取进度
+    │
+    ▼
+执行完成 → 产物写入 data/products/{DATE}/
+         → Eval 自动触发
+         → 评测报告生成
+```
+
+**关键设计**：
+- 流水线执行是**异步后台任务**，API 立即返回 `pipeline_id`
+- 客户端通过轮询或 WebSocket（预留）获取进度
+- 支持同时运行多个流水线（不同日期或不同配置）
+
+### 6.4 核心代码结构
+
+```python
+# api/main.py
+from fastapi import FastAPI, BackgroundTasks
+from fastapi.responses import JSONResponse
+from orchestrator.graph import compiled_app
+from eval.evaluator import run_eval
+import uuid
+
+app = FastAPI(title="StockAI Agent Pipeline", version="1.0.0")
+
+# 内存中的任务状态（生产环境用 Redis）
+job_store: dict[str, dict] = {}
+
+@app.post("/api/v1/pipeline")
+async def create_pipeline(request: PipelineRequest):
+    pipeline_id = str(uuid.uuid4())
+    job_store[pipeline_id] = {"status": "queued", "progress": 0}
+
+    # 后台启动 LangGraph
+    asyncio.create_task(
+        run_pipeline(pipeline_id, request.date, request.config)
+    )
+
+    return {"pipeline_id": pipeline_id, "status": "queued"}
+
+@app.get("/api/v1/pipeline/{pipeline_id}")
+async def get_pipeline_status(pipeline_id: str):
+    # 从 checkpointer 读取最新状态
+    state = await load_state_from_checkpoint(pipeline_id)
+    return {
+        "pipeline_id": pipeline_id,
+        "current_stage": state.get("current_stage"),
+        "gate_results": state.get("gate_results", []),
+        "retry_counts": state.get("retry_counts", {}),
+        "completed": state.get("current_stage") == "done"
+    }
+
+@app.post("/api/v1/pipeline/{pipeline_id}/intervention")
+async def submit_intervention(pipeline_id: str, decision: InterventionRequest):
+    # 将人工决策写入状态，恢复图执行
+    await resume_pipeline(pipeline_id, decision.decision)
+    return {"status": "intervention_recorded"}
+
+@app.get("/api/v1/pipeline/{pipeline_id}/eval")
+async def get_eval_report(pipeline_id: str):
+    report_path = f"data/eval/{pipeline_id}_report.json"
+    if not Path(report_path).exists():
+        raise HTTPException(status_code=404, detail="Eval 报告尚未生成")
+    with open(report_path) as f:
+        return json.load(f)
+
+@app.get("/api/v1/health")
+async def health_check():
+    return {"status": "ok", "version": "1.0.0"}
+```
+
+### 6.5 PipelineRequest Schema
+
+```python
+from pydantic import BaseModel
+from typing import Optional
+
+class PipelineRequest(BaseModel):
+    """触发流水线的请求体"""
+    date: str                           # 分析日期，如 "2026-05-26"
+    config: Optional[PipelineConfig]    # 可选配置覆盖
+    skip_stages: list[str] = []         # 可跳过某些 Stage（调试）
+    yolo_mode: bool = False             # 自动批准 user_interrupt
+
+class PipelineConfig(BaseModel):
+    """流水线运行配置"""
+    model: str = "kimi-k2-5"            # LLM 模型
+    temperature: float = 0.3
+    max_search_per_stage: int = 20      # 每 Stage 搜索上限
+    enable_l3: bool = True              # 是否启用 L3 Playwright
+    gate_strictness: str = "normal"     # normal / strict / lenient
+```
+
+---
+
+## 七、Eval 评测体系（新增）
+
+### 7.1 为什么需要 Eval
+
+2026 年 JD 将 **Eval Design** 列为"生产经验最强信号"。StockAI 的 Eval 体系回答三个问题：
+1. **格式合规性**：AI 输出是否符合 Q1-Q5 模板要求？
+2. **数据质量**：关键字段完整率、L1/L2/L3 覆盖率是多少？
+3. **逻辑一致性**：前后 Stage 结论是否矛盾？
+
+### 7.2 评测维度与指标
+
+| 维度 | 指标 | 评测方式 | 权重 |
+|------|------|---------|------|
+| **格式合规** | Tier 完成率、强制章节覆盖率 | 规则自动检查 | 30% |
+| **数据完整** | 必填字段缺失率、数据类型正确率 | Schema 校验 | 25% |
+| **验证覆盖** | L1→L2→L3 升级率、交叉验证通过率 | 规则检查 | 20% |
+| **逻辑一致** | 跨 Stage 结论矛盾数、数值一致性 | LLM-as-Judge | 15% |
+| **表达质量** | 报告可读性、专业术语准确度 | LLM-as-Judge | 10% |
+
+**总分计算公式**：
+```
+总分 = 格式合规×0.30 + 数据完整×0.25 + 验证覆盖×0.20
+     + 逻辑一致×0.15 + 表达质量×0.10
+```
+
+### 7.3 黄金数据集（Golden Dataset）
+
+```python
+# eval/golden_dataset.py
+
+GOLDEN_DATASET = [
+    {
+        "date": "2026-05-20",
+        "description": "标准牛市行情",
+        "expected_outputs": {
+            "S1": {"position_coefficient": (0.6, 0.9), "macro_score": (55, 80)},
+            "S3": {"candidate_count": (3, 5), "avg_pe": (10, 40)},
+        },
+        "expected_gate_pass_rate": 0.85,
+    },
+    {
+        "date": "2026-05-21",
+        "description": "震荡市+板块分化",
+        "expected_outputs": {
+            "S1": {"position_coefficient": (0.3, 0.6)},
+            "S2": {"sector_count": (3, 6)},
+        },
+    },
+    # ... 更多基准案例
+]
+```
+
+**设计原则**：
+- 黄金数据集是**历史已验证**的分析报告（人工审核通过）
+- 新流水线的输出与黄金数据集对比，差异过大则标记异常
+- 数据集随时间积累，形成组织级评测基准
+
+### 7.4 自动评测流水线
+
+```python
+# eval/evaluator.py
+
+class StockAIEvaluator:
+    """
+    Eval 评测器：在流水线完成后自动运行。
+    """
+
+    def evaluate(self, pipeline_id: str, products: dict) -> EvalReport:
+        report = EvalReport(pipeline_id=pipeline_id)
+
+        # 1. 格式合规评测（规则自动）
+        report.format_score = self._check_format(products)
+
+        # 2. 数据完整评测（Schema 校验）
+        report.completeness_score = self._check_completeness(products)
+
+        # 3. 验证覆盖评测（规则自动）
+        report.verify_score = self._check_verify_coverage(products)
+
+        # 4. 逻辑一致评测（LLM-as-Judge）
+        report.consistency_score = self._check_consistency_llm(products)
+
+        # 5. 表达质量评测（LLM-as-Judge）
+        report.quality_score = self._check_quality_llm(products)
+
+        # 6. 与黄金数据集对比
+        report.benchmark_diff = self._compare_golden(products)
+
+        # 7. 计算总分
+        report.total_score = (
+            report.format_score * 0.30 +
+            report.completeness_score * 0.25 +
+            report.verify_score * 0.20 +
+            report.consistency_score * 0.15 +
+            report.quality_score * 0.10
+        )
+
+        return report
+
+    def _check_consistency_llm(self, products: dict) -> float:
+        """
+        LLM-as-Judge：检查跨 Stage 逻辑一致性。
+        例如：S1 建议"减仓"，但 S3 却选了 8 只高β股票 → 矛盾。
+        """
+        prompt = f"""
+        请检查以下分析报告的逻辑一致性：
+
+        S1 宏观结论：{products['S1']['core_conclusion']}
+        S2 板块方向：{products['S2']['sector_direction']}
+        S3 个股选择：{products['S3']['selected_stocks']}
+
+        请回答：
+        1. S1 的仓位建议与 S3 的选股数量/风格是否一致？
+        2. S2 推荐的板块与 S3 选股是否匹配？
+        3. 是否存在明显矛盾的推理？
+
+        返回 JSON：{{"score": 0-100, "issues": ["问题描述"]}}
+        """
+        response = llm_client.invoke(prompt)
+        return parse_score(response)
+```
+
+### 7.5 Eval 报告格式
+
+```json
+{
+  "pipeline_id": "uuid-xxxx",
+  "evaluated_at": "2026-05-26T14:30:00",
+  "total_score": 82.5,
+  "dimensions": {
+    "format": {"score": 90, "weight": 0.30, "details": "9/10 Tier 完成"},
+    "completeness": {"score": 85, "weight": 0.25, "details": "必填字段缺失 2 处"},
+    "verify_coverage": {"score": 75, "weight": 0.20, "details": "L3 覆盖率 60%"},
+    "consistency": {"score": 80, "weight": 0.15, "details": "发现 1 处轻微矛盾"},
+    "quality": {"score": 88, "weight": 0.10, "details": "表达清晰"}
+  },
+  "benchmark_comparison": {
+    "vs_golden_avg": "+5.2",
+    "historical_rank": "前 30%"
+  },
+  "improvement_suggestions": [
+    "S3 中 600519 的 PE 数据缺少 L3 核实",
+    "S5 Module 3 的风险描述过于笼统",
+    "建议增加 S6 颠覆性错误的具体案例"
+  ]
+}
+```
+
+---
+
+## 八、部署与可观测性（新增）
+
+### 8.1 Docker 部署
+
+```dockerfile
+# deploy/Dockerfile
+FROM python:3.11-slim
+
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+EXPOSE 8000
+
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+```
+
+```yaml
+# deploy/docker-compose.yml
+version: '3.8'
+services:
+  stockai:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - KIMI_API_KEY=${KIMI_API_KEY}
+      - MODEL=kimi-k2-5
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+```
+
+### 8.2 可观测性设计
+
+| 层面 | 实现 | 展示内容 |
+|------|------|---------|
+| **日志** | loguru 结构化日志 | 每个 Stage 执行时间、Token 消耗、工具调用次数 |
+| **指标** | Prometheus 格式 | 流水线成功率、平均耗时、Stage 重试率、Gate PASS 率 |
+| **追踪** | LangGraph 内置 checkpoint | 完整状态历史、可回放执行路径 |
+| **健康** | /health + /ready | 服务状态、LLM API 可达性、磁盘空间 |
+
+**关键指标**：
+
+```python
+# api/metrics.py
+from prometheus_client import Counter, Histogram, Gauge
+
+PIPELINE_TOTAL = Counter('stockai_pipeline_total', 'Total pipelines')
+PIPELINE_SUCCESS = Counter('stockai_pipeline_success', 'Successful pipelines')
+STAGE_DURATION = Histogram('stockai_stage_duration_seconds', 'Stage duration', ['stage'])
+GATE_PASS_RATE = Gauge('stockai_gate_pass_rate', 'Gate pass rate', ['stage'])
+TOKEN_USAGE = Counter('stockai_token_usage', 'Token usage', ['stage', 'model'])
+```
+
+---
+
+## 九、L1/L2/L3 三级验证在图中的流转
 
 v4.1 的三级验证体系在 LangGraph 中通过状态字段自然表达：
 
@@ -503,38 +875,63 @@ StockAI/
 │       ├── module-group-b.md
 │       └── fresh-context-kit.md
 │
-├── orchestrator/                      # 【新增】LangGraph 主程序
+├── api/                               # 【新增】FastAPI 服务层
+│   ├── __init__.py
+│   ├── main.py                        # FastAPI 应用入口
+│   ├── routers/
+│   │   ├── __init__.py
+│   │   ├── pipeline.py                # 流水线 API（触发/查询/干预）
+│   │   ├── eval.py                    # Eval 评测 API
+│   │   └── system.py                  # 健康检查/指标/配置
+│   ├── schemas.py                     # Pydantic 请求/响应模型
+│   ├── metrics.py                     # Prometheus 指标定义
+│   └── dependencies.py                # 依赖注入（DB、LLM Client）
+│
+├── orchestrator/                      # LangGraph 主程序
 │   ├── __init__.py
 │   ├── graph.py                       # StateGraph 定义与编译
 │   ├── state.py                       # StockAIState TypedDict
 │   ├── nodes/                         # 节点实现
 │   │   ├── __init__.py
-│   │   ├── init.py                    # init 节点
-│   │   ├── s1_macro.py                # S1 节点
-│   │   ├── s2_sector.py               # S2 节点
-│   │   ├── s3_stock.py                # S3 子图入口
-│   │   ├── s4_calc.py                 # S4 节点（纯 Python）
-│   │   ├── s5_review.py               # S5 子图入口
-│   │   ├── s6_fresh.py                # S6 子图入口
-│   │   ├── s7_backtest.py             # S7 节点
-│   │   ├── s8_report.py               # S8 节点（纯 Python）
-│   │   ├── gate.py                    # 通用门控节点
-│   │   └── user_interrupt.py          # 用户介入节点
-│   ├── subgraphs/                     # 子图定义
+│   │   ├── init.py
+│   │   ├── s1_macro.py
+│   │   ├── s2_sector.py
+│   │   ├── s3_stock.py
+│   │   ├── s4_calc.py
+│   │   ├── s5_review.py
+│   │   ├── s6_fresh.py
+│   │   ├── s7_backtest.py
+│   │   ├── s8_report.py
+│   │   ├── gate.py
+│   │   └── user_interrupt.py
+│   ├── subgraphs/
 │   │   ├── __init__.py
-│   │   ├── s3_stock_subgraph.py       # S3 并行分析子图
-│   │   ├── s5_review_subgraph.py      # S5 分组审核子图
-│   │   └── s6_fresh_subgraph.py       # S6 独立审计子图
-│   └── routing.py                     # 条件边路由函数
+│   │   ├── s3_stock_subgraph.py
+│   │   ├── s5_review_subgraph.py
+│   │   └── s6_fresh_subgraph.py
+│   └── routing.py
 │
-├── agent_runtime/                     # （保留，与 v4.1 基本一致）
+├── eval/                              # 【新增】Eval 评测体系
+│   ├── __init__.py
+│   ├── evaluator.py                   # 主评测器
+│   ├── dimensions/                    # 各维度评测器
+│   │   ├── format.py                  # 格式合规
+│   │   ├── completeness.py            # 数据完整
+│   │   ├── verify_coverage.py         # 验证覆盖
+│   │   ├── consistency.py             # 逻辑一致（LLM-as-Judge）
+│   │   └── quality.py                 # 表达质量（LLM-as-Judge）
+│   ├── golden_dataset.py              # 黄金数据集
+│   ├── report.py                      # 报告生成
+│   └── benchmark.py                   # 历史基准统计
+│
+├── agent_runtime/                     # 运行时核心（保留）
 │   ├── schemas/
 │   ├── data_layer/
-│   ├── ralph/                         # RALPH 适配层（兼容 v4.1 格式）
-│   └── checkpoint.py                  # （简化，LangGraph 内置 checkpoint）
+│   ├── ralph/
+│   └── checkpoint.py
 │
-├── tools/                             # （保留，与 v4.1 基本一致）
-│   ├── template_gate.py               # 检查规则（与 v4.1 共用）
+├── tools/                             # 工具脚本（保留）
+│   ├── template_gate.py
 │   ├── extract_outputs.py
 │   ├── incremental_pipeline.py
 │   ├── auto_scheduler.py
@@ -542,18 +939,33 @@ StockAI/
 │
 ├── 审计/                              # （保留）
 │
-├── llm_client.py                      # 【新增】LLM API 调用封装
-├── run.py                             # 【新增】入口脚本：python run.py --date 2026-05-24
-├── .env                               # API Key 配置
-├── requirements.txt                   # +langgraph, +langchain-core
+├── deploy/                            # 【新增】部署配置
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│   └── prometheus.yml                 # 监控配置（预留）
 │
-└── data/                              # （保留，与 v4.1 完全一致）
+├── tests/                             # 【新增】测试用例
+│   ├── __init__.py
+│   ├── test_api.py                    # API 集成测试
+│   ├── test_graph.py                  # LangGraph 单元测试
+│   ├── test_eval.py                   # Eval 评测测试
+│   └── conftest.py                    # pytest 配置
+│
+├── llm_client.py                      # LLM API 调用封装
+├── run.py                             # CLI 入口（保留，用于调试）
+├── .env.example                       # 环境变量模板
+├── requirements.txt
+│
+└── data/
     ├── products/
     ├── ralph/
-    ├── checkpoint/                    # LangGraph checkpointer 默认存储
+    ├── checkpoint/
     ├── feedback/
     ├── cache/
-    └── backtest/
+    ├── backtest/
+    └── eval/                          # 【新增】Eval 报告存储
+        ├── reports/
+        └── benchmarks/
 ```
 
 ### 7.3 删除的目录/文件
@@ -568,16 +980,22 @@ StockAI/
 
 | 层级 | 技术 | 版本 | 说明 |
 |------|------|------|------|
+| 层级 | 技术 | 版本 | 说明 |
+|------|------|------|------|
 | 语言 | Python | 3.10+ | |
+| **API 框架** | **FastAPI** | ^0.110 | REST API + 自动文档 |
+| **ASGI 服务器** | **Uvicorn** | ^0.27 | 异步 HTTP 服务 |
 | 工作流 | langgraph | ^0.3 | StateGraph + checkpointer |
 | 消息类型 | langchain-core | ^0.3 | Message 类型定义 |
 | LLM 调用 | openai SDK / Kimi SDK | 最新 | 通过 API 调用 |
-| 数据验证 | Pydantic | 2.x | 产物 Schema |
+| 数据验证 | Pydantic | 2.x | 产物 Schema + API 请求体验证 |
 | 配置 | python-dotenv | 1.x | 环境变量 |
 | Markdown | mistletoe | 最新 | AST 解析 |
-| 浏览器 | playwright | 最新 | L3 深度核实（Python 层调用） |
-| 日志 | loguru | 最新 | |
-| 测试 | pytest | 7.x+ | |
+| 浏览器 | playwright | 最新 | L3 深度核实 |
+| 日志 | loguru | 最新 | 结构化日志 |
+| **监控** | **prometheus-client** | ^0.20 | 指标暴露 |
+| **容器** | **Docker** | 最新 | 部署标准化 |
+| 测试 | pytest + pytest-asyncio | 7.x+ | 异步测试支持 |
 
 ---
 
@@ -632,18 +1050,48 @@ app.invoke(None, config=config)  # 自动从断点继续
 
 ### 9.4 运行方式
 
+**方式一：FastAPI 服务（推荐，展示工程化能力）**
+
+```bash
+# 启动服务
+uvicorn api.main:app --reload
+
+# 访问自动文档
+open http://localhost:8000/docs
+
+# 触发流水线
+curl -X POST http://localhost:8000/api/v1/pipeline \
+  -H "Content-Type: application/json" \
+  -d '{"date": "2026-05-26", "yolo_mode": false}'
+
+# 查询状态
+curl http://localhost:8000/api/v1/pipeline/{pipeline_id}
+
+# 获取 Eval 报告
+curl http://localhost:8000/api/v1/pipeline/{pipeline_id}/eval
+```
+
+**方式二：命令行（调试用）**
+
 ```bash
 # 完整流水线
-python run.py --date 2026-05-24
+python run.py --date 2026-05-26
 
 # 从断点恢复
-python run.py --date 2026-05-24 --resume
+python run.py --date 2026-05-26 --resume
 
-# 单 Stage 调试（指定起点）
-python run.py --date 2026-05-24 --start S3
+# 单 Stage 调试
+python run.py --date 2026-05-26 --start S3
 
-# YOLO 模式（自动批准 user_interrupt，无人值守）
-python run.py --date 2026-05-24 --yolo
+# YOLO 模式
+python run.py --date 2026-05-26 --yolo
+```
+
+**方式三：Docker 部署**
+
+```bash
+docker-compose up -d
+# 服务运行在 http://localhost:8000
 ```
 
 ---
@@ -747,7 +1195,7 @@ structured_output = llm.with_structured_output(StockAnalysis).invoke(messages)
 
 ---
 
-## 十、未解决的问题（实现时再定）
+## 十二、未解决的问题（实现时再定）
 
 1. **L2 SearchWeb / L3 Playwright 的工具调用方式**：
    - 方案 A：LLM 节点内通过 `tools` 参数让 LLM 自行调用 search/browser（ReAct 模式）
@@ -765,7 +1213,7 @@ structured_output = llm.with_structured_output(StockAnalysis).invoke(messages)
 
 ---
 
-## 十一、总结
+## 十三、总结
 
 v5.0 的核心变化只有一句话：**把 v4.1 中依赖 AI 自觉性的控制流，改为 LangGraph 编译状态机强制执行**。
 
@@ -776,3 +1224,115 @@ v5.0 的核心变化只有一句话：**把 v4.1 中依赖 AI 自觉性的控制
 - 状态从 AI 维护 → checkpointer 自动持久化
 
 这个重构解决了 v4.1 最核心的可执行性问题：**AI 不一定会执行**。
+
+---
+
+## 十四、附录：如何向面试官展示 StockAI（作品集指南）
+
+### 14.1 项目定位（30 秒介绍）
+
+> "StockAI 是一个基于 LangGraph 的金融分析 Agent 流水线系统。它将传统的股票分析流程（宏观→板块→个股→审核→回测）建模为编译状态机，通过 8 个 Stage 的强制门控和三级数据验证，确保 AI 输出的可审计性和可靠性。系统提供 FastAPI 服务、自动 Eval 评测、Docker 部署，是一个完整的生产级 Agent 应用。"
+
+### 14.2 技术亮点对照表（按招聘要求组织）
+
+| 面试官可能问 | 你的回答要点 | 代码位置 |
+|------------|------------|---------|
+| "讲讲你的 LangGraph 设计" | S1-S8 StateGraph，14 个节点，3 个子图，条件边控制重试和人工介入 | `orchestrator/graph.py` |
+| "如何保证 Agent 不跳步？" | gate 节点在图结构中强制执行，AI 无法绕过；retry 上限硬编码 | `orchestrator/nodes/gate.py` |
+| "你的 Eval 体系怎么设计的？" | 5 个维度、规则+LLM-as-Judge 混合评测、黄金数据集对比、总分计算 | `eval/evaluator.py` |
+| "怎么部署的？" | FastAPI + Docker Compose，健康检查，Prometheus 指标 | `deploy/` |
+| "成本怎么控制？" | Token 统计、搜索次数预算、L3 按需触发、缓存优先 | `agent_runtime/data_layer/` |
+| "失败怎么恢复？" | LangGraph checkpointer 自动持久化，支持断点恢复 | `orchestrator/graph.py` |
+| "人机交互怎么设计？" | interrupt() API 暂停，HTTP API 提交决策，恢复执行 | `api/routers/pipeline.py` |
+
+### 14.3 演示脚本（5 分钟）
+
+**Step 1：启动服务（展示工程化）**
+```bash
+docker-compose up -d
+curl http://localhost:8000/api/v1/health
+```
+
+**Step 2：触发流水线（展示核心功能）**
+```bash
+curl -X POST http://localhost:8000/api/v1/pipeline \
+  -d '{"date": "2026-05-26"}'
+# 返回 {"pipeline_id": "xxx", "status": "queued"}
+```
+
+**Step 3：查询进度（展示可观测性）**
+```bash
+curl http://localhost:8000/api/v1/pipeline/{id}
+# 返回当前 Stage、gate 结果、重试次数
+```
+
+**Step 4：查看 Eval 报告（展示质量把控）**
+```bash
+curl http://localhost:8000/api/v1/pipeline/{id}/eval
+# 返回 5 维度评分、改进建议、历史对比
+```
+
+**Step 5：打开文档（展示规范性）**
+```
+浏览器打开 http://localhost:8000/docs
+# 展示自动生成的 Swagger UI
+```
+
+### 14.4 常见面试问题准备
+
+**Q1：为什么用 LangGraph 而不是直接写 Python 脚本？**
+> "直接写脚本的话，S1→S2→S3 的顺序依赖、gate 检查、重试逻辑都要手写 if/else，代码量与业务逻辑相当，且容易出错。LangGraph 的状态机把这些控制流抽象为声明式的节点和边，让业务逻辑与控制流解耦。同时 checkpointer 自动解决了我最头疼的断点恢复问题。"
+
+**Q2：gate 节点怎么设计才能有效发现错误？**
+> "分三层：第一层是格式检查（正则匹配 Tier 标题），第二层是 Schema 校验（Pydantic 必填字段），第三层是逻辑检查（如 PE 范围、跨 Stage 一致性）。浅层检查用规则，深层检查用 LLM-as-Judge。关键是 gate 必须在图结构中强制执行，不能依赖 AI 自觉。"
+
+**Q3：Eval 的 LLM-as-Judge 会不会也有幻觉？**
+> "会。所以 Eval 不是单一裁判，而是多层验证：规则自动检查（确定性）+ LLM 评判（灵活性）+ 黄金数据集对比（历史基准）。LLM 评判只用于'逻辑一致性'这种难以规则化的维度，且评分会标注置信度。"
+
+**Q4：如果 API 费用太高怎么优化？**
+> "三个策略：① 缓存优先——search_cache 和 playwright_cache 避免重复查询；② L3 按需触发——只有入选标的核心数据才走 Playwright；③ 模型路由——简单 Stage 用 cheaper 模型，复杂 Stage 用 stronger 模型。"
+
+### 14.5 GitHub README 结构建议
+
+```markdown
+# StockAI - 金融分析 Agent 流水线
+
+## 核心特性
+- LangGraph 状态机编排 S1-S8 八阶段流水线
+- 强制门控检查（gate 节点）+ 自动重试 + 人工介入
+- L1/L2/L3 三级数据验证体系
+- FastAPI REST 服务 + 自动文档
+- Eval 自动化评测（规则 + LLM-as-Judge）
+- Docker 一键部署
+
+## 快速开始
+```bash
+docker-compose up -d
+curl -X POST http://localhost:8000/api/v1/pipeline \
+  -d '{"date": "2026-05-26"}'
+```
+
+## 架构图
+[Mermaid 图]
+
+## Eval 报告示例
+[截图或 JSON]
+
+## 技术栈
+LangGraph | FastAPI | Pydantic | Docker | Prometheus
+```
+
+### 14.6 项目规模参考
+
+一个完整的作品集代码量：
+
+| 模块 | 预估代码行数 | 说明 |
+|------|------------|------|
+| LangGraph 编排 | 800-1200 | 节点 + 子图 + 路由 |
+| FastAPI 服务 | 400-600 | API + Schema + 依赖 |
+| Eval 评测 | 500-800 | 5 维度 + 报告 + 基准 |
+| 数据层 | 300-500 | 缓存 + 验证 + 提取 |
+| 测试 | 300-500 | 单元 + 集成 |
+| **总计** | **2300-3600** | 不含 Prompt 模板和产物 |
+
+这个规模既展示了能力，又不会过于庞大导致维护困难。
