@@ -15,6 +15,11 @@ from stockai_v5.validation.engine import ValidationEngine
 from stockai_v5.validation.auditor import StageAuditor, TotalAuditor
 from stockai_v5.orchestrator.handlers.stage_runner import StageRunners
 from stockai_v5.agent_runtime.checkpoint import CheckpointManager
+from stockai_v5.agent_runtime.kimi_adapter import KimiAgentAdapter
+from stockai_v5.agent_runtime.agent_adapter import set_default_adapter
+
+# 切换为真实 Kimi Agent 适配器
+set_default_adapter(KimiAgentAdapter())
 
 logging.basicConfig(
     level=logging.INFO,

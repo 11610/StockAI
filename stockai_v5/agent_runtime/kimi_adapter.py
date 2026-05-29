@@ -134,10 +134,15 @@ class KimiAgentAdapter(AgentAdapter):
                 raise AgentError(
                     "KIMI_API_KEY 未设置。请复制 stockai_v5/.env.example 为 .env 并填入你的 API Key"
                 )
+            import httpx
+            http_client = httpx.AsyncClient(
+                timeout=self._timeout if self._timeout > 0 else None,
+                headers={"User-Agent": "claude-code/1.0.0"},
+            )
             self._client = AsyncOpenAI(
                 api_key=self._api_key,
                 base_url=self._base_url,
-                timeout=self._timeout if self._timeout > 0 else None,
+                http_client=http_client,
             )
         return self._client
 
