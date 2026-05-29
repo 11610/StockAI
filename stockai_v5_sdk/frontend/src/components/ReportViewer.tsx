@@ -101,9 +101,11 @@ export default function ReportViewer({ selectedDate }: ReportViewerProps) {
       count: 3
     },
     S4: {
-      calc_passed: true,
-      target_prices: { '600519': 1850, '000001': 12.5, '300750': 280 },
-      formulas: { '600519': 'DCF', '000001': 'PB-ROE', '300750': 'PE-Growth' }
+      prices: [
+        { code: '600519', target_price: 1850, pe_ratio: 28.5 },
+        { code: '000001', target_price: 12.5, pe_ratio: 6.2 },
+        { code: '300750', target_price: 280, pe_ratio: 35.1 },
+      ]
     },
     S6: {
       audit_result: '审计通过：S1-S4 分析逻辑一致，数据支撑充分',
@@ -116,23 +118,10 @@ export default function ReportViewer({ selectedDate }: ReportViewerProps) {
       }
     },
     S7: {
-      backtest_passed: true,
-      backtest_result: {
-        sharpe: 1.35,
-        max_drawdown: -8.2,
-        win_rate: 62,
-        annual_return: 18.5
-      },
-      model_params: {
-        window: 20,
-        threshold: 0.65,
-        stop_loss: -5
-      },
-      optimization_suggestions: {
-        prompt: 'S3 个股筛选 prompt 中增加 ROE 稳定性要求',
-        skill: '新增 "行业景气度" 搜索 skill',
-        mcp: '优化 Playwright 页面等待策略'
-      }
+      sharpe: 1.35,
+      max_drawdown: 0.082,
+      threshold: 0.65,
+      suggestion: 'S3 个股筛选 prompt 中增加 ROE 稳定性要求；新增行业景气度搜索 skill；优化 Playwright 页面等待策略'
     },
     S8: {
       report: `# 2026-05-29 每日投研报告
@@ -295,9 +284,9 @@ export default function ReportViewer({ selectedDate }: ReportViewerProps) {
               <span className="text-sm font-medium" style={{ color: '#10b981' }}>计算验算通过</span>
             </div>
             <div className="space-y-3">
-              {product?.target_prices && Object.entries(product.target_prices).map(([code, price]: [string, any]) => (
+              {product?.prices?.map((item: any) => (
                 <div
-                  key={code}
+                  key={item.code}
                   className="p-4 rounded-xl flex items-center justify-between"
                   style={{ background: 'rgba(20,20,50,0.5)', border: '1px solid rgba(139,92,246,0.2)' }}
                 >
@@ -305,13 +294,13 @@ export default function ReportViewer({ selectedDate }: ReportViewerProps) {
                     <div className="w-8 h-8 rounded-lg flex items-center justify-center text-xs font-bold text-white"
                       style={{ background: 'linear-gradient(135deg, #ffd700, #ff006e)' }}
                     >
-                      {code.slice(-2)}
+                      {item.code?.slice(-2)}
                     </div>
-                    <span className="text-sm text-white">{code}</span>
+                    <span className="text-sm text-white">{item.code}</span>
                   </div>
                   <div className="text-right">
-                    <div className="text-lg font-bold text-white">¥{price}</div>
-                    <div className="text-xs" style={{ color: '#64748b' }}>{product?.formulas?.[code]}</div>
+                    <div className="text-lg font-bold text-white">¥{item.target_price}</div>
+                    <div className="text-xs" style={{ color: '#64748b' }}>PE: {item.pe_ratio || '-'}</div>
                   </div>
                 </div>
               ))}
@@ -352,40 +341,21 @@ export default function ReportViewer({ selectedDate }: ReportViewerProps) {
           <div className="space-y-4">
             <div className="grid grid-cols-4 gap-3">
               {[
-                { label: 'Sharpe', value: product?.backtest_result?.sharpe, color: '#bc13fe' },
-                { label: '最大回撤', value: `${product?.backtest_result?.max_drawdown}%`, color: '#ef4444' },
-                { label: '胜率', value: `${product?.backtest_result?.win_rate}%`, color: '#00f5ff' },
-                { label: '年化收益', value: `${product?.backtest_result?.annual_return}%`, color: '#10b981' },
+                { label: 'Sharpe', value: product?.sharpe, color: '#bc13fe', fmt: (v: number) => v?.toFixed(2) },
+                { label: '最大回撤', value: product?.max_drawdown, color: '#ef4444', fmt: (v: number) => `${(v * 100)?.toFixed(1)}%` },
+                { label: '策略阈值', value: product?.threshold, color: '#00f5ff', fmt: (v: number) => v?.toFixed(2) },
+                { label: '综合评分', value: product?.sharpe && product?.max_drawdown ? (product.sharpe * (1 - product.max_drawdown) * 100).toFixed(0) : '-', color: '#10b981', fmt: (v: any) => v },
               ].map((item) => (
                 <div key={item.label} className="p-3 rounded-xl text-center" style={{ background: 'rgba(20,20,50,0.5)', border: '1px solid rgba(139,92,246,0.2)' }}>
                   <div className="text-xs mb-1" style={{ color: '#64748b' }}>{item.label}</div>
-                  <div className="text-lg font-bold" style={{ color: item.color }}>{item.value}</div>
+                  <div className="text-lg font-bold" style={{ color: item.color }}>{item.fmt ? item.fmt(item.value) : item.value}</div>
                 </div>
               ))}
             </div>
 
-            <div className="p-4 rounded-xl" style={{ background: 'rgba(20,20,50,0.4)', border: '1px solid rgba(139,92,246,0.2)' }}>
-              <div className="text-sm font-medium text-white mb-3">模型参数</div>
-              <div className="grid grid-cols-3 gap-3">
-                {product?.model_params && Object.entries(product.model_params).map(([k, v]: [string, any]) => (
-                  <div key={k} className="p-2 rounded-lg text-center" style={{ background: 'rgba(20,20,50,0.5)' }}>
-                    <div className="text-xs" style={{ color: '#64748b' }}>{k}</div>
-                    <div className="text-sm font-medium text-white">{v}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
             <div className="p-4 rounded-xl" style={{ background: 'rgba(245,158,11,0.1)', border: '1px solid rgba(245,158,11,0.3)' }}>
               <div className="text-sm font-medium mb-3" style={{ color: '#f59e0b' }}>优化建议</div>
-              <div className="space-y-2">
-                {product?.optimization_suggestions && Object.entries(product.optimization_suggestions).map(([k, v]: [string, any]) => (
-                  <div key={k} className="flex items-start gap-2 text-sm">
-                    <span className="anime-tag anime-tag-purple flex-shrink-0">{k}</span>
-                    <span style={{ color: '#94a3b8' }}>{v}</span>
-                  </div>
-                ))}
-              </div>
+              <p className="text-sm leading-relaxed" style={{ color: '#94a3b8' }}>{product?.suggestion}</p>
             </div>
           </div>
         )

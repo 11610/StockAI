@@ -232,7 +232,7 @@ class TestEvaluator:
             {"stage": "S1", "action": "validate_complete"},
             {"stage": "S1", "action": "audit_complete"},
             {"stage": "S3", "action": "execute_start"},  # 顺序异常：S2 缺失
-            {"stage": "S3", "action": "validate_complete"},
+            # 故意去掉 S3 的 validate，制造校验触发率不足
             {"stage": "S3", "action": "audit_complete"},
             {"stage": "S1", "action": "retry"},
             {"stage": "S1", "action": "retry"},
