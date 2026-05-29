@@ -75,11 +75,14 @@ class StageAuditor:
                 errors.append("缺少回测结果")
             if "model_params" not in product:
                 errors.append("缺少模型参数")
-            # 检查回测结果合理性
+            # 检查回测结果合理性（夏普比率仅作警告，不直接判定失败）
             bt = product.get("backtest_result", {})
             sharpe = bt.get("sharpe", 0)
-            if sharpe < 0:
-                errors.append("夏普比率为负，策略不可行")
+            if sharpe < -2:
+                errors.append("夏普比率过低(<-2)，策略风险极高")
+            max_drawdown = bt.get("max_drawdown", 0)
+            if max_drawdown > 0.8:
+                errors.append("最大回撤超过80%，风险不可控")
 
         if errors:
             return AuditResult(

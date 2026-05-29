@@ -23,13 +23,17 @@ from stockai_v5.config import get_config
 from stockai_v5.agent_runtime.kimi_adapter import KimiAgentAdapter
 from stockai_v5.agent_runtime.agent_adapter import set_default_adapter
 
-# 切换为真实 Kimi Agent 适配器
-set_default_adapter(KimiAgentAdapter())
-
 logger = logging.getLogger("stockai.api")
 
 cfg = get_config().api
 app = FastAPI(title=cfg.title, version=cfg.version)
+
+
+@app.on_event("startup")
+async def _startup():
+    """应用启动时切换为真实 Kimi Agent 适配器"""
+    set_default_adapter(KimiAgentAdapter())
+    logger.info("API 服务启动，已切换为 KimiAgentAdapter")
 
 # 内存中的任务状态（生产环境用 Redis）
 job_store: Dict[str, Dict[str, Any]] = {}

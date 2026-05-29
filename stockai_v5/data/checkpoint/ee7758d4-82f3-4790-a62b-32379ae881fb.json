@@ -1,0 +1,681 @@
+{
+  "pipeline_id": "ee7758d4-82f3-4790-a62b-32379ae881fb",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "interrupt",
+  "current_phase": "audit",
+  "products": {
+    "S1": {
+      "direction": "neutral",
+      "position_coeff": 0.5,
+      "macro_score": 50,
+      "reasoning": "2026-05-29为未来日期，缺乏真实宏观数据；基于中性假设，建议观望等待明确信号"
+    },
+    "S2": {
+      "top_sectors": [
+        "高股息",
+        "医药",
+        "食品饮料"
+      ],
+      "sector_scores": {
+        "高股息": 82,
+        "医药": 76,
+        "食品饮料": 70
+      },
+      "reasoning": "宏观中性且仓位半仓，以防御为主，配置高股息及刚需板块避险，兼顾稳健收益。"
+    },
+    "S3": {
+      "stocks": [
+        {
+          "code": "600900",
+          "name": "长江电力",
+          "sector": "高股息",
+          "score": 90
+        },
+        {
+          "code": "601088",
+          "name": "中国神华",
+          "sector": "高股息",
+          "score": 86
+        },
+        {
+          "code": "601398",
+          "name": "工商银行",
+          "sector": "高股息",
+          "score": 82
+        },
+        {
+          "code": "600276",
+          "name": "恒瑞医药",
+          "sector": "医药",
+          "score": 84
+        },
+        {
+          "code": "300760",
+          "name": "迈瑞医疗",
+          "sector": "医药",
+          "score": 81
+        },
+        {
+          "code": "603259",
+          "name": "药明康德",
+          "sector": "医药",
+          "score": 77
+        },
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "sector": "食品饮料",
+          "score": 88
+        },
+        {
+          "code": "000858",
+          "name": "五粮液",
+          "sector": "食品饮料",
+          "score": 83
+        },
+        {
+          "code": "600887",
+          "name": "伊利股份",
+          "sector": "食品饮料",
+          "score": 75
+        }
+      ]
+    },
+    "S4": {
+      "target_prices": {
+        "600900": 29.8,
+        "601088": 44.5,
+        "601398": 6.2,
+        "600276": 48.5,
+        "300760": 298.0,
+        "603259": 49.0,
+        "600519": 1680.0,
+        "000858": 152.0,
+        "600887": 29.5
+      },
+      "pe_ratios": {
+        "600900": 19.8,
+        "601088": 11.5,
+        "601398": 5.8,
+        "600276": 52.0,
+        "300760": 27.5,
+        "603259": 18.2,
+        "600519": 26.0,
+        "000858": 16.5,
+        "600887": 16.0
+      }
+    },
+    "S6": {
+      "fresh_context_check": "failed",
+      "consistency_score": 0
+    },
+    "S7": {
+      "backtest_result": {
+        "sharpe": -0.85,
+        "max_drawdown": 0.38
+      },
+      "model_params": {
+        "threshold": 0.5,
+        "macro_filter": true,
+        "calc_strict": true
+      },
+      "optimization_suggestions": {
+        "prompt": "计算模块未通过校验，且宏观信号为neutral时策略产生负夏普比率。建议：1) 修复计算逻辑错误，确保calc_passed为True后再执行交易；2) 在宏观中性环境下降低仓位阈值或暂停开仓，避免震荡市亏损扩大；3) 增加信号确认与风控拦截机制，防止无效信号入场导致持续回撤。"
+      }
+    }
+  },
+  "validation_results": [
+    {
+      "stage": "S1",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:40:05.309254"
+    },
+    {
+      "stage": "S2",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:40:45.768720"
+    },
+    {
+      "stage": "S3",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:41:36.842621"
+    },
+    {
+      "stage": "S4",
+      "status": "fail",
+      "errors": [
+        "缺少必填字段: target_prices"
+      ],
+      "timestamp": "2026-05-29T14:42:51.116265"
+    },
+    {
+      "stage": "S4",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:43:23.426074"
+    },
+    {
+      "stage": "S6",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:44:12.263027"
+    },
+    {
+      "stage": "S7",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:44:35.790613"
+    },
+    {
+      "stage": "S7",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:44:52.580670"
+    },
+    {
+      "stage": "S7",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:45:10.480047"
+    },
+    {
+      "stage": "S7",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T14:45:24.911098"
+    }
+  ],
+  "audit_feedback": {
+    "S7": "夏普比率为负，策略不可行"
+  },
+  "retry_counts": {
+    "S4_validate": 1,
+    "S7_audit": 3
+  },
+  "execution_log": [
+    {
+      "stage": "S1",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:39:25.935872"
+    },
+    {
+      "stage": "S1",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:40:05.309254",
+      "product_keys": [
+        "direction",
+        "position_coeff",
+        "macro_score",
+        "reasoning"
+      ],
+      "duration_ms": 39371.77
+    },
+    {
+      "stage": "S1",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:40:05.309254"
+    },
+    {
+      "stage": "S1",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:40:05.309254",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S1",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:40:05.309254"
+    },
+    {
+      "stage": "S1",
+      "action": "audit_pass",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:40:05.309254",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S2",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:40:05.309254"
+    },
+    {
+      "stage": "S2",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:40:45.768720",
+      "product_keys": [
+        "top_sectors",
+        "sector_scores",
+        "reasoning"
+      ],
+      "duration_ms": 40458.31
+    },
+    {
+      "stage": "S2",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:40:45.768720"
+    },
+    {
+      "stage": "S2",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:40:45.768720",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S2",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:40:45.768720"
+    },
+    {
+      "stage": "S2",
+      "action": "audit_pass",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:40:45.768720",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S3",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:40:45.768720"
+    },
+    {
+      "stage": "S3",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:41:36.842621",
+      "product_keys": [
+        "stocks"
+      ],
+      "duration_ms": 51073.13
+    },
+    {
+      "stage": "S3",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:41:36.842621"
+    },
+    {
+      "stage": "S3",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:41:36.842621",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S3",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:41:36.842621"
+    },
+    {
+      "stage": "S3",
+      "action": "audit_pass",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:41:36.842621",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S4",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:41:36.842621"
+    },
+    {
+      "stage": "S4",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:42:51.116265",
+      "product_keys": [],
+      "duration_ms": 74271.58
+    },
+    {
+      "stage": "S4",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:42:51.116265"
+    },
+    {
+      "stage": "S4",
+      "action": "validate_fail",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:42:51.116265",
+      "errors": [
+        "缺少必填字段: target_prices"
+      ],
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S4",
+      "action": "retry",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:42:51.116265",
+      "failure_type": "validate",
+      "retry_count": 1,
+      "reason": [
+        "缺少必填字段: target_prices"
+      ]
+    },
+    {
+      "stage": "S4",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:42:51.116265"
+    },
+    {
+      "stage": "S4",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:43:23.426074",
+      "product_keys": [
+        "target_prices",
+        "pe_ratios"
+      ],
+      "duration_ms": 32308.94
+    },
+    {
+      "stage": "S4",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:43:23.426074"
+    },
+    {
+      "stage": "S4",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:43:23.426074",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S6",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:43:23.426074"
+    },
+    {
+      "stage": "S6",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:12.263027",
+      "product_keys": [
+        "fresh_context_check",
+        "consistency_score"
+      ],
+      "duration_ms": 48835.76
+    },
+    {
+      "stage": "S6",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:44:12.263027"
+    },
+    {
+      "stage": "S6",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:44:12.263027",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:12.263027"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:35.790613",
+      "product_keys": [
+        "backtest_result",
+        "model_params",
+        "optimization_suggestions"
+      ],
+      "duration_ms": 23526.69
+    },
+    {
+      "stage": "S7",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:44:35.790613"
+    },
+    {
+      "stage": "S7",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:44:35.790613",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:44:35.790613"
+    },
+    {
+      "stage": "S7",
+      "action": "audit_fail",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:44:35.790613",
+      "feedback": "夏普比率为负，策略不可行",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "retry",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:35.790613",
+      "failure_type": "audit",
+      "retry_count": 1,
+      "reason": "夏普比率为负，策略不可行"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:35.790613"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:52.580670",
+      "product_keys": [
+        "backtest_result",
+        "model_params",
+        "optimization_suggestions"
+      ],
+      "duration_ms": 16789.49
+    },
+    {
+      "stage": "S7",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:44:52.580670"
+    },
+    {
+      "stage": "S7",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:44:52.580670",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:44:52.580670"
+    },
+    {
+      "stage": "S7",
+      "action": "audit_fail",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:44:52.580670",
+      "feedback": "夏普比率为负，策略不可行",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "retry",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:52.580670",
+      "failure_type": "audit",
+      "retry_count": 2,
+      "reason": "夏普比率为负，策略不可行"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:44:52.580670"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:45:10.480047",
+      "product_keys": [
+        "backtest_result",
+        "model_params",
+        "optimization_suggestions"
+      ],
+      "duration_ms": 17898.94
+    },
+    {
+      "stage": "S7",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:45:10.480047"
+    },
+    {
+      "stage": "S7",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:45:10.480047",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:45:10.480047"
+    },
+    {
+      "stage": "S7",
+      "action": "audit_fail",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:45:10.480047",
+      "feedback": "夏普比率为负，策略不可行",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "retry",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:45:10.480047",
+      "failure_type": "audit",
+      "retry_count": 3,
+      "reason": "夏普比率为负，策略不可行"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:45:10.480047"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T14:45:24.911098",
+      "product_keys": [
+        "backtest_result",
+        "model_params",
+        "optimization_suggestions"
+      ],
+      "duration_ms": 14430.99
+    },
+    {
+      "stage": "S7",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:45:24.911098"
+    },
+    {
+      "stage": "S7",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T14:45:24.911098",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:45:24.911098"
+    },
+    {
+      "stage": "S7",
+      "action": "audit_fail",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:45:24.911098",
+      "feedback": "夏普比率为负，策略不可行",
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "max_retry_exceeded",
+      "phase": "audit",
+      "timestamp": "2026-05-29T14:45:24.911098",
+      "failure_type": "audit"
+    }
+  ],
+  "pending_interventions": [],
+  "status": "waiting_intervention",
+  "known": {},
+  "metrics": {
+    "S1": {
+      "execute": 39371.7664,
+      "validate": 0.008800000003361674,
+      "audit": 0.006499999997799932
+    },
+    "S2": {
+      "execute": 40458.310600000004,
+      "validate": 0.008199999996350016,
+      "audit": 0.009000000005698894
+    },
+    "S3": {
+      "execute": 51073.133899999986,
+      "validate": 0.007799999991675577,
+      "audit": 0.009000000005698894
+    },
+    "S4": {
+      "execute": 106580.51939999999,
+      "validate": 0.022799999982225927
+    },
+    "S6": {
+      "execute": 48835.75669999999,
+      "validate": 0.008100000002286833
+    },
+    "S7": {
+      "execute": 72646.10369999996,
+      "validate": 0.04520000004504254,
+      "audit": 0.050200000089262176
+    }
+  },
+  "interrupted_stage": "S7"
+}

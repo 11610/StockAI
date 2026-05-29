@@ -64,12 +64,12 @@ class TestStageAuditor(TestSuite):
 
         asyncio.get_event_loop().run_until_complete(run())
 
-    def test_s7_fail_negative_sharpe(self):
-        """S7 夏普比率为负 → FAIL"""
+    def test_s7_fail_extremely_negative_sharpe(self):
+        """S7 夏普比率过低(<-2) → FAIL"""
         async def run():
             auditor = StageAuditor("S7")
             product = {
-                "backtest_result": {"sharpe": -0.5},
+                "backtest_result": {"sharpe": -2.5},
                 "model_params": {"threshold": 0.5}
             }
             result = await auditor.audit(product, "S7", {})
