@@ -1,0 +1,23 @@
+{
+  "pipeline_id": "test-abort",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "interrupt",
+  "current_phase": "execute",
+  "products": {},
+  "validation_results": [],
+  "audit_feedback": {},
+  "retry_counts": {},
+  "execution_log": [],
+  "pending_interventions": [
+    {
+      "stage": "interrupt",
+      "decision": "abort",
+      "timestamp": "2026-05-29T13:23:47.603628"
+    }
+  ],
+  "status": "aborted",
+  "known": {},
+  "metrics": {},
+  "interrupted_stage": ""
+}

@@ -1,0 +1,17 @@
+{
+  "pipeline_id": "test-not-waiting",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "S1",
+  "current_phase": "execute",
+  "products": {},
+  "validation_results": [],
+  "audit_feedback": {},
+  "retry_counts": {},
+  "execution_log": [],
+  "pending_interventions": [],
+  "status": "running",
+  "known": {},
+  "metrics": {},
+  "interrupted_stage": ""
+}

@@ -1,0 +1,434 @@
+{
+  "pipeline_id": "cab9e85a-534d-4252-b668-7ef11868c0d1",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "done",
+  "current_phase": "validate",
+  "products": {
+    "S1": {
+      "direction": "bull",
+      "position_coeff": 0.8,
+      "macro_score": 75,
+      "reasoning": "PPI回升，PMI扩张"
+    },
+    "S2": {
+      "top_sectors": [
+        "新能源",
+        "AI"
+      ],
+      "sector_scores": {
+        "新能源": 85,
+        "AI": 78
+      },
+      "reasoning": "政策利好"
+    },
+    "S3": {
+      "stocks": [
+        {
+          "code": "000001",
+          "name": "平安银行",
+          "sector": "新能源",
+          "score": 82
+        }
+      ]
+    },
+    "S4": {
+      "target_prices": {
+        "000001": 15.5
+      },
+      "pe_ratios": {
+        "000001": 8.2
+      }
+    },
+    "S6": {
+      "fresh_context_check": "passed",
+      "consistency_score": 95
+    },
+    "S7": {
+      "backtest_result": {
+        "sharpe": 1.2,
+        "max_drawdown": 0.15
+      },
+      "model_params": {
+        "threshold": 0.5
+      },
+      "optimization_suggestions": {
+        "prompt": "加强宏观数据校验"
+      }
+    },
+    "S5": {
+      "audit_passed": true
+    },
+    "S8": {
+      "report_path": "reports/2026-05-29/daily.md",
+      "summary": "建议持仓80%，关注新能源板块"
+    }
+  },
+  "validation_results": [
+    {
+      "stage": "S1",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S2",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S3",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S4",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S6",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S7",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S8",
+      "status": "pass",
+      "errors": [],
+      "timestamp": "2026-05-29T13:23:47.581225"
+    }
+  ],
+  "audit_feedback": {},
+  "retry_counts": {},
+  "execution_log": [
+    {
+      "stage": "S1",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S1",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "product_keys": [
+        "direction",
+        "position_coeff",
+        "macro_score",
+        "reasoning"
+      ],
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S1",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S1",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S1",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S1",
+      "action": "audit_pass",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S2",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S2",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "product_keys": [
+        "top_sectors",
+        "sector_scores",
+        "reasoning"
+      ],
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S2",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S2",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S2",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S2",
+      "action": "audit_pass",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S3",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S3",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "product_keys": [
+        "stocks"
+      ],
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S3",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S3",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S3",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S3",
+      "action": "audit_pass",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S4",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S4",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "product_keys": [
+        "target_prices",
+        "pe_ratios"
+      ],
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S4",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S4",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S6",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S6",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "product_keys": [
+        "fresh_context_check",
+        "consistency_score"
+      ],
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S6",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S6",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S7",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S7",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "product_keys": [
+        "backtest_result",
+        "model_params",
+        "optimization_suggestions"
+      ],
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S7",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S7",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S7",
+      "action": "audit_start",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S7",
+      "action": "audit_pass",
+      "phase": "audit",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S5",
+      "action": "total_audit_start",
+      "phase": "total_audit",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S5",
+      "action": "total_audit_pass",
+      "phase": "total_audit",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    },
+    {
+      "stage": "S8",
+      "action": "execute_start",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S8",
+      "action": "execute_done",
+      "phase": "execute",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "product_keys": [
+        "report_path",
+        "summary"
+      ],
+      "duration_ms": 0.01
+    },
+    {
+      "stage": "S8",
+      "action": "validate_start",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225"
+    },
+    {
+      "stage": "S8",
+      "action": "validate_pass",
+      "phase": "validate",
+      "timestamp": "2026-05-29T13:23:47.581225",
+      "duration_ms": 0.0
+    }
+  ],
+  "pending_interventions": [],
+  "status": "completed",
+  "known": {},
+  "metrics": {
+    "S1": {
+      "execute": 0.01180000000000625,
+      "validate": 0.004899999999974369,
+      "audit": 0.004000000000004
+    },
+    "S2": {
+      "execute": 0.009299999999989872,
+      "validate": 0.0018999999999991246,
+      "audit": 0.002700000000022129
+    },
+    "S3": {
+      "execute": 0.008400000000019503,
+      "validate": 0.0016999999999933735,
+      "audit": 0.003099999999922609
+    },
+    "S4": {
+      "execute": 0.00839999999990848,
+      "validate": 0.001600000000046009
+    },
+    "S6": {
+      "execute": 0.004600000000021254,
+      "validate": 0.001400000000040258
+    },
+    "S7": {
+      "execute": 0.007700000000054885,
+      "validate": 0.001400000000040258,
+      "audit": 0.0029000000000278803
+    },
+    "S5": {
+      "total_audit": 0.004600000000021254
+    },
+    "S8": {
+      "execute": 0.006500000000020378,
+      "validate": 0.0012999999999818712
+    }
+  },
+  "interrupted_stage": ""
+}

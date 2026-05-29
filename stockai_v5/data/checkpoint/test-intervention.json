@@ -1,0 +1,28 @@
+{
+  "pipeline_id": "test-intervention",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "S1",
+  "current_phase": "execute",
+  "products": {},
+  "validation_results": [],
+  "audit_feedback": {},
+  "retry_counts": {},
+  "execution_log": [
+    {
+      "stage": "S2",
+      "action": "audit_fail"
+    }
+  ],
+  "pending_interventions": [
+    {
+      "stage": "interrupt",
+      "decision": "continue",
+      "timestamp": "2026-05-29T13:23:47.598636"
+    }
+  ],
+  "status": "running",
+  "known": {},
+  "metrics": {},
+  "interrupted_stage": ""
+}

@@ -4,7 +4,30 @@
       "WebSearch",
       "mcp__sequential-thinking__sequentialthinking",
       "mcp__context7__resolve-library-id",
-      "mcp__context7__query-docs"
+      "mcp__context7__query-docs",
+      "Bash(pip list *)",
+      "Bash(pip install *)",
+      "Bash(pip config *)",
+      "Bash(pip cache *)",
+      "Bash(ls \"$\\(pip cache dir \\)/wheels\")",
+      "Bash(set)",
+      "Bash(python -m pytest stockai_v5/tests/test_state.py -v)",
+      "Bash(python -m pytest stockai_v5/tests/test_validation_engine.py -v)",
+      "Bash(python -m pytest stockai_v5/tests/test_state_machine.py -v)",
+      "Bash(python -m pytest stockai_v5/tests/test_state_machine.py::TestStateMachine::test_s1_audit_fail_feedback_injected stockai_v5/tests/test_state_machine.py::TestStateMachine::test_max_retry_reached_intervention stockai_v5/tests/test_state_machine.py::TestStateMachine::test_stage_order_correctness -v)",
+      "Bash(python -m pytest stockai_v5/tests/test_state_machine.py::TestStateMachine::test_max_retry_reached_intervention -v)",
+      "Bash(python -m pytest stockai_v5/tests/test_stage_runners.py stockai_v5/tests/test_auditor.py -v)",
+      "Bash(python -m pytest stockai_v5/tests/test_stage_runners.py -v)",
+      "Bash(python -m pytest stockai_v5/tests/test_api.py -v)",
+      "Bash(python -c \"import fastapi; print\\(fastapi.__version__\\)\")",
+      "Bash(python -m pip list)",
+      "Bash(where python *)",
+      "Bash(E:/Users/MSN/anaconda3/python.exe -c \"import fastapi; print\\(fastapi.__version__\\)\")",
+      "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -c \"import fastapi; print\\(fastapi.__version__\\)\")",
+      "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -m pytest stockai_v5/tests/test_api.py -v)",
+      "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -m pytest stockai_v5/tests/ -v)",
+      "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe stockai_v5/run.py --date 2026-05-29)",
+      "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -m pip install python-dotenv -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)"
     ]
   }
 }
