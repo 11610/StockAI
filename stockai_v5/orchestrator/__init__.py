@@ -8,7 +8,9 @@ from stockai_v5.orchestrator.state import (
     STAGES_VALIDATE_ONLY,
     STAGE_ORDER,
 )
-from stockai_v5.orchestrator.state_machine import StateMachine
+
+# StateMachine 延迟导入以避免循环依赖
+# from stockai_v5.orchestrator.state_machine import StateMachine
 
 __all__ = [
     "PipelineState",
@@ -18,5 +20,4 @@ __all__ = [
     "STAGES_WITH_AUDIT",
     "STAGES_VALIDATE_ONLY",
     "STAGE_ORDER",
-    "StateMachine",
 ]

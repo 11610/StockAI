@@ -6,7 +6,10 @@ from typing import Dict, Any, Optional
 from datetime import datetime
 
 import logging
+import os
+from pathlib import Path
 from fastapi import FastAPI, HTTPException, BackgroundTasks
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
 from stockai_v5.orchestrator.state import PipelineState, StageStatus, StagePhase
@@ -204,7 +207,49 @@ async def get_eval_report(pipeline_id: str):
         retry_distribution=retry_dist
     )
 
+@app.get("/api/v1/pipelines")
+async def list_pipelines():
+    """列出所有历史流水线记录（从 checkpoint 目录读取）"""
+    checkpoints = checkpoint_mgr.list_all()
+    result = []
+
+    for pipeline_id, filepath in checkpoints.items():
+        try:
+            state = checkpoint_mgr.load(pipeline_id)
+            if state:
+                products = state.products or {}
+                s8 = products.get("S8", {})
+                s1 = products.get("S1", {})
+                # 使用报告摘要或宏观方向作为简述
+                summary = s8.get("summary", "")
+                if not summary and s1:
+                    dir_map = {"bull": "看多", "bear": "看空", "neutral": "震荡"}
+                    summary = f"{dir_map.get(s1.get('direction', ''), s1.get('direction', ''))} 仓位{s1.get('position_coeff', 0) * 100:.0f}%"
+
+                result.append({
+                    "pipeline_id": pipeline_id,
+                    "date": state.date,
+                    "status": state.status.value,
+                    "current_stage": state.current_stage,
+                    "summary": summary,
+                    "updated_at": os.path.getmtime(filepath) * 1000,
+                })
+        except Exception:
+            # 跳过损坏的 checkpoint
+            continue
+
+    # 按更新时间倒序排列
+    result.sort(key=lambda x: x["updated_at"], reverse=True)
+    return result
+
+
 @app.get("/api/v1/health")
 async def health_check():
     """健康检查"""
     return {"status": "ok", "version": "5.1.0"}
+
+
+# 挂载前端静态文件（放在所有 API 路由之后，避免冲突）
+web_dir = Path(__file__).parent.parent / "web"
+if web_dir.exists():
+    app.mount("/", StaticFiles(directory=str(web_dir), html=True), name="web")

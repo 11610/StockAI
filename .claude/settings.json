@@ -27,7 +27,14 @@
       "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -m pytest stockai_v5/tests/test_api.py -v)",
       "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -m pytest stockai_v5/tests/ -v)",
       "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe stockai_v5/run.py --date 2026-05-29)",
-      "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -m pip install python-dotenv -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)"
+      "Bash(C:/Users/MSN/AppData/Local/Programs/Python/Python39/python.exe -m pip install python-dotenv -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)",
+      "Bash(python -m pytest stockai_v5/tests/ -v --tb=short)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\); print\\(sys.version\\)\")",
+      "Bash(python -c \"import fastapi; print\\(fastapi.__file__\\)\")",
+      "Bash(python -m pytest --version)",
+      "Bash(where pip *)",
+      "Bash(python -m pip --version)",
+      "Bash(python -m pip install fastapi uvicorn pydantic httpx pytest pytest-asyncio python-dotenv \"openai>=1.0.0\" -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)"
     ]
   }
 }
