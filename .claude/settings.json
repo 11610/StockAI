@@ -50,7 +50,11 @@
       "Bash(python -c ' *)",
       "Bash(curl -s -w \"\\\\nHTTP_CODE:%{http_code}\\\\n\" -H \"User-Agent: claude-code/1.0.0\" -H \"Authorization: Bearer sk-kimi-7RxuB66EoIdRkblHIaoo7XQP3gAocSbqCactrV2yeYg97xY7YG2CJrajBuTlsk8x\" -H \"Content-Type: application/json\" -d '{\"model\":\"kimi-for-coding\",\"messages\":[{\"role\":\"user\",\"content\":\"hi\"}]}' https://api.kimi.com/coding/v1/chat/completions)",
       "Bash(set PYTHONIOENCODING=utf-8)",
-      "Bash(python -m pip install openai-agents -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)"
+      "Bash(python -m pip install openai-agents -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)",
+      "Bash(python -m pip install eval_type_backport -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)",
+      "Bash(python test_agents_sdk.py)",
+      "WebFetch(domain:openai.ac.cn)",
+      "Bash(python -m pip install anthropic -i http://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn)"
     ]
   }
 }
