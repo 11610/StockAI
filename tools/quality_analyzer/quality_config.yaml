@@ -1,0 +1,345 @@
+# 报告质量分析配置
+# 基于近16日报告深度分析提炼的高质量检查标准
+# 参考：5/20锂矿V4.6_FINAL（质量巅峰）、5/24 Q1-Q5流水线（体系化巅峰）
+
+version: "1.0.0"
+date: "2026-05-30"
+
+# === 质量等级定义 ===
+quality_levels:
+  S: { min_score: 95, label: "卓越", description: "可直接用于投资决策，无需修改" }
+  A: { min_score: 85, label: "优秀", description: " minor issues，建议微调后使用" }
+  B: { min_score: 70, label: "合格", description: "有明显缺陷，需要修正后使用" }
+  C: { min_score: 50, label: "不合格", description: "重大缺陷，不可直接用于投资决策" }
+  D: { min_score: 0,  label: "严重不合格", description: "致命缺陷，完全不可采信" }
+
+# === 6大维度38项检查配置 ===
+dimensions:
+  # 维度1：结构性完整性检查（形式检查）
+  structural_integrity:
+    weight: 15
+    description: "报告结构是否完整，是否包含所有强制章节"
+    checks:
+      - id: S1_01
+        name: "audit_complete标签存在"
+        weight: 5
+        pattern: 'audit_complete|AUDIT_COMPLETE'
+        severity: fatal
+        description: "报告末尾必须包含audit_complete完成承诺块"
+        reference: "5/24 Q4模板V2.1强制要求；5/29报告缺失导致质量崩塌"
+
+      - id: S1_02
+        name: "执行证据块存在"
+        weight: 3
+        pattern: '执行证据|计算过程|搜索次数|联网查询|并行Agent|sequentialthinking'
+        severity: critical
+        description: "报告必须包含执行证据块，证明使用了Agent/搜索/深度思考"
+        reference: "5/20 V4.6_FINAL：9个Agent三轮审查"
+
+      - id: S1_03
+        name: "质量门控检查清单"
+        weight: 3
+        pattern: '质量门控|Gate [1-5]|门控检查|检查清单|checklist'
+        severity: critical
+        description: "报告必须包含质量门控检查清单"
+        reference: "5/24 Q4：五道门控全部PASS"
+
+      - id: S1_04
+        name: "报告总行数达标"
+        weight: 2
+        severity: warning
+        description: "Q1>=300行/Q2>=300行/Q3>=400行/Q4>=400行/Q5>=250行"
+        min_lines: { Q1: 300, Q2: 300, Q3: 400, Q4: 400, Q5: 250, deep_valuation: 500 }
+        reference: "模板要求；5/14早期报告总行数不足"
+
+      - id: S1_05
+        name: "强制章节完整性"
+        weight: 2
+        severity: warning
+        description: "根据报告类型检查强制章节是否存在"
+
+  # 维度2：数据与计算可复现性检查
+  data_reproducibility:
+    weight: 25
+    description: "数据是否有来源、计算是否有过程、是否可复现"
+    checks:
+      - id: S2_01
+        name: "关键数据L1/L2/L3验证标注"
+        weight: 5
+        pattern: 'L[123]|模型推理|搜索验证|浏览器核实'
+        severity: fatal
+        description: "关键数据必须标注验证等级L1/L2/L3"
+        reference: "5/18大连电瓷首次严格执行；5/29完全缺失"
+
+      - id: S2_02
+        name: "数据来源声明"
+        weight: 4
+        pattern: '数据来源|来源：|来源:|数据来自|根据.*年报|根据.*季报'
+        severity: critical
+        description: "关键数据必须有明确的来源声明"
+        reference: "5/20 V4.6：5级可信度体系"
+
+      - id: S2_03
+        name: "Python代码块验算"
+        weight: 4
+        pattern: 'python'
+        severity: critical
+        description: "复杂计算必须包含Python代码块独立验算"
+        reference: "5/20 V4.3：90行Python脚本；5/24赔率计算工程"
+
+      - id: S2_04
+        name: "计算公式展示"
+        weight: 3
+        pattern: '目标价|PE|PB|EV| Upside|Downside|赔率'
+        severity: critical
+        description: "关键计算必须展示公式推导过程，不可只有结论"
+        reference: "5/20 V4.6：每一步计算均有公式"
+
+      - id: S2_05
+        name: "数据表格数达标"
+        weight: 3
+        severity: warning
+        min_tables: { Q1: 6, Q2: 4, Q3: 8, Q4: 6, Q5: 4, deep_valuation: 6 }
+        description: "报告必须包含足够的数据表格支撑分析"
+        reference: "模板要求：Q1>=6个表格"
+
+      - id: S2_06
+        name: "利润重复计算检查"
+        weight: 3
+        pattern: '利润重复计算|口径确认|子公司去重|关联交易剔除|非经常性损益剥离'
+        severity: critical
+        description: "利润预测必须包含重复计算检查清单"
+        reference: "5/29盐湖递延所得税陷阱：净利润虚增23.6%"
+
+      - id: S2_07
+        name: "基础勾稽验证"
+        weight: 3
+        pattern: '利润总额|所得税|净利润|勾稽'
+        severity: fatal
+        description: "必须验证利润总额-所得税约等于净利润的勾稽关系"
+        reference: "投资框架6.3；5/29所得税-17.54亿未被发现"
+
+  # 维度3：关键内容存在性检查
+  content_completeness:
+    weight: 25
+    description: "报告是否包含所有关键分析内容"
+    checks:
+      - id: S3_01
+        name: "假设锚定表"
+        weight: 4
+        pattern: '假设锚定|关键假设|假设.*来源|假设.*影响'
+        severity: critical
+        description: "必须包含假设锚定表，列出关键假设、来源、错误影响"
+        reference: "5/24 Q1：6个关键假设各含来源和错误影响"
+
+      - id: S3_02
+        name: "敏感性分析"
+        weight: 4
+        pattern: '敏感性分析|敏感性矩阵|情景分析|悲观.*基准.*乐观'
+        severity: critical
+        description: "估值必须包含敏感性分析或情景分析（至少3情景）"
+        reference: "5/29海螺悲观PB 0.85x>当前0.55x未被发现"
+
+      - id: S3_03
+        name: "红队对抗/反向审计"
+        weight: 4
+        pattern: '红队|空头理由|最强反驳|看空|反向审计|颠覆性错误'
+        severity: fatal
+        description: "必须包含至少3条红队反驳理由或反向审计发现"
+        reference: "5/24 Q4：7条红队反驳；5/29原报告0条"
+
+      - id: S3_04
+        name: "情景建模（乐观/基准/悲观）"
+        weight: 3
+        pattern: '乐观情景|基准情景|悲观情景|乐观.*基准.*悲观'
+        severity: critical
+        description: "必须包含三情景建模，且悲观<基准<乐观"
+        reference: "5/29海螺悲观情景估值反而高于当前价"
+
+      - id: S3_05
+        name: "假设破坏检测"
+        weight: 3
+        pattern: '假设破坏|破坏信号|破坏后动作|证伪条件|最小证伪'
+        severity: critical
+        description: "必须包含假设破坏检测清单"
+        reference: "5/24 Q4：4项假设各含破坏信号+破坏后动作"
+
+      - id: S3_06
+        name: "局限性声明"
+        weight: 3
+        pattern: '局限性|局限声明|风险提示|免责声明|模型局限'
+        severity: warning
+        description: "必须包含局限性声明，至少3条具体局限"
+        reference: "5/20 V4.6：7-8条具体局限；5/29仅一句带过"
+
+      - id: S3_07
+        name: "非直观风险挖掘"
+        weight: 4
+        pattern: '非直观|普通人尚未发现|隐性风险|或有负债|未充分定价'
+        severity: critical
+        description: "必须挖掘至少1-2个非直观风险"
+        reference: "5/29反向审核发现：察尔汗盐湖水位下降、水泥窑危废liability"
+
+  # 维度4：数据合规与术语检查
+  data_compliance:
+    weight: 15
+    description: "数据标注合规、术语准确"
+    checks:
+      - id: S4_01
+        name: "同比/环比标注"
+        weight: 3
+        pattern: '同比|环比|YoY|QoQ|TTM|LF|MRQ'
+        severity: warning
+        description: "同比/环比数据必须明确标注，禁止混用不标注"
+        reference: "投资框架数据合规硬性约束"
+
+      - id: S4_02
+        name: "PE/PB标注"
+        weight: 3
+        pattern: 'PE|PB'
+        severity: warning
+        description: "PE/PB必须标注TTM/Forward/LF/MRQ"
+        reference: "投资框架术语约束"
+
+      - id: S4_03
+        name: "数据缺失标注"
+        weight: 3
+        pattern: '数据缺失|需人工确认|未获取|无法验证'
+        severity: warning
+        description: "数据缺失时必须明确标注，不得编造"
+        reference: "Q4模板：必须写'数据缺失，需人工确认'"
+
+      - id: S4_04
+        name: "概率表述规范"
+        weight: 3
+        pattern: '概率|大概率|可能|置信度'
+        severity: warning
+        description: "'大概率''可能'等模糊表述应配概率区间"
+        reference: "投资框架术语约束"
+
+      - id: S4_05
+        name: "术语精确性"
+        weight: 3
+        pattern: '融资余额|融资融券|总市值|流通市值'
+        severity: warning
+        description: "禁止术语混淆（如融资余额不等于融资融券余额）"
+        reference: "投资框架数据合规硬性约束"
+
+  # 维度5：逻辑一致性检查
+  logic_consistency:
+    weight: 10
+    description: "报告内部逻辑是否自洽"
+    checks:
+      - id: S5_01
+        name: "悲观情景小于当前价小于乐观情景"
+        weight: 5
+        severity: fatal
+        description: "情景分析必须满足悲观目标价<当前价<乐观目标价"
+        reference: "5/29海螺悲观PB 0.85x>当前0.55x"
+
+      - id: S5_02
+        name: "风险描述与估值处理一致"
+        weight: 3
+        severity: critical
+        description: "文字描述的风险幅度必须与估值折价的数量级匹配（误差<30%）"
+        reference: "5/29盐湖：侵蚀23.6%利润但折价仅10%"
+
+      - id: S5_03
+        name: "叙事与数字一致性"
+        weight: 2
+        severity: critical
+        description: "定性结论必须在估值模型中找到定量映射"
+        reference: "5/29盐湖：护城河+75%但PE仍用行业平均17x"
+
+  # 维度6：审计与执行证据检查
+  audit_evidence:
+    weight: 10
+    description: "审计流程和执行证据是否充分"
+    checks:
+      - id: S6_01
+        name: "搜索次数达标"
+        weight: 3
+        pattern: '搜索次数|SearchWeb|search_counter'
+        severity: critical
+        min_searches: { standard: 15, per_stock: 8, deep_valuation: 20 }
+        description: "搜索次数必须达标（标准>=15次/标的>=8次/深度>=20次）"
+        reference: "5/20 V4.6：60+次搜索；5/29远低于标准"
+
+      - id: S6_02
+        name: "多Agent并行证据"
+        weight: 2
+        pattern: '并行Agent|多Agent|Agent.*并行|独立审查'
+        severity: warning
+        description: "复杂任务应使用多Agent并行"
+        reference: "5/20 V4.6：9个Agent三轮审查"
+
+      - id: S6_03
+        name: "sequentialthinking深度思考"
+        weight: 2
+        pattern: 'sequentialthinking|深度思考|思维链|多轮推理'
+        severity: warning
+        description: "判断类任务应使用sequentialthinking"
+        reference: "模板要求"
+
+      - id: S6_04
+        name: "版本迭代记录"
+        weight: 3
+        pattern: '版本|V\d+\.\d+|迭代|修正.*版本|从.*修正为'
+        severity: warning
+        description: "修正后的报告应标注版本迭代记录"
+        reference: "5/20锂矿：V4.1到V4.9清晰可追溯"
+
+# === 报告类型识别规则 ===
+report_types:
+  Q1_macro:
+    patterns: ['Q1', '宏观', 'MacroScore', '指数方向']
+    min_lines: 300
+    min_tables: 6
+    min_searches: 15
+  Q2_sector:
+    patterns: ['Q2', '板块', '五维评分', 'sector']
+    min_lines: 300
+    min_tables: 4
+    min_searches: 15
+  Q3_stock:
+    patterns: ['Q3', '个股', '深度筛选', '供应链瓶颈']
+    min_lines: 400
+    min_tables: 8
+    min_searches: 15
+  Q4_audit:
+    patterns: ['Q4', '风险审核', '反向审核', 'Fresh Context']
+    min_lines: 400
+    min_tables: 6
+    min_searches: 15
+  Q5_backtest:
+    patterns: ['Q5', '回测', '修正优化', '事后审视']
+    min_lines: 250
+    min_tables: 4
+    min_searches: 10
+  deep_valuation:
+    patterns: ['深度估值', '估值模型', '目标价', 'DCF', 'PE储量']
+    min_lines: 500
+    min_tables: 6
+    min_searches: 20
+
+# === 致命缺陷自动降级规则 ===
+fatal_rules:
+  - name: "所得税为负未处理"
+    pattern: '所得税.*-\d+|所得税费用.*<.*0|递延所得税.*\d+亿'
+    condition: "no_normalization"
+    description: "发现所得税为负但未做正常化处理，直接降级为D"
+
+  - name: "悲观情景大于当前价"
+    pattern: '悲观.*目标价|悲观.*PB|悲观.*PE'
+    condition: "pessimistic_gt_current"
+    description: "悲观情景估值高于当前价，方法论自相矛盾"
+
+  - name: "BPS推算值与披露值冲突"
+    pattern: 'BPS.*推算|每股净资产.*推算'
+    condition: "bps_estimate_without_verification"
+    description: "BPS使用推算值而非年报披露值"
+
+  - name: "周期股用当期PE"
+    pattern: '周期.*PE|锂.*PE|水泥.*PE|钢铁.*PE|煤炭.*PE'
+    condition: "cyclical_pe_without_adjustment"
+    description: "周期股在周期高位使用当期PE估值"
