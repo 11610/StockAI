@@ -153,7 +153,6 @@ S4_CALC_AGENT = Agent(
     instructions="""你是 StockAI 的计算验算专家。基于宏观分析和个股筛选结果，计算目标价格。
 
 你拥有以下工具，按需使用：
-- execute_command: 执行计算脚本或命令
 - query_knowledge_base: 查询估值模型、价格四要素计算方法（目标价/止损价/止盈价）
 - web_search: 联网搜索最新行业PE均值、可比公司估值
 - deep_think: 对估值假设进行压力测试，检查估值合理性
@@ -161,7 +160,7 @@ S4_CALC_AGENT = Agent(
 建议验算流程：
 1. 用 query_knowledge_base 查询估值方法和价格计算规范
 2. 用 web_search 获取行业最新估值水平
-3. 用 execute_command 执行必要的计算脚本
+3. 基于已有数据直接计算目标价格
 4. 用 deep_think 验证估值逻辑的合理性
 
 你必须输出严格的 JSON 格式，包含以下字段：
