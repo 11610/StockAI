@@ -31,6 +31,26 @@ def get_telemetry() -> dict:
     return dict(_TOOL_TELEMETRY)
 
 
+_AGENT_NAME_TO_STAGE = {
+    "宏观分析师": "S1",
+    "板块分析师": "S2",
+    "个股筛选师": "S3",
+    "计算验算师": "S4",
+    "一致性检查员": "S6",
+    "回测验证师": "S7",
+    "报告整合师": "S8",
+}
+
+
+def _get_stage_id(ctx):
+    """从 ToolContext 获取当前 stage ID"""
+    agent = getattr(ctx, "agent", None)
+    if agent:
+        name = getattr(agent, "name", "")
+        return _AGENT_NAME_TO_STAGE.get(name, name)
+    return "unknown"
+
+
 def _record_tool_call(tool_name: str, stage_id: str = "unknown"):
     """记录一次工具调用（内部使用）"""
     if not _TELEMETRY_ENABLED:
@@ -109,7 +129,7 @@ def print_telemetry_report():
 
 async def _search_stock_impl(ctx: ToolContext, code: str) -> str:
     """查询股票实时行情（Mock 实现，生产环境接入真实数据源）"""
-    stage_id = getattr(ctx, "stage_id", "unknown")
+    stage_id = _get_stage_id(ctx)
     _record_tool_call("search_stock", stage_id)
 
     mock_data = {
@@ -142,7 +162,7 @@ search_stock = FunctionTool(
 
 async def _read_file_impl(ctx: ToolContext, path: str) -> str:
     """读取文件内容"""
-    stage_id = getattr(ctx, "stage_id", "unknown")
+    stage_id = _get_stage_id(ctx)
     _record_tool_call("read_file", stage_id)
 
     try:
@@ -168,7 +188,7 @@ read_file = FunctionTool(
 
 async def _write_file_impl(ctx: ToolContext, path: str, content: str) -> str:
     """写入文件内容"""
-    stage_id = getattr(ctx, "stage_id", "unknown")
+    stage_id = _get_stage_id(ctx)
     _record_tool_call("write_file", stage_id)
 
     try:
@@ -197,7 +217,7 @@ write_file = FunctionTool(
 
 async def _execute_command_impl(ctx: ToolContext, command: str) -> str:
     """执行系统命令"""
-    stage_id = getattr(ctx, "stage_id", "unknown")
+    stage_id = _get_stage_id(ctx)
     _record_tool_call("execute_command", stage_id)
 
     try:
@@ -292,7 +312,7 @@ def _search_in_knowledge_base(query: str):
 
 async def _query_knowledge_base_impl(ctx: ToolContext, query: str) -> str:
     """查询本地知识库，获取宏观、板块、个股相关的专业知识"""
-    stage_id = getattr(ctx, "stage_id", "unknown")
+    stage_id = _get_stage_id(ctx)
     _record_tool_call("query_knowledge_base", stage_id)
 
     results = _search_in_knowledge_base(query)
@@ -327,7 +347,7 @@ query_knowledge_base = FunctionTool(
 
 async def _web_search_impl(ctx: ToolContext, query: str, max_results: int = 3) -> str:
     """联网搜索最新信息"""
-    stage_id = getattr(ctx, "stage_id", "unknown")
+    stage_id = _get_stage_id(ctx)
     _record_tool_call("web_search", stage_id)
 
     try:
@@ -415,7 +435,7 @@ web_search = FunctionTool(
 
 async def _deep_think_impl(ctx: ToolContext, topic: str, context: str = "") -> str:
     """对特定主题进行深度思考分析，返回结构化的推理过程"""
-    stage_id = getattr(ctx, "stage_id", "unknown")
+    stage_id = _get_stage_id(ctx)
     _record_tool_call("deep_think", stage_id)
 
     # 构建深度思考提示
@@ -539,7 +559,7 @@ STAGE_TOOLS = {
     "S4": [execute_command, query_knowledge_base, web_search, deep_think],  # 计算验算
     "S6": [query_knowledge_base, web_search, deep_think],  # 一致性检查
     "S7": [execute_command, query_knowledge_base, web_search, deep_think],  # 回测验证
-    "S8": [write_file, read_file, query_knowledge_base, web_search, deep_think],  # 报告整合
+    "S8": [query_knowledge_base, web_search, deep_think],  # 报告整合（不直接写文件，由调用方处理）
 }
 
 ALL_TOOLS = [search_stock, read_file, write_file, execute_command,

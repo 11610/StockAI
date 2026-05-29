@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stockai_v5_sdk"
+version = "1.1.0"
+description = "StockAI Agent Pipeline v5.1 —— OpenAI Agent SDK + 手写状态机 + 外部校验引擎"
+requires-python = ">=3.9"
+dependencies = [
+    "openai-agents>=0.1",
+    "openai>=1.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+    "playwright>=1.40",
+    "loguru>=0.7",
+    "prometheus-client>=0.20",
+    "pytest>=7.0",
+    "pytest-asyncio>=0.23",
+    "httpx>=0.27",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stockai_v5_sdk*"]

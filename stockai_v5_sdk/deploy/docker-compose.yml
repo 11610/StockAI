@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  stockai:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - KIMI_API_KEY=${KIMI_API_KEY}
+      - KIMI_BASE_URL=${KIMI_BASE_URL:-https://api.moonshot.cn/v1}
+      - DEFAULT_MODEL=${DEFAULT_MODEL:-kimi-k2-5}
+      - AUDIT_MODEL=${AUDIT_MODEL:-claude-opus-4-7}
+    volumes:
+      - ../data:/app/data
+    restart: unless-stopped

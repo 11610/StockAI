@@ -1,0 +1,204 @@
+{
+  "pipeline_id": "6f194cc6-9acd-46ab-a3fd-24cc324ed4ec",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "done",
+  "current_phase": "validate",
+  "products": {
+    "S1": {
+      "direction": "neutral",
+      "position_coeff": 0.5,
+      "macro_score": 65,
+      "core_conclusion": "宏观经济处于震荡整理阶段"
+    },
+    "S2": {
+      "top_sectors": [
+        "消费",
+        "医药"
+      ],
+      "sector_scores": {
+        "消费": 75,
+        "医药": 70
+      },
+      "candidates": [
+        {
+          "code": "000001",
+          "name": "平安银行"
+        },
+        {
+          "code": "000002",
+          "name": "万科A"
+        },
+        {
+          "code": "600519",
+          "name": "贵州茅台"
+        }
+      ]
+    },
+    "S3": {
+      "stocks": [
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "pe": 28.5
+        },
+        {
+          "code": "000001",
+          "name": "平安银行",
+          "pe": 6.2
+        }
+      ],
+      "count": 2
+    },
+    "S8": {
+      "report": "mock report"
+    }
+  },
+  "validation_results": [],
+  "gate_results": [
+    {
+      "status": "pass",
+      "stage": "S1",
+      "tier": "L3",
+      "errors": [],
+      "warnings": [],
+      "checked_at": "2026-05-29T22:41:14.002336"
+    },
+    {
+      "status": "pass",
+      "stage": "S2",
+      "tier": "L3",
+      "errors": [],
+      "warnings": [],
+      "checked_at": "2026-05-29T22:41:14.003336"
+    },
+    {
+      "status": "pass",
+      "stage": "S3",
+      "tier": "L3",
+      "errors": [],
+      "warnings": [],
+      "checked_at": "2026-05-29T22:41:14.005496"
+    },
+    {
+      "status": "pass",
+      "stage": "S8",
+      "tier": "L3",
+      "errors": [],
+      "warnings": [],
+      "checked_at": "2026-05-29T22:41:14.008504"
+    }
+  ],
+  "audit_feedback": {},
+  "retry_counts": {},
+  "execution_log": [
+    {
+      "stage": "init",
+      "action": "advance",
+      "timestamp": "2026-05-29T22:41:14.001334",
+      "to": "S1"
+    },
+    {
+      "stage": "S1",
+      "action": "execute_start",
+      "timestamp": "2026-05-29T22:41:14.001334",
+      "has_feedback": false
+    },
+    {
+      "stage": "S1",
+      "action": "execute_complete",
+      "timestamp": "2026-05-29T22:41:14.001334"
+    },
+    {
+      "stage": "S1",
+      "action": "validate",
+      "timestamp": "2026-05-29T22:41:14.002336",
+      "status": "pass",
+      "tier": "L3"
+    },
+    {
+      "stage": "S1",
+      "action": "advance",
+      "timestamp": "2026-05-29T22:41:14.002336",
+      "to": "S2"
+    },
+    {
+      "stage": "S2",
+      "action": "execute_start",
+      "timestamp": "2026-05-29T22:41:14.003336",
+      "has_feedback": false
+    },
+    {
+      "stage": "S2",
+      "action": "execute_complete",
+      "timestamp": "2026-05-29T22:41:14.003336"
+    },
+    {
+      "stage": "S2",
+      "action": "validate",
+      "timestamp": "2026-05-29T22:41:14.003336",
+      "status": "pass",
+      "tier": "L3"
+    },
+    {
+      "stage": "S2",
+      "action": "advance",
+      "timestamp": "2026-05-29T22:41:14.004465",
+      "to": "S3"
+    },
+    {
+      "stage": "S3",
+      "action": "execute_start",
+      "timestamp": "2026-05-29T22:41:14.004972",
+      "has_feedback": false
+    },
+    {
+      "stage": "S3",
+      "action": "execute_complete",
+      "timestamp": "2026-05-29T22:41:14.005496"
+    },
+    {
+      "stage": "S3",
+      "action": "validate",
+      "timestamp": "2026-05-29T22:41:14.005496",
+      "status": "pass",
+      "tier": "L3"
+    },
+    {
+      "stage": "S5",
+      "action": "advance",
+      "timestamp": "2026-05-29T22:41:14.006506",
+      "to": "S8"
+    },
+    {
+      "stage": "S8",
+      "action": "execute_start",
+      "timestamp": "2026-05-29T22:41:14.007504",
+      "has_feedback": false
+    },
+    {
+      "stage": "S8",
+      "action": "execute_complete",
+      "timestamp": "2026-05-29T22:41:14.007504"
+    },
+    {
+      "stage": "S8",
+      "action": "validate",
+      "timestamp": "2026-05-29T22:41:14.008504",
+      "status": "pass",
+      "tier": "L3"
+    },
+    {
+      "stage": "S8",
+      "action": "advance",
+      "timestamp": "2026-05-29T22:41:14.008504",
+      "to": "done"
+    }
+  ],
+  "pending_interventions": [],
+  "status": "completed",
+  "known": {},
+  "metrics": {},
+  "interrupted_stage": "",
+  "total_audit_target": null
+}

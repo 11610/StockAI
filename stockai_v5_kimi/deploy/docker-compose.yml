@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  stockai:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - KIMI_API_KEY=${KIMI_API_KEY}
+      - KIMI_BASE_URL=${KIMI_BASE_URL}
+      - DEFAULT_MODEL=${DEFAULT_MODEL:-kimi-k2-5}
+    volumes:
+      - ../data:/app/data
+    restart: unless-stopped

@@ -1,37 +1,83 @@
 {
-  "pipeline_id": "test-2026-05-29",
-  "timestamp": "2026-05-29T18:20:00.648494",
+  "pipeline_id": "2026-05-29",
+  "timestamp": "2026-05-29T23:26:48.954347",
   "tools": {
-    "query_knowledge_base": {
-      "_total": 2,
+    "deep_think": {
+      "_total": 9,
       "_stages": [
-        "unknown"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S6",
+        "S7",
+        "S8"
       ],
-      "stage_unknown": 2
+      "stage_S1": 1,
+      "stage_S2": 2,
+      "stage_S3": 1,
+      "stage_S4": 1,
+      "stage_S6": 2,
+      "stage_S7": 1,
+      "stage_S8": 1
+    },
+    "query_knowledge_base": {
+      "_total": 142,
+      "_stages": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "stage_S1": 1,
+      "stage_S2": 103,
+      "stage_S3": 6,
+      "stage_S4": 3,
+      "stage_S6": 27,
+      "stage_S7": 1,
+      "stage_S8": 1
     },
     "web_search": {
-      "_total": 1,
+      "_total": 17,
       "_stages": [
-        "unknown"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S6",
+        "S7"
       ],
-      "stage_unknown": 1
+      "stage_S1": 1,
+      "stage_S2": 6,
+      "stage_S3": 6,
+      "stage_S4": 2,
+      "stage_S6": 1,
+      "stage_S7": 1
     },
-    "deep_think": {
-      "_total": 1,
+    "search_stock": {
+      "_total": 46,
       "_stages": [
-        "unknown"
+        "S3"
       ],
-      "stage_unknown": 1
+      "stage_S3": 46
+    },
+    "execute_command": {
+      "_total": 3,
+      "_stages": [
+        "S7"
+      ],
+      "stage_S7": 3
     }
   },
   "summary": {
-    "total_tool_calls": 4,
-    "unique_tools_used": 3,
+    "total_tool_calls": 217,
+    "unique_tools_used": 5,
     "unused_tools": [
-      "search_stock",
       "read_file",
-      "write_file",
-      "execute_command"
+      "write_file"
     ]
   }
 }

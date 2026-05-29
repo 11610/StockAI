@@ -1,0 +1,21 @@
+{
+  "version": "v2.3",
+  "prompts": {
+    "S1": "prompts/v2.3/macro-analyst.md",
+    "S2": "prompts/v2.3/sector-scout.md",
+    "S3": "prompts/v2.3/stock-picker.md",
+    "S4": "prompts/v2.3/calc-analyst.md",
+    "S5": "prompts/auditors/total-auditor.md",
+    "S6": "prompts/v2.3/fresh-context-auditor.md",
+    "S7": "prompts/v2.3/backtest-analyst.md",
+    "S8": "prompts/v2.3/report-integrator.md",
+    "gate_judge": "prompts/v2.3/gate-judge.md",
+    "auditors": {
+      "S1": "prompts/auditors/macro-auditor.md",
+      "S2": "prompts/auditors/sector-auditor.md",
+      "S3": "prompts/auditors/stock-auditor.md",
+      "S7": "prompts/auditors/backtest-auditor.md",
+      "S5": "prompts/auditors/total-auditor.md"
+    }
+  }
+}

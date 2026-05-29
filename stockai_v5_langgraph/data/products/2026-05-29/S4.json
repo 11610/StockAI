@@ -1,0 +1,17 @@
+{
+  "stage": "S4",
+  "date": "2026-05-29",
+  "calc_results": {
+    "DCF": 1850,
+    "PE": 1750
+  },
+  "formulas": {
+    "DCF": "自由现金流折现",
+    "PE": "市盈率估值"
+  },
+  "target_prices": {
+    "600519": 1800
+  },
+  "calc_passed": true,
+  "verify_level": "L1"
+}

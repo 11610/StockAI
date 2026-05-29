@@ -1,0 +1,21 @@
+{
+  "stage": "S1",
+  "date": "2026-05-29",
+  "direction": "neutral",
+  "position_coeff": 0.5,
+  "macro_score": 65.0,
+  "core_conclusion": "宏观经济处于震荡整理阶段，建议中性仓位",
+  "key_indicators": {
+    "PMI": 50.2,
+    "CPI": 2.1
+  },
+  "risks": [
+    "地缘政治风险",
+    "美联储政策不确定性"
+  ],
+  "data_sources": [
+    "Wind",
+    "国家统计局"
+  ],
+  "verify_level": "L1"
+}

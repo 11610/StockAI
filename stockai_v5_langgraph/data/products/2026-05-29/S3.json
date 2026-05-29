@@ -1,0 +1,22 @@
+{
+  "stage": "S3",
+  "date": "2026-05-29",
+  "stocks": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "sector": "消费",
+      "pe": 28.5,
+      "pb": 8.2,
+      "debt_ratio": 15.0,
+      "analysis": "高端白酒龙头，品牌护城河深厚",
+      "rating": "buy",
+      "target_price": 1850.0,
+      "risk_flags": [],
+      "verify_level": "L1"
+    }
+  ],
+  "count": 1,
+  "selection_logic": "基于S2板块推荐，筛选估值合理的龙头标的",
+  "verify_level": "L1"
+}

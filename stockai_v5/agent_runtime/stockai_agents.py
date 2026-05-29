@@ -143,34 +143,42 @@ S3_STOCK_AGENT = Agent(
 
 # ==== S4: 计算验算 ====
 
+class PriceItem(BaseModel):
+    code: str = Field(..., description="股票代码")
+    target_price: float = Field(..., description="目标价格")
+    pe_ratio: float = Field(default=0.0, description="市盈率（可选，无则填0）")
+
+
 class CalcOutput(BaseModel):
-    target_prices: Dict[str, float] = Field(default_factory=dict, description="股票代码->目标价格")
-    pe_ratios: Dict[str, float] = Field(default_factory=dict, description="股票代码->市盈率（可选）")
+    prices: List[PriceItem] = Field(default_factory=list, description="每只股票的目标价格和PE")
 
 
 S4_CALC_AGENT = Agent(
     name="计算验算师",
-    instructions="""你是 StockAI 的计算验算专家。基于宏观分析和个股筛选结果，计算目标价格。
+    instructions="""你是 StockAI 的计算验算专家。基于宏观分析和个股筛选结果，计算每只股票的目标价格。
 
 你拥有以下工具，按需使用：
 - query_knowledge_base: 查询估值模型、价格四要素计算方法（目标价/止损价/止盈价）
 - web_search: 联网搜索最新行业PE均值、可比公司估值
 - deep_think: 对估值假设进行压力测试，检查估值合理性
 
-建议验算流程：
-1. 用 query_knowledge_base 查询估值方法和价格计算规范
-2. 用 web_search 获取行业最新估值水平
-3. 基于已有数据直接计算目标价格
-4. 用 deep_think 验证估值逻辑的合理性
+重要规则：
+1. 每个工具最多调用1次，获取信息后必须立即给出最终答案
+2. 如果工具返回错误或超时，直接基于已有知识给出最佳判断，不要重试
+3. 不要反复查询相同或类似内容
+4. 禁止输出任何公式文本、计算过程说明或自然语言解释
+5. 你必须且只能输出严格的 JSON 数组格式，不允许有任何其他内容
 
-你必须输出严格的 JSON 格式，包含以下字段：
-- target_prices: 对象，股票代码->目标价格
-- pe_ratios: 对象，股票代码->市盈率（可选）
+输出格式要求：
+- prices: 数组，每个元素包含：
+  - code: 字符串，股票代码
+  - target_price: 数字，目标价格（保留1位小数）
+  - pe_ratio: 数字，市盈率（无则填0）
 
-示例输出：
-{"target_prices": {"000001": 15.5}, "pe_ratios": {"000001": 8.2}}""",
+示例输出（必须严格遵循此格式，不要添加任何其他字段或文本）：
+{"prices": [{"code": "000001", "target_price": 15.5, "pe_ratio": 8.2}]}""",
     model=_default_model,
-    output_type=AgentOutputSchema(CalcOutput, strict_json_schema=False),
+    output_type=CalcOutput,
     tools=STAGE_TOOLS["S4"],
 )
 
@@ -220,9 +228,10 @@ S6_FRESH_AGENT = Agent(
 # ==== S7: 回测验证 ====
 
 class BacktestOutput(BaseModel):
-    backtest_result: Dict = Field(..., description="包含 sharpe, max_drawdown")
-    model_params: Dict = Field(..., description="模型参数，如 {\"threshold\": 0.5}")
-    optimization_suggestions: Dict = Field(default_factory=dict, description="优化建议")
+    sharpe: float = Field(..., description="夏普比率")
+    max_drawdown: float = Field(..., ge=0, le=1, description="最大回撤比例 0.0~1.0")
+    threshold: float = Field(default=0.5, description="策略阈值")
+    suggestion: str = Field(default="", description="优化建议（50字以内）")
 
 
 S7_BACKTEST_AGENT = Agent(
@@ -235,23 +244,23 @@ S7_BACKTEST_AGENT = Agent(
 - web_search: 联网搜索最新市场环境对策略的影响
 - deep_think: 对回测结果进行反思，评估策略的稳健性和过拟合风险
 
-建议回测流程：
-1. 用 query_knowledge_base 查询历史牛熊周期和策略表现规律
-2. 用 execute_command 运行回测脚本
-3. 用 web_search 获取当前市场环境特征
-4. 用 deep_think 分析回测结果的可信度和改进方向
+重要规则：
+1. 每个工具最多调用1次，获取信息后必须立即给出最终答案
+2. 如果工具返回错误或超时，直接基于已有知识给出最佳判断，不要重试
+3. 不要反复查询相同或类似内容
+4. 禁止输出任何计算过程说明、公式文本或自然语言解释
+5. 你必须且只能输出严格的 JSON 格式，不允许有任何其他内容
 
-你必须输出严格的 JSON 格式，包含以下字段：
-- backtest_result: 对象，包含：
-  - sharpe: 浮点数，夏普比率
-  - max_drawdown: 浮点数，最大回撤比例(0.0~1.0)
-- model_params: 对象，模型参数，如 {"threshold": 0.5}
-- optimization_suggestions: 对象，优化建议，如 {"prompt": "建议加强数据校验"}
+输出格式要求：
+- sharpe: 数字，夏普比率（如1.2）
+- max_drawdown: 数字，最大回撤比例，范围0.0~1.0（如0.15表示15%）
+- threshold: 数字，策略阈值（如0.5）
+- suggestion: 字符串，优化建议（50字以内）
 
-示例输出：
-{"backtest_result": {"sharpe": 1.2, "max_drawdown": 0.15}, "model_params": {"threshold": 0.5}, "optimization_suggestions": {"prompt": "建议加强数据校验"}}""",
+示例输出（必须严格遵循此格式，不要添加任何其他字段或文本）：
+{"sharpe": 1.2, "max_drawdown": 0.15, "threshold": 0.5, "suggestion": "建议加强数据校验"}""",
     model=_default_model,
-    output_type=AgentOutputSchema(BacktestOutput, strict_json_schema=False),
+    output_type=BacktestOutput,
     tools=STAGE_TOOLS["S7"],
 )
 
@@ -268,26 +277,27 @@ S8_REPORT_AGENT = Agent(
     instructions="""你是 StockAI 的报告整合专家。基于审核结果和回测结果，生成每日分析报告。
 
 你拥有以下工具，按需使用：
-- write_file: 将报告写入文件
-- read_file: 读取已有报告模板或历史报告
 - query_knowledge_base: 查询报告格式规范、标准输出模板
 - web_search: 联网搜索补充最新市场信息
 - deep_think: 对报告结论进行最终复核
 
 建议整合流程：
-1. 用 read_file 读取报告模板（如有）
-2. 用 query_knowledge_base 查询报告输出规范
-3. 综合各阶段产物生成报告内容
-4. 用 deep_think 对报告结论做最终检查
-5. 用 write_file 保存报告
+1. 用 query_knowledge_base 查询报告输出规范
+2. 综合各阶段产物生成报告内容摘要
+3. 用 deep_think 对报告结论做最终检查
 
-当需要保存报告时，使用 write_file 工具。
+重要规则：
+1. 每个工具最多调用1次，获取信息后必须立即给出最终答案
+2. 如果工具返回错误或超时，直接基于已有知识给出最佳判断，不要重试
+3. 不要反复查询相同或类似内容
+4. 禁止输出任何报告正文、计算过程或自然语言解释
+5. 你必须且只能输出严格的 JSON 格式，不允许有任何其他内容
 
-你必须输出严格的 JSON 格式，包含以下字段：
-- report_path: 字符串，报告路径
+输出格式要求：
+- report_path: 字符串，报告文件路径（如 "reports/2026-05-29/daily.md"）
 - summary: 字符串，报告摘要（100字以内）
 
-示例输出：
+示例输出（必须严格遵循此格式）：
 {"report_path": "reports/2026-05-29/daily.md", "summary": "建议持仓80%，关注新能源板块"}""",
     model=_default_model,
     output_type=ReportOutput,
@@ -371,6 +381,58 @@ async def run_stockai_pipeline(date: str) -> dict:
     s8_result = await Runner.run(S8_REPORT_AGENT, s8_input, max_turns=30)
     products["S8"] = s8_result.final_output.model_dump()
     print(f"[S8] 完成: {products['S8']}")
+
+    # 自动写入完整报告到指定路径
+    from pathlib import Path
+    report_path = products["S8"].get("report_path", f"reports/{date}/daily.md")
+    report_content = f"""# StockAI 每日分析报告 - {date}
+
+## 一、宏观分析
+- 方向: {products['S1'].get('direction', '-')}
+- 仓位系数: {products['S1'].get('position_coeff', '-')}
+- 宏观评分: {products['S1'].get('macro_score', '-')}
+- 理由: {products['S1'].get('reasoning', '-')}
+
+## 二、板块推荐
+- 推荐板块: {', '.join(products['S2'].get('top_sectors', []))}
+- 板块评分: {products['S2'].get('sector_scores', {})}
+- 理由: {products['S2'].get('reasoning', '-')}
+
+## 三、个股筛选
+| 代码 | 名称 | 板块 | 评分 | 目标价 | PE |
+|------|------|------|------|--------|-----|
+"""
+    prices_map = {p['code']: p for p in products['S4'].get('prices', [])}
+    for s in products['S3'].get('stocks', []):
+        code = s.get('code', '')
+        p = prices_map.get(code, {})
+        report_content += f"| {code} | {s.get('name', '-')} | {s.get('sector', '-')} | {s.get('score', '-')} | {p.get('target_price', '-')} | {p.get('pe_ratio', '-')} |\n"
+
+    report_content += f"""
+## 四、一致性检查
+- 结果: {products['S6'].get('fresh_context_check', '-')}
+- 评分: {products['S6'].get('consistency_score', '-')}
+- 问题: {products['S6'].get('issues', [])}
+
+## 五、回测验证
+- 夏普比率: {products['S7'].get('sharpe', '-')}
+- 最大回撤: {products['S7'].get('max_drawdown', '-')}
+- 阈值: {products['S7'].get('threshold', '-')}
+- 优化建议: {products['S7'].get('suggestion', '-')}
+
+## 六、摘要
+{products['S8'].get('summary', '-')}
+
+---
+*Generated by StockAI v5*
+"""
+    try:
+        p = Path(report_path)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(report_content, encoding="utf-8")
+        print(f"[S8] 报告已保存: {report_path}")
+    except Exception as e:
+        print(f"[S8] 报告保存失败: {e}")
 
     # 保存并打印埋点报告
     telemetry_path = save_telemetry(pipeline_id=date)

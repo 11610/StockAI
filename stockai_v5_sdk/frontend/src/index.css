@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --color-anime-bg: #0a0a1a;
+  --color-anime-bg-secondary: #12122a;
+  --color-anime-card: rgba(20, 20, 50, 0.7);
+  --color-anime-border: rgba(139, 92, 246, 0.3);
+  --color-anime-pink: #ff006e;
+  --color-anime-cyan: #00f5ff;
+  --color-anime-purple: #bc13fe;
+  --color-anime-yellow: #ffd700;
+  --color-anime-text: #e2e8f0;
+  --color-anime-text-muted: #94a3b8;
+  --color-anime-success: #10b981;
+  --color-anime-warning: #f59e0b;
+  --color-anime-danger: #ef4444;
+}
+
+@layer base {
+  body {
+    background: linear-gradient(135deg, #0a0a1a 0%, #1a1a3e 50%, #0f0c29 100%);
+    color: #e2e8f0;
+    font-family: 'Inter', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(20, 20, 50, 0.5);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #bc13fe, #ff006e);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #d946ef, #f472b6);
+  }
+}
+
+@layer components {
+  .anime-card {
+    background: rgba(20, 20, 50, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(139, 92, 246, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+  }
+
+  .anime-card:hover {
+    border-color: rgba(188, 19, 254, 0.5);
+    box-shadow: 0 8px 32px rgba(188, 19, 254, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+  }
+
+  .anime-button {
+    background: linear-gradient(135deg, #bc13fe, #ff006e);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    padding: 10px 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 16px rgba(188, 19, 254, 0.3);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .anime-button:hover {
+    box-shadow: 0 6px 24px rgba(188, 19, 254, 0.5);
+    transform: translateY(-1px);
+  }
+
+  .anime-glow-text {
+    text-shadow: 0 0 10px rgba(188, 19, 254, 0.5), 0 0 20px rgba(188, 19, 254, 0.3);
+  }
+
+  .anime-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+  }
+
+  .anime-tag-pink {
+    background: rgba(255, 0, 110, 0.15);
+    border: 1px solid rgba(255, 0, 110, 0.3);
+    color: #ff006e;
+  }
+
+  .anime-tag-cyan {
+    background: rgba(0, 245, 255, 0.15);
+    border: 1px solid rgba(0, 245, 255, 0.3);
+    color: #00f5ff;
+  }
+
+  .anime-tag-purple {
+    background: rgba(188, 19, 254, 0.15);
+    border: 1px solid rgba(188, 19, 254, 0.3);
+    color: #bc13fe;
+  }
+
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse 2s infinite;
+  }
+
+  .status-dot-success {
+    background: #10b981;
+    box-shadow: 0 0 8px #10b981;
+  }
+
+  .status-dot-warning {
+    background: #f59e0b;
+    box-shadow: 0 0 8px #f59e0b;
+  }
+
+  .status-dot-danger {
+    background: #ef4444;
+    box-shadow: 0 0 8px #ef4444;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

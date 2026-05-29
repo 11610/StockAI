@@ -1,0 +1,30 @@
+{
+  "stage": "S2",
+  "date": "2026-05-29",
+  "top_sectors": [
+    "科技",
+    "医药",
+    "消费"
+  ],
+  "sector_scores": {
+    "科技": 78,
+    "医药": 72,
+    "消费": 68
+  },
+  "sector_analysis": {
+    "科技": "AI驱动增长"
+  },
+  "candidates": [
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "sector": "金融"
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "sector": "消费"
+    }
+  ],
+  "verify_level": "L1"
+}

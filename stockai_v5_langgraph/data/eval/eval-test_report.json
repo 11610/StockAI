@@ -1,0 +1,15 @@
+{
+  "pipeline_id": "eval-test",
+  "total_score": 67.0,
+  "dimensions": {
+    "format_compliance": 100.0,
+    "data_completeness": 100.0,
+    "verify_coverage": 50,
+    "trajectory_compliance": 60,
+    "path_quality": 40,
+    "efficiency": 50.0
+  },
+  "issues": [],
+  "trajectory_quality": "acceptable",
+  "generated_at": "2026-05-29T23:28:30.439875"
+}

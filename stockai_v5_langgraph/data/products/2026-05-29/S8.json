@@ -1,0 +1,16 @@
+{
+  "stage": "S8",
+  "date": "2026-05-29",
+  "report_path": "data/products/2026-05-29/daily_report.md",
+  "report_summary": "今日推荐：贵州茅台，目标价1800元",
+  "sections": [
+    "宏观",
+    "板块",
+    "个股",
+    "计算",
+    "回测"
+  ],
+  "final_stocks": [
+    "600519"
+  ]
+}

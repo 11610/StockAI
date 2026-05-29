@@ -1,0 +1,18 @@
+{
+  "pipeline_id": "61be6773-55d6-4fd4-9908-ef0e891f4158",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "S1",
+  "current_phase": "audit",
+  "products": {
+    "S1": {
+      "direction": "neutral",
+      "position_coeff": 0.5,
+      "macro_score": 65,
+      "core_conclusion": "宏观经济处于震荡整理阶段"
+    }
+  },
+  "validation_results": [],
+  "gate_results": [
+    {
+      "status": 

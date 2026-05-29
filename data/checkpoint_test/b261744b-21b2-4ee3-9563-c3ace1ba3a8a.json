@@ -1,0 +1,43 @@
+{
+  "pipeline_id": "b261744b-21b2-4ee3-9563-c3ace1ba3a8a",
+  "date": "2026-05-29",
+  "config": {},
+  "current_stage": "S1",
+  "current_phase": "validate",
+  "products": {
+    "S1": {
+      "direction": "neutral",
+      "position_coeff": 0.5,
+      "macro_score": 65,
+      "core_conclusion": "宏观经济处于震荡整理阶段"
+    }
+  },
+  "validation_results": [],
+  "audit_feedback": {},
+  "retry_counts": {},
+  "execution_log": [
+    {
+      "stage": "init",
+      "action": "advance",
+      "timestamp": "2026-05-29T22:40:02.399105",
+      "to": "S1"
+    },
+    {
+      "stage": "S1",
+      "action": "execute_start",
+      "timestamp": "2026-05-29T22:40:02.399105",
+      "has_feedback": false
+    },
+    {
+      "stage": "S1",
+      "action": "execute_complete",
+      "timestamp": "2026-05-29T22:40:02.399105"
+    }
+  ],
+  "pending_interventions": [],
+  "status": "running",
+  "known": {},
+  "metrics": {},
+  "interrupted_stage": "",
+  "total_audit_target": null
+}
