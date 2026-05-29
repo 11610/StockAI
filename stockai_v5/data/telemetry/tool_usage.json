@@ -1,0 +1,37 @@
+{
+  "pipeline_id": "test-2026-05-29",
+  "timestamp": "2026-05-29T18:20:00.648494",
+  "tools": {
+    "query_knowledge_base": {
+      "_total": 2,
+      "_stages": [
+        "unknown"
+      ],
+      "stage_unknown": 2
+    },
+    "web_search": {
+      "_total": 1,
+      "_stages": [
+        "unknown"
+      ],
+      "stage_unknown": 1
+    },
+    "deep_think": {
+      "_total": 1,
+      "_stages": [
+        "unknown"
+      ],
+      "stage_unknown": 1
+    }
+  },
+  "summary": {
+    "total_tool_calls": 4,
+    "unique_tools_used": 3,
+    "unused_tools": [
+      "search_stock",
+      "read_file",
+      "write_file",
+      "execute_command"
+    ]
+  }
+}
