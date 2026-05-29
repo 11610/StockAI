@@ -8,10 +8,11 @@
 执行方式：顺序调用 Runner.run，将前一阶段产物拼接为输入。
 """
 from __future__ import annotations
-from typing import List
+from typing import List, Dict
 
 from pydantic import BaseModel, Field
 from agents import Agent, set_tracing_disabled
+from agents.agent_output import AgentOutputSchema
 
 from stockai_v5.agent_runtime.kimi_model import KimiModel
 from stockai_v5.agent_runtime.tools import STAGE_TOOLS, query_knowledge_base, reset_telemetry, save_telemetry, print_telemetry_report
@@ -63,7 +64,7 @@ S1_MACRO_AGENT = Agent(
 
 class SectorOutput(BaseModel):
     top_sectors: List[str] = Field(..., description="推荐板块名称列表（2-5个）")
-    sector_scores: dict[str, int] = Field(..., description="板块名->评分(0-100)")
+    sector_scores: Dict[str, int] = Field(..., description="板块名->评分(0-100)")
     reasoning: str = Field(..., description="推荐理由（50字以内）")
 
 
@@ -89,7 +90,7 @@ S2_SECTOR_AGENT = Agent(
 示例输出：
 {"top_sectors": ["新能源", "AI"], "sector_scores": {"新能源": 85, "AI": 78}, "reasoning": "政策利好，资金流入"}""",
     model=_default_model,
-    output_type=SectorOutput,
+    output_type=AgentOutputSchema(SectorOutput, strict_json_schema=False),
     tools=STAGE_TOOLS["S2"],
 )
 
@@ -143,8 +144,8 @@ S3_STOCK_AGENT = Agent(
 # ==== S4: 计算验算 ====
 
 class CalcOutput(BaseModel):
-    target_prices: dict[str, float] = Field(default_factory=dict, description="股票代码->目标价格")
-    pe_ratios: dict[str, float] = Field(default_factory=dict, description="股票代码->市盈率（可选）")
+    target_prices: Dict[str, float] = Field(default_factory=dict, description="股票代码->目标价格")
+    pe_ratios: Dict[str, float] = Field(default_factory=dict, description="股票代码->市盈率（可选）")
 
 
 S4_CALC_AGENT = Agent(
@@ -170,7 +171,7 @@ S4_CALC_AGENT = Agent(
 示例输出：
 {"target_prices": {"000001": 15.5}, "pe_ratios": {"000001": 8.2}}""",
     model=_default_model,
-    output_type=CalcOutput,
+    output_type=AgentOutputSchema(CalcOutput, strict_json_schema=False),
     tools=STAGE_TOOLS["S4"],
 )
 
@@ -220,9 +221,9 @@ S6_FRESH_AGENT = Agent(
 # ==== S7: 回测验证 ====
 
 class BacktestOutput(BaseModel):
-    backtest_result: dict = Field(..., description="包含 sharpe, max_drawdown")
-    model_params: dict = Field(..., description="模型参数，如 {\"threshold\": 0.5}")
-    optimization_suggestions: dict = Field(default_factory=dict, description="优化建议")
+    backtest_result: Dict = Field(..., description="包含 sharpe, max_drawdown")
+    model_params: Dict = Field(..., description="模型参数，如 {\"threshold\": 0.5}")
+    optimization_suggestions: Dict = Field(default_factory=dict, description="优化建议")
 
 
 S7_BACKTEST_AGENT = Agent(
@@ -251,7 +252,7 @@ S7_BACKTEST_AGENT = Agent(
 示例输出：
 {"backtest_result": {"sharpe": 1.2, "max_drawdown": 0.15}, "model_params": {"threshold": 0.5}, "optimization_suggestions": {"prompt": "建议加强数据校验"}}""",
     model=_default_model,
-    output_type=BacktestOutput,
+    output_type=AgentOutputSchema(BacktestOutput, strict_json_schema=False),
     tools=STAGE_TOOLS["S7"],
 )
 

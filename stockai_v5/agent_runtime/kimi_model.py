@@ -197,19 +197,6 @@ class KimiModel(Model):
         # 转换 tools
         anthropic_tools = self._convert_tools(tools) if tools else []
 
-        # 调试：打印input和消息结构
-        print(f'[KimiModel] input类型: {type(input).__name__}, input长度: {len(input) if isinstance(input, list) else "N/A"}')
-        if isinstance(input, list):
-            for idx, it in enumerate(input):
-                if isinstance(it, dict):
-                    print(f'  input[{idx}] type={it.get("type")} role={it.get("role")}')
-                else:
-                    print(f'  input[{idx}] type={type(it).__name__}')
-        print(f'[KimiModel] 转换后消息数: {len(messages)}')
-        for idx, msg in enumerate(messages):
-            content_preview = str(msg.get('content', ''))[:100]
-            print(f'  [{idx}] {msg.get("role")}: {content_preview}...')
-
         # 调用 anthropic
         client = self._get_client()
         try:
@@ -225,15 +212,7 @@ class KimiModel(Model):
         except Exception as e:
             raise AgentError(f"Kimi API 调用失败: {e}") from e
 
-        # 调试：打印响应
-        print(f'[KimiModel] API响应，内容块数: {len(response.content)}')
-        for block in response.content:
-            if block.type == 'text':
-                print(f'  text: {block.text[:100]}...')
-            elif block.type == 'tool_use':
-                print(f'  tool_use: {block.name}({block.id})')
-
-        # 解析响应中的 content
+        # 解析响应中的内容
         output_items = []
         text_parts = []
 
