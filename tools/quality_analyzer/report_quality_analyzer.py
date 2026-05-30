@@ -158,10 +158,10 @@ def check_negative_income_tax(content: str) -> Tuple[bool, str, str]:
     """检查所得税为负是否被处理"""
     # 查找所得税为负的提及
     negative_tax_patterns = [
-        r'所得税.*-\d+\.?\d*',
-        r'所得税费用.*<\s*0',
+        r'所得税费用?\s*[:：=]?\s*-\d+\.?\d*',
+        r'所得税费用?\s*<\s*0',
         r'递延所得税资产.*\d+\.?\d*亿',
-        r'所得税.*负',
+        r'所得税[费]*.*(?:为负|负数|负值|负\s*\d+)',
     ]
     has_negative_tax = False
     for pattern in negative_tax_patterns:
